@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/neuroendocrinology-neur
 
 This domain covers the signalling systems that connect the brain to the rest of the body: endocrine axes, autonomic pathways, circadian timing and immune signalling.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 09 - Neuroendocrinology and Neuroimmunology|the Neuroendocrinology and Neuroimmunology module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 

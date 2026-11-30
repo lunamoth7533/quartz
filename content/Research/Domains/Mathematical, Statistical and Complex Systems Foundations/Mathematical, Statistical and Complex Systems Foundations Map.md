@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/mathematical-foundation
 
 This domain is the quantitative grammar the rest of the library assumes: probability and conditional probability, the distributions and variability that set statistical power, linear, mixed and latent-variable models, time series, information theory, dynamical systems, graphs and networks, and structural causal models. It states each tool formally where an open textbook or reference entry supports it, and then shows what the tool can and cannot show when it is applied to brains, symptoms and studies.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 02 - Mathematical, Statistical and Complex Systems Foundations|the Mathematical, Statistical and Complex Systems Foundations module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 

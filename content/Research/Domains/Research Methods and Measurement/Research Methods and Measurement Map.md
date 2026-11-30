@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/research-methods]
 
 This domain is the lens for everything else in the library: how studies are designed, how constructs are measured, what causal claims require, and how evidence is synthesised and evaluated.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 03 - Research Methods and Evidence Literacy|the Research Methods and Evidence Literacy module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]], [[#Where the method argument is won|Where the method argument is won]]
 

@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/clinical-psychiatry]
 
 This domain covers the description and classification of psychopathology, the main construct families, and the reasoning that connects symptoms to formulation. It is general reference material, not a self-diagnostic checklist.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 15 - Clinical Psychiatry and Psychopathology|the Clinical Psychiatry and Psychopathology module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 

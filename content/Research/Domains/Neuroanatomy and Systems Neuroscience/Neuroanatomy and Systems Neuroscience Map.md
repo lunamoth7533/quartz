@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/neuroanatomy-systems]
 
 This domain covers the physical organisation of the nervous system and the systems built on it: directions and planes, methods, regional anatomy, and the sensory, motor and association systems that cut across regions.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 08 - Neuroanatomy and Systems Neuroscience|the Neuroanatomy and Systems Neuroscience module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Background reading|Background reading]], [[#Evidence boundaries|Evidence boundaries]]
 

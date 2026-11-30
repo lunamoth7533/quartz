@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/genetics-neurodevelopme
 
 This domain covers two linked subjects: how genetic variation is measured and interpreted, and how the nervous system is built, refined and tuned by experience.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 05 - Genetics and Neurodevelopment|the Genetics and Neurodevelopment module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]], [[#Reading a genetic or developmental claim|Reading a genetic or developmental claim]]
 

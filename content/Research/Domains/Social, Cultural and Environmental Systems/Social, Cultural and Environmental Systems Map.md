@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/social-environmental-sy
 
 This domain covers the conditions outside the individual nervous system that are studied as influences on mental health and participation: income and social position, stigma and discrimination, relationships, culture and the way distress is named, the built, working and digital environments, and disability understood as a relation between a person and a setting. Its organising question is causal direction. For each condition the domain asks whether the setting shapes the outcome, whether the person's health and traits shape the exposure, or whether a third factor drives both, and which design could tell these apart.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 23 - Social, Cultural and Environmental Systems|the Social, Cultural and Environmental Systems module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 

@@ -17,7 +17,7 @@ tags: [research/map, research/reference, research/domain/physiology-metabolism]
 
 This domain treats the brain as an organ inside a living body: how cells make and spend energy, how whole-body metabolism, diet and exercise bear on mental health, how breathing couples to arousal and heart rate, how pain is produced and amplified, how sleep is proposed to clear the brain, and what caffeine, alcohol and nicotine do. Its recurring lesson is about evidence tiers: a mechanism shown in cells or mice, an association in cohorts, and an effect in controlled human trials are separate claims, and most lifestyle headlines borrow the strength of one for another.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 10 - Physiology, Metabolism and Lifestyle Neuroscience|the Physiology, Metabolism and Lifestyle Neuroscience module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 

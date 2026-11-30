@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/neuromodulation-chronot
 
 This domain covers treatments that act through a device, through timing or through a recorded signal rather than through a drug: convulsive, magnetic and electrical brain stimulation, implanted stimulators, light, darkness and sleep timing, trained self-regulation of a brain or body signal, and passive sensing by wearables and phones. Its organising question is the same for every method: what it physically delivers, how well it has been tested against a credible control, and where sham control, blinding and comparator choice limit what the trials can show.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 17 - Neuromodulation, Chronotherapy and Emerging Interventions|the Neuromodulation, Chronotherapy and Emerging Interventions module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 

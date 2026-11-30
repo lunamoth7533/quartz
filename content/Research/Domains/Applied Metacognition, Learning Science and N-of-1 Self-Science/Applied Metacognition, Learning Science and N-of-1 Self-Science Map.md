@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/learning-science]
 
 This domain covers two linked skills: learning a complex field durably, and applying population science carefully to observations of one person. Its learning-science half asks how instruction, practice and self-judgement shape what is remembered; its self-science half asks what a single person's record, judgement or conversation with a clinician can and cannot show.
 
-> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 24 - Applied Metacognition, Learning Science and N-of-1 Self-Science|the Applied Metacognition, Learning Science and N-of-1 Self-Science module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 
