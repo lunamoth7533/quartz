@@ -15,9 +15,9 @@ pmid: "33954258"
 pmcid: "PMC7610724"
 source_url: "https://doi.org/10.1038/s41562-016-0021"
 first_online: "2017-01-01"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-25
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -32,20 +32,29 @@ tags: [research/source, research/domain/research-methods]
 
 **Identifiers.** DOI [10.1038/s41562-016-0021](https://doi.org/10.1038/s41562-016-0021) · PMID [33954258](https://pubmed.ncbi.nlm.nih.gov/33954258/) · PMCID [PMC7610724](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7610724/)
 
-**Verification.** Retrieved as `europepmc-abstract` on 2026-09-25 and checked at the level of the abstract (`receipts/source-checks/P33954258.txt`).
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-The authors argue that reproducibility problems are systemic - driven by incentives, publication practices and analysis flexibility - rather than by individual misconduct.
+The authors argue the threats to reproducibility are systemic and cultural (low power, analytic flexibility, publication bias, incentives), not simply individual failings.
 ^p33954258-metadata
 
-Recommended practices include preregistration, registered reports, larger samples, open data and code, and reporting guidelines.
+Proposed measures span methods, reporting, reproducibility, evaluation and incentives: training, team science, preregistration and registered reports, reporting checklists, open data and code, and reformed peer review.
 ^p33954258-practices
 
-It is a position paper proposing reform, and its recommendations are justified by argument and evidence about research behaviour.
+It is a position paper; it says all measures show some effectiveness yet may prove ineffective or even harmful, and that evaluation must continue.
 ^p33954258-framing
 
 ## Scope as reported
 
-A position paper in Nature Human Behaviour. It proposes standards and is not itself an empirical study.
+Position paper in Nature Human Behaviour (2017) by ten authors. It proposes measures grouped by theme and stakeholder, with a table rating current adoption, and is not an empirical study or systematic review. The authors caution that solutions may be ineffective or cause unforeseen behavioural change, and that replication alone may not remove false results. Funding and conflicts are not stated in the retrieved text.
 ^p33954258-limit
+
+## Used by
+
+- [[Bias and confounding]]
+- [[Decision-making]]
+- [[Gene-environment interplay and epigenetics]]
+- [[Preregistration, multiverse analysis and open science]]
+- [[Replication and publication bias]]
+- [[Reviews, guidelines and preprints]]

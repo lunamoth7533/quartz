@@ -56,6 +56,9 @@ These are reporting conventions, not a scoring system: whether an effect matters
 - [[Efficacy versus tolerability]] - applies these currencies to drug trials, where benefit and harm are separate endpoints that each need an absolute and a relative reading.
 - [[Association versus individual prediction]] - explains why even a precise, sizeable group effect can say little about one person, the limit every effect size shares.
 - [[Meta-analysis and review limits]] - where effect sizes are pooled; commensurable effect measures and honest intervals are the preconditions for any pooled estimate.
+- [[Bayesian inference versus frequentist testing]] - credible intervals and confidence intervals express uncertainty with different meanings.
+- [[Distributions, variance and statistical power]] - how variability and sample size set the precision of an effect estimate, and why low power exaggerates published effects.
+- [[Digital media, attention and sleep ecology]] - worked case of small average correlations and specification-dependent effect sizes.
 
 ## Study question
 
@@ -64,4 +67,4 @@ Take one effect from the library and restate it as an absolute change, a relativ
 ## Detailed lesson
 
 - [[Lesson - Effect sizes and uncertainty]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

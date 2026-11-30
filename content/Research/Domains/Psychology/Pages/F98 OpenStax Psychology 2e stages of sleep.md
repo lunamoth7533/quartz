@@ -47,3 +47,10 @@ The section reviews sleep deprivation effects on attention, mood and performance
 
 An introductory psychology textbook section on sleep stages and deprivation. It teaches the standard sleep architecture and does not cover sleep disorders clinically.
 ^f98-limit
+
+## Used by
+
+- [[Adenosine signalling]]
+- [[Neural oscillations]]
+- [[Sleep architecture and circadian regulation]]
+- [[Sleep disorders]]

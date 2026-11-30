@@ -21,7 +21,7 @@ A seizure is an episode of abnormal excessive brain activity. Epilepsy, per the 
 
 ## How it works
 
-**An event, a predisposition and a syndrome are different levels.** A seizure is an event, whereas epilepsy is described as a brain disorder characterised by an enduring predisposition to generate epileptic seizures, which the ILAE 2014 practical definition operationalises through the three routes set out in the definition. A first unprovoked seizure can satisfy that definition in specified high-risk circumstances - a documented ≥60% ten-year recurrence risk - and a syndrome diagnosis is another route, so a single seizure with low recurrence risk is not the same clinical problem as epilepsy, and classification and assessment cannot be reduced to counting events. [[F130 Fisher 2014 ILAE epilepsy definition#^f130-criteria|ILAE practical definition]]
+**An event, a predisposition and a syndrome are different levels.** A seizure is an event, whereas epilepsy is described as a brain disorder characterised by an enduring predisposition to generate epileptic seizures, which the ILAE 2014 practical definition operationalises through the three routes set out in the definition. A first unprovoked seizure can satisfy that definition in specified high-risk circumstances - a documented ≥60% ten-year recurrence risk - and a syndrome diagnosis is another route, so a single seizure with low recurrence risk is not the same clinical problem as epilepsy, and classification and assessment cannot be reduced to counting events. [[F130 Fisher 2014 ILAE epilepsy definition#^f130-criteria|ILAE practical definition]] *(abstract-checked)*
 
 **Causes and triggers.** Causes include head injury, stroke, infection, genetic factors and metabolic disturbance - a heterogeneous list, and the same seizure type can arise from different causes, which is precisely why assessment looks for a cause rather than assuming one. [[F73 MedlinePlus Epilepsy#^f73-triggers|Epilepsy]]
 
@@ -50,6 +50,8 @@ Epilepsy is the clearest clinical case for the excitation-inhibition material in
 - [[Co-occurring conditions in autism]] - epilepsy affects about one in ten autistic people, more often where intellectual disability is present, one of the clearest neurological overlaps with a developmental condition.
 
 - [[Antiseizure medications]] - the drug class behind the treatment paragraph here: its mechanism families, what it achieves in epilepsy, and the pregnancy, skin and behavioural risks it carries.
+- [[Somatic co-occurrences in autism]] - epilepsy prevalence and risk factors in autistic people.
+- [[Deep brain stimulation and vagus nerve stimulation]] - implanted vagus nerve stimulation, approved for epilepsy, is also tested in depression.
 
 **Cross-domain connection (curation).** Pharmacology meets epilepsy at shared mechanisms: psychotropics that lower seizure threshold and antiseizure drugs with psychiatric effects are the practical case for the interaction article's dynamic-interaction category. [[Therapeutic index, monitoring and interactions]] [[Drug classes and mechanisms overview]]
 
@@ -60,4 +62,4 @@ Epilepsy is the clearest clinical case for the excitation-inhibition material in
 ## Detailed lesson
 
 - [[Lesson - Seizures and epilepsy]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

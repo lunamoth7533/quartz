@@ -60,10 +60,10 @@ The decade-long delay and the harms attributed to misdiagnosis are summary claim
 
 ## Used by
 
-- [[Bipolar II treatment evidence]]
-- [[Bipolar II disorder]]
-- [[Hypomania]]
 - [[Antidepressants in bipolar disorder]]
+- [[Bipolar II disorder]]
+- [[Bipolar II treatment evidence]]
+- [[Hypomania]]
 
 ## Working notes
 

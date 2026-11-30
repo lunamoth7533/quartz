@@ -43,6 +43,10 @@ The framework is standard in epidemiology and increasingly in psychology; its pr
 
 ## Connections
 
+- [[Causal directed acyclic graphs and target trial emulation]] - diagrams and target-trial design make the counterfactual contrast estimable from observational data.
+- [[Structural causal models and do-calculus]] - the formal machinery (graphs, interventions, identification, mediation) behind the counterfactual idea.
+- [[Causation and explanatory pluralism in psychiatry]] - how interventionist, mechanistic and dispositional accounts of cause apply to psychiatric conditions.
+
 This is the conceptual foundation for [[Experimental designs]] and [[Observational designs]], and it is applied in the argument notes on long-term medication outcomes.
 
 **Cross-domain connection (curation).** Mendelian randomisation is the genetics domain's instrument-based entry into this framework, and this article supplies the assumptions that make an instrument valid - the same assumptions the gene-environment article states are probed, not proven. [[Genome-wide association studies]] [[Gene-environment interplay and epigenetics]]
@@ -54,4 +58,4 @@ This is the conceptual foundation for [[Experimental designs]] and [[Observation
 ## Detailed lesson
 
 - [[Lesson - Causality and counterfactuals]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

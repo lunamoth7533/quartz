@@ -35,7 +35,7 @@ reviewed: 2026-09-27
 
 **Reading rule.** A claim about acetylcholine and memory should specify the pathway, the receptor family and the preparation; a claim about a drug should specify whether it acts on the receptor, on the enzyme or on precursor supply, because those three produce different effect profiles. [[F108 Neuroscience Online acetylcholine#^f108-limit|Acetylcholine]] [[F06 OpenStax Cells of the nervous system#^f06-caution-framing|Appraisal: Cells of the Nervous System]]
 
-**Cross-domain connection (curation).** Pharmacology's anticholinergic side-effect catalogue - dry mouth, constipation, cognitive blunting - is the peripheral-and-central muscarinic distribution showing up as drug effects, which is why drug-class articles track anticholinergic burden alongside their primary mechanisms. [[Drug classes and mechanisms overview]] [[Attention and executive function]]
+**Cross-domain connection (curation).** Pharmacology's anticholinergic side-effect catalogue - dry mouth, constipation, cognitive blunting - is the peripheral-and-central muscarinic distribution showing up as drug effects, which is why drug-class articles track anticholinergic burden alongside their primary mechanisms. [[Drug classes and mechanisms overview]] [[Executive function]]
 
 ## Limitation or common misconception
 
@@ -44,7 +44,7 @@ The same molecule serves motor output and cognitive regulation in different circ
 ## Connections
 
 - [[Synaptic signalling model]] - the general model this note instantiates; quantal, calcium-dependent release was demonstrated at the cholinergic neuromuscular junction, and enzymatic breakdown is its clearance step here.
-- [[Attention and executive function]] - where the basal forebrain projection's role in cortical activation and attention is studied at the level of cognition.
+- [[Executive function]] - where the basal forebrain projection's role in cortical activation and attention is studied at the level of cognition.
 - [[Autonomic regulation]] - acetylcholine acts at nicotinic receptors in the autonomic ganglia of both divisions, so autonomic drug effects run partly through this system.
 - [[Receptor families and second messengers]] - the nicotinic-ionotropic versus muscarinic-metabotropic split here is the general receptor-family distinction in its most familiar form.
 
@@ -55,4 +55,4 @@ Why is acetylcholine a useful example for resisting single-transmitter explanati
 ## Detailed lesson
 
 - [[Lesson - Acetylcholine signalling]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 03 - Neurochemistry|Neurochemistry]]
+- Module: [[Module 07 - Neurochemistry|Neurochemistry]]

@@ -49,3 +49,7 @@ It is a mechanistic hypothesis paper that has framed later research; it is not a
 
 A widely cited hypothesis paper in Genes, Brain and Behavior. The model is proposed as a research framework and remains contested in detail.
 ^p14606691-limit
+
+## Used by
+
+- [[Excitation and inhibition balance]]

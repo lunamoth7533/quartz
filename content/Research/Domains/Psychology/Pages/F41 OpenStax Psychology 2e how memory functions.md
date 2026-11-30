@@ -47,3 +47,10 @@ Retrieval depends on cues and context, and forgetting is described through sever
 
 An introductory textbook section on memory systems and processes.
 ^f41-limit
+
+## Used by
+
+- [[Episodic memory]]
+- [[Memory processes]]
+- [[Procedural memory and habit]]
+- [[Working memory]]

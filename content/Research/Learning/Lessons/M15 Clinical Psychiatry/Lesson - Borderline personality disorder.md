@@ -6,7 +6,7 @@ module_title: "Clinical Psychiatry and Psychopathology"
 lesson_order: 9
 domain: [clinical-psychiatry, psychology]
 condition: [bipolar-ii, cptsd, autism]
-prerequisites: ["Personality constructs and traits", "Emotion dysregulation across conditions"]
+prerequisites: ["Personality constructs and traits"]
 sources: ["P36853245", "P21464343", "P32368793", "P31749106"]
 source_count: 4
 question_count: 3
@@ -16,6 +16,10 @@ tags: [research/lesson, research/module/m15]
 ---
 
 # Borderline personality disorder
+
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 9 of 16
+> **Prerequisites:** [[Lesson - Personality constructs and traits|Personality constructs and traits]]
+> **Navigation:** ← [[Lesson - Personality constructs and traits|Personality constructs and traits]] · **Borderline personality disorder** · [[Lesson - Eating disorders|Eating disorders]] →
 
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Borderline personality disorder]]
 
@@ -119,3 +123,4 @@ populations is unresolved.
   evidence and overlap with other diagnoses.
 - Revisit [[Lesson - Suicide and self-harm]] for the outcomes that the structured therapies described here are
   most often trialled against.
+- Later in the path, [[Lesson - Emotion dysregulation across conditions]] covers a concept this lesson draws on.

@@ -49,3 +49,8 @@ It is a mathematical theory with committed claims, including that feedforward sy
 
 A theory paper in PLOS Computational Biology. It presents a formal framework and its predictions; it does not present a validated measure of consciousness in clinical use.
 ^p24811198-limit
+
+## Used by
+
+- [[Global workspace and integrated information]]
+- [[Theories of consciousness compared]]

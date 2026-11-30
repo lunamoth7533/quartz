@@ -49,3 +49,14 @@ The authors report diagnostic rates against earlier validation work, which frame
 
 A psychometric development study. Access in this build was abstract-level; instrument performance in a new population must be established rather than assumed.
 ^p30178492-limit
+
+## Used by
+
+- [[CPTSD and disturbances in self-organization]]
+- [[CPTSD versus borderline personality disorder differential]]
+- [[Dissociative constructs]]
+- [[Emotion dysregulation across conditions]]
+- [[ICD-11 versus DSM-5 classification]]
+- [[Measurement invariance]]
+- [[Psychological interventions for complex trauma]]
+- [[PTSD biology and CPTSD evidence limits]]

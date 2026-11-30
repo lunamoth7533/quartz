@@ -61,6 +61,7 @@ TSPO binding is an indirect index of an inflammatory or glial response: a case-c
 ## Used by
 
 - [[Glial cell types]]
+- [[Argument - Does neuroinflammation drive mood episodes or follow stress and sleep loss]]
 
 ## Working notes
 

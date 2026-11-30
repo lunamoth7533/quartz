@@ -1,19 +1,19 @@
 # Obsidian Research Vault
 
-A private, source-backed Obsidian library for learning how bipolar I and II, ADHD, autism and complex PTSD relate to the neuroscience, psychology, pharmacology and research methods underneath them. It is educational material, not medical advice, diagnosis, dosing guidance or an individual treatment plan.
+A private, source-backed Obsidian library for learning how bipolar I and II, ADHD, autism and complex PTSD relate to the neuroscience, psychology, pharmacology and research methods underneath them, and to the philosophy, mathematics, evolutionary biology, physiology, development and social context around them. It is educational material, not medical advice, diagnosis, dosing guidance or an individual treatment plan.
 
 ## Start here
 
 Open the folder as an Obsidian vault; the Homepage plugin opens `Research/Home.md`. From there:
 
 - `Research/Hubs/How to use this vault.md` - how the library is organised, how to study with it, and how to read the graph
-- `Research/Learning/Learning Path.md` - the guided route: seven stages, ten modules, one lesson per core concept
-- `Research/Domains/` - fifteen domain maps, each with its concept notes and sources
+- `Research/Learning/Learning Path.md` - the guided route: ten stages, twenty-four modules, one lesson per concept
+- `Research/Domains/` - twenty-three domain maps, each with its concept notes and sources
 - `Research/Hubs/Library.md` - every source, including recent research (2023 onward)
 
 ## Layout
 
-- `Research/Home.md` - the front door: five ways in, the fifteen domain maps in five families, recent research, open questions
+- `Research/Home.md` - the front door: five ways in, the twenty-three domain maps in five families, recent research, open questions
 - `Research/Hubs/` - the user guide, the Reference Index (A-Z and relationship registers) and the Library
 - `Research/Domains/<Domain>/` - the domain map, a canvas snapshot, one folder per theme with the concept notes, and `Articles/` and `Pages/` for the sources filed under that domain
 - `Research/Learning/` - the Learning Path, modules, lessons, study aids and one learning-map canvas per module

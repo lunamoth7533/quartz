@@ -60,8 +60,8 @@ A standardised effect grows when the sampled covariate range widens, so a larger
 
 ## Used by
 
-- [[Neuroimaging methods]]
 - [[Default mode, salience and executive networks]]
+- [[Neuroimaging methods]]
 
 ## Working notes
 

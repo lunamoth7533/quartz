@@ -52,4 +52,11 @@ A review that supported a decision in DSM-5. Access in this build was abstract-l
 
 ## Used by
 
+- [[CPTSD and disturbances in self-organization]]
+- [[Developmental perspectives and attachment]]
+- [[Dissociative constructs]]
+- [[ICD-11 versus DSM-5 classification]]
+- [[Memory and trauma]]
 - [[Post-traumatic stress disorder]]
+- [[PTSD biology and CPTSD evidence limits]]
+- [[Structural dissociation and parts-based models]]

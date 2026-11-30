@@ -59,9 +59,10 @@ Consensus reflects judgment about a literature that keeps changing. For treatmen
 
 ## Used by
 
-- [[Reviews, guidelines and preprints]]
 - [[ADHD across the lifespan]]
 - [[ADHD diagnosis and measurement]]
+- [[Heterogeneity and presentations in ADHD]]
+- [[Reviews, guidelines and preprints]]
 
 ## Working notes
 

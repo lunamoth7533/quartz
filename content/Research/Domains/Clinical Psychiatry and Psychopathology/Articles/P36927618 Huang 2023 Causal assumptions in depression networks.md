@@ -61,6 +61,7 @@ The audit covers depression studies only, but the assumptions it checks apply to
 ## Used by
 
 - [[Network and developmental formulations]]
+- [[Network and graph theory - small worlds, hubs and percolation]]
 
 ## Working notes
 

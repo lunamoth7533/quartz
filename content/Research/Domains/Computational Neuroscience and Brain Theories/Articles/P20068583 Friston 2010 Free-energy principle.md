@@ -49,3 +49,14 @@ Its breadth is also the basis of criticism, since a framework that accommodates 
 
 A theoretical review in Nature Reviews Neuroscience. Access in this build was abstract-level; the principle is a framework rather than a validated mechanism.
 ^p20068583-limit
+
+## Used by
+
+- [[Active inference and free energy]]
+- [[Bayesian inference and predictive processing]]
+- [[Global workspace and integrated information]]
+- [[Information theory - entropy, mutual information and divergence]]
+- [[Levels of analysis]]
+- [[Model comparison and identifiability]]
+- [[Theories of consciousness compared]]
+- [[Argument - Is predictive processing falsifiable as a unifying brain theory]]

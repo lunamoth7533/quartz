@@ -47,3 +47,13 @@ NIMH frames it as an approach for research on mechanisms across conditions, not 
 
 An official research-framework page. It explains a funding and design approach, not clinical criteria.
 ^f121-limit
+
+## Used by
+
+- [[Categorical versus dimensional classification]]
+- [[Cytokines and inflammation in psychiatric conditions]]
+- [[HiTOP and RDoC dimensional frameworks]]
+- [[Levels of analysis]]
+- [[Mood disorders]]
+- [[Psychosis constructs]]
+- [[Symptoms syndromes and diagnoses]]

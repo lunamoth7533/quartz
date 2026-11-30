@@ -15,9 +15,9 @@ pmid: "40526204"
 pmcid: "PMC12463801"
 source_url: "https://doi.org/10.1007/s11606-025-09499-2"
 first_online: "2025-06-17"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-27
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,36 +33,40 @@ tags: [research/source, research/recent, research/domain/pharmacology]
 
 **Identifiers.** DOI [10.1007/s11606-025-09499-2](https://doi.org/10.1007/s11606-025-09499-2) · PMID [40526204](https://pubmed.ncbi.nlm.nih.gov/40526204/) · PMCID [PMC12463801](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12463801/)
 
-**Verification.** Abstract-level check via PubMed on 2026-09-27 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-The guideline asks clinicians to keep reassessing the risks and benefits of continued benzodiazepine use and to decide about tapering together with patients.
+The guideline asks clinicians to reassess the risks and benefits of continued benzodiazepine use regularly, ideally at least every three months, and to plan any taper with patients through shared decision-making (consensus statements).
 ^p40526204-review
 
-It advises against stopping benzodiazepines abruptly in people likely to be physically dependent, because of the risk of withdrawal, and calls for tapers tailored and adjusted to each person's response.
+It advises against abrupt discontinuation in people likely to be physically dependent (low-certainty evidence, strong recommendation) and calls for tapers tailored and adjusted to each person's response (consensus).
 ^p40526204-abrupt
 
-It recommends offering psychosocial support alongside tapering.
+It recommends offering behavioural interventions such as cognitive behavioural therapy alongside tapering (low-certainty evidence, strong recommendation).
 ^p40526204-support
+
+Its systematic review found no trials comparing tapering strategies; most recommendations are consensus-based and three rest on low-certainty evidence.
+^p40526204-evidence
 
 ## Scope as reported
 
-Guideline developed with modified GRADE, a systematic review, targeted supplementary searches, consensus and external stakeholder review; it addresses tapering once risks outweigh benefits, and this library reproduces none of its schedules.
+Joint guideline from ten professional societies, overseen by the American Society of Addiction Medicine, with FDA input on content that did not dictate it and a panel of people with lived experience of tapering. Method: systematic review (57 articles), modified GRADE where evidence allowed, a modified Delphi process for consensus statements, and public comment in June 2024. It covers adults taking benzodiazepines regularly and at risk of physical dependence, once risks outweigh benefits; it excludes use under two weeks, irregular use, Z-drugs, barbiturates, children and palliative care. The authors state that evidence on tapering is scarce and that further research is urgently needed. Conflict-of-interest disclosures sit in supplementary material that was not read. This library reproduces none of its schedules.
 ^p40526204-limit
 
 ## Library appraisal
 
 These paragraphs are this library's own methodological appraisal, not statements from the source.
 
-Recommendations graded partly by consensus express expert judgement about risk where trials are few; they are statements about practice, not measured outcomes.
+Recommendations graded partly by consensus express expert judgement about risk where trials are few; they are statements about practice, not measured outcomes. Because most recommendations are consensus statements and no trial compares tapering strategies, the guideline cannot rank one approach over another.
 ^p40526204-caution-consensus
 
 ## Used by
 
 - [[Benzodiazepines and Z-drugs]]
+- [[Deprescribing, discontinuation syndromes and hyperbolic tapering]]
 - [[Hypnotics and sleep medicines]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

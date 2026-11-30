@@ -47,3 +47,7 @@ Schemas are described as frameworks that organise knowledge and guide interpreta
 
 An introductory textbook section on concepts, prototypes and schemas.
 ^f97-limit
+
+## Used by
+
+- [[Decision-making]]

@@ -53,3 +53,10 @@ Patient and animal evidence links hippocampal damage to memory impairment, and s
 
 A textbook chapter combining anatomy with lesion and plasticity evidence.
 ^f61-limit
+
+## Used by
+
+- [[Adult neurogenesis]]
+- [[Episodic memory]]
+- [[Hippocampal system]]
+- [[Memory processes]]

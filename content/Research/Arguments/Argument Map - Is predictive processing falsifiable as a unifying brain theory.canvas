@@ -1,0 +1,200 @@
+{
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1716,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nDoes predictive processing make claims data could contradict, or does its unifying reach depend on untestable flexibility?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 162,
+      "color": "2",
+      "text": "### Overreach guard\n\nDifficulty testing the broad principle does not make specific models untestable; modest support is not refutation."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/Computational Neuroscience and Brain Theories/Articles/P20068583 Friston 2010 Free-energy principle.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/Computational Neuroscience and Brain Theories/Articles/P30359606 Keller 2018 Predictive processing as canonical cortical computation.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/Computational Neuroscience and Brain Theories/Articles/P40576893 Cui 2026 Simple Bayesian model of autism meta-analysis.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/Computational Neuroscience and Brain Theories/Articles/P38030100 Hodson 2024 Empirical status of predictive coding and active inference.md",
+      "x": 2350,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/Computational Neuroscience and Brain Theories/Articles/P41990389 Furutachi 2026 Rethinking predictive processing.md",
+      "x": 2350,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/Computational Neuroscience and Brain Theories/Articles/P30007575 Sterzer 2018 Predictive coding account of psychosis.md",
+      "x": 2350,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-3",
+      "type": "file",
+      "file": "Research/Domains/Computational Neuroscience and Brain Theories/Articles/P32147856 Walsh 2020 Neurophysiological evidence for predictive processing.md",
+      "x": 2350,
+      "y": 1070,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Is predictive processing falsifiable as a unifying brain theory.md",
+      "x": 1165,
+      "y": 535,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1370,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nPreregistered directional predictions at a stated level and modality, formal comparison against feedforward and model-free rivals, recordings separating prediction and error populations, parameter-recovery checks."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "One quantity unifies theories",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Circuit implementation can be falsified",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Directional prediction, small effect",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Modest support, rivals untested",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Error signals ambiguous",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Fits both prior directions",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-3",
+      "fromNode": "against-3",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Unique predictions hard to test",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
+}

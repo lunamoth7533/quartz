@@ -49,3 +49,12 @@ The review examines how findings such as consolidation and reconsolidation windo
 
 A review in Annual Review of Psychology summarising a decade of work, largely in animals and healthy humans.
 ^p22129456-limit
+
+## Used by
+
+- [[Amygdala]]
+- [[Anxiety and fear constructs]]
+- [[CBT and its evidence base]]
+- [[Fear learning and extinction]]
+- [[Learning and conditioning]]
+- [[Translational validity]]

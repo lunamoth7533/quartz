@@ -47,3 +47,16 @@ Anterior association cortex, including prefrontal regions, is linked with execut
 
 A textbook chapter on association cortex that relies on lesion evidence and functional interpretation.
 ^f109-limit
+
+## Used by
+
+- [[Association cortex and networks]]
+- [[Attention]]
+- [[Basal ganglia]]
+- [[Brain regions and networks]]
+- [[Cerebral cortex and lobes]]
+- [[Cortical layers and columns]]
+- [[Executive function]]
+- [[Language]]
+- [[Network and connectome models]]
+- [[Prefrontal cortex]]

@@ -49,6 +49,7 @@ Pavlovian vocabulary is often stretched over complex behaviour; real reinforceme
 - [[Psychoeducation and social rhythms]] - a structured bipolar treatment in which supervised practice, not information alone, carried the benefit: rehearsed skills in a supported context, applied to daily routines.
 - [[Reinforcement learning]] - the computational formalisation of the operant half: values, prediction errors and model-based versus model-free control restate conditioning quantitatively.
 - [[Fear learning and extinction]] - the translational extension in trauma: fear conditioning and extinction mechanisms, and why relapse after successful exposure is expected rather than anomalous.
+- [[Retrieval practice, spacing and interleaving]] - extends: practice schedules also shape how well learned material is retained.
 
 ## Study question
 
@@ -57,4 +58,4 @@ How would the extinction finding change the way you plan for setbacks after beha
 ## Detailed lesson
 
 - [[Lesson - Learning and conditioning]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 04 - Psychology|Psychology]]
+- Module: [[Module 11 - Psychology|Psychology]]

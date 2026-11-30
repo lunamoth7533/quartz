@@ -47,3 +47,14 @@ The chapter distinguishes cell-body, dendritic and axonal compartments and notes
 
 A textbook chapter on neuronal structure and cellular organisation.
 ^f102-limit
+
+## Used by
+
+- [[Cerebral cortex and lobes]]
+- [[Cortical layers and columns]]
+- [[Dendritic integration]]
+- [[Excitation and inhibition balance]]
+- [[Neuroanatomical methods]]
+- [[Neuronal cell biology and energetics]]
+- [[Neurons and glia]]
+- [[Synapses and plasticity]]

@@ -64,9 +64,8 @@ As a living review it may be updated, so its lists should be cited with their ve
 ## Used by
 
 - [[Anticonvulsant mood stabilisers]]
-- [[Second-generation antipsychotics]]
 - [[First-generation antipsychotics]]
-- [[Antiseizure medications]]
+- [[Second-generation antipsychotics]]
 
 ## Working notes
 

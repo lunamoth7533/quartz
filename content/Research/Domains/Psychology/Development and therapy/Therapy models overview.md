@@ -39,7 +39,7 @@ Psychotherapy models differ in what they treat as the mechanism of change: behav
 
 Evidence is uneven across orientations and conditions, with the strongest trial base for cognitive-behavioural and behavioural methods in specific conditions; psychodynamic and humanistic approaches have been studied less extensively in randomised trials than CBT. Comparator choice changes the apparent size of an effect, and certainty can stay low even where a difference is statistically significant: in the adult-ADHD trials reviewed by Cochrane, gains over waiting list were large while the comparison against supportive psychotherapy was not statistically significant, and certainty was mostly low or very low. [[P29566425 Lopez 2018 Cognitive behavioural interventions for ADHD#^p29566425-certainty|Cognitive behavioural interventions for ADHD]]
 
-This library's strongest synthesis is instructive about method: adding manualised psychotherapy to medication was associated with lower recurrence in bipolar disorder, and the component analysis linked psychoeducation with supervised skills practice to fewer recurrences, while component analyses estimate average contributions across heterogeneous protocols. [[P33052390 Miklowitz 2021 Adjunctive psychotherapy for bipolar disorder#^p33052390-recurrence|Adjunctive psychotherapy for bipolar disorder]] [[P33052390 Miklowitz 2021 Adjunctive psychotherapy for bipolar disorder#^p33052390-caution-ingredients|Appraisal: Adjunctive psychotherapy for bipolar disorder]]
+This library's strongest synthesis is instructive about method: adding manualised psychotherapy to medication was associated with lower recurrence in bipolar disorder, and the component analysis linked psychoeducation with supervised skills practice to fewer recurrences, while component analyses estimate average contributions across heterogeneous protocols. [[P33052390 Miklowitz 2021 Adjunctive psychotherapy for bipolar disorder#^p33052390-recurrence|Adjunctive psychotherapy for bipolar disorder]] [[P33052390 Miklowitz 2021 Adjunctive psychotherapy for bipolar disorder#^p33052390-caution-ingredients|Appraisal: Adjunctive psychotherapy for bipolar disorder]] *(abstract-checked)*
 
 ## Connections
 
@@ -49,6 +49,7 @@ This overview frames the condition-specific psychotherapy articles, including [[
 - [[EMDR]] - a trauma-focused therapy whose eye-movement component has been dismantled directly, a worked example of testing one component inside a package.
 - [[Acceptance and commitment therapy]] - a third-wave behavioural therapy that names six components of its mechanism and tests them in laboratory component studies.
 - [[Mindfulness-based interventions]] - mindfulness programmes whose pooled effects vary by condition, by review quality and by who rates the outcome.
+- [[Schema therapy and internal family systems]] - two further orientations, one with randomised trials in personality disorders and one with only pilot studies.
 
 **Cross-domain connection (curation).** This note is the psychology domain's counterpart to the pharmacology domain's drug-classes overview: both organise interventions by named mechanism, both face the comparator problem, and both route the reader to condition-specific evidence articles where the actual trials live. [[Phase-specific bipolar treatment evidence]] [[Antidepressant mechanisms]]
 
@@ -59,4 +60,4 @@ This overview frames the condition-specific psychotherapy articles, including [[
 ## Detailed lesson
 
 - [[Lesson - Therapy models overview]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 04 - Psychology|Psychology]]
+- Module: [[Module 11 - Psychology|Psychology]]

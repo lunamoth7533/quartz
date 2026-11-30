@@ -130,7 +130,12 @@ Site layer (`research-atlas/`):
   (`{"research/learning/learning-hub": "research/learning/learning-path"}`).
   Each entry becomes a redirect stub in the same shape as the alias redirects.
   An old slug a page still occupies, or a new slug the build does not emit, is
-  skipped with a warning in the build log.
+  skipped with a warning in the build log. Slugs are the lower-case paths pages
+  are published under (spaces become hyphens), not the vault's letter case: an
+  entry written as `Research/Learning/...` matches nothing. A test checks the
+  checked-in map against the files in `content/`, so a wrong entry fails
+  `npm test` before a build. When notes are renamed or modules renumbered in
+  the vault, add one entry per page that moved.
 
 One core file differs from upstream Quartz: `quartz/components/Head.tsx` only
 preconnects to cdnjs.cloudflare.com when `theme.cdnCaching` is on (it is off

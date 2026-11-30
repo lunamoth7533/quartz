@@ -39,6 +39,9 @@ Cellular anatomy and transport are established by microscopy, tracing and live i
 
 ## Connections
 
+- [[Neurovascular coupling and cerebral metabolism]] - mechanism behind the blood-flow signals used in imaging, and the quantitative energy budget for signalling.
+- [[Cellular bioenergetics and mitochondrial function]] - mechanism behind: the general physiology of ATP production, the brain's energy budget and mitochondrial signalling roles that this note's energy demands rest on.
+
 This note supplies the machinery behind [[Membrane transport and ion channels]] and [[Myelin and saltatory conduction]], and it is the cellular reference point for the mitochondrial hypotheses discussed under bipolar disorder.
 
 ## Uncertainties
@@ -49,4 +52,4 @@ This note supplies the machinery behind [[Membrane transport and ion channels]] 
 ## Detailed lesson
 
 - [[Lesson - Neuronal cell biology and energetics]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 02 - Neurobiology|Neurobiology]]
+- Module: [[Module 06 - Neurobiology|Neurobiology]]

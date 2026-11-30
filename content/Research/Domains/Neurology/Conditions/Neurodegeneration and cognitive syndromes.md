@@ -48,6 +48,8 @@ Pathological descriptions are well established; the accuracy of clinical diagnos
 This article belongs with [[Memory processes]] and [[Association cortex and networks]], and it is the reference point for the neuropsychological testing discussion in [[Structural versus functional measures]].
 
 - [[Traumatic brain injury]] - an acquired rather than progressive cause of cognitive change, though repeated injury can accumulate into chronic traumatic encephalopathy.
+- [[Autism across midlife and ageing]] - early, indirect evidence on cognitive decline and dementia risk in autistic adults.
+- [[Cognitive ageing, reserve and neurodegeneration]] - supplies the ageing, reserve and modifiable-risk context in which these diseases arise.
 
 **Cross-domain connection (curation).** The cholinergic-degeneration link is this domain's historical bridge to pharmacology, and the acetylcholine article keeps it honest: a treatment rationale motivated by one associated pathology, not a demonstration that the pathology is the disease. [[Acetylcholine signalling]] [[Antidepressant mechanisms]]
 
@@ -58,4 +60,4 @@ This article belongs with [[Memory processes]] and [[Association cortex and netw
 ## Detailed lesson
 
 - [[Lesson - Neurodegeneration and cognitive syndromes]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

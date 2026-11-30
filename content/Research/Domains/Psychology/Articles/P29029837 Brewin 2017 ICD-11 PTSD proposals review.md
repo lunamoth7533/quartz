@@ -59,8 +59,13 @@ Where the boundary between PTSD and complex PTSD should fall remains sensitive t
 
 ## Used by
 
+- [[CPTSD and disturbances in self-organization]]
+- [[Dissociative constructs]]
+- [[Functional outcomes and measurement]]
 - [[ICD-11 versus DSM-5 classification]]
 - [[Post-traumatic stress disorder]]
+- [[Psychological interventions for complex trauma]]
+- [[PTSD biology and CPTSD evidence limits]]
 
 ## Working notes
 

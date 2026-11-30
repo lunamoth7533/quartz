@@ -41,7 +41,7 @@ This note is the structural counterpart to [[Fear learning and extinction]] and 
 
 - [[Insula]] - over-activated together with the amygdala during negative emotional processing across PTSD and phobic disorders, and the hub of the salience network.
 
-**Cross-domain connection (curation).** The CPTSD condition domain consumes this circuit logic through its fear-learning and treatment articles, and the neuroendocrine domain meets it at the hypothalamic outputs the hub drives - the amygdala is one of the anatomical places where the psychology of learned fear, the physiology of stress output and the treatment literature physically intersect. [[Fear learning and extinction]] [[Stress response and the HPA axis]]
+**Cross-domain connection (curation).** The CPTSD condition domain consumes this circuit logic through its fear-learning and treatment articles, and the neuroendocrine domain meets it at the hypothalamic outputs the hub drives - the amygdala is one of the anatomical places where the psychology of learned fear, the physiology of stress output and the treatment literature physically intersect. [[Fear learning and extinction]] [[HPA axis]]
 
 ## Uncertainties
 
@@ -50,4 +50,4 @@ This note is the structural counterpart to [[Fear learning and extinction]] and 
 ## Detailed lesson
 
 - [[Lesson - Amygdala]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 11 - Neuroanatomy and Systems Neuroscience|Neuroanatomy and Systems Neuroscience]]
+- Module: [[Module 08 - Neuroanatomy and Systems Neuroscience|Neuroanatomy and Systems Neuroscience]]

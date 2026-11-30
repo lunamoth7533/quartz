@@ -58,6 +58,7 @@ Pooled differences in resting indices describe groups; the step to cardiovascula
 ## Used by
 
 - [[Autonomic measurement and heart rate variability]]
+- [[Vagal tone, polyvagal claims and autonomic evidence]]
 
 ## Working notes
 

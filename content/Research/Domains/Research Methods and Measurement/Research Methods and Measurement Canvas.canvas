@@ -3,10 +3,10 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Research Methods and Measurement\n\nDomain hub: study design, measurement, causal inference, synthesis and research integrity - the lens applied to every other domain.\n\n[[Research Methods and Measurement Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Research Methods and Measurement\n\nDomain hub: study design, measurement, causal inference, synthesis and research integrity - the lens applied to every other domain.\n\n[[Research Methods and Measurement Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
-			"width": 2260,
+			"width": 2650,
 			"height": 170,
 			"color": "#E9D44D"
 		},
@@ -181,19 +181,39 @@
 		{
 			"id": "t2_5",
 			"type": "text",
-			"text": "**[[Bias and confounding]]**\n*framework* - 7 sources\n\nConfounding, selection, analytic flexibility, publication bias and low power, and the procedural remedies that target each.",
+			"text": "**[[Bayesian inference versus frequentist testing]]**\n*method* - 6 sources\n\nHow Bayesian and frequentist inference answer different questions, using priors and posteriors, Bayes factors and credible intervals against p-values and confidence intervals, with clinical examples and common misreadings.",
 			"x": 950,
 			"y": 1694,
 			"width": 360,
-			"height": 178,
+			"height": 274,
 			"color": "#E9D44D"
 		},
 		{
 			"id": "t2_6",
 			"type": "text",
-			"text": "**[[Evidence types and causal inference]]**\n*framework* - 6 sources\n\nDesign-claim matching: what randomised, observational and qualitative designs can support, and the reporting standards that make appraisal possible.",
+			"text": "**[[Causal directed acyclic graphs and target trial emulation]]**\n*method* - 6 sources\n\nHow causal diagrams are used to choose adjustment sets and recognise colliders, and how the target-trial framework disciplines observational analyses of treatments, with immortal time bias and psychiatric examples.",
 			"x": 950,
-			"y": 1932,
+			"y": 2028,
+			"width": 360,
+			"height": 274,
+			"color": "#E9D44D"
+		},
+		{
+			"id": "t2_7",
+			"type": "text",
+			"text": "**[[Bias and confounding]]**\n*framework* - 7 sources\n\nConfounding, selection, analytic flexibility, publication bias and low power, and the procedural remedies that target each.",
+			"x": 950,
+			"y": 2362,
+			"width": 360,
+			"height": 178,
+			"color": "#E9D44D"
+		},
+		{
+			"id": "t2_8",
+			"type": "text",
+			"text": "**[[Evidence types and causal inference]]**\n*framework* - 6 sources\n\nDesign-claim matching: what randomised, observational and qualitative designs can support, and the reporting standards that make appraisal possible.",
+			"x": 1340,
+			"y": 360,
 			"width": 360,
 			"height": 202,
 			"color": "#E9D44D"
@@ -204,14 +224,14 @@
 			"label": "Inference",
 			"x": 920,
 			"y": 310,
-			"width": 420,
-			"height": 1864
+			"width": 810,
+			"height": 2270
 		},
 		{
 			"id": "t3_0",
 			"type": "text",
 			"text": "**[[Replication and publication bias]]**\n*framework* - 9 sources\n\nWhy published effects are usually larger than true effects, and the practices that change the picture.",
-			"x": 1410,
+			"x": 1800,
 			"y": 360,
 			"width": 360,
 			"height": 178,
@@ -221,7 +241,7 @@
 			"id": "t3_1",
 			"type": "text",
 			"text": "**[[Translational validity]]**\n*framework* - 5 sources\n\nWhat it means for a model or a marker to translate between species, levels and settings, and the criteria that make translation claims testable.",
-			"x": 1410,
+			"x": 1800,
 			"y": 598,
 			"width": 360,
 			"height": 202,
@@ -231,26 +251,36 @@
 			"id": "t3_2",
 			"type": "text",
 			"text": "**[[Reviews, guidelines and preprints]]**\n*framework* - 8 sources\n\nHow systematic reviews, guidelines and preprints differ in evidential weight, and what to check before relying on any of them.",
-			"x": 1410,
+			"x": 1800,
 			"y": 860,
 			"width": 360,
 			"height": 202,
 			"color": "#E9D44D"
 		},
 		{
+			"id": "t3_3",
+			"type": "text",
+			"text": "**[[Preregistration, multiverse analysis and open science]]**\n*method* - 8 sources\n\nWhat preregistration, registered reports, multiverse and specification-curve analysis and data sharing are meant to do, and what the evidence shows about how well each works.",
+			"x": 1800,
+			"y": 1122,
+			"width": 360,
+			"height": 250,
+			"color": "#E9D44D"
+		},
+		{
 			"id": "g3",
 			"type": "group",
 			"label": "Integrity",
-			"x": 1380,
+			"x": 1770,
 			"y": 310,
 			"width": 420,
-			"height": 792
+			"height": 1102
 		},
 		{
 			"id": "ev0",
 			"type": "text",
 			"text": "[[F09 Noba Research designs]]\neducational page - cited by 7 topics here",
-			"x": 1870,
+			"x": 2260,
 			"y": 360,
 			"width": 360,
 			"height": 96,
@@ -259,19 +289,19 @@
 		{
 			"id": "ev1",
 			"type": "text",
-			"text": "[[P16060722 Ioannidis 2005 Why most findings are false]]\nabstract checked - cited by 5 topics here",
-			"x": 1870,
+			"text": "[[P29531091 Nosek 2018 Preregistration revolution]]\nfull text checked - cited by 6 topics here",
+			"x": 2260,
 			"y": 516,
 			"width": 360,
-			"height": 120,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev2",
 			"type": "text",
-			"text": "[[P29531091 Nosek 2018 Preregistration revolution]]\nfull text checked - cited by 5 topics here",
-			"x": 1870,
-			"y": 696,
+			"text": "[[P16060722 Ioannidis 2005 Why most findings are false]]\nfull text checked - cited by 5 topics here",
+			"x": 2260,
+			"y": 720,
 			"width": 360,
 			"height": 144,
 			"color": "#6E7787"
@@ -280,8 +310,8 @@
 			"id": "ev3",
 			"type": "text",
 			"text": "[[F22 Cochrane Handbook for Systematic Reviews of Interventions]]\neducational page - cited by 5 topics here",
-			"x": 1870,
-			"y": 900,
+			"x": 2260,
+			"y": 924,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -290,8 +320,8 @@
 			"id": "ev4",
 			"type": "text",
 			"text": "[[P26315443 Open Science Collaboration 2015 Reproducibility]]\nabstract checked - cited by 4 topics here",
-			"x": 1870,
-			"y": 1080,
+			"x": 2260,
+			"y": 1104,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -299,9 +329,9 @@
 		{
 			"id": "ev5",
 			"type": "text",
-			"text": "[[P27942093 Putnick 2016 Measurement invariance]]\nfull text checked - cited by 4 topics here",
-			"x": 1870,
-			"y": 1260,
+			"text": "[[P27209009 Greenland 2016 Statistical tests and P values]]\nfull text checked - cited by 4 topics here",
+			"x": 2260,
+			"y": 1284,
 			"width": 360,
 			"height": 144,
 			"color": "#6E7787"
@@ -309,9 +339,9 @@
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[P28053326 Poldrack 2017 Neuroimaging reproducibility]]\nfull text checked - cited by 4 topics here",
-			"x": 1870,
-			"y": 1464,
+			"text": "[[P27942093 Putnick 2016 Measurement invariance]]\nfull text checked - cited by 4 topics here",
+			"x": 2260,
+			"y": 1488,
 			"width": 360,
 			"height": 144,
 			"color": "#6E7787"
@@ -319,9 +349,9 @@
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[P29942800 Boateng 2018 Developing and validating scales]]\nfull text checked - cited by 4 topics here",
-			"x": 1870,
-			"y": 1668,
+			"text": "[[P28053326 Poldrack 2017 Neuroimaging reproducibility]]\nfull text checked - cited by 4 topics here",
+			"x": 2260,
+			"y": 1692,
 			"width": 360,
 			"height": 144,
 			"color": "#6E7787"
@@ -330,10 +360,10 @@
 			"id": "g4",
 			"type": "group",
 			"label": "Most-cited evidence",
-			"x": 1840,
+			"x": 2230,
 			"y": 310,
 			"width": 420,
-			"height": 1542
+			"height": 1566
 		}
 	],
 	"edges": [

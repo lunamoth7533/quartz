@@ -58,8 +58,13 @@ This source is used in the pharmacology module as one checked example that toler
 
 ## Used by
 
-- [[Lesson - Half-life and steady state]]
-- [[Lesson - Pharmacodynamics and receptors]]
+- [[Antidepressant mechanisms]]
+- [[Monoamine reuptake and degradation]]
+- [[Neuropeptides and opioids]]
+- [[Pharmacodynamics and receptors]]
+- [[Receptor adaptation tolerance and dependence]]
+- [[Receptor trafficking, desensitisation and biased agonism]]
+- [[Target binding and dose-response]]
 
 ## Working notes
 

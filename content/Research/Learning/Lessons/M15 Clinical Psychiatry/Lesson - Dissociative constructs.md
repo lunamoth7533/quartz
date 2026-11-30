@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Dissociative constructs
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 7 of 16
+> **Prerequisites:** [[Lesson - Symptoms syndromes and diagnoses|Symptoms syndromes and diagnoses]]
+> **Navigation:** ← [[Lesson - Psychosis constructs|Psychosis constructs]] · **Dissociative constructs** · [[Lesson - Personality constructs and traits|Personality constructs and traits]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Dissociative constructs]]
 
 ## Why this matters

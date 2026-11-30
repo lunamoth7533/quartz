@@ -1,0 +1,218 @@
+{
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1722,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nDo raised cytokines and glial activation cause mood episodes, or follow the stress, sleep loss and metabolic change around them?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 186,
+      "color": "2",
+      "text": "### Overreach guard\n\nGroup marker differences and modest subgroup trial effects do not show that inflammation caused any episode, nor that a pathway through weight or sleep is absent."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/Neuroendocrinology and Neuroimmunology/Articles/P32113908 Osimo 2020 Inflammatory markers in depression meta-analysis.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/Neuroendocrinology and Neuroimmunology/Articles/P41366844 Mac Giollabhui 2026 Anti-inflammatory treatment in inflamed depression meta-analysis.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/Neuroendocrinology and Neuroimmunology/Articles/P33079133 Kappelmann 2021 Inflammation metabolic dysregulation and depressive symptoms MR.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-3",
+      "type": "file",
+      "file": "Research/Domains/Neuroendocrinology and Neuroimmunology/Articles/P18073775 Dantzer 2008 Inflammation to sickness and depression.md",
+      "x": 0,
+      "y": 1070,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/Neuroendocrinology and Neuroimmunology/Articles/P29928963 Horn 2018 CRP and depression replication meta-analysis.md",
+      "x": 2350,
+      "y": 296,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/Neuroendocrinology and Neuroimmunology/Articles/P26140821 Irwin 2016 Sleep disturbance and inflammation meta-analysis.md",
+      "x": 2350,
+      "y": 556,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P41082830 McIntyre 2025 TNF-alpha in bipolar disorder meta-analysis.md",
+      "x": 2350,
+      "y": 816,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-3",
+      "type": "file",
+      "file": "Research/Domains/Neurobiology/Articles/P37543251 De Picker 2023 TSPO PET transdiagnostic meta-analysis.md",
+      "x": 2350,
+      "y": 1076,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Does neuroinflammation drive mood episodes or follow stress and sleep loss.md",
+      "x": 1165,
+      "y": 538,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1376,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nProspective cohorts with repeated markers, actigraphy and mood ratings; bipolar Mendelian randomisation in both directions; trials enrolling by inflammation that test marker change as mediator."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Markers raised in 107 studies",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Trials help high-CRP depression",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "IL-6 genetics and suicidality",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-3",
+      "fromNode": "for-3",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Sickness-behaviour mechanism",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Adjusted association near zero",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Sleep disturbance raises markers",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Elevation only in episodes",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-3",
+      "fromNode": "against-3",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "TSPO signal method-dependent",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
+}

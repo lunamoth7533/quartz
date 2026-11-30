@@ -41,7 +41,7 @@ Mood disorders include depressive disorders and bipolar and related disorders. T
 
 Episode definitions are reliably applied in research settings; boundaries between categories and the role of subthreshold presentations remain contested.
 
-**Treatment evidence is phase-specific, which is why the boundaries are clinical rather than biological.** The mood disorders share low or elevated mood as a central feature, but their treatment evidence is phase-specific and does not pool: the CANMAT and ISBD guidance translates efficacy, safety and tolerability evidence into separate first-, second- and third-line recommendations for different phases of illness. That structure reflects how the evidence was generated, not only how the categories are drawn. [[P38695002 Keramatian 2023 CANMAT and ISBD bipolar treatment guidelines#^p38695002-phases|CANMAT and ISBD bipolar treatment guidelines]]
+**Treatment evidence is phase-specific, which is why the boundaries are clinical rather than biological.** The mood disorders share low or elevated mood as a central feature, but their treatment evidence is phase-specific and does not pool: the CANMAT and ISBD guidance translates efficacy, safety and tolerability evidence into separate first-, second- and third-line recommendations for different phases of illness. That structure reflects how the evidence was generated, not only how the categories are drawn. [[P38695002 Keramatian 2023 CANMAT and ISBD bipolar treatment guidelines#^p38695002-phases|CANMAT and ISBD bipolar treatment guidelines]] *(abstract-checked)*
 
 ## Connections
 
@@ -50,6 +50,9 @@ This note is the generic reference point for [[Bipolar I episodes and course]] a
 - [[Sex hormones and mood across the lifespan]] - times mood episodes against the menstrual cycle, the postpartum period and perimenopause, and asks what such timing can show about hormones.
 - [[Thyroid axis and mood]] - an endocrine correlate of depression: hypothyroidism shows a modest association, stronger for overt disease and seen in women.
 - [[Eating disorders]] - depression is common across eating disorders, and the low mood and withdrawal of acute illness have to be told apart from a separate depressive disorder.
+- [[Evolutionary hypotheses about psychiatric conditions]] - contrasts with: evolutionary accounts of depression and bipolar disorder that ask why the capacity for these states exists.
+- [[Family systems and expressed emotion]] - expressed emotion and relapse in bipolar and mood disorders, with family burden.
+- [[Loneliness, social isolation and social support]] - loneliness is associated with later new-onset depression in longitudinal studies.
 
 **Cross-domain connection (curation).** The neurochemistry domain's monoamine and antidepressant-mechanism articles supply the treatment-side mechanism debate, and the inflammation and stress material supplies the systemic-correlate layer; the mood-disorder article's job is to keep those layers attached to a precisely described clinical construct. [[Antidepressant mechanisms]] [[Allostasis and chronic stress]]
 

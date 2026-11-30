@@ -52,16 +52,19 @@ Risk architecture is not determinism, and genetic findings do not define the dia
 
 ## Recent research
 
-- **2025 · Fine-mapping study (Nature Neuroscience).** Fine-mapping 64 earlier risk loci narrowed them to 17 likely causal SNPs, pointed to neurotransmission and neurodevelopment genes such as SCN2A, TRANK1 and CACNA1B, and fine-mapped effect sizes improved polygenic score performance across diverse populations - the variant-to-gene step this note says association alone cannot take. [[P40562893 Koromina 2025 Fine-mapping bipolar disorder risk genes#^p40562893-snps|Koromina 2025]] [[P40562893 Koromina 2025 Fine-mapping bipolar disorder risk genes#^p40562893-genes|Koromina 2025]] [[P40562893 Koromina 2025 Fine-mapping bipolar disorder risk genes#^p40562893-prs|Koromina 2025]] Most of each locus stays unresolved, and better group-level scores are not individual prediction. [[P40562893 Koromina 2025 Fine-mapping bipolar disorder risk genes#^p40562893-caution-candidates|Appraisal: Koromina 2025]]
+- **2025 · Fine-mapping study (Nature Neuroscience).** Fine-mapping 64 earlier risk loci narrowed them to 17 likely causal SNPs, pointed to neurotransmission and neurodevelopment genes such as SCN2A, TRANK1 and CACNA1B, and fine-mapped effect sizes improved polygenic score performance across diverse populations - the variant-to-gene step this note says association alone cannot take. [[P40562893 Koromina 2025 Fine-mapping bipolar disorder risk genes#^p40562893-snps|Koromina 2025]] [[P40562893 Koromina 2025 Fine-mapping bipolar disorder risk genes#^p40562893-genes|Koromina 2025]] [[P40562893 Koromina 2025 Fine-mapping bipolar disorder risk genes#^p40562893-prs|Koromina 2025]] *(abstract-checked)* Most of each locus stays unresolved, and better group-level scores are not individual prediction. [[P40562893 Koromina 2025 Fine-mapping bipolar disorder risk genes#^p40562893-caution-candidates|Appraisal: Koromina 2025]]
 
 ## Connections
 
-- [[Genes, environment and polygenic risk]] - the general methods for polygenic liability and gene-environment interplay, of which bipolar genetics is one applied case.
+- [[Polygenic scores - methods, prediction and limits]] - the general methods for polygenic liability and gene-environment interplay, of which bipolar genetics is one applied case.
 - [[Association versus individual prediction]] - why a statistically robust group-level risk architecture still does not forecast any one person's illness or course.
 - [[Dopamine hypothesis in bipolar disorder]] - a mechanistic hypothesis that genetic findings could inform; implicated neurotransmission genes are candidates for testing it, not confirmation.
 - [[Genome-wide association studies]] - the method that produces the loci discussed here, including why an association peak marks a region rather than one causal variant.
-- [[Polygenic scores and prediction]] - how scores are built and validated, and where group-level research use ends and individual prediction would begin.
 - [[Heritability and twin studies]] - what the 60-80% heritability figure means and does not mean, and why genome-wide loci still explain less of it than twin designs imply.
+- [[Copy number variants and synaptic gene networks]] - bipolar CNV burden is smaller and chromatin-weighted compared with schizophrenia and autism.
+- [[Cross-disorder genetic pleiotropy]] - places bipolar risk loci within shared and antagonistic effects across disorders.
+- [[Balancing selection, mutation-selection balance and polygenic persistence]] - fertility and polygenic evidence on whether bipolar risk is under strong negative selection.
+- [[Argument - Are polygenic risk scores clinically actionable in psychiatry|Are polygenic scores actionable?]] - why locus discovery does not yet translate into personal prediction.
 
 ## Study question
 
@@ -70,4 +73,4 @@ Why do case-definition differences complicate comparing two genetic studies of t
 ## Detailed lesson
 
 - [[Lesson - Bipolar genetics and polygenic risk]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 07 - Bipolar Disorders|Bipolar disorders]]
+- Module: [[Module 18 - Bipolar Disorders|Bipolar disorders]]

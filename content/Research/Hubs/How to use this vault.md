@@ -23,10 +23,10 @@ flowchart LR
   H --> Q[Open questions] --> C
 ```
 
-- **Home** is the one front door. It groups the fifteen **domain maps** into five families.
+- **Home** is the one front door. It groups the twenty-three **domain maps** into five families.
 - A **domain map** is a curated overview of one field or condition: what the field is about, its concepts grouped by theme, how it connects to other fields, and where its evidence runs out.
 - A **concept note** covers one idea completely: definition, how it works, how strong the evidence is, what is still uncertain, recent research, and connections that say *why* each linked idea matters here.
-- A **lesson** teaches one concept step by step, with a worked example and practice questions; every concept has one. The **Learning Path** puts them in order across fifteen modules.
+- A **lesson** teaches one concept step by step, with a worked example and practice questions; every concept has one. The **Learning Path** puts them in order across ten stages and twenty-four modules, numbered in the order they are studied.
 - A **source note** records one paper or page: what it reports, its scope, and, separately, the library's own appraisal.
 - An **open question** sets competing explanations side by side without deciding them.
 
@@ -41,7 +41,7 @@ flowchart LR
 
 ## Learning with it
 
-1. Follow [[Learning Path]] from Stage 1; research literacy comes first because every later claim is a group-level finding.
+1. Follow [[Learning Path]] from Stage 1; research literacy comes first because every later claim is a group-level finding. Every lesson opens with its place on the route - its module, the lessons it assumes, and the previous and next step - so the path can be walked in either direction.
 2. **Retrieve before you read.** Write what you already know for two minutes, read the lesson once, close it, then answer its *Check yourself* questions from memory.
 3. **Check against the evidence.** Open the concept note and the source block behind any claim you want to keep. The lesson explains, the concept note states, the source block decides.
 4. **Space it out.** Return to a lesson days later instead of re-reading it now. [[Study Workflow]] gives the routine and the evidence for it, including its limits.
@@ -61,7 +61,7 @@ If you want flashcards, the community *Spaced Repetition* plugin turns `question
 
 Some older concept notes use a shorter layout (*Supported claims*, *Limitation or common misconception*, *Study question*); the rules are the same.
 
-A citation looks like `[[F20 NIMH Autism spectrum disorder#^f20-supports|NIMH, Autism Spectrum Disorder]]`: it points at the exact block that supports the sentence. Hover over it to read the block without leaving the note. A link labelled **Appraisal:** points at the library's own methodological caution, not at a claim made by the source. Block transclusion shows the evidence inline:
+A citation looks like `[[F20 NIMH Autism spectrum disorder#^f20-supports|NIMH, Autism Spectrum Disorder]]`: it points at the exact block that supports the sentence. Hover over it to read the block without leaving the note. A link labelled **Appraisal:** points at the library's own methodological caution, not at a claim made by the source. A claim followed by *(abstract-checked)* rests only on sources that were checked at the level of the abstract; the marker is absent when at least one of its sources was read in full or is an educational or official page. Block transclusion shows the evidence inline:
 
 ![[F20 NIMH Autism spectrum disorder#^f20-supports]]
 
@@ -72,6 +72,7 @@ A citation looks like `[[F20 NIMH Autism spectrum disorder#^f20-supports|NIMH, A
 - `reading_status` stays `queued` until the source has actually been read. Downloaded is not read.
 - **Reported findings** and **Scope as reported** paraphrase what the source says; **Library appraisal** is this library's reasoning about design and limits, kept apart on purpose.
 - The tag `research/recent` marks papers from 2023 onward that were added to bring concepts up to date.
+- **Used by** lists the concept and argument notes that cite the source, so every source leads back to the claims that rest on it.
 
 ## Finding your way
 
@@ -80,10 +81,11 @@ A citation looks like `[[F20 NIMH Autism spectrum disorder#^f20-supports|NIMH, A
 - **Quick switcher** (Cmd+O) and **Omnisearch** find a note by name or content.
 - **Tables and cards:** [[Library.base]] (sources), [[Reference Index.base]] (concepts), [[Knowledge Explorer.base]] (bridges, evidence reach, evidence age).
 - **Look-up pages:** [[Reference Index]] (A-Z, by kind, by condition, relationship register) and [[Glossary]].
+- **File explorer order** follows [[Explorer order]], which the Custom File Explorer sorting plugin reads.
 
 ## The graph
 
-The global graph opens on the **concept map**: Home, the fifteen domain maps and the concept notes, coloured by family. Sources, lessons and index pages are filtered out because they link to everything and bury the structure.
+The global graph opens on the **concept map**: Home, the twenty-three domain maps and the concept notes, coloured by family. Sources, lessons and index pages are filtered out because they link to everything and bury the structure.
 
 Colour means family: **blue** biology and chemistry · **green** mind and computation · **orange** clinical and applied · **red** the four conditions · **yellow** research methods · **white** Home and domain maps. In views that show them: **grey** sources, **gold** recent research, **teal** lessons and modules, **magenta** open questions.
 

@@ -60,6 +60,7 @@ Treating sensitivity and specificity as fixed is an approximation: they also shi
 
 ## Used by
 
+- [[Probability, conditional probability and Bayes' theorem]]
 - [[Screening and diagnostic accuracy]]
 
 ## Working notes

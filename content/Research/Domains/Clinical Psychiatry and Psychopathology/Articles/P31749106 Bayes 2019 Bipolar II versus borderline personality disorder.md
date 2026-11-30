@@ -60,6 +60,7 @@ The discriminators are clinical patterns reported across studies, not validated 
 
 ## Used by
 
+- [[Bipolar II disorder]]
 - [[Borderline personality disorder]]
 
 ## Working notes

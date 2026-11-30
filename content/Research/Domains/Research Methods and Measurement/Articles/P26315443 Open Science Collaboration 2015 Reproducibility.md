@@ -49,3 +49,12 @@ Results varied by journal and subfield, so the paper reports a distribution of o
 
 A large multi-team replication project. Access in this build was abstract-level; the figures quoted come from the published abstract.
 ^p26315443-limit
+
+## Used by
+
+- [[Bias and confounding]]
+- [[Decision-making]]
+- [[Neuroimaging methods]]
+- [[P-values and statistical significance]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Replication and publication bias]]

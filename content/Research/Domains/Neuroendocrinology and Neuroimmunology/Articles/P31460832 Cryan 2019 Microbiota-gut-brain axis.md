@@ -49,3 +49,8 @@ The authors present the field as rapidly growing and emphasise that many finding
 
 A major physiological review. Access in this build was abstract-level; the causal claims it discusses are largely preclinical.
 ^p31460832-limit
+
+## Used by
+
+- [[Microbiome-gut-brain axis]]
+- [[Neuroimmune interactions and microglia]]

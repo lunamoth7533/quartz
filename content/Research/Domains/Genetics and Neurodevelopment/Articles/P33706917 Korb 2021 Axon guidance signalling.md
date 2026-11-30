@@ -49,3 +49,7 @@ Misregulation of guidance signalling is discussed in relation to developmental a
 
 A chapter-length review of axon guidance receptor biology. It summarises molecular and model-organism work.
 ^p33706917-limit
+
+## Used by
+
+- [[Axon guidance and synaptogenesis]]

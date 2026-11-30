@@ -47,3 +47,9 @@ Treatment described includes behaviour therapy, medication, and combinations, wi
 
 An official public education page on a specific condition. It summarises categories and treatment approaches without effect estimates.
 ^f86-limit
+
+## Used by
+
+- [[ADHD across the lifespan]]
+- [[ADHD diagnosis and measurement]]
+- [[Heterogeneity and presentations in ADHD]]

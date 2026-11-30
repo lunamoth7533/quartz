@@ -15,9 +15,9 @@ pmid: "24030475"
 pmcid: "PMC4091043"
 source_url: "https://doi.org/10.1176/appi.ajp.2013.13020185"
 first_online: ""
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-27
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,39 +33,44 @@ tags: [research/source, research/domain/bipolar-disorders, research/condition/bi
 
 **Identifiers.** DOI [10.1176/appi.ajp.2013.13020185](https://doi.org/10.1176/appi.ajp.2013.13020185) · PMID [24030475](https://pubmed.ncbi.nlm.nih.gov/24030475/) · PMCID [PMC4091043](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4091043/)
 
-**Verification.** Abstract-level check via PubMed on 2026-09-27 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-The task force found antidepressants widely used in bipolar disorder on a weak base of efficacy and safety evidence, with few rigorous long-term prevention trials and insufficient evidence of benefit when they are added to mood stabilisers.
+Antidepressants are in common use for bipolar disorder on thin, inconsistent evidence: trials did not support monotherapy, and adding paroxetine or bupropion to mood stabilisers gave no benefit in the largest adjunctive trial. Long-term preventive value was poorly studied.
 ^p24030475-evidence
 
-Switching into hypomania, mania or mixed states was the main safety concern; SSRIs and bupropion may carry lower switch rates than tricyclic and tetracyclic antidepressants and SNRIs.
+Tricyclics, tetracyclics and venlafaxine seemed to carry the greatest switch risk; most modern antidepressants somewhat less, on evidence graded C.
 ^p24030475-switch
 
-Antidepressant-associated mood elevation appeared more frequent and severe in bipolar I than in bipolar II, so for bipolar I the task force limited antidepressants to use alongside mood-stabilising medication.
+Mood elevation looked more frequent and severe in bipolar I than II; for bipolar I the panel held that antidepressants belong alongside a mood stabiliser.
 ^p24030475-bipolar-i
 
 ## Scope as reported
 
-Delphi consensus of an expert task force, built on a systematic literature review; because data were limited the task force could not broadly endorse antidepressants, while accepting that some individual patients may benefit.
+Task force chosen by citation record on the topic (76% of those invited agreed), working from a PubMed review of human studies rated with the Jadad scale and Australian NHMRC evidence grades A to D. Twelve of 25 Delphi items reached 80% agreement over three anonymous rounds. Evidence on both benefit and risk was described as remarkably limited and often methodologically weak, so no firm evidence-based recommendations were possible and antidepressants were neither condemned nor endorsed. Switch attribution is hard because spontaneous mood elevation is common, and rapid-cycling patients were often excluded from trials. Non-antidepressant options (lithium, lamotrigine, olanzapine, quetiapine, lurasidone) were to be considered first. Funding came solely from the Spanish government.
 ^p24030475-limit
 
 ## Library appraisal
 
 These paragraphs are this library's own methodological appraisal, not statements from the source.
 
-Consensus fills gaps where trials were lacking, so its class comparisons of switch risk carry expert judgement rather than randomised estimates, and the statement predates later trials and syntheses.
+These paragraphs are this library's own methodological appraisal, not statements from the paper.
+
+Consensus fills gaps where trials were lacking, so its class comparisons of switch risk carry expert judgement rather than randomised estimates, and the statement predates later trials and syntheses. The full text grades much of the evidence C or D, which supports reading the twelve statements as expert opinion; the panel was picked by citation counts on the topic, so it reflects the field's established views.
 ^p24030475-caution-consensus
 
 ## Used by
 
-- [[Serotonin-noradrenaline reuptake inhibitors]]
-- [[Selective serotonin reuptake inhibitors]]
-- [[Tricyclic antidepressants]]
-- [[Atypical antidepressants]]
 - [[Antidepressants in bipolar disorder]]
+- [[Atypical antidepressants]]
+- [[Bipolar II treatment evidence]]
+- [[Rapid cycling]]
+- [[Selective serotonin reuptake inhibitors]]
+- [[Serotonin-noradrenaline reuptake inhibitors]]
+- [[Tricyclic antidepressants]]
+- [[Argument - Do antidepressants cause affective switching or rapid cycling in bipolar II]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

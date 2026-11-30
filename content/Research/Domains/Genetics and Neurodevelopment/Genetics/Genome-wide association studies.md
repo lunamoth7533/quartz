@@ -43,9 +43,12 @@ GWAS methodology is mature; the resulting locus lists for psychiatric traits are
 
 ## Connections
 
-This method produces the data used in [[Polygenic scores and prediction]], and it is the standard example in the methods domain of a design whose inference is statistical rather than mechanistic.
+- [[Cross-disorder genetic pleiotropy]] - cross-disorder meta-analyses built on GWAS summary data, and what overlap does not show.
+- [[Balancing selection, mutation-selection balance and polygenic persistence]] - tested in: GWAS enrichment results used to discriminate selection models.
 
-**Cross-domain connection (curation).** Mendelian randomisation - the methods domain's instrument-based causal design - borrows GWAS's variants as instruments; the validity of those instruments inherits the stratification and pleiotropy issues this design manages, so the two articles are one argument in two parts. [[Causality and counterfactuals]] [[Genetic inference and polygenic scores]]
+This method produces the data used in [[Polygenic scores - methods, prediction and limits]], and it is the standard example in the methods domain of a design whose inference is statistical rather than mechanistic.
+
+**Cross-domain connection (curation).** Mendelian randomisation - the methods domain's instrument-based causal design - borrows GWAS's variants as instruments; the validity of those instruments inherits the stratification and pleiotropy issues this design manages, so the two articles are one argument in two parts. [[Causality and counterfactuals]] [[Polygenic scores - methods, prediction and limits]]
 
 ## Uncertainties
 
@@ -54,4 +57,4 @@ This method produces the data used in [[Polygenic scores and prediction]], and i
 ## Detailed lesson
 
 - [[Lesson - Genome-wide association studies]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 12 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]]
+- Module: [[Module 05 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]]

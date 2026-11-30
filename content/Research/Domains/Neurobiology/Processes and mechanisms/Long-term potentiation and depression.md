@@ -57,6 +57,9 @@ The evidence base for mechanisms is largely animal tissue; LTP and LTD are model
 - [[Memory processes]] - the behavioural target of the analogy: LTP and LTD are the dominant cellular model of lasting change, but encoding and recall are measured at a different level.
 - [[Learning and conditioning]] - the behavioural paradigms plasticity is invoked to explain; the inference from a synaptic change to a learned behaviour is the translation boundary described here.
 - [[Short-term synaptic plasticity]] - the contrasting timescale: residual calcium and vesicle availability change release for milliseconds to seconds, whereas persistence and protein synthesis mark the changes here.
+- [[Epigenetic chromatin remodelling in neurons]] - mechanism behind: activity-dependent transcription and chromatin change that support long-lasting synaptic modification.
+- [[Receptor trafficking, desensitisation and biased agonism]] - AMPA receptor trafficking as the postsynaptic expression of LTP and LTD.
+- [[Repetitive transcranial magnetic stimulation and theta-burst protocols]] - stimulation effects are proposed to act through synaptic plasticity of this kind, though the evidence is indirect.
 
 ## Study question
 
@@ -65,4 +68,4 @@ What would it take to show that an LTP-like change measured in a human brain is 
 ## Detailed lesson
 
 - [[Lesson - Long-term potentiation and depression]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 02 - Neurobiology|Neurobiology]]
+- Module: [[Module 06 - Neurobiology|Neurobiology]]

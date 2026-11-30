@@ -65,9 +65,14 @@ Reported views inform which outcomes matter to autistic adults; they are not mea
 
 ## Used by
 
+- [[Autism heterogeneity and support needs]]
 - [[Autistic sensory and communication access]]
-- [[Lesson - Autistic sensory and communication access]]
+- [[Double empathy]]
+- [[Intervention outcomes and autistic perspectives]]
+- [[Masking and camouflaging]]
 - [[Neurodiversity paradigm]]
+- [[Qualitative designs]]
+- [[Argument - Is the neurodiversity paradigm compatible with medical and pharmacological support]]
 
 ## Working notes
 

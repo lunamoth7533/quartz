@@ -63,8 +63,8 @@ Resilience here is an outcome judged after exposure, so the mechanisms are candi
 
 ## Used by
 
-- [[Trauma and stress responses]]
 - [[Prefrontal cortex]]
+- [[Trauma and stress responses]]
 
 ## Working notes
 

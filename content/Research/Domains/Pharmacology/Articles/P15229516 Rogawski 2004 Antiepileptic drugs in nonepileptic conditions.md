@@ -66,8 +66,8 @@ Written in 2004, before several newer drugs and before phase-specific bipolar ev
 
 ## Used by
 
-- [[Antiseizure medications]]
 - [[Anticonvulsant mood stabilisers]]
+- [[Antiseizure medications]]
 
 ## Working notes
 

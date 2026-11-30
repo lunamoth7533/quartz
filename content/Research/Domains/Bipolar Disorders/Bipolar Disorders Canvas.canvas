@@ -3,10 +3,10 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Bipolar Disorders\n\nCondition hub for bipolar I and bipolar II: mania, hypomania and the depression-dominant course, how the two types differ, shared features such as rapid cycling and the bipolar spectrum, competing mechanistic hypotheses, and how treatment evidence is organised by phase.\n\n[[Bipolar Disorders Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Bipolar Disorders\n\nCondition hub for bipolar I and bipolar II: mania, hypomania and the depression-dominant course, how the two types differ, shared features such as rapid cycling and the bipolar spectrum, competing mechanistic hypotheses, and how treatment evidence is organised by phase.\n\n[[Bipolar Disorders Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
-			"width": 2720,
+			"width": 3110,
 			"height": 170,
 			"color": "#F0506E"
 		},
@@ -119,13 +119,33 @@
 			"color": "#F0506E"
 		},
 		{
+			"id": "t2_3",
+			"type": "text",
+			"text": "**[[Perinatal and reproductive considerations in bipolar disorder]]**\n*framework* - 7 sources\n\nRelapse risk in pregnancy and after childbirth, postpartum psychosis and its place in the bipolar spectrum, and what cohort, registry and pooled analyses show about lithium, lamotrigine and valproate exposure in pregnancy.",
+			"x": 950,
+			"y": 1194,
+			"width": 360,
+			"height": 274,
+			"color": "#F0506E"
+		},
+		{
+			"id": "t2_4",
+			"type": "text",
+			"text": "**[[Metabolic and cardiovascular health in bipolar disorder]]**\n*condition* - 6 sources\n\nMetabolic syndrome, diabetes, obesity, cardiovascular disease and shortened life expectancy in bipolar disorder, and what the evidence says about the roles of medicines, lifestyle and illness.",
+			"x": 950,
+			"y": 1528,
+			"width": 360,
+			"height": 250,
+			"color": "#F0506E"
+		},
+		{
 			"id": "g2",
 			"type": "group",
 			"label": "Course and features",
 			"x": 920,
 			"y": 310,
 			"width": 420,
-			"height": 864
+			"height": 1508
 		},
 		{
 			"id": "t3_0",
@@ -168,13 +188,23 @@
 			"color": "#F0506E"
 		},
 		{
+			"id": "t3_4",
+			"type": "text",
+			"text": "**[[Cognitive functioning and the neuroprogression debate]]**\n*theory* - 7 sources\n\nCognitive impairment between episodes of bipolar disorder, the staging and neuroprogression hypotheses, and the longitudinal evidence for and against progressive decline.",
+			"x": 1410,
+			"y": 1456,
+			"width": 360,
+			"height": 250,
+			"color": "#F0506E"
+		},
+		{
 			"id": "g3",
 			"type": "group",
 			"label": "Hypotheses",
 			"x": 1380,
 			"y": 310,
 			"width": 420,
-			"height": 1126
+			"height": 1436
 		},
 		{
 			"id": "t4_0",
@@ -257,19 +287,29 @@
 			"color": "#F0506E"
 		},
 		{
+			"id": "t4_8",
+			"type": "text",
+			"text": "**[[Crisis planning, relapse prevention and safety plans]]**\n*framework* - 8 sources\n\nEvidence for early-warning-sign interventions, joint crisis plans and advance statements, and safety planning for suicide risk, with trial results and their limits.",
+			"x": 2260,
+			"y": 360,
+			"width": 360,
+			"height": 226,
+			"color": "#F0506E"
+		},
+		{
 			"id": "g4",
 			"type": "group",
 			"label": "Evidence and treatment",
 			"x": 1840,
 			"y": 310,
-			"width": 420,
+			"width": 810,
 			"height": 2246
 		},
 		{
 			"id": "ev0",
 			"type": "text",
 			"text": "[[P33278937 McIntyre 2020 Bipolar disorders seminar]]\nabstract checked - cited by 5 topics here",
-			"x": 2330,
+			"x": 2720,
 			"y": 360,
 			"width": 360,
 			"height": 120,
@@ -279,7 +319,7 @@
 			"id": "ev1",
 			"type": "text",
 			"text": "[[P37437249 Hernandorena 2023 Bipolar II versus bipolar I]]\nabstract checked - cited by 5 topics here",
-			"x": 2330,
+			"x": 2720,
 			"y": 540,
 			"width": 360,
 			"height": 120,
@@ -289,7 +329,7 @@
 			"id": "ev2",
 			"type": "text",
 			"text": "[[P38922810 Tondo 2024 Diagnostic change from depression to bipolar disorder]]\nabstract checked - cited by 5 topics here",
-			"x": 2330,
+			"x": 2720,
 			"y": 720,
 			"width": 360,
 			"height": 120,
@@ -299,7 +339,7 @@
 			"id": "ev3",
 			"type": "text",
 			"text": "[[P25450512 de Dios 2014 Bipolar disorders in DSM-5 and ICD-11]]\nabstract checked - cited by 4 topics here",
-			"x": 2330,
+			"x": 2720,
 			"y": 900,
 			"width": 360,
 			"height": 120,
@@ -309,7 +349,7 @@
 			"id": "ev4",
 			"type": "text",
 			"text": "[[P29630220 Dailey 2023 Mania reference chapter]]\nabstract checked - cited by 4 topics here",
-			"x": 2330,
+			"x": 2720,
 			"y": 1080,
 			"width": 360,
 			"height": 120,
@@ -319,7 +359,7 @@
 			"id": "ev5",
 			"type": "text",
 			"text": "[[P38694998 Swartz 2023 Bipolar II understudied and underdiagnosed]]\nabstract checked - cited by 4 topics here",
-			"x": 2330,
+			"x": 2720,
 			"y": 1260,
 			"width": 360,
 			"height": 120,
@@ -328,8 +368,8 @@
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[P39922213 Ermis 2025 Real-world maintenance treatment of bipolar depression]]\nabstract checked - cited by 4 topics here",
-			"x": 2330,
+			"text": "[[P38837133 Hautzinger 2024 Group psychotherapies for bipolar relapse prevention]]\nabstract checked - cited by 4 topics here",
+			"x": 2720,
 			"y": 1440,
 			"width": 360,
 			"height": 120,
@@ -338,21 +378,21 @@
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[F94 NICE Bipolar disorder CG185]]\neducational page - cited by 4 topics here",
-			"x": 2330,
+			"text": "[[P38944295 Cremaschi 2024 Ten-year staging trajectory of bipolar disorder]]\nabstract checked - cited by 4 topics here",
+			"x": 2720,
 			"y": 1620,
 			"width": 360,
-			"height": 96,
+			"height": 120,
 			"color": "#6E7787"
 		},
 		{
 			"id": "g5",
 			"type": "group",
 			"label": "Most-cited evidence",
-			"x": 2300,
+			"x": 2690,
 			"y": 310,
 			"width": 420,
-			"height": 1446
+			"height": 1470
 		}
 	],
 	"edges": [

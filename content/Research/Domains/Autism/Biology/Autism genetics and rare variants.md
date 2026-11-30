@@ -53,17 +53,19 @@ Genetic findings describe population-level risk contributions, and pathway stori
 
 ## Recent research
 
-- **2025 · Family-based genetic study (Genome Medicine).** Across 21,735 families of diverse ancestries, scoring phenotypes relative to unaffected relatives showed that probands with disruptive de novo variants had more behavioural symptoms and lower adaptive functioning, sharpened gene discovery (18 newly associated genes), and exposed 11 genes whose effects varied markedly between families. [[P40836247 Kim 2025 Familial phenotype deviation and de novo variants#^p40836247-within-family|Kim 2025]] [[P40836247 Kim 2025 Familial phenotype deviation and de novo variants#^p40836247-discovery|Kim 2025]] [[P40836247 Kim 2025 Familial phenotype deviation and de novo variants#^p40836247-variability|Kim 2025]] That between-family variability is itself evidence against reading a variant as a fixed presentation. [[P40836247 Kim 2025 Familial phenotype deviation and de novo variants#^p40836247-caution-individual|Appraisal: Kim 2025]]
-- **2025 · Cohort modelling study with replication (Nature Genetics).** Phenotypic classes derived from broad trait data mapped onto different mixes of common, de novo and inherited variation and onto different developmental timing of affected genes, tying the architecture described above to measured heterogeneity rather than to a single diagnostic category. [[P40634707 Litman 2025 Phenotypic heterogeneity and genetic programs#^p40634707-genetics|Litman 2025]] [[P40634707 Litman 2025 Phenotypic heterogeneity and genetic programs#^p40634707-timing|Litman 2025]] The classes remain population-level groupings for generating hypotheses. [[P40634707 Litman 2025 Phenotypic heterogeneity and genetic programs#^p40634707-caution-classes|Appraisal: Litman 2025]]
+- **2025 · Family-based genetic study (Genome Medicine).** Across 21,735 families of diverse ancestries, scoring phenotypes relative to unaffected relatives showed that probands with disruptive de novo variants had more behavioural symptoms and lower adaptive functioning, sharpened gene discovery (18 newly associated genes), and exposed 11 genes whose effects varied markedly between families. [[P40836247 Kim 2025 Familial phenotype deviation and de novo variants#^p40836247-within-family|Kim 2025]] [[P40836247 Kim 2025 Familial phenotype deviation and de novo variants#^p40836247-discovery|Kim 2025]] [[P40836247 Kim 2025 Familial phenotype deviation and de novo variants#^p40836247-variability|Kim 2025]] *(abstract-checked)* That between-family variability is itself evidence against reading a variant as a fixed presentation. [[P40836247 Kim 2025 Familial phenotype deviation and de novo variants#^p40836247-caution-individual|Appraisal: Kim 2025]]
+- **2025 · Cohort modelling study with replication (Nature Genetics).** Phenotypic classes derived from broad trait data mapped onto different mixes of common, de novo and inherited variation and onto different developmental timing of affected genes, tying the architecture described above to measured heterogeneity rather than to a single diagnostic category. [[P40634707 Litman 2025 Phenotypic heterogeneity and genetic programs#^p40634707-genetics|Litman 2025]] [[P40634707 Litman 2025 Phenotypic heterogeneity and genetic programs#^p40634707-timing|Litman 2025]] *(abstract-checked)* The classes remain population-level groupings for generating hypotheses. [[P40634707 Litman 2025 Phenotypic heterogeneity and genetic programs#^p40634707-caution-classes|Appraisal: Litman 2025]]
 
 ## Connections
 
-- [[Genes, environment and polygenic risk]] - the methods behind the common-variant half of this architecture: association studies, polygenic scores and gene-environment interplay.
+- [[Polygenic scores - methods, prediction and limits]] - the methods behind the common-variant half of this architecture: association studies, polygenic scores and gene-environment interplay.
 - [[Excitation and inhibition balance]] - the circuit-level hypothesis that risk-gene expression in excitatory and inhibitory lineages motivates, tested there rather than assumed here.
 - [[Autism heterogeneity and support needs]] - the phenotypic variation that ascertainment and variable expression help explain, and the reason a variant says little about support needs.
 - [[Common and rare variants]] - the general genetics distinction this note applies: two regimes of architecture that call for different designs and different interpretations.
 - [[Association versus individual prediction]] - why population-level risk contributions from a gene list do not become predictions of one person's traits or needs.
 - [[Heritability and twin studies]] - where the twin heritability figures for autism come from, how their assumptions move the estimate, and why they exceed what measured variants explain.
+- [[Copy number variants and synaptic gene networks]] - recurrent CNVs such as 16p11.2 that add to the exome-based rare-variant picture.
+- [[Single-cell transcriptomics and developmental timing]] - tests where autism risk genes converge, such as midfetal cortical neurons.
 
 ## Study question
 
@@ -72,4 +74,4 @@ Why is a rare variant insufficient to explain a heterogeneous developmental prof
 ## Detailed lesson
 
 - [[Lesson - Autism genetics and rare variants]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 09 - Autism|Autism]]
+- Module: [[Module 20 - Autism|Autism]]

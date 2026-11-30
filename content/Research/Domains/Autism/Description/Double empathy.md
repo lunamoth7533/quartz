@@ -41,14 +41,15 @@ The account is supported by information-transfer and rapport studies and by qual
 
 ## Recent research
 
-- **2026 · Empathic-accuracy experiment (Molecular Autism).** With 141 autistic and 94 non-autistic raters judging autistic and non-autistic storytellers, empathic accuracy showed no main effect of either neurotype and only a trend toward better autistic-to-autistic accuracy, which the authors call partial support and a caution against treating neurotypes as uniform groups. [[P42271534 Rum 2026 Double empathy and empathic accuracy#^p42271534-accuracy|Rum 2026]] [[P42271534 Rum 2026 Double empathy and empathic accuracy#^p42271534-conclusion|Rum 2026]] A null result in a video paradigm says little about live interaction either way. [[P42271534 Rum 2026 Double empathy and empathic accuracy#^p42271534-caution-null|Appraisal: Rum 2026]]
-- **2025 · Group-interaction experiment (Autism).** In 36 four-person groups, all-autistic groups matched all-non-autistic groups on overall rapport and rated enjoyment and friendliness above mixed groups, but the effect was not symmetric: autistic participants' rapport fell as non-autistic members were added, while non-autistic participants' rapport barely changed. [[P39989258 Foster 2025 Rapport in same and mixed neurotype groups#^p39989258-groups|Foster 2025]] [[P39989258 Foster 2025 Rapport in same and mixed neurotype groups#^p39989258-asymmetry|Foster 2025]] Five minutes of self-rated rapport cannot separate relational mismatch from comfort with the task setting. [[P39989258 Foster 2025 Rapport in same and mixed neurotype groups#^p39989258-caution-asymmetry|Appraisal: Foster 2025]]
+- **2026 · Empathic-accuracy experiment (Molecular Autism).** With 141 autistic and 94 non-autistic raters judging autistic and non-autistic storytellers, empathic accuracy showed no main effect of either neurotype and only a trend toward better autistic-to-autistic accuracy, which the authors call partial support and a caution against treating neurotypes as uniform groups. [[P42271534 Rum 2026 Double empathy and empathic accuracy#^p42271534-accuracy|Rum 2026]] [[P42271534 Rum 2026 Double empathy and empathic accuracy#^p42271534-conclusion|Rum 2026]] *(abstract-checked)* A null result in a video paradigm says little about live interaction either way. [[P42271534 Rum 2026 Double empathy and empathic accuracy#^p42271534-caution-null|Appraisal: Rum 2026]]
+- **2025 · Group-interaction experiment (Autism).** In 36 four-person groups, all-autistic groups matched all-non-autistic groups on overall rapport and rated enjoyment and friendliness above mixed groups, but the effect was not symmetric: autistic participants' rapport fell as non-autistic members were added, while non-autistic participants' rapport barely changed. [[P39989258 Foster 2025 Rapport in same and mixed neurotype groups#^p39989258-groups|Foster 2025]] [[P39989258 Foster 2025 Rapport in same and mixed neurotype groups#^p39989258-asymmetry|Foster 2025]] *(abstract-checked)* Five minutes of self-rated rapport cannot separate relational mismatch from comfort with the task setting. [[P39989258 Foster 2025 Rapport in same and mixed neurotype groups#^p39989258-caution-asymmetry|Appraisal: Foster 2025]]
 
 ## Connections
 
 This note qualifies [[Social cognition accounts]] and is referenced from [[Masking and camouflaging]].
 
 - [[Neurodiversity paradigm]] - the wider framework that, like double empathy, moves the source of difficulty from the autistic person alone to the fit with other people and surroundings.
+- [[Autistic communication, pragmatics and AAC]] - pragmatic differences measured against non-autistic norms, which the double empathy view reinterprets as a mismatch between partners.
 
 ## Uncertainties
 
@@ -57,4 +58,4 @@ This note qualifies [[Social cognition accounts]] and is referenced from [[Maski
 ## Detailed lesson
 
 - [[Lesson - Double empathy]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 09 - Autism|Autism]]
+- Module: [[Module 20 - Autism|Autism]]

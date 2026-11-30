@@ -55,4 +55,12 @@ A primary study in a clinic-referred sample, published in the Journal of the Ame
 
 ## Used by
 
+- [[ADHD across the lifespan]]
+- [[ADHD and prefrontal catecholamines]]
+- [[ADHD diagnosis and measurement]]
 - [[Cognitive models of ADHD]]
+- [[Executive function]]
+- [[Heterogeneity and presentations in ADHD]]
+- [[Reinforcement learning accounts of ADHD]]
+- [[Time perception, delay aversion and temporal discounting]]
+- [[Working memory]]

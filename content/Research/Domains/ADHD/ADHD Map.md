@@ -21,9 +21,9 @@ ADHD is a developmental condition with an established but uneven evidence base. 
 
 ## Concept register
 
-- **Constructs and assessment:** [[ADHD across the lifespan]], [[Heterogeneity and presentations in ADHD]], [[ADHD diagnosis and measurement]], [[Rater and measurement effects in ADHD]], [[Co-occurrence and differential reasoning]], [[ADHD in girls and women]]
-- **Accounts:** [[ADHD and prefrontal catecholamines]], [[Reinforcement learning accounts of ADHD]], [[Cognitive models of ADHD]]
-- **Evidence:** [[ADHD medication evidence]], [[Stimulant and non-stimulant mechanisms]], [[CBT for adult ADHD]], [[Short-term versus long-term outcomes]], [[Functional outcomes and measurement]], [[ADHD and substance use]]
+- **Constructs and assessment:** [[ADHD across the lifespan]], [[Heterogeneity and presentations in ADHD]], [[ADHD diagnosis and measurement]], [[Rater and measurement effects in ADHD]], [[Co-occurrence and differential reasoning]], [[ADHD in girls and women]], [[Emotional impulsivity and rejection sensitivity in ADHD]], [[Adult-onset versus late-identified ADHD trajectories]]
+- **Accounts:** [[ADHD and prefrontal catecholamines]], [[Reinforcement learning accounts of ADHD]], [[Cognitive models of ADHD]], [[Time perception, delay aversion and temporal discounting]], [[Sleep delay and circadian phase shift in ADHD]]
+- **Evidence:** [[ADHD medication evidence]], [[Stimulant and non-stimulant mechanisms]], [[CBT for adult ADHD]], [[Short-term versus long-term outcomes]], [[Functional outcomes and measurement]], [[ADHD and substance use]], [[Environmental scaffolding, coaching and occupational accommodations]]
 
 ## Overview
 
@@ -42,7 +42,7 @@ predictive and concurrent evidence. [[ADHD across the lifespan]] [[ADHD diagnosi
 studies find timing, inhibitory and delay-related deficits behaving as independent components
 rather than one core deficit; reinforcement-learning accounts formalise choice behaviour; and
 network-level accounts describe functional organisation. No single account carries the condition.
-[[ADHD and prefrontal catecholamines]] [[Reinforcement learning accounts of ADHD]] [[Attention and executive function]] [[Heterogeneity and presentations in ADHD]]
+[[ADHD and prefrontal catecholamines]] [[Reinforcement learning accounts of ADHD]] [[Executive function]] [[Heterogeneity and presentations in ADHD]]
 
 **Measurement is a first-class subject.** Self-report, informant report and clinician ratings
 disagree systematically; drug effects appear on clinician-rated measures for more drugs than on
@@ -85,7 +85,7 @@ Short-term symptom evidence is substantial; long-term functional and safety ques
 
 ### Neurobiology
 
-Topics: [[Attention and executive function]], [[Brain regions and networks]]
+Topics: [[Executive function]], [[Brain regions and networks]]
 
 Open question: How well do laboratory attention tasks predict everyday functioning?
 
@@ -125,7 +125,7 @@ Which ADHD outcome would you prioritize measuring for ten years if you could onl
 
 ## Learning layer
 
-- [[Module 08 - ADHD]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 19 - ADHD]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - ADHD.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

@@ -47,3 +47,9 @@ Treatment approaches described include trauma-focused psychotherapies and medica
 
 An official public education page. It orients readers to the construct and treatment landscape without presenting trial data.
 ^f88-limit
+
+## Used by
+
+- [[Adrenergic blockers in psychiatry]]
+- [[Post-traumatic stress disorder]]
+- [[Sleep and circadian disruption across conditions]]

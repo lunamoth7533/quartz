@@ -30,7 +30,7 @@ reviewed: 2026-09-25
 
 **Why randomisation matters.** Randomised experiments support causal inference about the intervention because assignment breaks the link between treatment and confounders, provided assignment and control are sound: confounding and selection effects distort comparisons, and random assignment addresses the confounders that are measured and unmeasured alike. [[F09 Noba Research designs#^f09-designs|Research designs]] [[F09 Noba Research designs#^f09-confounds|Research designs]]
 
-**Randomisation is one route, not the only one.** Observational designs describe what co-occurs - associations whose causal status must be argued separately - and they can still constrain causal claims when the design approximates an experiment: a natural experiment, an instrumental variable, or a well-specified longitudinal model. [[F09 Noba Research designs#^f09-designs|Research Designs]] Reporting standards exist so that readers can judge whether the approximation holds: STROBE specifies what a cohort, case-control or cross-sectional study should report so readers can judge selection and analysis, with the explicit caveat that reporting quality is not study quality - a fully reported study can still be biased. [[P17941715 Vandenbroucke 2007 STROBE#^p17941715-purpose|STROBE]] [[P17941715 Vandenbroucke 2007 STROBE#^p17941715-limits|STROBE]]
+**Randomisation is one route, not the only one.** Observational designs describe what co-occurs - associations whose causal status must be argued separately - and they can still constrain causal claims when the design approximates an experiment: a natural experiment, an instrumental variable, or a well-specified longitudinal model. [[F09 Noba Research designs#^f09-designs|Research Designs]] Reporting standards exist so that readers can judge whether the approximation holds: STROBE specifies what a cohort, case-control or cross-sectional study should report so readers can judge selection and analysis, with the explicit caveat that reporting quality is not study quality - a fully reported study can still be biased. [[P17941715 Vandenbroucke 2007 STROBE#^p17941715-purpose|STROBE]] [[P17941715 Vandenbroucke 2007 STROBE#^p17941715-limits|STROBE]] *(abstract-checked)*
 
 **Association is not causation.** Correlation between two variables does not establish direction, and a third variable can produce the association. That is a statement about inference, not about the strength of the correlation. [[F09 Noba Research designs#^f09-correlation|Research designs]]
 
@@ -53,6 +53,9 @@ A design hierarchy is a starting point rather than a verdict: a well-run cohort 
 - [[Reviews, guidelines and preprints]] - the synthesis layer; reviews and guidelines grade bodies of evidence by the same design-claim logic, adding certainty ratings and value judgements.
 - [[Causality and counterfactuals]] - states what a causal claim asserts; this note then asks which designs can approximate the counterfactual comparison it requires.
 - [[Observational designs]] - cohort, case-control and cross-sectional designs in detail, with the characteristic biases that limit how far each can support a causal reading.
+- [[Structural causal models and do-calculus]] - formal statement of what interventions and identification require.
+- [[Tinbergen's four questions]] - sorts mechanism, function and history claims by the evidence each needs.
+- [[Limits of evolutionary just-so stories]] - tested in: which kinds of evidence can and cannot support a claim about evolved function.
 
 ## Study question
 
@@ -61,4 +64,4 @@ Take a headline claim about a condition and write down which design produced it 
 ## Detailed lesson
 
 - [[Lesson - Evidence types and causal inference]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

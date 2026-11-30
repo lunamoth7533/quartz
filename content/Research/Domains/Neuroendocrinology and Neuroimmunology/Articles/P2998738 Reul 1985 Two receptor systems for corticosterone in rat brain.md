@@ -49,3 +49,7 @@ The high-affinity population was about 89.5% occupied at the morning trough and 
 
 Receptor binding and occupation measured in rat brain, with microdistribution mapped by autoradiography. The affinity and distribution figures are rodent values and the paper does not report human tissue or clinical outcomes.
 ^p2998738-limit
+
+## Used by
+
+- [[HPA axis]]

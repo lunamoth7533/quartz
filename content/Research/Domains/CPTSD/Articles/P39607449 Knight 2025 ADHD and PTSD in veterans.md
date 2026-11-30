@@ -60,8 +60,10 @@ When ADHD is inferred from self-report in a trauma-exposed population, overlappi
 
 ## Used by
 
-- [[Trauma and PTSD in autistic and ADHD people]]
 - [[Co-occurrence and differential reasoning]]
+- [[Screening and diagnostic accuracy]]
+- [[Trauma and PTSD in autistic and ADHD people]]
+- [[Traumatic brain injury]]
 
 ## Working notes
 

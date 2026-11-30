@@ -47,3 +47,9 @@ It cites functional-imaging research as an active area, noting that findings des
 
 A professional reference overview. It is a clinical teaching resource rather than a systematic review, and it describes categories at the level of current practice.
 ^f85-limit
+
+## Used by
+
+- [[Dissociative constructs]]
+- [[Functional neurological disorder]]
+- [[Memory and trauma]]

@@ -47,3 +47,8 @@ There is no single definitive test for the condition as described here; diagnosi
 
 A consumer health overview. It summarises established clinical description rather than research findings on mechanism.
 ^f76-limit
+
+## Used by
+
+- [[Basal ganglia]]
+- [[Movement disorders]]

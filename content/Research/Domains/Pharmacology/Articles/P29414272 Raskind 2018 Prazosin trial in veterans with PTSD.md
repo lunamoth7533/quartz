@@ -65,6 +65,7 @@ A large null trial following smaller positive ones leaves the evidence discordan
 
 - [[Adrenergic blockers in psychiatry]]
 - [[Hypnotics and sleep medicines]]
+- [[Pharmacotherapy in PTSD and CPTSD]]
 
 ## Working notes
 

@@ -16,14 +16,14 @@ tags: [research/map, research/reference, research/domain/genetics-neurodevelopme
 
 This domain covers two linked subjects: how genetic variation is measured and interpreted, and how the nervous system is built, refined and tuned by experience.
 
-> **Reference entry point:** [[Home]] lists all fifteen domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]], [[#Reading a genetic or developmental claim|Reading a genetic or developmental claim]]
 
 ## Concept register
 
-- **Genetics:** [[DNA RNA and gene expression]], [[Inheritance and variation]], [[Common and rare variants]], [[Genome-wide association studies]], [[Polygenic scores and prediction]], [[Gene-environment interplay and epigenetics]], [[Genes, environment and polygenic risk]], [[Genetic inference and polygenic scores]], [[Heritability and twin studies]]
-- **Development:** [[Neurogenesis and migration]], [[Axon guidance and synaptogenesis]], [[Synaptic pruning and myelination]], [[Sensitive periods]], [[Circuit development and homeostasis]]
+- **Genetics:** [[DNA RNA and gene expression]], [[Inheritance and variation]], [[Common and rare variants]], [[Genome-wide association studies]], [[Polygenic scores - methods, prediction and limits]], [[Gene-environment interplay and epigenetics]], [[Heritability and twin studies]], [[Copy number variants and synaptic gene networks]], [[Cross-disorder genetic pleiotropy]]
+- **Development:** [[Neurogenesis and migration]], [[Axon guidance and synaptogenesis]], [[Synaptic pruning and myelination]], [[Sensitive periods]], [[Circuit development and homeostasis]], [[Single-cell transcriptomics and developmental timing]]
 - **Model systems:** [[Translational validity]]
 
 ## Overview
@@ -43,13 +43,13 @@ detected by genome-wide association and aggregated into polygenic scores whose a
 the discovery sample and whose interpretation requires calibration for the individual case; rare
 variants of larger effect are found by sequencing and implicate specific genes. Fine-mapping
 narrows an association signal to a credible set of variants without establishing mechanism.
-[[Common and rare variants]] [[Genome-wide association studies]] [[Polygenic scores and prediction]] [[P29844615 Schaid 2018 Fine-mapping#^p29844615-limits|Fine-mapping]]
+[[Common and rare variants]] [[Genome-wide association studies]] [[Polygenic scores - methods, prediction and limits]] [[P29844615 Schaid 2018 Fine-mapping#^p29844615-limits|Fine-mapping]]
 
 **Environment enters through correlation and interaction.** Genotype and environment are
 associated through passive, evocative and active routes, which is why environmental associations
 require designs that hold genetic variation constant; epigenetic marks are tissue-specific
 regulators of gene use rather than a general mechanism of inheritance.
-[[Gene-environment interplay and epigenetics]] [[Genes, environment and polygenic risk]]
+[[Gene-environment interplay and epigenetics]] [[Polygenic scores - methods, prediction and limits]]
 
 **Development is a sequence with overlapping windows.** Proliferation, migration,
 differentiation, axon guidance, synaptogenesis, pruning and myelination proceed in overlapping
@@ -69,7 +69,7 @@ calibration before any individual reading; a risk gene does not determine traits
 and genetic correlation between traits does not establish a shared mechanism. [[P28686856 Visscher 2017 10 years of GWAS discovery#^p28686856-caution-individual|Appraisal: 10 years of GWAS discovery]]
 [[P31981491 Satterstrom 2020 Autism exome sequencing#^p31981491-caution-risk|Appraisal: Autism exome sequencing]]
 
-**Where to start.** [[DNA RNA and gene expression]] and [[Inheritance and variation]] for the basis, [[Genome-wide association studies]] and [[Genetic inference and polygenic scores]] for how evidence is produced, and [[Neurogenesis and migration]] through [[Sensitive periods]] for development. The full article list for this domain is in the concept register below; [[Reference Index]] carries A-Z, concept-kind, domain, condition and evidence routes over the whole reference layer.
+**Where to start.** [[DNA RNA and gene expression]] and [[Inheritance and variation]] for the basis, [[Genome-wide association studies]] and [[Polygenic scores - methods, prediction and limits]] for how evidence is produced, and [[Neurogenesis and migration]] through [[Sensitive periods]] for development. The full article list for this domain is in the concept register below; [[Reference Index]] carries A-Z, concept-kind, domain, condition and evidence routes over the whole reference layer.
 
 ## Key evidence
 

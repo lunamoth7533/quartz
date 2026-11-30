@@ -47,3 +47,11 @@ Constructs are intended to be measured across levels of analysis and to cut acro
 
 An official definitions page. It provides working research definitions and explicitly does not present them as diagnostic entities.
 ^f122-limit
+
+## Used by
+
+- [[Categorical versus dimensional classification]]
+- [[Cytokines and inflammation in psychiatric conditions]]
+- [[HiTOP and RDoC dimensional frameworks]]
+- [[Mood disorders]]
+- [[Symptoms syndromes and diagnoses]]

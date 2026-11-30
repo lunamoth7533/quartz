@@ -49,3 +49,17 @@ The implication is that interventions targeting only individual behaviour will m
 
 A conceptual review in the American Journal of Public Health. It synthesises evidence to support a causal framework.
 ^p23488505-limit
+
+## Used by
+
+- [[Allostasis and chronic stress]]
+- [[Cultural formulation and social determinants of psychiatric presentation]]
+- [[Functional outcomes and measurement]]
+- [[Gene-environment interplay and epigenetics]]
+- [[Longitudinal and within-person inference]]
+- [[Minority stress, stigma and chronic social threat]]
+- [[Network and developmental formulations]]
+- [[Personality constructs and traits]]
+- [[Recovery function and social context]]
+- [[Social determinants of mental health]]
+- [[Substance-related constructs]]

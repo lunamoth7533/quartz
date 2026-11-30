@@ -61,6 +61,7 @@ Published in 2012, before DSM-5 and ICD-11, so its prevalence claims rest on old
 ## Used by
 
 - [[Cyclothymia and the bipolar spectrum]]
+- [[Argument - Is bipolar disorder a discrete category or a spectrum]]
 
 ## Working notes
 

@@ -126,7 +126,7 @@ Design a minimum honest sentence for reporting a group imaging finding.
 
 ## Learning layer
 
-- [[Module 06 - Neurology]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 14 - Neurology]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - Neurology.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

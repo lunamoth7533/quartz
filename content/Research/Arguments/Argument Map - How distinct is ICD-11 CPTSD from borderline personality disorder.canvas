@@ -1,0 +1,200 @@
+{
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1716,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nDo ICD-11 complex PTSD and borderline personality disorder pick out different people, or overlapping points on one trauma spectrum?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 162,
+      "color": "2",
+      "text": "### Overreach guard\n\nGroup-level classes and networks in trauma-exposed clinic samples do not settle labels for an individual, and none of these designs shows causes."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P25279111 Cloitre 2014 Latent classes of PTSD CPTSD and BPD.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P36723419 Owczarek 2023 Network analysis of BPD and CPTSD.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/Clinical Psychiatry and Psychopathology/Articles/P38753372 Atkinson 2024 CPTSD versus borderline personality disorder.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P31259603 Jowett 2020 Latent classes of CPTSD and BPD in a traumatized sample.md",
+      "x": 2350,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P27637074 Knefel 2016 Network of PTSD CPTSD and BPD symptoms.md",
+      "x": 2350,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P35378368 Powers 2022 ESEM of PTSD CPTSD and BPD.md",
+      "x": 2350,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-3",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P41029944 DAgostino 2026 CPTSD and BPD relationship or artefact.md",
+      "x": 2350,
+      "y": 1070,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - How distinct is ICD-11 CPTSD from borderline personality disorder.md",
+      "x": 1165,
+      "y": 535,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1370,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nLatent-class and network studies in community samples including low-trauma borderline cases; the same data fitted under ICD-11 and DSM-5; longitudinal tests of class stability and divergent course."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "distinct classes, four discriminators",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "networks largely separate",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "most comparisons find distinct profiles",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "borderline features overlap heavily",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "no discrete entities",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "separation depends on criteria",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-3",
+      "fromNode": "against-3",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "modelling results mixed",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
+}

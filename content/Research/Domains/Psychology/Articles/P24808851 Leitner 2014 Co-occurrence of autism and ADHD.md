@@ -66,13 +66,19 @@ Co-occurrence is a definition-dependent, group-level observation. It does not sa
 ## Used by
 
 - [[Adult autism assessment and differential considerations]]
+- [[Autism genetics and rare variants]]
+- [[Autism heterogeneity and support needs]]
 - [[Co-occurrence and differential reasoning]]
-- [[Lesson - Adult autism assessment and differential considerations]]
-- [[Lesson - Autism genetics and rare variants]]
-- [[Lesson - Autism heterogeneity and support needs]]
-- [[Lesson - Autism support and services]]
-- [[Lesson - Co-occurrence and differential reasoning]]
 - [[Co-occurring conditions in autism]]
+- [[Developmental perspectives and attachment]]
+- [[Differential reasoning in neurology]]
+- [[Double empathy]]
+- [[Heritability and twin studies]]
+- [[Inheritance and variation]]
+- [[Network and developmental formulations]]
+- [[OCD and related constructs]]
+- [[Reading a study and matching populations]]
+- [[Trauma and PTSD in autistic and ADHD people]]
 
 ## Working notes
 

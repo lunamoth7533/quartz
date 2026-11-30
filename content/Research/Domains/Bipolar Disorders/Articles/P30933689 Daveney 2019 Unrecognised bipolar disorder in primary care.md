@@ -57,8 +57,8 @@ A cross-sectional count shows how many cases were missed at one time point; it c
 
 ## Used by
 
-- [[Hypomania]]
 - [[Bipolar II disorder]]
+- [[Hypomania]]
 
 ## Working notes
 

@@ -57,9 +57,10 @@ A subgroup comparison in 68 people selected for a good antidepressant response i
 
 ## Used by
 
-- [[Rapid cycling]]
 - [[Antidepressants in bipolar disorder]]
 - [[Bipolar II treatment evidence]]
+- [[Rapid cycling]]
+- [[Argument - Do antidepressants cause affective switching or rapid cycling in bipolar II]]
 
 ## Working notes
 

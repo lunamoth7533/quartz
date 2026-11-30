@@ -61,6 +61,7 @@ A self-selected survey sample may over-represent people engaged in the neurodive
 ## Used by
 
 - [[Neurodiversity paradigm]]
+- [[Argument - Is the neurodiversity paradigm compatible with medical and pharmacological support]]
 
 ## Working notes
 

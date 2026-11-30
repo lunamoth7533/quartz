@@ -57,6 +57,7 @@ With 12 patients, accuracy figures are unstable, and poor transfer to unseen pat
 
 ## Used by
 
+- [[Digital phenotyping, actigraphy and passive sensing]]
 - [[Mood monitoring and early warning signs in bipolar disorder]]
 
 ## Working notes

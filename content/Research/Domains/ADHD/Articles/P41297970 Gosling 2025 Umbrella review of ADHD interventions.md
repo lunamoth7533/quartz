@@ -15,9 +15,9 @@ pmid: "41297970"
 pmcid: "PMC12651917"
 source_url: "https://doi.org/10.1136/bmj-2025-085875"
 first_online: "2025-11-26"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-27
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,22 +33,22 @@ tags: [research/source, research/recent, research/domain/adhd, research/domain/p
 
 **Identifiers.** DOI [10.1136/bmj-2025-085875](https://doi.org/10.1136/bmj-2025-085875) · PMID [41297970](https://pubmed.ncbi.nlm.nih.gov/41297970/) · PMCID [PMC12651917](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12651917/)
 
-**Verification.** Abstract-level check via PubMed on 2026-09-27 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-In children and adolescents, alpha-2 agonists, amphetamines, atomoxetine, methylphenidate and viloxazine reduced symptoms in the short term with medium to large effects and moderate to high certainty; methylphenidate's benefit was consistent across rater types.
+In the short term in children and adolescents, alpha-2 agonists, amphetamines, atomoxetine, methylphenidate and viloxazine reduced symptoms with medium to large effects at moderate or high certainty; methylphenidate's benefit held across raters, while amphetamines were less well tolerated than placebo.
 ^p41297970-children
 
-In adults, atomoxetine, cognitive behavioural therapy and methylphenidate had at least moderate-certainty evidence of medium-sized symptom benefit, while methylphenidate, amphetamines and atomoxetine were less well tolerated than placebo.
+In adults, atomoxetine, methylphenidate and cognitive behavioural therapy had at least moderate-certainty evidence of medium-sized benefit, and the two drugs were less well tolerated than placebo.
 ^p41297970-adults
 
-No intervention had high-certainty evidence at the long-term time point.
+At 26 to 52 weeks no intervention had moderate or high certainty evidence.
 ^p41297970-longterm
 
 ## Scope as reported
 
-Umbrella review of systematic reviews with meta-analyses of randomised trials against passive controls, with symptom outcomes analysed by rater (clinician, parent, teacher, self) and time point (12, 26 and 52 weeks); quality was rated with AMSTAR-2 and certainty with an algorithmic GRADE, and results feed an online decision platform.
+Preregistered umbrella review: six databases searched to January 2025 for meta-analyses of randomised trials in people with a diagnosed ADHD, results shown separately for preschoolers, children and adolescents, and adults. It re-estimated 221 meta-analyses (31 interventions, 24 outcomes) against passive controls; 59% were rated high quality on AMSTAR-2, 34% low or critically low. Certainty used an algorithmic GRADE, with high risk of bias judged on randomisation, outcome measurement and outcome selection. Authors name limits: group-level findings only, no stratification by sex or age at diagnosis, residual inconsistency between overlapping meta-analyses, and few behavioural-intervention meta-analyses. Funding and conflict statements are not in the retrieved text.
 ^p41297970-limit
 
 ## Library appraisal
@@ -60,11 +60,11 @@ An umbrella review inherits the trials and analytic choices of the meta-analyses
 
 ## Used by
 
-- [[Rater and measurement effects in ADHD]]
-- [[CBT for adult ADHD]]
-- [[Short-term versus long-term outcomes]]
 - [[Adrenergic blockers in psychiatry]]
+- [[CBT for adult ADHD]]
+- [[Rater and measurement effects in ADHD]]
+- [[Short-term versus long-term outcomes]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

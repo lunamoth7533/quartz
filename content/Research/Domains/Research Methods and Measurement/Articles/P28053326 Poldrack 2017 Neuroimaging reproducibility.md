@@ -49,3 +49,24 @@ Proposed responses include data and code sharing, preregistration, larger sample
 
 A methodological review in Nature Reviews Neuroscience. It concerns research practice and makes no claims about any disorder.
 ^p28053326-limit
+
+## Used by
+
+- [[Amygdala]]
+- [[Association cortex and networks]]
+- [[Association versus individual prediction]]
+- [[Attention]]
+- [[Bias and confounding]]
+- [[Bipolar MRI findings and their limits]]
+- [[Brain regions and networks]]
+- [[Default mode, salience and executive networks]]
+- [[Interpreting group brain differences]]
+- [[Language]]
+- [[MRI versus EEG]]
+- [[Network and connectome models]]
+- [[Neuroanatomical methods]]
+- [[Neuroimaging methods]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Replication and publication bias]]
+- [[Structural versus functional measures]]
+- [[White matter and tracts]]

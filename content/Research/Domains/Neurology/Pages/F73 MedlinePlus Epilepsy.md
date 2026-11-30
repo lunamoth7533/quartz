@@ -47,3 +47,9 @@ Treatment is described as medication first for many people, with surgery, device
 
 A consumer health page from the U.S. National Library of Medicine. It summarises established knowledge and links to specialist resources rather than reporting trial results.
 ^f73-limit
+
+## Used by
+
+- [[Antiseizure medications]]
+- [[MRI versus EEG]]
+- [[Seizures and epilepsy]]

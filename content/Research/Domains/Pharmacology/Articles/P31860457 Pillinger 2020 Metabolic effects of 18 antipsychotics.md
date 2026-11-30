@@ -66,6 +66,7 @@ The link between symptom improvement and metabolic worsening is estimated across
 
 ## Used by
 
+- [[Metabolic and cardiovascular health in bipolar disorder]]
 - [[Second-generation antipsychotics]]
 
 ## Working notes

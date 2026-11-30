@@ -49,3 +49,9 @@ Construct validity - whether the model's biology matches the human mechanism - i
 
 A review in Nature Neuroscience discussing how models should be judged. It is guidance on inference, not evidence about a disorder.
 ^p20877280-limit
+
+## Used by
+
+- [[Adult neurogenesis]]
+- [[Cellular energy and mitochondrial hypotheses]]
+- [[Translational validity]]

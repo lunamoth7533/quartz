@@ -15,9 +15,9 @@ pmid: "40715078"
 pmcid: "PMC12297605"
 source_url: "https://doi.org/10.1038/s41398-025-03466-5"
 first_online: "2025-07-25"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-27
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,36 +33,39 @@ tags: [research/source, research/recent, research/domain/clinical-psychiatry, re
 
 **Identifiers.** DOI [10.1038/s41398-025-03466-5](https://doi.org/10.1038/s41398-025-03466-5) · PMID [40715078](https://pubmed.ncbi.nlm.nih.gov/40715078/) · PMCID [PMC12297605](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12297605/)
 
-**Verification.** Abstract-level check via PubMed on 2026-09-27 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-No polygenic score was associated with the clinical expression of bipolar disorder in terms of onset, course or comorbidity.
+No polygenic score was significantly associated with clinical features such as onset, course or comorbidity once multiple testing was corrected.
 ^p40715078-prs
 
-The ADHD polygenic score correlated with childhood maltreatment, childhood ADHD symptoms and adult affective lability, impulsivity and hostility, with the links to adult dimensions mediated by childhood ADHD symptoms.
+The ADHD polygenic score stayed significantly associated with childhood maltreatment, childhood ADHD symptoms and adult affective lability, impulsivity and hostility; an exploratory path model had childhood ADHD symptoms carrying the links to adult dimensions.
 ^p40715078-adhd
 
-Affect intensity and affective lability were associated with markers of more severe illness, including rapid cycling, suicide attempts and anxiety disorders.
+In that exploratory model, affect intensity and affective lability were linked to rapid cycling, suicide attempts and anxiety disorders.
 ^p40715078-lability
 
 ## Scope as reported
 
-Cross-sectional analysis of an 852-person bipolar cohort adjusted for age, sex, bipolar type and depressive symptoms; no polygenic score moderated the effects of maltreatment.
+Cross-sectional analysis of 852 European-ancestry outpatients from a French specialist network (bipolar I 48%, II 46%), adjusted for age, sex, bipolar type, depressive symptoms and ancestry components; polygenic scores were computed for bipolar disorder, schizophrenia, depression and ADHD. Bonferroni correction (84 tests) applied except to the exploratory path model, which included 533 people with complete data. No score moderated the link of maltreatment to suicide attempt, anxiety or the dimensions. The authors note moderate sample size, retrospective self-report and possible recall bias.
 ^p40715078-limit
 
 ## Library appraisal
 
 These paragraphs are this library's own methodological appraisal, not statements from the paper.
 
-Mediation estimated from cross-sectional data with retrospective childhood measures is compatible with a developmental pathway but does not demonstrate one, and polygenic scores are population-level measures rather than predictors for an individual.
+Mediation estimated from cross-sectional data with retrospective childhood measures is compatible with a developmental pathway but does not demonstrate one. The path model was exploratory and uncorrected for multiple testing, so the lability-to-severity links are weaker than the corrected score-to-dimension associations. Polygenic scores are population-level measures rather than predictors for an individual, and the null clinical findings may reflect limited power.
 ^p40715078-caution-mediation
 
 ## Used by
 
+- [[Cyclothymia and the bipolar spectrum]]
 - [[Emotion dysregulation across conditions]]
+- [[Rapid cycling]]
 - [[Suicide and self-harm]]
+- [[Argument - Are polygenic risk scores clinically actionable in psychiatry]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

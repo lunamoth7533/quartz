@@ -4,6 +4,8 @@ import os from "node:os"
 import path from "node:path"
 import test from "node:test"
 import { AtlasRedirects, planRedirects, readRedirectMap, redirectHtml } from "../redirects"
+import { slugifyFilePath } from "../../quartz/util/path"
+import type { FilePath } from "../../quartz/util/path"
 
 const pages = new Set([
   "index",
@@ -17,6 +19,37 @@ test("the checked-in redirect map is a valid, empty-or-filled object", () => {
   for (const [from, to] of Object.entries(map)) {
     assert.equal(typeof from, "string")
     assert.equal(typeof to, "string")
+  }
+})
+
+/** Slugs of the notes checked out under content/, as the build publishes them. */
+function contentSlugs(): Set<string> {
+  const root = path.join(process.cwd(), "content")
+  const slugs = new Set<string>()
+  const walk = (dir: string) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (entry.name.startsWith(".")) continue
+      const full = path.join(dir, entry.name)
+      if (entry.isDirectory()) walk(full)
+      else if (/\.(md|canvas|base)$/.test(entry.name)) {
+        slugs.add(slugifyFilePath(path.relative(root, full).split(path.sep).join("/") as FilePath))
+      }
+    }
+  }
+  if (fs.existsSync(root)) walk(root)
+  return slugs
+}
+
+test("every checked-in redirect leaves a vacated slug for a page that exists", () => {
+  const map = readRedirectMap(path.join(process.cwd(), "research-atlas", "redirects.json"))
+  const live = contentSlugs()
+  if (Object.keys(map).length === 0 || live.size === 0) return
+  for (const [from, to] of Object.entries(map)) {
+    // Pages are published under lower-case slugs; a map written in the vault's
+    // letter case matches nothing and every stub is skipped at build time.
+    assert.equal(from, from.toLowerCase(), `"${from}" is not a lower-case slug`)
+    assert.ok(!live.has(from), `"${from}" is still a page; its redirect would be skipped`)
+    assert.ok(live.has(to), `"${to}" is not a page in content/; its redirect would be skipped`)
   }
 })
 

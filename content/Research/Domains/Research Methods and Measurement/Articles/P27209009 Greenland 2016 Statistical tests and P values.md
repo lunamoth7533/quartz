@@ -65,8 +65,10 @@ The convention of "statistically significant at p < 0.05" is a threshold, not a 
 
 ## Used by
 
+- [[Bayesian inference versus frequentist testing]]
+- [[Causality and counterfactuals]]
 - [[Effect sizes and uncertainty]]
-- [[Lesson - Effect sizes and uncertainty]]
+- [[P-values and statistical significance]]
 
 ## Working notes
 

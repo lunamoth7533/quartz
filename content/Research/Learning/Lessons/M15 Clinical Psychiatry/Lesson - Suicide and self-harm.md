@@ -3,10 +3,10 @@ note_type: lesson
 title: "Suicide and self-harm"
 module: "m15"
 module_title: "Clinical Psychiatry and Psychopathology"
-lesson_order: 14
+lesson_order: 13
 domain: [clinical-psychiatry, research-methods]
 condition: [bipolar-i, bipolar-ii, adhd, autism, cptsd]
-prerequisites: ["Emotion dysregulation across conditions", "Borderline personality disorder"]
+prerequisites: ["Borderline personality disorder"]
 sources: ["P27841450", "P31129238", "P31238998", "P36385705", "P40517219"]
 source_count: 5
 question_count: 3
@@ -16,6 +16,10 @@ tags: [research/lesson, research/module/m15]
 ---
 
 # Suicide and self-harm
+
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 13 of 16
+> **Prerequisites:** [[Lesson - Borderline personality disorder|Borderline personality disorder]]
+> **Navigation:** ← [[Lesson - Network and developmental formulations|Network and developmental formulations]] · **Suicide and self-harm** · [[Lesson - HiTOP and RDoC dimensional frameworks|HiTOP and RDoC dimensional frameworks]] →
 
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Suicide and self-harm]]
 
@@ -107,5 +111,6 @@ co-occurrence. No source here describes methods of self-harm or suicide, and non
 
 - Revisit [[Borderline personality disorder]] for the condition whose defining features include self-harm and
   where the strongest treatment evidence in this domain sits.
-- Continue to [[Lesson - ADHD and substance use]] for another worked case of group risk versus individual
+- See also [[Lesson - ADHD and substance use]] for another worked case of group risk versus individual
   prediction in a related construct.
+- Later in the path, [[Lesson - Emotion dysregulation across conditions]] covers a concept this lesson draws on.

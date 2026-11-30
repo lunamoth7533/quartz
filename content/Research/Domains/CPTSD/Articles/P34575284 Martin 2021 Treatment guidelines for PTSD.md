@@ -15,9 +15,9 @@ pmid: "34575284"
 pmcid: "PMC8471692"
 source_url: "https://doi.org/10.3390/jcm10184175"
 first_online: "2021-09-15"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-27
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,22 +33,22 @@ tags: [research/source, research/domain/cptsd, research/condition/cptsd]
 
 **Identifiers.** DOI [10.3390/jcm10184175](https://doi.org/10.3390/jcm10184175) · PMID [34575284](https://pubmed.ncbi.nlm.nih.gov/34575284/) · PMCID [PMC8471692](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8471692/)
 
-**Verification.** Abstract-level check via PubMed on 2026-09-27 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-Of 14 guidelines published between 2004 and 2020, only five were under five years old, and three scored highly on every AGREE II domain.
+Fourteen guidelines (2004-2020) were found; only five were under five years old. The abstract says three scored highly on every AGREE II domain, while the discussion lists five above 50% on all domains and two not recommended.
 ^p34575284-guidelines
 
-Most guidelines count both psychological and pharmacological therapies as first-line; all but one name cognitive behavioural therapy as the first-line psychological approach and selective serotonin reuptake inhibitors as the first-line drug class.
+All fourteen named cognitive behavioural therapy first-line; all but one (a nightmare-specific guideline) named an SSRI first-line drug; five put drugs second to psychotherapy.
 ^p34575284-firstline
 
-Recommendations for core PTSD symptoms varied little between guidelines, whereas targeted treatment of nightmares was seldom covered and recommendations on it diverged.
+Eight guidelines did not cover nightmare treatment; the six that did all mentioned prazosin, with strength varying from none to first-line.
 ^p34575284-nightmares
 
 ## Scope as reported
 
-Guidelines were found through bibliographic databases, guideline repositories and professional and targeted web searches; recommendations were extracted and quality rated with AGREE II, with particular attention to nightmares.
+Registered review (PROSPERO CRD42017084122) reported to PRISMA. Searches of five databases in 2017, repeated in 2020, plus guideline repositories and targeted web searches; English only; 133 records, 14 guidelines included; child-specific and complex PTSD guidelines excluded. One reviewer screened and extracted, three rated each guideline with AGREE II. The authors acknowledge that AGREE II scoring is relatively subjective with no accepted cut-off, that English-only searching may have missed eligible guidelines, and that applicability, rigour of development and stakeholder involvement were weakest. Funding and conflicts are not stated in the retrieved text.
 ^p34575284-limit
 
 ## Library appraisal
@@ -60,12 +60,13 @@ Guideline agreement concerns first-line treatment classes for populations and re
 
 ## Used by
 
+- [[Adrenergic blockers in psychiatry]]
 - [[Post-traumatic stress disorder]]
+- [[Psychedelics and MDMA-assisted therapy]]
 - [[Selective serotonin reuptake inhibitors]]
 - [[Serotonin-noradrenaline reuptake inhibitors]]
-- [[Psychedelics and MDMA-assisted therapy]]
-- [[Adrenergic blockers in psychiatry]]
+- [[Somatic and body-oriented trauma therapies]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

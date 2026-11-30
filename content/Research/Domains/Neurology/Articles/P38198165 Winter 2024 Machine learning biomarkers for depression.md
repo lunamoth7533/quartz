@@ -62,6 +62,8 @@ Near-chance classification does not mean brain differences are absent; it shows 
 
 - [[Association versus individual prediction]]
 - [[Interpreting group brain differences]]
+- [[Argument - Are polygenic risk scores clinically actionable in psychiatry]]
+- [[Argument - Can neuroimaging biomarkers predict individual psychiatric treatment response]]
 
 ## Working notes
 

@@ -49,3 +49,9 @@ Meta-analytic differences in circulating markers describe group averages; they d
 
 A systematic review and meta-analysis. Access in this build was abstract-level; the pooled findings are those reported in the abstract.
 ^p22749156-limit
+
+## Used by
+
+- [[Cytokines and inflammation in psychiatric conditions]]
+- [[Inflammation and immune hypotheses in bipolar disorder]]
+- [[Neuroimmune interactions and microglia]]

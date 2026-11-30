@@ -60,6 +60,8 @@ The medication contrast compares observational groups that differ in more than m
 
 ## Used by
 
+- [[Perinatal and reproductive considerations in bipolar disorder]]
+- [[Reproductive transitions and the brain]]
 - [[Sex hormones and mood across the lifespan]]
 
 ## Working notes

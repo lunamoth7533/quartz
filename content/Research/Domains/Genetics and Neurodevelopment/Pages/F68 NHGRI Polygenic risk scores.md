@@ -47,3 +47,10 @@ Possible uses include stratifying research samples or health screening, but the 
 
 An official explanatory page written for the public. It describes the method's promise and cautions rather than a validated clinical instrument.
 ^f68-limit
+
+## Used by
+
+- [[Association versus individual prediction]]
+- [[Bipolar genetics and polygenic risk]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Translational validity]]

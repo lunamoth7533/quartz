@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Symptoms syndromes and diagnoses
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 1 of 16
+> **Prerequisites:** none
+> **Navigation:** ← [[Module 15 - Clinical Psychiatry and Psychopathology|Module overview]] · **Symptoms syndromes and diagnoses** · [[Lesson - Categorical versus dimensional classification|Categorical versus dimensional classification]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Symptoms syndromes and diagnoses]]
 
 ## Why this matters

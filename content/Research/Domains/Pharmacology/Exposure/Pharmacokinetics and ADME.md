@@ -63,4 +63,4 @@ Why can two people taking the same dose end up with different blood concentratio
 ## Detailed lesson
 
 - [[Lesson - Pharmacokinetics and ADME]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 05 - Pharmacology|Pharmacology]]
+- Module: [[Module 16 - Pharmacology|Pharmacology]]

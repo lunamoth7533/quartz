@@ -57,6 +57,7 @@ Prevalence here depends on a questionnaire cut-off whose measurement invariance 
 ## Used by
 
 - [[Alexithymia]]
+- [[Interoception and sensory gating in autism]]
 
 ## Working notes
 

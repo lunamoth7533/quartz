@@ -15,9 +15,9 @@ pmid: "41949043"
 pmcid: "PMC13063326"
 source_url: "https://doi.org/10.1080/20008066.2026.2644112"
 first_online: "2026-04-08"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-24
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,14 +33,14 @@ tags: [research/source, research/recent, research/condition/cptsd, research/doma
 
 **Identifiers.** DOI [10.1080/20008066.2026.2644112](https://doi.org/10.1080/20008066.2026.2644112) · PMID [41949043](https://pubmed.ncbi.nlm.nih.gov/41949043/) · PMCID [PMC13063326](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13063326/)
 
-**Verification.** Abstract-level check via the Europe PMC core API on 2026-09-24 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-Across most outcomes the planned contrasts - phase versus non-phase, multi-phase versus single-phase, and exposure versus non-exposure - showed no significant differences.
+Across 16 trials, most planned contrasts - phase versus non-phase, multi-phase versus single-phase, exposure versus non-exposure - showed no significant difference; four trials compared phase-based and non-phase-based protocols head to head, with no advantage either way.
 ^p41949043-comparison
 
-Multi-phase interventions had superior effects on PTSD symptoms, and phase-based, multi-phase and exposure interventions showed greater improvement on the self-organization domain of affect regulation.
+Multi-phase treatments beat single-phase ones on PTSD symptoms, and phase-based, multi-phase and exposure treatments did better on affect dysregulation (large but very heterogeneous, few trials).
 ^p41949043-outcomes
 
 Their reading of the evidence: in many situations, approaches without a stabilization phase or formal exposure performed comparably, while selected outcomes still looked better under structured designs.
@@ -48,19 +48,23 @@ Their reading of the evidence: in many situations, approaches without a stabiliz
 
 ## Scope as reported
 
-Meta-analysis limited by the small number of available trials, a single time point and heterogeneity in outcome measures - limitations the authors state themselves.
+Sixteen randomized trials (searched to June 2025; PROSPERO registered after the search but before data extraction). Complex PTSD was often inferred: PTSD plus clinically significant symptoms in at least two of the three self-organization clusters, with negative self-concept not required. Only post-treatment scores were pooled, with no follow-up. The authors state the small number of trials, the relaxed two-cluster population, mixed outcome measures and no follow-up data as limitations; roughly 30% of trials carried high risk from deviations in intervention delivery, and half had some concerns over selective reporting.
 ^p41949043-limit
 
 ## Library appraisal
 These paragraphs are this library's own methodological appraisal, not statements from the paper.
 
-The comparison is between packaged protocols, not a randomized test of sequencing inside one protocol, so the clinical question stays open.
+The comparison is between packaged protocols, not a randomized test of sequencing inside one protocol, so the clinical question stays open. Subgroups hold two to seven trials each, so non-significant contrasts are weak evidence of equivalence, and the population is a proxy for full complex PTSD.
 ^p41949043-caution-sequence
 
 ## Used by
 
+- [[Emotion dysregulation across conditions]]
+- [[Emotion regulation]]
 - [[Phase-based trauma therapy evidence]]
+- [[Psychological interventions for complex trauma]]
+- [[Argument - Does trauma therapy need a stabilization phase]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

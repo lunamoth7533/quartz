@@ -51,9 +51,18 @@ MRI is a family of methods: conventional structural MRI images anatomy while fun
 
 ## Used by
 
-- [[Structural versus functional measures]]
-- [[Neurological examination]]
+- [[Anatomical axes and planes]]
+- [[Differential reasoning in neurology]]
+- [[EEG and other diagnostics]]
+- [[History and localisation]]
 - [[MRI versus EEG]]
+- [[Nervous tissue and myelin]]
+- [[Neuroanatomical methods]]
+- [[Neuroimaging methods]]
+- [[Neurological examination]]
+- [[Seizures and epilepsy]]
+- [[Structural versus functional measures]]
+- [[Traumatic brain injury]]
 
 ## Working notes
 

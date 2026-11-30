@@ -60,7 +60,7 @@ Assortative mating and selective participation break the random-sampling assumpt
 
 ## Used by
 
-- [[Polygenic scores and prediction]]
+- [[Polygenic scores - methods, prediction and limits]]
 
 ## Working notes
 

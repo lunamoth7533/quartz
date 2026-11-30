@@ -47,3 +47,11 @@ The chapter presents the classical model as historically decisive but incomplete
 
 A textbook chapter on the history and structure of language localisation models.
 ^f110-limit
+
+## Used by
+
+- [[Cerebral cortex and lobes]]
+- [[History and localisation]]
+- [[Language]]
+- [[Neuroanatomical methods]]
+- [[White matter and tracts]]

@@ -46,3 +46,7 @@ The review reports accumulating supportive evidence for hair cortisol concentrat
 
 A methodological review of hair cortisol analysis. Its summary statements are about a measurement development and its accumulating validation evidence; the assumption language ('assumed to provide') and the review's scope are part of the finding.
 ^p22366690-limit
+
+## Used by
+
+- [[HPA axis]]

@@ -49,3 +49,24 @@ Cellular plasticity and stress-related signalling are presented as complementary
 
 A review in Lancet Psychiatry proposing a mechanistic framework. The proposals are hypotheses under test, not established mechanisms.
 ^p28153641-limit
+
+## Used by
+
+- [[Adult neurogenesis]]
+- [[Antidepressant mechanisms]]
+- [[Chemical imbalance framing]]
+- [[Drug classes and mechanisms overview]]
+- [[Half-life and steady state]]
+- [[Ketamine and rapid-acting antidepressants]]
+- [[Membrane transport and ion channels]]
+- [[Monoamine oxidase inhibitors]]
+- [[Monoamine reuptake and degradation]]
+- [[Receptor adaptation tolerance and dependence]]
+- [[Receptor families and second messengers]]
+- [[Selective serotonin reuptake inhibitors]]
+- [[Serotonin signalling]]
+- [[Serotonin-noradrenaline reuptake inhibitors]]
+- [[Target binding and dose-response]]
+- [[Transmitter synthesis, release and clearance]]
+- [[Tricyclic antidepressants]]
+- [[Argument - Is chemical imbalance a useful explanation]]

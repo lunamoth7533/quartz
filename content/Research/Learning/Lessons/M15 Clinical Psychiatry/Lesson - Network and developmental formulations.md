@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Network and developmental formulations
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 12 of 16
+> **Prerequisites:** [[Lesson - Categorical versus dimensional classification|Categorical versus dimensional classification]]
+> **Navigation:** ← [[Lesson - Substance-related constructs|Substance-related constructs]] · **Network and developmental formulations** · [[Lesson - Suicide and self-harm|Suicide and self-harm]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Network and developmental formulations]]
 
 ## Why this matters
@@ -105,6 +109,6 @@ to a claim about one person, and timing findings from one brain system do not tr
 
 ## Next steps
 
-- Continue to [[Lesson - Emotion dysregulation across conditions]], a dimension read the same way this lesson
+- See also [[Lesson - Emotion dysregulation across conditions]], a dimension read the same way this lesson
   reads a network: across categories rather than owned by one.
 - Revisit [[Categorical versus dimensional classification]] for the wider argument both formulations sit inside.

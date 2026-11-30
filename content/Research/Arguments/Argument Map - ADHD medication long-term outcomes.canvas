@@ -1,27 +1,200 @@
 {
-	"nodes":[
-		{"id":"frame","type":"group","x":-80,"y":-80,"width":2600,"height":1548,"color":"6","label":"Argument synthesis"},
-		{"id":"legend","type":"text","text":"### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.","x":0,"y":0,"width":440,"height":174,"color":"5"},
-		{"id":"question","type":"text","text":"### Question\n\nDo short-term symptom gains translate into long-term function, quality of life and safety?","x":990,"y":0,"width":460,"height":116,"color":"2"},
-		{"id":"for-0","type":"file","file":"Research/Domains/Pharmacology/Articles/P39701638 Ostinelli 2025 Comparative interventions for ADHD.md","x":0,"y":464,"width":440,"height":200},
-		{"id":"guard","type":"text","text":"### Overreach guard\n\nA symptom average is not a life outcome, and an absence of long-term evidence is not evidence of absence.","x":2000,"y":0,"width":440,"height":146,"color":"2"},
-		{"id":"deciding","type":"text","text":"### Evidence that would decide\n\nRandomised long-term trials where feasible, and large prospective cohorts that record treatment exposure, functional outcomes and harms with pre-specified confounding control.","x":990,"y":1214,"width":460,"height":174,"color":"6"},
-		{"id":"against-0","type":"file","file":"Research/Domains/Pharmacology/Articles/P30097390 Cortese 2018 ADHD medication efficacy and tolerability.md","x":2000,"y":334,"width":440,"height":200},
-		{"id":"against-2","type":"file","file":"Research/Domains/ADHD/Evidence/Short-term versus long-term outcomes.md","x":2000,"y":854,"width":440,"height":200},
-		{"id":"against-1","type":"file","file":"Research/Domains/Psychology/Articles/P40948064 Cortese 2025 ADHD in adults evidence base.md","x":2000,"y":594,"width":440,"height":200},
-		{"id":"for-1","type":"file","file":"Research/Learning/Lessons/M08 ADHD/Lesson - ADHD medication evidence.md","x":0,"y":724,"width":440,"height":200},
-		{"id":"argument","type":"file","file":"Research/Arguments/Argument - Does ADHD medication change long-term outcomes.md","x":990,"y":584,"width":460,"height":220}
-	],
-	"edges":[
-		{"id":"edge-for-0","fromNode":"for-0","fromSide":"right","toNode":"argument","toSide":"left","color":"4","label":"short-term symptom benefit in adults"},
-		{"id":"edge-for-1","fromNode":"for-1","fromSide":"right","toNode":"argument","toSide":"left","color":"4","label":"how the syntheses were read"},
-		{"id":"edge-against-0","fromNode":"against-0","fromSide":"left","toNode":"argument","toSide":"right","color":"2","label":"insufficient data at 26 and 52 weeks"},
-		{"id":"edge-against-1","fromNode":"against-1","fromSide":"left","toNode":"argument","toSide":"right","color":"2","label":"long-term outcomes remain open"},
-		{"id":"edge-against-2","fromNode":"against-2","fromSide":"left","toNode":"argument","toSide":"right","color":"2","label":"claim-level summary"},
-		{"id":"edge-deciding","fromNode":"deciding","fromSide":"top","toNode":"argument","toSide":"bottom","color":"6","label":"would settle"}
-	],
-	"metadata":{
-		"version":"1.0-1.0",
-		"frontmatter":{}
-	}
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1716,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nDo short-term symptom gains from ADHD medication translate into lasting function, quality of life and safety?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 186,
+      "color": "2",
+      "text": "### Overreach guard\n\nRegister associations do not establish lasting treatment effects, and a null naturalistic comparison or missing trial data is not proof of no long-term benefit."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P31155139 Chang 2019 ADHD medication pharmacoepidemiology review.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/ADHD/Articles/P28659039 Quinn 2017 ADHD medication and substance-related problems.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P38470385 Li 2024 ADHD medication and mortality.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-3",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P32014701 Boland 2020 ADHD medication and functional outcomes.md",
+      "x": 0,
+      "y": 1070,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P30097390 Cortese 2018 ADHD medication efficacy and tolerability.md",
+      "x": 2350,
+      "y": 296,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/ADHD/Articles/P28295312 Swanson 2017 MTA young adult outcomes.md",
+      "x": 2350,
+      "y": 556,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P39701638 Ostinelli 2025 Comparative interventions for ADHD.md",
+      "x": 2350,
+      "y": 816,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Does ADHD medication change long-term outcomes.md",
+      "x": 1165,
+      "y": 535,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1370,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nLong randomized extensions or discontinuation designs, register studies linking cumulative exposure to outcomes years later in the same people, and outcomes covering function, quality of life and adverse effects."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Within-individual risk reductions",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Fewer substance emergencies",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Lower two-year mortality",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-3",
+      "fromNode": "for-3",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Pooled protective associations",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "No data at 52 weeks",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "No adult symptom difference",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "No quality-of-life effect",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
 }

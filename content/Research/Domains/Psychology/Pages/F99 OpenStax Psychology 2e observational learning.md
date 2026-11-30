@@ -47,3 +47,7 @@ The section discusses both prosocial and antisocial learning by observation, whi
 
 An introductory textbook section on observational learning.
 ^f99-limit
+
+## Used by
+
+- [[Learning and conditioning]]

@@ -64,6 +64,7 @@ A definition built from lived experience establishes what the construct should c
 ## Used by
 
 - [[Autistic burnout]]
+- [[Argument - Does masking cause autistic burnout or reflect cumulative overload]]
 
 ## Working notes
 

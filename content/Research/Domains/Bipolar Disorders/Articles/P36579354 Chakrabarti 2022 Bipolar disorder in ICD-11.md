@@ -63,9 +63,9 @@ Reliability and utility studies show that clinicians can apply the categories co
 
 ## Used by
 
+- [[Cyclothymia and the bipolar spectrum]]
 - [[Hypomania]]
 - [[Mania]]
-- [[Cyclothymia and the bipolar spectrum]]
 
 ## Working notes
 

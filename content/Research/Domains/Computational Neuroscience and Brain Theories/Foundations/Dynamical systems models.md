@@ -23,7 +23,7 @@ A dynamical systems model describes neural activity as a trajectory through a st
 
 **The modelling move.** A dynamical systems description treats a population's activity as a point moving through a low-dimensional state space, so the object of study becomes trajectories and their structure rather than individual unit rates, and tasks correspond to different trajectories. [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-population|Neural population dynamics]]
 
-**What "low-dimensional" means and why it surprised.** The population-dynamics study of motor cortex found that the activity of hundreds of neurons is well described by a few latent variables - a trajectory through a small state space - rather than by hundreds of independent single-cell codes, and that preparatory and movement-related activity formed distinct trajectories through that space that single-neuron rates did not capture well. The surprise is preparatory: the population state moves before movement begins, and the preparatory trajectory predicts the movement trajectory, which reframes preparation as dynamics about to unfold rather than as static motor plans and suggests that the system's state, not just its current input, determines the response. The description changed what counts as an explanation of motor cortex activity. [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-population|Neural population dynamics]] [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-trajectory|Neural population dynamics]]
+**What "low-dimensional" means and why it surprised.** The population-dynamics study of motor cortex found that the population state rotates in a consistent direction across reach conditions, with a leading plane carrying about 28% of the variance and a few planes together 50-70%, a pattern that simulated tuning-based populations and recorded muscle activity did not show. The surprise is preparatory: the population state moves before movement begins, and the preparatory trajectory predicts the movement trajectory, which reframes preparation as dynamics about to unfold rather than as static motor plans and suggests that the system's state, not just its current input, determines the response. The description changed what counts as an explanation of motor cortex activity. [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-population|Neural population dynamics]] [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-trajectory|Neural population dynamics]]
 
 **Where the dynamics come from.** Network models in the computational literature show how connectivity and cellular properties generate such dynamics: formal neuron models extend from single cells to populations and networks, where dynamics and coding properties emerge from connectivity rather than from single-cell properties - which is the modelling lineage behind trajectory descriptions. [[F92 Neuronal Dynamics#^f92-networks|Neuronal Dynamics]] [[F92 Neuronal Dynamics#^f92-models|Neuronal Dynamics]]
 
@@ -39,6 +39,9 @@ A trajectory description is a description: it captures the data at one level and
 
 ## Connections
 
+- [[Attractor networks and dynamical models of mood bistability]] - specialises the state-space framework to stable-state networks and to mood models in bipolar disorder.
+- [[Dynamical systems - attractors, bifurcations and hysteresis]] - the underlying mathematics: attractors, bifurcations, hysteresis and critical slowing down.
+
 This note complements [[Neural coding and population codes]] and supplies the vocabulary used in [[Network and connectome models]].
 
 **Cross-domain connection (curation).** Neuromodulation is where neurochemistry enters this framework: modulators change the parameters, so arousal, pharmacology and disease state are changes to the dynamical system, not external forces acting on it. [[Neuromodulation and circuit state]] [[ADHD and prefrontal catecholamines]]
@@ -50,4 +53,4 @@ This note complements [[Neural coding and population codes]] and supplies the vo
 ## Detailed lesson
 
 - [[Lesson - Dynamical systems models]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 14 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]
+- Module: [[Module 12 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]

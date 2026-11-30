@@ -66,6 +66,7 @@ The definition this library works from: a P value is the probability, calculated
 
 ## Used by
 
+- [[Bayesian inference versus frequentist testing]]
 - [[P-values and statistical significance]]
 
 ## Working notes

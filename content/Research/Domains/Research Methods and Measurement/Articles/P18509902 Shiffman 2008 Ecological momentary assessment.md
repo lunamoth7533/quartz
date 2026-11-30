@@ -49,3 +49,13 @@ The paper discusses practical and methodological costs, including participant bu
 
 A methods review in the Annual Review of Clinical Psychology. Access in this build was abstract-level.
 ^p18509902-limit
+
+## Used by
+
+- [[Bipolar I episodes and course]]
+- [[Developmental perspectives and attachment]]
+- [[Emotion regulation]]
+- [[Longitudinal and within-person inference]]
+- [[Mood monitoring and early warning signs in bipolar disorder]]
+- [[Self-monitoring and measurement reactivity]]
+- [[Time series, autocorrelation and intensive longitudinal data]]

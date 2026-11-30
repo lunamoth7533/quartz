@@ -46,6 +46,7 @@ The construct has established reliability and treatment evidence; boundaries wit
 This note completes the anxiety-adjacent constructs with [[Anxiety and fear constructs]] and links to [[Therapy models overview]].
 
 - [[Tic disorders and Tourette syndrome]] - OCD is one of the two commonest conditions accompanying Tourette syndrome, and appears to account for its high rate of mood disorders.
+- [[Deep brain stimulation and vagus nerve stimulation]] - deep brain stimulation as a last-line treatment for refractory OCD, with sham-controlled trial data.
 
 **Cross-domain connection (curation).** The habit literature is the mechanistic neighbour: ritual sequences that persist despite diminishing value behave like goal-directed behaviour shifting toward automatic control, and the procedural-memory article supplies that account. [[Procedural memory and habit]] [[Reinforcement learning]]
 

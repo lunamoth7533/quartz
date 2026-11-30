@@ -49,3 +49,8 @@ The authors present this as support for using blood DNA as a surrogate when the 
 
 A bioinformatics analysis of public methylation datasets in neurodegenerative disease. Cross-tissue correlation is a property of the individual site, and the design is observational.
 ^p39060467-limit
+
+## Used by
+
+- [[Epigenetic chromatin remodelling in neurons]]
+- [[Gene-environment interplay and epigenetics]]

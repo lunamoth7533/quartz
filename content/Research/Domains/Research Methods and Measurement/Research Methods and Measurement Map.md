@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/research-methods]
 
 This domain is the lens for everything else in the library: how studies are designed, how constructs are measured, what causal claims require, and how evidence is synthesised and evaluated.
 
-> **Reference entry point:** [[Home]] lists all fifteen domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]], [[#Where the method argument is won|Where the method argument is won]]
 
@@ -24,8 +24,8 @@ This domain is the lens for everything else in the library: how studies are desi
 
 - **Designs:** [[Experimental designs]], [[Observational designs]], [[Qualitative designs]], [[Longitudinal and within-person inference]]
 - **Measurement:** [[Measurement validity and reliability]], [[Measurement invariance]], [[Psychophysiology methods]], [[Neuroimaging methods]], [[Genome-wide association studies]], [[Screening and diagnostic accuracy]]
-- **Inference:** [[Causality and counterfactuals]], [[Effect sizes and uncertainty]], [[Association versus individual prediction]], [[Meta-analysis and review limits]], [[Network and connectome models]], [[P-values and statistical significance]]
-- **Integrity:** [[Replication and publication bias]], [[Translational validity]], [[Reviews, guidelines and preprints]]
+- **Inference:** [[Causality and counterfactuals]], [[Effect sizes and uncertainty]], [[Association versus individual prediction]], [[Meta-analysis and review limits]], [[Network and connectome models]], [[P-values and statistical significance]], [[Bayesian inference versus frequentist testing]], [[Causal directed acyclic graphs and target trial emulation]]
+- **Integrity:** [[Replication and publication bias]], [[Translational validity]], [[Reviews, guidelines and preprints]], [[Preregistration, multiverse analysis and open science]]
 
 ## Overview
 

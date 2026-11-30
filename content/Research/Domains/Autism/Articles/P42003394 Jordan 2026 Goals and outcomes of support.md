@@ -62,6 +62,7 @@ The review maps whose goals differ and how; it does not show which goals lead to
 
 - [[Intervention outcomes and autistic perspectives]]
 - [[Neurodiversity paradigm]]
+- [[Argument - Is the neurodiversity paradigm compatible with medical and pharmacological support]]
 
 ## Working notes
 

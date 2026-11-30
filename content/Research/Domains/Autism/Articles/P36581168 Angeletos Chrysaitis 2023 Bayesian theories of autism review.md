@@ -60,6 +60,7 @@ Tallying significant and non-significant results across underpowered studies can
 
 ## Used by
 
+- [[Hierarchical Bayesian belief updating]]
 - [[Predictive processing accounts of autism]]
 
 ## Working notes

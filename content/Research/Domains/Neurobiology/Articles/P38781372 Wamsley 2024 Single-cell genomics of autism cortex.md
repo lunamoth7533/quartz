@@ -61,6 +61,7 @@ A postmortem transcriptomic state is a snapshot at death. It cannot show whether
 ## Used by
 
 - [[Glial cell types]]
+- [[Single-cell transcriptomics and developmental timing]]
 
 ## Working notes
 

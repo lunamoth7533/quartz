@@ -60,6 +60,7 @@ Emotion regulation reported by people with bipolar disorder depends on current m
 
 ## Used by
 
+- [[Bipolar II disorder]]
 - [[Emotion dysregulation across conditions]]
 - [[Rumination and repetitive negative thinking]]
 

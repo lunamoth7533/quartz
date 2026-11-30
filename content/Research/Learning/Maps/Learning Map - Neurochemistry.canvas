@@ -1,21 +1,21 @@
 {
 	"nodes":[
-		{"id":"frame","type":"group","x":-260,"y":-80,"width":2960,"height":2960,"color":"5","label":"Module 03 - Neurochemistry"},
-		{"id":"module-guide","type":"file","file":"Research/Learning/Modules/Module 03 - Neurochemistry.md","x":0,"y":349,"width":460,"height":200},
+		{"id":"frame","type":"group","x":-260,"y":-80,"width":2960,"height":2960,"color":"5","label":"Module 07 - Neurochemistry"},
+		{"id":"module-guide","type":"file","file":"Research/Learning/Modules/Module 07 - Neurochemistry.md","x":0,"y":349,"width":460,"height":200},
 		{"id":"uncertainty","type":"text","text":"### Uncertainty\n\n- A single autonomic measurement has weak interpretive power\n- Transmitter names do not map to moods\n- Cortisol is one signal among many","x":0,"y":609,"width":460,"height":183,"color":"2"},
 		{"id":"hypothesis","type":"text","text":"### Open questions\n\n- How do volume transmission and glial signalling complicate the synaptic model?\n- Which dopamine measurements distinguish pathway-specific effects in humans?\n- How well do animal arousal findings transfer to human cognition?","x":0,"y":852,"width":460,"height":232,"color":"6"},
 		{"id":"evidence-basis","type":"text","text":"### Evidence basis\n\nF04: public-page, educational_checked\nF06: public-page, educational_checked\nP28289283: abstract-only, abstract_checked\nP19621976: abstract-only, abstract_checked\nF08: public-page, educational_checked\nF13: public-page, educational_checked\nP31981491: abstract-only, abstract_checked\nP25687772: abstract-only, abstract_checked\nF01: public-page, educational_checked\nF14: public-page, educational_checked\nP29034226: open-access-online, full_text_checked","x":0,"y":1144,"width":460,"height":345,"color":"4"},
-		{"id":"lesson-0","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Synaptic signalling model.md","x":760,"y":0,"width":420,"height":200},
-		{"id":"lesson-1","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Dopamine signalling.md","x":760,"y":260,"width":420,"height":200},
-		{"id":"lesson-2","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Noradrenaline signalling.md","x":760,"y":520,"width":420,"height":200},
-		{"id":"lesson-3","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Serotonin signalling.md","x":760,"y":780,"width":420,"height":200},
-		{"id":"lesson-4","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Acetylcholine signalling.md","x":760,"y":1040,"width":420,"height":200},
-		{"id":"lesson-5","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Glutamate and GABA.md","x":760,"y":1300,"width":420,"height":200},
-		{"id":"lesson-6","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Excitation and inhibition balance.md","x":760,"y":1560,"width":420,"height":200},
-		{"id":"lesson-7","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Chemical imbalance framing.md","x":760,"y":1820,"width":420,"height":200},
-		{"id":"lesson-8","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Stress response and the HPA axis.md","x":760,"y":2080,"width":420,"height":200},
-		{"id":"lesson-9","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Circadian rhythms and sleep.md","x":760,"y":2340,"width":420,"height":200},
-		{"id":"lesson-10","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Autonomic regulation.md","x":760,"y":2600,"width":420,"height":200},
+		{"id":"lesson-0","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Synaptic signalling model.md","x":760,"y":0,"width":420,"height":200},
+		{"id":"lesson-1","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Dopamine signalling.md","x":760,"y":260,"width":420,"height":200},
+		{"id":"lesson-2","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Noradrenaline signalling.md","x":760,"y":520,"width":420,"height":200},
+		{"id":"lesson-3","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Serotonin signalling.md","x":760,"y":780,"width":420,"height":200},
+		{"id":"lesson-4","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Acetylcholine signalling.md","x":760,"y":1040,"width":420,"height":200},
+		{"id":"lesson-5","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Glutamate and GABA.md","x":760,"y":1300,"width":420,"height":200},
+		{"id":"lesson-6","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Excitation and inhibition balance.md","x":760,"y":1560,"width":420,"height":200},
+		{"id":"lesson-7","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Chemical imbalance framing.md","x":760,"y":1820,"width":420,"height":200},
+		{"id":"lesson-8","type":"file","file":"Research/Learning/Lessons/M09 Neuroendocrinology and Neuroimmunology/Lesson - HPA axis.md","x":760,"y":2080,"width":420,"height":200},
+		{"id":"lesson-9","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Sleep architecture and circadian regulation.md","x":760,"y":2340,"width":420,"height":200},
+		{"id":"lesson-10","type":"file","file":"Research/Learning/Lessons/M07 Neurochemistry/Lesson - Autonomic regulation.md","x":760,"y":2600,"width":420,"height":200},
 		{"id":"topic-0","type":"file","file":"Research/Domains/Neurochemistry/Contested framing/Synaptic signalling model.md","x":1480,"y":0,"width":420,"height":200},
 		{"id":"topic-1","type":"file","file":"Research/Domains/Neurochemistry/Mechanisms/Dopamine signalling.md","x":1480,"y":260,"width":420,"height":200},
 		{"id":"topic-2","type":"file","file":"Research/Domains/Neurochemistry/Mechanisms/Noradrenaline signalling.md","x":1480,"y":520,"width":420,"height":200},
@@ -24,8 +24,8 @@
 		{"id":"topic-5","type":"file","file":"Research/Domains/Neurochemistry/Mechanisms/Glutamate and GABA.md","x":1480,"y":1300,"width":420,"height":200},
 		{"id":"topic-6","type":"file","file":"Research/Domains/Neurobiology/Frameworks and contested ideas/Excitation and inhibition balance.md","x":1480,"y":1560,"width":420,"height":200},
 		{"id":"topic-7","type":"file","file":"Research/Domains/Neurochemistry/Contested framing/Chemical imbalance framing.md","x":1480,"y":1820,"width":420,"height":200},
-		{"id":"topic-8","type":"file","file":"Research/Domains/Neuroendocrinology and Neuroimmunology/Axes and physiology/Stress response and the HPA axis.md","x":1480,"y":2080,"width":420,"height":200},
-		{"id":"topic-9","type":"file","file":"Research/Domains/Neuroendocrinology and Neuroimmunology/Timing/Circadian rhythms and sleep.md","x":1480,"y":2340,"width":420,"height":200},
+		{"id":"topic-8","type":"file","file":"Research/Domains/Neuroendocrinology and Neuroimmunology/Axes and physiology/HPA axis.md","x":1480,"y":2080,"width":420,"height":200},
+		{"id":"topic-9","type":"file","file":"Research/Domains/Neuroendocrinology and Neuroimmunology/Timing/Sleep architecture and circadian regulation.md","x":1480,"y":2340,"width":420,"height":200},
 		{"id":"topic-10","type":"file","file":"Research/Domains/Neuroendocrinology and Neuroimmunology/Autonomic/Autonomic regulation.md","x":1480,"y":2600,"width":420,"height":200},
 		{"id":"legend","type":"text","text":"### Legend\n\nCyan: curriculum hierarchy (module guide to lesson).\nBlue: lesson to atomic topic.\nGreen: topic grounds in a source record (each green edge reads \"grounded by\").\nOrange: uncertainty and limits.\nPurple: hypotheses and open questions.\n\nAn edge records a relationship in this library; it is never a causal claim.","x":0,"y":0,"width":460,"height":289,"color":"5"},
 		{"id":"source-F04","type":"file","file":"Research/Domains/Neurobiology/Pages/F04 OpenStax Communication between neurons.md","x":2200,"y":1035,"width":420,"height":130},
@@ -92,9 +92,5 @@
 		{"id":"edge-uncertainty","fromNode":"module-guide","fromSide":"left","toNode":"uncertainty","toSide":"left","color":"2","label":"limits"},
 		{"id":"edge-hypothesis","fromNode":"module-guide","fromSide":"left","toNode":"hypothesis","toSide":"left","color":"6","label":"open question"},
 		{"id":"edge-basis","fromNode":"module-guide","fromSide":"left","toNode":"evidence-basis","toSide":"left","color":"4","label":"evidence level"}
-	],
-	"metadata":{
-		"version":"1.0-1.0",
-		"frontmatter":{}
-	}
+	]
 }

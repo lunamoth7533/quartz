@@ -47,3 +47,10 @@ It lists research recommendations where the evidence was insufficient, which mar
 
 UK national guidance. Recommendations are specific to the UK service model and to the evidence review used.
 ^f95-limit
+
+## Used by
+
+- [[Antiseizure medications]]
+- [[EEG and other diagnostics]]
+- [[MRI versus EEG]]
+- [[Seizures and epilepsy]]

@@ -47,3 +47,9 @@ As with other NICE products, recommendations are tied to an evidence review and 
 
 UK national guidance. It is a service-level document and not a source of individual treatment advice.
 ^f96-limit
+
+## Used by
+
+- [[Demyelination and multiple sclerosis]]
+- [[Neurodegeneration and cognitive syndromes]]
+- [[Recovery function and social context]]

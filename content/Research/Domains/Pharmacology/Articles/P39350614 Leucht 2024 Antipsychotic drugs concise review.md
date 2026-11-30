@@ -64,8 +64,8 @@ Rejecting the generation labels is the authors' position; the labels remain in r
 ## Used by
 
 - [[First-generation antipsychotics]]
-- [[Second-generation antipsychotics]]
 - [[Muscarinic antipsychotics]]
+- [[Second-generation antipsychotics]]
 
 ## Working notes
 

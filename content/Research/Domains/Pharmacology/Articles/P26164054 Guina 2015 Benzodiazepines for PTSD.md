@@ -64,6 +64,7 @@ The samples are described as PTSD populations; none is identified as ICD-11 comp
 ## Used by
 
 - [[Benzodiazepines and Z-drugs]]
+- [[Pharmacotherapy in PTSD and CPTSD]]
 
 ## Working notes
 

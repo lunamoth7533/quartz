@@ -47,3 +47,17 @@ The chapter maps disorders to circuits, so signs are interpreted through the ana
 
 A textbook chapter on motor-system disorders, linking signs to anatomy in a teaching framework.
 ^f112-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[Basal ganglia]]
+- [[Cerebellum and brainstem]]
+- [[Differential reasoning in neurology]]
+- [[First-generation antipsychotics]]
+- [[History and localisation]]
+- [[Movement disorders]]
+- [[Neurological examination]]
+- [[Peripheral neuropathy and neuromuscular disease]]
+- [[Sensory and motor systems]]
+- [[Tic disorders and Tourette syndrome]]

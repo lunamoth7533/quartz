@@ -60,7 +60,8 @@ The abstract does not name psychiatric outcomes among the 84 traits, so the size
 
 ## Used by
 
-- [[Polygenic scores and prediction]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Argument - Are polygenic risk scores clinically actionable in psychiatry]]
 
 ## Working notes
 

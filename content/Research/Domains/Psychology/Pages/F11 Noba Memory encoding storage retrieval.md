@@ -51,7 +51,13 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
+- [[Developmental perspectives and attachment]]
+- [[Episodic memory]]
+- [[Hippocampal system]]
+- [[Memory and trauma]]
 - [[Memory processes]]
+- [[Procedural memory and habit]]
+- [[Working memory]]
 
 ## Working notes
 

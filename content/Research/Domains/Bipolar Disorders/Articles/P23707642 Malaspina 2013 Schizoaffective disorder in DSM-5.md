@@ -60,8 +60,8 @@ Judging whether mood episodes filled most of an illness's course relies on retro
 
 ## Used by
 
-- [[Psychosis in bipolar disorder]]
 - [[Mania]]
+- [[Psychosis in bipolar disorder]]
 
 ## Working notes
 

@@ -58,8 +58,8 @@ A single-site trial in a mostly female bipolar-spectrum sample tests one outcome
 ## Used by
 
 - [[Bipolar psychotherapy evidence]]
-- [[Dialectical behaviour therapy]]
 - [[Borderline personality disorder]]
+- [[Dialectical behaviour therapy]]
 - [[Suicide and self-harm]]
 
 ## Working notes

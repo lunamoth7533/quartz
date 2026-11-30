@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Neurochemistry\n\nDomain hub: transmitter life cycles, receptor families, the major signalling systems and modulatory control of circuit state.\n\n[[Neurochemistry Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Neurochemistry\n\nDomain hub: transmitter life cycles, receptor families, the major signalling systems and modulatory control of circuit state.\n\n[[Neurochemistry Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 2190,
@@ -122,7 +122,7 @@
 		{
 			"id": "t1_8",
 			"type": "text",
-			"text": "**[[Endocannabinoid signalling]]**\n*mechanism* - 1 sources\n\nOn-demand endocannabinoid synthesis, retrograde signalling at CB1 receptors, and how this differs from classical transmission.",
+			"text": "**[[Endocannabinoid signalling]]**\n*mechanism* - 7 sources\n\nOn-demand endocannabinoid synthesis, retrograde signalling at CB1 receptors, and how this differs from classical transmission.",
 			"x": 880,
 			"y": 360,
 			"width": 360,
@@ -155,6 +155,16 @@
 			"text": "**[[Oxytocin and vasopressin]]**\n*mechanism* - 7 sources\n\nTwo hypothalamic peptides released both into the blood and inside the brain: how they are made and released, what animal and human work links them to social behaviour, and why intranasal oxytocin trials in autism have been largely negative.",
 			"x": 880,
 			"y": 1146,
+			"width": 360,
+			"height": 250,
+			"color": "#3F6FE0"
+		},
+		{
+			"id": "t1_12",
+			"type": "text",
+			"text": "**[[Receptor trafficking, desensitisation and biased agonism]]**\n*mechanism* - 9 sources\n\nThe molecular machinery that turns receptor signalling down and moves receptors on and off the membrane, and biased agonism as a drug-design idea with its evidence so far.",
+			"x": 880,
+			"y": 1456,
 			"width": 360,
 			"height": 250,
 			"color": "#3F6FE0"

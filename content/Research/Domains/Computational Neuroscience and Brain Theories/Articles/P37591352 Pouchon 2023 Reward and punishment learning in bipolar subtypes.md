@@ -57,8 +57,8 @@ A single modest case-control sample on treatment cannot separate illness effects
 
 ## Used by
 
-- [[Reinforcement learning]]
 - [[Computational psychiatry]]
+- [[Reinforcement learning]]
 
 ## Working notes
 

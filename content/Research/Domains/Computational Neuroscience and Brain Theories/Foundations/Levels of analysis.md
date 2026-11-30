@@ -33,7 +33,7 @@ Levels of analysis are the distinct descriptions used for the same system: molec
 
 **Research frameworks use this explicitly.** RDoC organises research by units of analysis - genes, molecules, cells, circuits, physiology, behaviour and self-report - crossed with domains of function in a matrix used to design studies. That is a practical application of the levels idea and a design tool for keeping levels explicit, rather than a claim that one unit explains another. [[F121 NIMH RDoC#^f121-matrix|RDoC]] [[F121 NIMH RDoC#^f121-purpose|RDoC]]
 
-**Framework breadth cuts both ways.** A framework that accommodates many theories can be difficult to falsify in specific cases, and distinct algorithms within one named framework differ substantially, so evidence for one is not automatically evidence for another. Claiming a level is not the same as making a prediction at it. [[P20068583 Friston 2010 Free-energy principle#^p20068583-status|The free-energy principle]] [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-plural|Predictive coding algorithms]] [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-difference|Predictive coding algorithms]]
+**Framework breadth cuts both ways.** A framework that accommodates many theories can be difficult to falsify in specific cases, and distinct algorithms within one named framework differ substantially, so evidence for one is not automatically evidence for another. Claiming a level is not the same as making a prediction at it. [[P20068583 Friston 2010 Free-energy principle#^p20068583-status|The free-energy principle]] [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-plural|Predictive coding algorithms]] [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-difference|Predictive coding algorithms]] *(abstract-checked)*
 
 **Reading rule.** For any mechanistic sentence, name the level it is claimed at, the measurement that supports it, and the bridge assumption that carries it to another level. Marr-style levels are a vocabulary for asking that question, not a licence to assume the answer. [[P31769410 Wilson 2019 Computational modelling rules#^p31769410-validation|Computational modelling rules]]
 
@@ -42,6 +42,11 @@ Levels of analysis are the distinct descriptions used for the same system: molec
 The distinction is conceptual and uncontroversial; the practical difficulty is that most empirical work measures one level and infers another.
 
 ## Connections
+
+- [[Reductionism, emergence and multiple realizability]] - asks what licenses a claim that a lower-level finding explains a higher-level one.
+- [[Levels of explanation and mechanistic explanation]] - asks which Marr-style level counts as explanation and how mechanistic accounts span levels.
+- [[Causation and explanatory pluralism in psychiatry]] - the philosophical case for several kinds of explanation across levels.
+- [[Consciousness and the hard problem]] - the explanatory gap as a limiting case of relating levels.
 
 This note frames [[Neural coding and population codes]], [[Dynamical systems models]] and the whole computational domain. It is also the conceptual reference for [[Translational validity]] in the methods domain.
 
@@ -54,4 +59,4 @@ This note frames [[Neural coding and population codes]], [[Dynamical systems mod
 ## Detailed lesson
 
 - [[Lesson - Levels of analysis]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 14 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]
+- Module: [[Module 12 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]

@@ -21,9 +21,9 @@ Autism is heterogeneous in features, development and support needs. This map kee
 
 ## Concept register
 
-- **Description:** [[Autism heterogeneity and support needs]], [[Social cognition accounts]], [[Double empathy]], [[Masking and camouflaging]], [[Autistic burnout]], [[Predictive processing accounts of autism]], [[Autism in girls and women]], [[Neurodiversity paradigm]], [[Monotropism]]
-- **Biology:** [[Autism genetics and rare variants]], [[Common and rare variants]], [[Excitation and inhibition balance]]
-- **Assessment and support:** [[Adult autism assessment and differential considerations]], [[Autistic sensory and communication access]], [[Intervention outcomes and autistic perspectives]], [[Autism support and services]], [[Co-occurring conditions in autism]]
+- **Description:** [[Autism heterogeneity and support needs]], [[Social cognition accounts]], [[Double empathy]], [[Masking and camouflaging]], [[Autistic burnout]], [[Predictive processing accounts of autism]], [[Autism in girls and women]], [[Neurodiversity paradigm]], [[Monotropism]], [[Executive functioning and autistic inertia]], [[Autism across midlife and ageing]]
+- **Biology:** [[Autism genetics and rare variants]], [[Common and rare variants]], [[Excitation and inhibition balance]], [[Interoception and sensory gating in autism]]
+- **Assessment and support:** [[Adult autism assessment and differential considerations]], [[Autistic sensory and communication access]], [[Intervention outcomes and autistic perspectives]], [[Autism support and services]], [[Co-occurring conditions in autism]], [[Autistic communication, pragmatics and AAC]], [[Somatic co-occurrences in autism]]
 
 ## Overview
 
@@ -88,7 +88,7 @@ This domain has a large proportion of qualitative and participatory evidence alo
 
 ### Neurobiology
 
-Topics: [[Autism genetics and rare variants]], [[Excitation and inhibition balance]], [[Genes, environment and polygenic risk]]
+Topics: [[Autism genetics and rare variants]], [[Excitation and inhibition balance]], [[Polygenic scores - methods, prediction and limits]]
 
 Open question: Which pathway findings replicate across cohorts, and how do they relate to support needs?
 
@@ -128,7 +128,7 @@ If autistic adults chose the outcome measures, which current research priorities
 
 ## Learning layer
 
-- [[Module 09 - Autism]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 20 - Autism]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - Autism.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

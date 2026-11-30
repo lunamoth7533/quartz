@@ -57,12 +57,16 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Phase-specific bipolar treatment evidence]]
+- [[Bipolar depression and mixed features]]
 - [[Bipolar I episodes and course]]
-- [[Mania]]
-- [[Hypomania]]
 - [[Bipolar II disorder]]
+- [[Bipolar psychotherapy evidence]]
 - [[Cyclothymia and the bipolar spectrum]]
+- [[Emotion dysregulation across conditions]]
+- [[Hypomania]]
+- [[Mania]]
+- [[Mood disorders]]
+- [[Phase-specific bipolar treatment evidence]]
 
 ## Working notes
 

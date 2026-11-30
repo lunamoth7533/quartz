@@ -1,27 +1,182 @@
 {
-	"nodes":[
-		{"id":"frame","type":"group","x":-80,"y":-80,"width":2950,"height":1548,"color":"6","label":"Argument synthesis"},
-		{"id":"legend","type":"text","text":"### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.","x":0,"y":0,"width":440,"height":174,"color":"5"},
-		{"id":"question","type":"text","text":"### Question\n\nDoes the chemical-imbalance framing help understanding, or misstate the science?","x":1165,"y":0,"width":460,"height":116,"color":"2"},
-		{"id":"guard","type":"text","text":"### Overreach guard\n\nDo not treat a communication hypothesis as evidence about mechanism, or the reverse.","x":2350,"y":0,"width":440,"height":116,"color":"2"},
-		{"id":"argument","type":"file","file":"Research/Arguments/Argument - Is chemical imbalance a useful explanation.md","x":1165,"y":584,"width":460,"height":220},
-		{"id":"deciding","type":"text","text":"### Evidence that would decide\n\nStudies of how people understand explanations, and whether explanation quality changes engagement or self-blame; replications of transmitter-level findings with medication status controlled.","x":1165,"y":1214,"width":460,"height":174,"color":"6"},
-		{"id":"for-0","type":"file","file":"Research/Domains/Neurochemistry/Pages/F06 OpenStax Cells of the nervous system.md","x":0,"y":464,"width":440,"height":200},
-		{"id":"against-2","type":"file","file":"Research/Domains/Neurochemistry/Contested framing/Chemical imbalance framing.md","x":2350,"y":854,"width":440,"height":200},
-		{"id":"for-1","type":"file","file":"Research/Learning/Lessons/M03 Neurochemistry/Lesson - Chemical imbalance framing.md","x":0,"y":724,"width":440,"height":200},
-		{"id":"against-1","type":"file","file":"Research/Domains/Pharmacology/Articles/P25687772 Alda 2015 Lithium pharmacology and pharmacogenetics.md","x":2350,"y":594,"width":440,"height":200},
-		{"id":"against-0","type":"file","file":"Research/Domains/Neurochemistry/Articles/P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder.md","x":2350,"y":334,"width":440,"height":200}
-	],
-	"edges":[
-		{"id":"edge-for-0","toFloating":false,"fromNode":"for-0","fromSide":"right","toNode":"argument","toSide":"left","color":"4","label":"framing presented alongside mixed receptor effects"},
-		{"id":"edge-for-1","fromNode":"for-1","fromSide":"right","toNode":"argument","toSide":"left","color":"4","label":"worked misconception"},
-		{"id":"edge-against-0","fromNode":"against-0","fromSide":"left","toNode":"argument","toSide":"right","color":"2","label":"model presented as speculation"},
-		{"id":"edge-against-1","fromNode":"against-1","fromSide":"left","toNode":"argument","toSide":"right","color":"2","label":"multi-pathway action"},
-		{"id":"edge-against-2","fromNode":"against-2","fromSide":"left","toNode":"argument","toSide":"right","color":"2","label":"claim-level statement of the problem"},
-		{"id":"edge-deciding","fromNode":"deciding","fromSide":"top","toNode":"argument","toSide":"bottom","color":"6","label":"would settle"}
-	],
-	"metadata":{
-		"version":"1.0-1.0",
-		"frontmatter":{}
-	}
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1456,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nDoes the chemical imbalance framing help people understand psychiatric conditions, or does it misstate the science?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 162,
+      "color": "2",
+      "text": "### Overreach guard\n\nNo consistent serotonin deficit is not evidence that serotonergic medicines fail; attitude shifts on the day are not later outcomes."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/Psychology/Articles/P36647220 Baek 2023 Biogenetic explanations stigma and help-seeking.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/Psychology/Articles/P23831861 Kvaale 2013 Biogenetic explanations and stigma meta-analysis.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/Neurochemistry/Articles/P37322065 Jauhar 2023 Critique of the serotonin umbrella review.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/Neurochemistry/Articles/P35854107 Moncrieff 2023 Serotonin theory of depression umbrella review.md",
+      "x": 2350,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/Psychology/Articles/P24657311 Kemp 2014 Chemical imbalance feedback and depression perceptions.md",
+      "x": 2350,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P28153641 Harmer 2017 How do antidepressants work.md",
+      "x": 2350,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Is chemical imbalance a useful explanation.md",
+      "x": 1165,
+      "y": 405,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1110,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nRandomised comparisons of explanations given in real care measuring service use and symptoms over months; component-separated message experiments; medication-naive serotonergic marker studies."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "help-seeking attitudes improve",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "blame reduced, pessimism raised",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "serotonin evidence understated",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "no consistent serotonin deficit",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "imbalance feedback worsens pessimism",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "time course defeats monoamine story",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
 }

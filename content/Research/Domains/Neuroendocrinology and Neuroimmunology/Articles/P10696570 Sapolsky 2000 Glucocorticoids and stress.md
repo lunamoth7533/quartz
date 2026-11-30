@@ -49,3 +49,10 @@ Because the same hormone can fall into different categories at different times, 
 
 A widely cited conceptual review from 2000. Access in this build was abstract-level; the classification scheme is the review's proposal, not a settled taxonomy.
 ^p10696570-limit
+
+## Used by
+
+- [[Allostasis and chronic stress]]
+- [[HPA axis]]
+- [[PTSD biology and CPTSD evidence limits]]
+- [[Trauma and stress responses]]

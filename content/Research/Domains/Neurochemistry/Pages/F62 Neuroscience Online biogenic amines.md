@@ -47,3 +47,16 @@ Histamine is presented as a recognised neurotransmitter in the nervous system, a
 
 A textbook chapter presenting transmitter systems by anatomy and synthesis. Functional labels such as 'reward' or 'mood' are teaching summaries of heterogeneous systems.
 ^f62-limit
+
+## Used by
+
+- [[Adenosine signalling]]
+- [[Atypical antidepressants]]
+- [[Dopamine hypothesis in bipolar disorder]]
+- [[Dopamine signalling]]
+- [[Histamine signalling]]
+- [[Monoamine reuptake and degradation]]
+- [[Noradrenaline signalling]]
+- [[Receptor families and second messengers]]
+- [[Serotonin signalling]]
+- [[Transmitter synthesis, release and clearance]]

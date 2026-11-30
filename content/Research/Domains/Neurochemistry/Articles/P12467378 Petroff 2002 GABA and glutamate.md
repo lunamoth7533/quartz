@@ -49,3 +49,9 @@ GABA metabolites such as homocarnosine and pyrrolidinone occur at unusually high
 
 A narrative review published in 2002 on human brain GABA and glutamate metabolism. Access was abstract-level in this build.
 ^p12467378-limit
+
+## Used by
+
+- [[Excitation and inhibition balance]]
+- [[Glutamate and GABA]]
+- [[Transmitter synthesis, release and clearance]]

@@ -49,3 +49,9 @@ It is a critique in an ongoing debate rather than a finding that settles which t
 
 A theoretical critique published in Consciousness and Cognition. Access in this build was abstract-level.
 ^p31078047-limit
+
+## Used by
+
+- [[Active inference and free energy]]
+- [[Global workspace and integrated information]]
+- [[Theories of consciousness compared]]

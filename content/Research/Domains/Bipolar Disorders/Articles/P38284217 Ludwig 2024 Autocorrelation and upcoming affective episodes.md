@@ -57,7 +57,10 @@ Forty-nine episodes in 29 people is a small base for testing a transition metric
 
 ## Used by
 
+- [[Dynamical systems - attractors, bifurcations and hysteresis]]
+- [[Hypomania]]
 - [[Mood monitoring and early warning signs in bipolar disorder]]
+- [[Time series, autocorrelation and intensive longitudinal data]]
 
 ## Working notes
 

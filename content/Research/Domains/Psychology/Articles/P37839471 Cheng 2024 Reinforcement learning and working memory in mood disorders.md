@@ -56,8 +56,8 @@ The model separates working-memory from reward-learning contributions only withi
 
 ## Used by
 
-- [[Working memory]]
 - [[Computational psychiatry]]
+- [[Working memory]]
 
 ## Working notes
 

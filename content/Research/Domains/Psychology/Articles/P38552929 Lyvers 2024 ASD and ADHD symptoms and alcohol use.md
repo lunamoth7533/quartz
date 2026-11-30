@@ -57,8 +57,8 @@ Symptom scales in a non-clinical sample are not diagnoses, and cross-sectional m
 
 ## Used by
 
-- [[Alexithymia]]
 - [[ADHD and substance use]]
+- [[Alexithymia]]
 
 ## Working notes
 

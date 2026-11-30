@@ -15,9 +15,9 @@ pmid: "29477251"
 pmcid: "PMC5889788"
 source_url: "https://doi.org/10.1016/S0140-6736(17)32802-7"
 first_online: "2018-02-21"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-27
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,22 +33,22 @@ tags: [research/source, research/domain/pharmacology]
 
 **Identifiers.** DOI [10.1016/S0140-6736(17)32802-7](https://doi.org/10.1016/S0140-6736(17)32802-7) · PMID [29477251](https://pubmed.ncbi.nlm.nih.gov/29477251/) · PMCID [PMC5889788](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889788/)
 
-**Verification.** Abstract-level check via PubMed on 2026-09-27 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-All 21 antidepressants produced more responders than placebo in adult major depression, with odds ratios from about 1.4 (reboxetine) to about 2.1 (amitriptyline).
+All 21 antidepressants gave more responders than placebo in adults with major depression (odds ratios 1.37 for reboxetine to 2.13 for amitriptyline), a mostly modest effect.
 ^p29477251-placebo
 
-On dropout for any reason, only agomelatine and fluoxetine did better than placebo and clomipramine did worse; head-to-head, agomelatine, vortioxetine and several SSRIs were among the more tolerable, while the highest dropout rates included the tricyclics amitriptyline and clomipramine, the SNRIs duloxetine and venlafaxine, and trazodone.
+Only agomelatine and fluoxetine beat placebo on all-cause dropout and clomipramine did worse; head-to-head, agomelatine, escitalopram, sertraline and vortioxetine were among the more tolerable, amitriptyline, venlafaxine and trazodone among the least.
 ^p29477251-acceptability
 
-Between-drug differences shrank once placebo-controlled trials entered the network, and most comparative estimates carried wide credible intervals.
+Between-drug differences were small when all trials were pooled and shrank after adjusting for a novelty effect (newer drugs looked better); most comparisons had wide credible intervals.
 ^p29477251-comparisons
 
 ## Scope as reported
 
-Network meta-analysis of published and unpublished double-blind trials searched to January 2016, covering acute treatment only; trials with 20% or more participants with bipolar, psychotic or treatment-resistant depression were excluded. Of 522 trials, 9% were rated at high and 73% at moderate risk of bias, and certainty ranged from moderate to very low.
+Network meta-analysis of published and unpublished double-blind trials searched to January 2016, covering acute treatment only (outcomes taken near 8 weeks); trials with 20% or more participants with bipolar, psychotic or treatment-resistant depression were excluded. Of 522 trials, 9% were rated at high and 73% at moderate risk of bias, and certainty ranged from moderate to very low. 78% of trials were industry-funded and 52% supplied unpublished data. The authors name short trial duration, selected trial populations, average-only effects, missing data on specific adverse events and withdrawal, and unreported randomisation detail as limits.
 ^p29477251-limit
 
 Drugs named in the abstract include six SSRIs (citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine, sertraline), the SNRIs duloxetine and venlafaxine, the tricyclics amitriptyline and clomipramine, and agomelatine, mirtazapine, reboxetine, trazodone and vortioxetine.
@@ -63,11 +63,11 @@ The ranking summarises average acute effects in trial populations that left out 
 
 ## Used by
 
+- [[Atypical antidepressants]]
 - [[Selective serotonin reuptake inhibitors]]
 - [[Serotonin-noradrenaline reuptake inhibitors]]
 - [[Tricyclic antidepressants]]
-- [[Atypical antidepressants]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

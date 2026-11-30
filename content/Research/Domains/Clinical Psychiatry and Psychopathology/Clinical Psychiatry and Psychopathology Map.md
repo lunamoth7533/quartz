@@ -16,15 +16,15 @@ tags: [research/map, research/reference, research/domain/clinical-psychiatry]
 
 This domain covers the description and classification of psychopathology, the main construct families, and the reasoning that connects symptoms to formulation. It is general reference material, not a self-diagnostic checklist.
 
-> **Reference entry point:** [[Home]] lists all fifteen domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 
 ## Concept register
 
-- **Description and classification:** [[Symptoms syndromes and diagnoses]], [[Categorical versus dimensional classification]], [[ICD-11 versus DSM-5 classification]], [[Co-occurrence and differential reasoning]], [[Categorical versus dimensional classification]]
+- **Description and classification:** [[Symptoms syndromes and diagnoses]], [[Categorical versus dimensional classification]], [[ICD-11 versus DSM-5 classification]], [[Co-occurrence and differential reasoning]], [[HiTOP and RDoC dimensional frameworks]]
 - **Construct families:** [[Mood disorders]], [[Anxiety and fear constructs]], [[Psychosis constructs]], [[OCD and related constructs]], [[Dissociative constructs]], [[Substance-related constructs]], [[Personality constructs and traits]], [[Symptoms syndromes and diagnoses]], [[Borderline personality disorder]], [[Eating disorders]]
-- **Formulation and context:** [[Network and developmental formulations]], [[Functional outcomes and measurement]], [[Functional outcomes and measurement]], [[Measurement validity and reliability]], [[Emotion dysregulation across conditions]], [[Suicide and self-harm]]
+- **Formulation and context:** [[Network and developmental formulations]], [[Functional outcomes and measurement]], [[Measurement validity and reliability]], [[Emotion dysregulation across conditions]], [[Suicide and self-harm]], [[Placebo, nocebo and common factors in clinical care]], [[Cultural formulation and social determinants of psychiatric presentation]]
 
 ## Overview
 

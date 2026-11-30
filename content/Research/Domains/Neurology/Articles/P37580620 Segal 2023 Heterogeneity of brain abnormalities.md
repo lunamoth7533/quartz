@@ -60,9 +60,9 @@ If regional deviations rarely coincide across people with one diagnosis, a group
 
 ## Used by
 
-- [[Interpreting group brain differences]]
-- [[Insula]]
 - [[Default mode, salience and executive networks]]
+- [[Insula]]
+- [[Interpreting group brain differences]]
 
 ## Working notes
 

@@ -63,11 +63,12 @@ The comparisons come from clinical samples in which bipolar II had been recognis
 
 ## Used by
 
-- [[Bipolar II disorder]]
-- [[Psychosis in bipolar disorder]]
-- [[Bipolar II treatment evidence]]
-- [[Rapid cycling]]
 - [[Antidepressants in bipolar disorder]]
+- [[Bipolar II disorder]]
+- [[Bipolar II treatment evidence]]
+- [[Psychosis in bipolar disorder]]
+- [[Rapid cycling]]
+- [[Argument - Is bipolar disorder a discrete category or a spectrum]]
 
 ## Working notes
 

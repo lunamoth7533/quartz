@@ -63,9 +63,10 @@ Trials enrolled adults with PTSD as defined when they ran, not ICD-11 complex PT
 
 ## Used by
 
+- [[Atypical antidepressants]]
+- [[Pharmacotherapy in PTSD and CPTSD]]
 - [[Selective serotonin reuptake inhibitors]]
 - [[Tricyclic antidepressants]]
-- [[Atypical antidepressants]]
 
 ## Working notes
 

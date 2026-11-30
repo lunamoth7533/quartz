@@ -47,3 +47,10 @@ Cortisol secretion follows ACTH from the pituitary, which follows hypothalamic C
 
 An introductory textbook section. It presents the axis in its textbook form; pulsatile secretion, binding proteins and tissue-level effects are simplified.
 ^f64-limit
+
+## Used by
+
+- [[HPA axis]]
+- [[PTSD biology and CPTSD evidence limits]]
+- [[Thalamus and hypothalamus]]
+- [[Trauma and stress responses]]

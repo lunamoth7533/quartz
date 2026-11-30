@@ -47,3 +47,9 @@ The chapter sets out criteria for probable and definite diagnosis, with definite
 
 A textbook chapter on aging and Alzheimer's disease. Prevalence figures are as reported at the time of writing.
 ^f113-limit
+
+## Used by
+
+- [[Hippocampal system]]
+- [[Neurodegeneration and cognitive syndromes]]
+- [[Neuronal cell biology and energetics]]

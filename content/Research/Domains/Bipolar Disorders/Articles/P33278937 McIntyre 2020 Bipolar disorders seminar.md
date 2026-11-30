@@ -66,11 +66,11 @@ Seminar statements compress large literatures into single sentences; its treatme
 
 ## Used by
 
-- [[Bipolar II disorder]]
-- [[Mania]]
-- [[Hypomania]]
-- [[Psychosis in bipolar disorder]]
 - [[Antidepressants in bipolar disorder]]
+- [[Bipolar II disorder]]
+- [[Hypomania]]
+- [[Mania]]
+- [[Psychosis in bipolar disorder]]
 
 ## Working notes
 

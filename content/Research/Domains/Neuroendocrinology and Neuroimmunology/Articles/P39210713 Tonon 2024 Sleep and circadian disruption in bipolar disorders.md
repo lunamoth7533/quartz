@@ -57,8 +57,9 @@ Disturbance present in all mood states fits a trait vulnerability, an episode fe
 
 ## Used by
 
-- [[Sleep and circadian disruption across conditions]]
+- [[Mania]]
 - [[Neural oscillations]]
+- [[Sleep and circadian disruption across conditions]]
 
 ## Working notes
 

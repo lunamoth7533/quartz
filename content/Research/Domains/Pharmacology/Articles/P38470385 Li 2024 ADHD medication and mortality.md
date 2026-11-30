@@ -57,9 +57,10 @@ Target trial emulation makes the causal question explicit but cannot remove conf
 
 ## Used by
 
-- [[ADHD medication evidence]]
 - [[ADHD and substance use]]
+- [[ADHD medication evidence]]
 - [[Suicide and self-harm]]
+- [[Argument - Does ADHD medication change long-term outcomes]]
 
 ## Working notes
 

@@ -53,3 +53,8 @@ Section 12.1 describes in vitro inverse agonist and antagonist activity at serot
 
 Approved labelling states the indication and the sponsor-reported pharmacology for one named medicine. It is not a class-level statement about antipsychotic mechanisms, it covers no comparative effectiveness, and the label's mechanism section reports binding and activity findings rather than a demonstration of how the drug works clinically.
 ^f128-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[Drug classes and mechanisms overview]]

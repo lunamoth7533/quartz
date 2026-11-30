@@ -47,3 +47,15 @@ Acetylcholine is inactivated by enzymatic breakdown in the synapse, and choline 
 
 A textbook chapter on cholinergic transmission, including its clinical associations.
 ^f108-limit
+
+## Used by
+
+- [[Acetylcholine signalling]]
+- [[Attention]]
+- [[Membrane transport and ion channels]]
+- [[Neurodegeneration and cognitive syndromes]]
+- [[Neuromodulation and circuit state]]
+- [[Neuronal cell biology and energetics]]
+- [[Synaptic signalling model]]
+- [[The synaptic vesicle cycle]]
+- [[Transmitter synthesis, release and clearance]]

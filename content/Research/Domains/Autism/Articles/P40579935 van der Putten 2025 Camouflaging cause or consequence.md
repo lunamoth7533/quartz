@@ -60,8 +60,9 @@ Two self-report waves two years apart can test temporal ordering over that inter
 
 ## Used by
 
-- [[Masking and camouflaging]]
 - [[Autistic burnout]]
+- [[Masking and camouflaging]]
+- [[Argument - Does masking cause autistic burnout or reflect cumulative overload]]
 
 ## Working notes
 

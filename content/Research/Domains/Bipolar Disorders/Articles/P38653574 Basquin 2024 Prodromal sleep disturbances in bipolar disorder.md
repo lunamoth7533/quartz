@@ -60,6 +60,7 @@ Prodromes reconstructed during an episode are open to recall bias, and the rise 
 
 ## Used by
 
+- [[Mania]]
 - [[Mood monitoring and early warning signs in bipolar disorder]]
 - [[Sleep and circadian disruption across conditions]]
 

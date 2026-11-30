@@ -49,3 +49,11 @@ The paper is a theoretical proposal with early empirical support, not a replacem
 
 A theory article in World Psychiatry. Its claims are programmatic and it discusses the approach's own limitations.
 ^p28127906-limit
+
+## Used by
+
+- [[Categorical versus dimensional classification]]
+- [[Co-occurrence and differential reasoning]]
+- [[Network and developmental formulations]]
+- [[Network and graph theory - small worlds, hubs and percolation]]
+- [[OCD and related constructs]]

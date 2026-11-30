@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Neuroanatomy and Systems Neuroscience\n\nDomain hub: anatomical organisation, regional and systems-level structure, and how structure relates to function.\n\n[[Neuroanatomy and Systems Neuroscience Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Neuroanatomy and Systems Neuroscience\n\nDomain hub: anatomical organisation, regional and systems-level structure, and how structure relates to function.\n\n[[Neuroanatomy and Systems Neuroscience Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 2190,
@@ -219,13 +219,23 @@
 			"color": "#4F9BF0"
 		},
 		{
+			"id": "t2_6",
+			"type": "text",
+			"text": "**[[Thalamocortical loops and basal ganglia-cortical circuits]]**\n*structure* - 7 sources\n\nThe parallel cortico-basal ganglia-thalamo-cortical loops, the direct and indirect pathways, thalamic relay and higher-order nuclei, and what lesion, stimulation and imaging evidence shows.",
+			"x": 1340,
+			"y": 1956,
+			"width": 360,
+			"height": 250,
+			"color": "#4F9BF0"
+		},
+		{
 			"id": "g2",
 			"type": "group",
 			"label": "Systems",
 			"x": 1310,
 			"y": 310,
 			"width": 420,
-			"height": 1626
+			"height": 1936
 		},
 		{
 			"id": "ev0",
@@ -270,19 +280,19 @@
 		{
 			"id": "ev4",
 			"type": "text",
-			"text": "[[P38476041 Norman 2024 Subcortico-cortical connectivity in ADHD]]\nabstract checked - cited by 4 topics here",
+			"text": "[[P38476041 Norman 2024 Subcortico-cortical connectivity in ADHD]]\nfull text checked - cited by 4 topics here",
 			"x": 1800,
 			"y": 1032,
 			"width": 360,
-			"height": 120,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev5",
 			"type": "text",
-			"text": "[[F59 Neuroscience Online spinal cord]]\neducational page - cited by 4 topics here",
+			"text": "[[F56 Neuroscience Online basal ganglia]]\neducational page - cited by 4 topics here",
 			"x": 1800,
-			"y": 1212,
+			"y": 1236,
 			"width": 360,
 			"height": 96,
 			"color": "#6E7787"
@@ -290,9 +300,9 @@
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[F104 Neuroscience Online visual cortex]]\neducational page - cited by 3 topics here",
+			"text": "[[F59 Neuroscience Online spinal cord]]\neducational page - cited by 4 topics here",
 			"x": 1800,
-			"y": 1368,
+			"y": 1392,
 			"width": 360,
 			"height": 96,
 			"color": "#6E7787"
@@ -300,9 +310,9 @@
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[F56 Neuroscience Online basal ganglia]]\neducational page - cited by 3 topics here",
+			"text": "[[F104 Neuroscience Online visual cortex]]\neducational page - cited by 3 topics here",
 			"x": 1800,
-			"y": 1524,
+			"y": 1548,
 			"width": 360,
 			"height": 96,
 			"color": "#6E7787"
@@ -314,7 +324,7 @@
 			"x": 1770,
 			"y": 310,
 			"width": 420,
-			"height": 1350
+			"height": 1374
 		}
 	],
 	"edges": [

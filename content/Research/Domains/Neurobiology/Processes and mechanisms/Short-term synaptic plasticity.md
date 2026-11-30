@@ -57,4 +57,4 @@ This is the fast end of the spectrum developed in [[Synapses and plasticity]]; i
 ## Detailed lesson
 
 - [[Lesson - Short-term synaptic plasticity]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 02 - Neurobiology|Neurobiology]]
+- Module: [[Module 06 - Neurobiology|Neurobiology]]

@@ -44,13 +44,15 @@ Receptor-level adaptation is well characterised in cell and animal systems; pred
 
 ## Recent research
 
-- **2024 · Systematic review and meta-analysis (Lancet Psychiatry).** Puts a number on antidepressant withdrawal: across 79 studies, about 31% of people had at least one discontinuation symptom after stopping an antidepressant against about 17% after stopping placebo, giving an estimated specific incidence of roughly one in six to seven, with severe symptoms in about 3%. [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-limit|Henssler 2024]] [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-incidence|Henssler 2024]] [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-severe|Henssler 2024]] The placebo-group rate shows how much of what follows stopping is non-specific, which matters when withdrawal has to be told apart from relapse. [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-caution-incidence|Appraisal: Henssler 2024]]
+- **2024 · Systematic review and meta-analysis (Lancet Psychiatry).** Puts a number on antidepressant withdrawal: across 79 studies, about 31% of people had at least one discontinuation symptom after stopping an antidepressant against about 17% after stopping placebo, giving an estimated specific incidence of roughly one in six to seven, with severe symptoms in about 3%. [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-limit|Henssler 2024]] [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-incidence|Henssler 2024]] [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-severe|Henssler 2024]] *(abstract-checked)* The placebo-group rate shows how much of what follows stopping is non-specific, which matters when withdrawal has to be told apart from relapse. [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-caution-incidence|Appraisal: Henssler 2024]]
 
 ## Connections
 
 This note links [[Pharmacodynamics and receptors]] to clinical material on discontinuation effects across drug classes.
 
 - [[Benzodiazepines and Z-drugs]] - the class-level account of this note's benzodiazepine example: tolerance, dependence and withdrawal, and why guidance advises against abrupt stopping after long use.
+- [[Deprescribing, discontinuation syndromes and hyperbolic tapering]] - tested in: the evidence on symptoms after stopping and on how reduction strategies affect relapse.
+- [[Receptor trafficking, desensitisation and biased agonism]] - the molecular mechanisms (GRKs, arrestins, internalisation) behind the receptor adaptation described here.
 
 **Cross-domain connection (curation).** The benzodiazepine case is where pharmacology, clinical psychiatry and neurochemistry meet on this topic: tolerance, dependence and withdrawal are documented together with sedation and falls, and duration-of-use questions follow from the biology rather than from policy preferences. [[P23789008 Griffin 2013 Benzodiazepine pharmacology]] [[Drug classes and mechanisms overview]]
 
@@ -63,4 +65,4 @@ This note links [[Pharmacodynamics and receptors]] to clinical material on disco
 ## Detailed lesson
 
 - [[Lesson - Receptor adaptation tolerance and dependence]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 05 - Pharmacology|Pharmacology]]
+- Module: [[Module 16 - Pharmacology|Pharmacology]]

@@ -47,3 +47,14 @@ Second-messenger cascades can produce enduring enhancement of transmission, whic
 
 A textbook chapter on synaptic plasticity using classical experimental preparations. It describes cellular mechanisms rather than learning in intact humans.
 ^f100-limit
+
+## Used by
+
+- [[Circuit development and homeostasis]]
+- [[Dendritic integration]]
+- [[Excitation and inhibition balance]]
+- [[Receptor adaptation tolerance and dependence]]
+- [[Receptor families and second messengers]]
+- [[Short-term synaptic plasticity]]
+- [[Synapses and plasticity]]
+- [[The synaptic vesicle cycle]]

@@ -49,3 +49,7 @@ The practical implication is that a qualitative claim is judged by the quality o
 
 A methodological article in Annals of Family Medicine. It concerns appraising qualitative work.
 ^p18626033-limit
+
+## Used by
+
+- [[Qualitative designs]]

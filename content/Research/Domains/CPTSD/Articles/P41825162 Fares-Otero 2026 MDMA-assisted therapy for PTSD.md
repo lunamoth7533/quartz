@@ -61,6 +61,7 @@ Trials enrolled adults with PTSD, not ICD-11 complex PTSD, and the treatment tes
 ## Used by
 
 - [[Psychedelics and MDMA-assisted therapy]]
+- [[Argument - Do psychedelic-assisted therapies produce durable benefits beyond expectancy]]
 
 ## Working notes
 

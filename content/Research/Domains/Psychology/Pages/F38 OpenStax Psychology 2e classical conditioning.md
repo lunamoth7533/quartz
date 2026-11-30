@@ -47,3 +47,9 @@ The section describes applications including conditioned emotional responses, wh
 
 An introductory textbook section describing classical conditioning and its applications.
 ^f38-limit
+
+## Used by
+
+- [[Anxiety and fear constructs]]
+- [[Fear learning and extinction]]
+- [[Learning and conditioning]]

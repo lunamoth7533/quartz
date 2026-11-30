@@ -58,6 +58,7 @@ Items that load with anxiety show that a presentation built from self-reported h
 ## Used by
 
 - [[Heterogeneity and presentations in ADHD]]
+- [[Screening and diagnostic accuracy]]
 
 ## Working notes
 

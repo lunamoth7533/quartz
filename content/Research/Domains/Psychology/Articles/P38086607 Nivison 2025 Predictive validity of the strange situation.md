@@ -56,6 +56,7 @@ Small adjusted associations in two well-characterised cohorts are evidence again
 
 ## Used by
 
+- [[Attachment systems and caregiver co-regulation]]
 - [[Developmental perspectives and attachment]]
 
 ## Working notes

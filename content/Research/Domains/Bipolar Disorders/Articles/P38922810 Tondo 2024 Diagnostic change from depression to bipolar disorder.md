@@ -57,9 +57,12 @@ Switching during antidepressant treatment is observed, not assigned, so the stud
 
 ## Used by
 
-- [[Bipolar depression and mixed features]]
-- [[Selective serotonin reuptake inhibitors]]
 - [[Antidepressants in bipolar disorder]]
+- [[Bipolar depression and mixed features]]
+- [[Bipolar II disorder]]
+- [[Cyclothymia and the bipolar spectrum]]
+- [[Hypomania]]
+- [[Selective serotonin reuptake inhibitors]]
 
 ## Working notes
 

@@ -61,6 +61,7 @@ Clarifying terms reduces talking past each other, but it does not settle the sub
 ## Used by
 
 - [[Neurodiversity paradigm]]
+- [[Argument - Is the neurodiversity paradigm compatible with medical and pharmacological support]]
 
 ## Working notes
 

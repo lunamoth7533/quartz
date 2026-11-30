@@ -49,3 +49,20 @@ The authors note that antipsychotics are ineffective for some patients and that 
 
 A pharmacology review. Access in this build was abstract-level; the mechanism claims follow the published abstract.
 ^p31299229-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[Basal ganglia]]
+- [[Dopamine signalling]]
+- [[Drug classes and mechanisms overview]]
+- [[First-generation antipsychotics]]
+- [[Histamine signalling]]
+- [[Movement disorders]]
+- [[Muscarinic antipsychotics]]
+- [[Pharmacodynamics and receptors]]
+- [[Psychosis constructs]]
+- [[Receptor families and second messengers]]
+- [[Second-generation antipsychotics]]
+- [[Target binding and dose-response]]
+- [[Trial endpoints, benefit and harms]]

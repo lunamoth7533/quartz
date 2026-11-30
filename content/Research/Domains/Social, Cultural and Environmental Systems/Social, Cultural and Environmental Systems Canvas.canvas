@@ -1,0 +1,224 @@
+{
+	"nodes": [
+		{
+			"id": "header",
+			"type": "text",
+			"text": "## Social, Cultural and Environmental Systems\n\nDomain hub: the conditions outside the individual nervous system - social position, stigma, culture, built and digital environments, and disability as a relation between person and setting.\n\n[[Social, Cultural and Environmental Systems Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
+			"x": 0,
+			"y": 0,
+			"width": 1340,
+			"height": 178,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "t0_0",
+			"type": "text",
+			"text": "**[[Social determinants of mental health]]**\n*framework* - 7 sources\n\nIncome, education, work, housing and adversity as determinants of mental health: the social gradient, social causation versus drift, and what twin, cohort and cash-transfer designs show.",
+			"x": 30,
+			"y": 360,
+			"width": 360,
+			"height": 226,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "t0_1",
+			"type": "text",
+			"text": "**[[Minority stress, stigma and chronic social threat]]**\n*theory* - 8 sources\n\nThe minority stress model, public, perceived and self-stigma, meta-analytic and experimental links between discrimination and mental health, and what is known for autistic and ADHD people.",
+			"x": 30,
+			"y": 646,
+			"width": 360,
+			"height": 250,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "t0_2",
+			"type": "text",
+			"text": "**[[Socioeconomic scarcity and cognitive bandwidth]]**\n*theory* - 7 sources\n\nThe scarcity hypothesis that poverty loads attention and decision making, the original experiments, the analytic dispute that followed and the registered re-tests.",
+			"x": 30,
+			"y": 956,
+			"width": 360,
+			"height": 226,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "t0_3",
+			"type": "text",
+			"text": "**[[Loneliness, social isolation and social support]]**\n*framework* - 5 sources\n\nLoneliness as perceived shortfall in relationships, social isolation as objective lack of contact, their links to mortality and later depression, and what trials of interventions show.",
+			"x": 30,
+			"y": 1242,
+			"width": 360,
+			"height": 250,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "g0",
+			"type": "group",
+			"label": "Social conditions",
+			"x": 0,
+			"y": 310,
+			"width": 420,
+			"height": 1222
+		},
+		{
+			"id": "t1_0",
+			"type": "text",
+			"text": "**[[Cultural idioms of distress and cross-cultural psychiatry]]**\n*framework* - 6 sources\n\nCultural concepts of distress, cross-national differences in prevalence and presentation, and what measurement equivalence across cultures can and cannot show.",
+			"x": 490,
+			"y": 360,
+			"width": 360,
+			"height": 226,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "t1_1",
+			"type": "text",
+			"text": "**[[Workplace, educational and built-environment design]]**\n*framework* - 5 sources\n\nUrbanicity, noise and green space in relation to mental health, and the evidence on workplace accommodations and policies for neurodivergent people.",
+			"x": 490,
+			"y": 646,
+			"width": 360,
+			"height": 226,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "t1_2",
+			"type": "text",
+			"text": "**[[Digital media, attention and sleep ecology]]**\n*framework* - 8 sources\n\nScreen and social-media use in relation to wellbeing, attention and sleep: effect sizes in large cohorts, specification problems, within-person designs and the experimental evidence.",
+			"x": 490,
+			"y": 932,
+			"width": 360,
+			"height": 250,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "t1_3",
+			"type": "text",
+			"text": "**[[Disability studies, accommodations and universal design]]**\n*framework* - 10 sources\n\nThe medical, social, interactionist and biopsychosocial accounts of disability, reasonable accommodation and universal design for learning, with the evidence on whether they improve outcomes.",
+			"x": 490,
+			"y": 1242,
+			"width": 360,
+			"height": 250,
+			"color": "#3DAE7C"
+		},
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "Culture and environment",
+			"x": 460,
+			"y": 310,
+			"width": 420,
+			"height": 1222
+		},
+		{
+			"id": "ev0",
+			"type": "text",
+			"text": "[[P31282214 Lindsay 2021 Disclosure and workplace accommodations in autism]]\nabstract checked - cited by 2 topics here",
+			"x": 950,
+			"y": 360,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev1",
+			"type": "text",
+			"text": "[[P19586161 Pascoe 2009 Perceived discrimination and health]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 540,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev2",
+			"type": "text",
+			"text": "[[P19624573 Peen 2010 Urban-rural differences in psychiatric disorders]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 720,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev3",
+			"type": "text",
+			"text": "[[P20716644 Masi 2011 Meta-analysis of loneliness interventions]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 900,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev4",
+			"type": "text",
+			"text": "[[P23118192 Shah 2012 Some consequences of having too little]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1080,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev5",
+			"type": "text",
+			"text": "[[P23856481 Anastasiou 2013 Critique of the social model of disability]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1260,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev6",
+			"type": "text",
+			"text": "[[P23927513 Mezuk 2013 Socioeconomic disparities in depression twin design]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1440,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev7",
+			"type": "text",
+			"text": "[[P23990553 Mani 2013 Poverty impedes cognitive function]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1620,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "g2",
+			"type": "group",
+			"label": "Most-cited evidence",
+			"x": 920,
+			"y": 310,
+			"width": 420,
+			"height": 1470
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g0",
+			"toSide": "top"
+		},
+		{
+			"id": "e1",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g1",
+			"toSide": "top"
+		},
+		{
+			"id": "e2",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g2",
+			"toSide": "top"
+		}
+	]
+}

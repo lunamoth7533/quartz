@@ -49,3 +49,9 @@ H1 and H2 receptor actions are mostly excitatory while H3 receptors act as inhib
 
 A comprehensive physiological review. Access in this build was abstract-level, and the statements above follow the published abstract.
 ^p18626069-limit
+
+## Used by
+
+- [[Histamine signalling]]
+- [[Hypnotics and sleep medicines]]
+- [[Neuromodulation and circuit state]]

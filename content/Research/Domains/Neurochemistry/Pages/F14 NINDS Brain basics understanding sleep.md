@@ -56,10 +56,16 @@ The NINDS sleep page could not be re-fetched on 2026-09-24 (HTTP 403). Its key p
 
 ## Used by
 
-- [[Circadian rhythms and sleep]]
-- [[Psychoeducation and social rhythms]]
-- [[Sleep and circadian disruption across conditions]]
+- [[Adenosine signalling]]
+- [[Circadian and social rhythm hypotheses]]
+- [[Histamine signalling]]
 - [[Neural oscillations]]
+- [[Psychoeducation and social rhythms]]
+- [[Serotonin signalling]]
+- [[Sleep and circadian disruption across conditions]]
+- [[Sleep architecture and circadian regulation]]
+- [[Sleep disorders]]
+- [[Thalamus and hypothalamus]]
 
 ## Working notes
 

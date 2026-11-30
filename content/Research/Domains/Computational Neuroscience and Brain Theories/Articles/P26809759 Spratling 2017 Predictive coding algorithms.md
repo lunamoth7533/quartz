@@ -49,3 +49,18 @@ Because the algorithms differ substantially, evidence for one is not automatical
 
 A review in Brain and Cognition. Access in this build was abstract-level.
 ^p26809759-limit
+
+## Used by
+
+- [[Active inference and free energy]]
+- [[Attention]]
+- [[Bayesian inference and predictive processing]]
+- [[Global workspace and integrated information]]
+- [[Levels of analysis]]
+- [[Model comparison and identifiability]]
+- [[Perception]]
+- [[Predictive processing accounts of autism]]
+- [[Social cognition]]
+- [[Social cognition accounts]]
+- [[Theories of consciousness compared]]
+- [[Argument - Is predictive processing falsifiable as a unifying brain theory]]

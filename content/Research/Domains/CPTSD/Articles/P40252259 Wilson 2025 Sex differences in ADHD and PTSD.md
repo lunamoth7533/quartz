@@ -60,8 +60,8 @@ Sex differences in a diagnosed combination can reflect differences in exposure, 
 
 ## Used by
 
-- [[Trauma and PTSD in autistic and ADHD people]]
 - [[ADHD in girls and women]]
+- [[Trauma and PTSD in autistic and ADHD people]]
 
 ## Working notes
 

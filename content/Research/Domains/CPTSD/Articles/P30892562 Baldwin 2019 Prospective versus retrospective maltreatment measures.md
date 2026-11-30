@@ -61,6 +61,7 @@ Poor agreement does not show which measure is right: prospective records miss ma
 ## Used by
 
 - [[Adverse childhood experiences]]
+- [[Developmental trauma versus single-incident trauma]]
 
 ## Working notes
 

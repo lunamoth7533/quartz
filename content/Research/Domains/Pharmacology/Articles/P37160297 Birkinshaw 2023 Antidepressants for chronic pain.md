@@ -60,6 +60,7 @@ Because the trials enrolled people without clinically low mood, a pain benefit h
 
 ## Used by
 
+- [[Pain neuroscience and central sensitisation]]
 - [[Serotonin-noradrenaline reuptake inhibitors]]
 - [[Tricyclic antidepressants]]
 

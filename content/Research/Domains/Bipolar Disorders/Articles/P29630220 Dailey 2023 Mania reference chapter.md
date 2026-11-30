@@ -66,10 +66,10 @@ The duration and impairment thresholds are DSM conventions; ICD-11 states its ep
 
 ## Used by
 
-- [[Rapid cycling]]
-- [[Mania]]
 - [[Hypomania]]
+- [[Mania]]
 - [[Psychosis in bipolar disorder]]
+- [[Rapid cycling]]
 
 ## Working notes
 

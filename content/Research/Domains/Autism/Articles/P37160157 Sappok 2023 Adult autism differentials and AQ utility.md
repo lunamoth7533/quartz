@@ -62,6 +62,7 @@ Screening accuracy in a referred sample, where most people already show autistic
 
 - [[Adult autism assessment and differential considerations]]
 - [[Co-occurring conditions in autism]]
+- [[Screening and diagnostic accuracy]]
 
 ## Working notes
 

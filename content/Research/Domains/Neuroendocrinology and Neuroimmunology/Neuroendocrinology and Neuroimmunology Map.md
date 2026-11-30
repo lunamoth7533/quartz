@@ -16,15 +16,15 @@ tags: [research/map, research/reference, research/domain/neuroendocrinology-neur
 
 This domain covers the signalling systems that connect the brain to the rest of the body: endocrine axes, autonomic pathways, circadian timing and immune signalling.
 
-> **Reference entry point:** [[Home]] lists all fifteen domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 
 ## Concept register
 
-- **Axes and physiology:** [[HPA axis]], [[HPA axis]], [[Stress response and the HPA axis]], [[Thalamus and hypothalamus]], [[Thyroid axis and mood]], [[Sex hormones and mood across the lifespan]]
-- **Autonomic:** [[Autonomic regulation]], [[Autonomic measurement and heart rate variability]], [[Interoception and autonomic pathways]]
-- **Timing:** [[Circadian clock biology]], [[Circadian rhythms and sleep]], [[Sleep and circadian disruption across conditions]]
+- **Axes and physiology:** [[HPA axis]], [[Thalamus and hypothalamus]], [[Thyroid axis and mood]], [[Sex hormones and mood across the lifespan]]
+- **Autonomic:** [[Autonomic regulation]], [[Autonomic measurement and heart rate variability]], [[Interoception and autonomic pathways]], [[Vagal tone, polyvagal claims and autonomic evidence]]
+- **Timing:** [[Circadian clock biology]], [[Sleep architecture and circadian regulation]], [[Sleep and circadian disruption across conditions]]
 - **Immune and barrier:** [[Neuroimmune interactions and microglia]], [[Cytokines and inflammation in psychiatric conditions]], [[Blood-brain barrier]], [[Microbiome-gut-brain axis]], [[Allostasis and chronic stress]]
 
 ## Overview
@@ -57,7 +57,7 @@ is why they are estimates of a state rather than readouts of a nerve. [[Autonomi
 **Timing systems couple the two.** Circadian clocks in the brain and periphery set daily
 structure, and sleep timing is regulated by the clock interacting with homeostatic sleep drive;
 that is the mechanism behind rhythm-based clinical strategies. [[Circadian clock biology]]
-[[Circadian rhythms and sleep]] [[P27990019 Takahashi 2017 Circadian clock architecture#^p27990019-loop|Circadian clock architecture]]
+[[Sleep architecture and circadian regulation]] [[P27990019 Takahashi 2017 Circadian clock architecture#^p27990019-loop|Circadian clock architecture]]
 
 **The immune interface is real but not a one-way explanation.** Microglia survey the parenchyma
 continuously, inflammatory signalling produces sickness behaviour, and the barrier is selective

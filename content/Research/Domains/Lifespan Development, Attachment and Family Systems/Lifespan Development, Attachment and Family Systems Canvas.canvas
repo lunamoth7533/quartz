@@ -1,0 +1,224 @@
+{
+	"nodes": [
+		{
+			"id": "header",
+			"type": "text",
+			"text": "## Lifespan Development, Attachment and Family Systems\n\nDomain hub: how brain and mind change from before birth to old age, and how attachment and family processes shape risk, course and recovery.\n\n[[Lifespan Development, Attachment and Family Systems Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
+			"x": 0,
+			"y": 0,
+			"width": 1340,
+			"height": 170,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "t0_0",
+			"type": "text",
+			"text": "**[[Prenatal and early-life biological programming]]**\n*theory* - 6 sources\n\nThe developmental origins idea that prenatal stress, infection and nutrition shape later psychiatric risk, and how sibling and natural-experiment designs test whether those links are causal.",
+			"x": 30,
+			"y": 360,
+			"width": 360,
+			"height": 250,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "t0_1",
+			"type": "text",
+			"text": "**[[Temperament and the development of self-regulation]]**\n*process* - 6 sources\n\nEarly temperament dimensions, how stable they are, and what longitudinal studies show about links from infant reactivity and self-regulation to later ADHD, anxiety and youth psychopathology.",
+			"x": 30,
+			"y": 670,
+			"width": 360,
+			"height": 250,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "t0_2",
+			"type": "text",
+			"text": "**[[Adolescent prefrontal-limbic remodelling]]**\n*process* - 8 sources\n\nStructural and functional brain change in adolescence, the dual-systems and imbalance models and their critiques, and why adolescence is the peak onset period for many mental disorders.",
+			"x": 30,
+			"y": 980,
+			"width": 360,
+			"height": 250,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "t0_3",
+			"type": "text",
+			"text": "**[[Reproductive transitions and the brain]]**\n*process* - 6 sources\n\nBrain structural change across pregnancy and the postpartum period, the mood-risk windows around childbirth and perimenopause, and the limits of the evidence for each.",
+			"x": 30,
+			"y": 1290,
+			"width": 360,
+			"height": 250,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "t0_4",
+			"type": "text",
+			"text": "**[[Midlife transitions and occupational load]]**\n*framework* - 10 sources\n\nThe debated U-shape of midlife wellbeing, caregiving and work demands, burnout as an occupational phenomenon, and how late-identified ADHD and autism present in midlife.",
+			"x": 30,
+			"y": 1600,
+			"width": 360,
+			"height": 250,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "t0_5",
+			"type": "text",
+			"text": "**[[Cognitive ageing, reserve and neurodegeneration]]**\n*process* - 6 sources\n\nNormal cognitive ageing, the concepts of cognitive reserve and resilience, and the modifiable risk factors for dementia, as the context in which neurodegenerative disease arises.",
+			"x": 30,
+			"y": 1910,
+			"width": 360,
+			"height": 250,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "g0",
+			"type": "group",
+			"label": "Developmental periods",
+			"x": 0,
+			"y": 310,
+			"width": 420,
+			"height": 1890
+		},
+		{
+			"id": "t1_0",
+			"type": "text",
+			"text": "**[[Attachment systems and caregiver co-regulation]]**\n*theory* - 11 sources\n\nHow attachment classifications are measured, what meta-analyses say about their stability, outcomes and intergenerational transmission, and how caregiver-infant physiological synchrony is studied.",
+			"x": 490,
+			"y": 360,
+			"width": 360,
+			"height": 250,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "t1_1",
+			"type": "text",
+			"text": "**[[Family systems and expressed emotion]]**\n*framework* - 11 sources\n\nThe family as an interacting system, expressed emotion as a measure of family climate, its meta-analytic link to relapse in psychosis, mood and bipolar disorders, and family burden.",
+			"x": 490,
+			"y": 670,
+			"width": 360,
+			"height": 226,
+			"color": "#6FD3A0"
+		},
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "Relationships and family",
+			"x": 460,
+			"y": 310,
+			"width": 420,
+			"height": 626
+		},
+		{
+			"id": "ev0",
+			"type": "text",
+			"text": "[[P10668348 Roberts 2000 Rank-order consistency of traits]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 360,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev1",
+			"type": "text",
+			"text": "[[P19002191 Paus 2008 Why psychiatric disorders emerge in adolescence]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 540,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev2",
+			"type": "text",
+			"text": "[[P19443040 Steele 2010 Psychiatric symptoms in caregivers of patients with bipolar disorder]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 720,
+			"width": 360,
+			"height": 144,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev3",
+			"type": "text",
+			"text": "[[P20438450 Fearon 2010 Insecure attachment and externalizing behavior]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 924,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev4",
+			"type": "text",
+			"text": "[[P21219171 Lumey 2011 Prenatal famine and adult health]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1104,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev5",
+			"type": "text",
+			"text": "[[P25312772 Zhou 2015 Accelerated cortical thinning in adolescence]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1284,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev6",
+			"type": "text",
+			"text": "[[P26619212 Madigan 2016 Representational and questionnaire attachment measures and child problems]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1464,
+			"width": 360,
+			"height": 144,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev7",
+			"type": "text",
+			"text": "[[P26653864 Verhage 2016 Intergenerational transmission of attachment]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1668,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "g2",
+			"type": "group",
+			"label": "Most-cited evidence",
+			"x": 920,
+			"y": 310,
+			"width": 420,
+			"height": 1518
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g0",
+			"toSide": "top"
+		},
+		{
+			"id": "e1",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g1",
+			"toSide": "top"
+		},
+		{
+			"id": "e2",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g2",
+			"toSide": "top"
+		}
+	]
+}

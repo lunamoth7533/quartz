@@ -44,7 +44,7 @@ reviewed: 2026-09-27
 
 **Practical rule.** Ask what the measure adds to information already available for that person, because incremental value - not statistical significance - is what prediction requires. [[P29942800 Boateng 2018 Developing and validating scales#^p29942800-phases|Developing and validating scales]]
 
-**Cross-domain connection (curation).** This distinction is the structural constraint that every condition-domain biological finding in this library runs through - group-level ENIGMA and GWAS signals describe populations, not patients, and reading them otherwise is exactly the rung-error the genetics and imaging domains both warn against. [[Genetic inference and polygenic scores]] [[Interpreting group brain differences]]
+**Cross-domain connection (curation).** This distinction is the structural constraint that every condition-domain biological finding in this library runs through - group-level ENIGMA and GWAS signals describe populations, not patients, and reading them otherwise is exactly the rung-error the genetics and imaging domains both warn against. [[Polygenic scores - methods, prediction and limits]] [[Interpreting group brain differences]]
 
 ## Limitation or common misconception
 
@@ -52,12 +52,12 @@ A real group signal can answer a group question and still say nothing about the 
 
 ## Recent research
 
-- **2024 · Resampling simulation study (Nature Human Behaviour).** Externally validating a brain-based prediction of a small or medium effect needed hundreds to thousands of people in both the training and the external sample, and most earlier external validations were underpowered, which adds a sample-size requirement to the validation step described above. [[P39085406 Rosenblatt 2024 Power in external validation#^p39085406-power|Rosenblatt 2024]] [[P39085406 Rosenblatt 2024 Power in external validation#^p39085406-prior|Rosenblatt 2024]] Adequate power to confirm generalisation still says nothing about calibration or decision value for one person. [[P39085406 Rosenblatt 2024 Power in external validation#^p39085406-caution-generalise|Appraisal: Rosenblatt 2024]]
-- **2024 · Case-control MRI cohort with machine learning (JAMA Psychiatry).** In 1801 adults, roughly 4 million models using structural, functional and diffusion MRI and a polygenic score classified depression versus control at 48-62% accuracy, and integrating modalities did not help. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-accuracy|Winter 2024]] [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-integration|Winter 2024]] This confirms the account above at scale: extensive multivariate modelling did not turn group differences into an individual-level marker. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-conclusion|Winter 2024]] [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-caution-null|Appraisal: Winter 2024]]
+- **2024 · Resampling simulation study (Nature Human Behaviour).** Externally validating a brain-based prediction of a small or medium effect needed hundreds to thousands of people in both the training and the external sample, and most earlier external validations were underpowered, which adds a sample-size requirement to the validation step described above. [[P39085406 Rosenblatt 2024 Power in external validation#^p39085406-power|Rosenblatt 2024]] [[P39085406 Rosenblatt 2024 Power in external validation#^p39085406-prior|Rosenblatt 2024]] *(abstract-checked)* Adequate power to confirm generalisation still says nothing about calibration or decision value for one person. [[P39085406 Rosenblatt 2024 Power in external validation#^p39085406-caution-generalise|Appraisal: Rosenblatt 2024]]
+- **2024 · Case-control MRI cohort with machine learning (JAMA Psychiatry).** In 1801 adults, roughly 4 million models using structural, functional and diffusion MRI and a polygenic score classified depression versus control at 48-62% accuracy, and integrating modalities did not help. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-accuracy|Winter 2024]] [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-integration|Winter 2024]] *(abstract-checked)* This confirms the account above at scale: extensive multivariate modelling did not turn group differences into an individual-level marker. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-conclusion|Winter 2024]] [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-caution-null|Appraisal: Winter 2024]] *(abstract-checked)*
 
 ## Connections
 
-- [[Genes, environment and polygenic risk]] - the methods behind polygenic scores; it shows how the population statistics this note warns against individualising are built from genome-wide association.
+- [[Polygenic scores - methods, prediction and limits]] - the methods behind polygenic scores; it shows how the population statistics this note warns against individualising are built from genome-wide association.
 - [[Bipolar genetics and polygenic risk]] - an applied case: bipolar risk architecture is polygenic and statistical, describing populations rather than supporting diagnosis or personal prediction.
 - [[Interpreting group brain differences]] - the imaging instance of the same gap: reliable case-control differences whose overlapping distributions cannot classify individuals.
 - [[Effect sizes and uncertainty]] - supplies the effect-size vocabulary; a standardised difference must be translated into absolute terms and base rates before its meaning for a person can be judged.
@@ -65,6 +65,10 @@ A real group signal can answer a group question and still say nothing about the 
 - [[Suicide and self-harm]] - the clinical case where the gap is starkest: raised group risk across conditions, yet risk factors predict individual outcomes only slightly better than chance.
 - [[Adverse childhood experiences]] - an applied case outside biology: ACE scores forecast group differences in later health yet discriminate between individuals barely better than chance.
 - [[Pharmacogenomics]] - a drug-response case: strong gene-drug associations such as HLA-B*15:02 with carbamazepine skin reactions still predict individual outcomes imperfectly.
+- [[Probability, conditional probability and Bayes' theorem]] - the base-rate calculation that explains why a modest association shifts one person's probability little.
+- [[Time series, autocorrelation and intensive longitudinal data]] - why a group-level pattern and a within-person series answer different questions (ergodicity).
+- [[Argument - Can neuroimaging biomarkers predict individual psychiatric treatment response|Can imaging predict treatment response?]] - applies the group-versus-individual distinction to imaging prediction of response.
+- [[Digital phenotyping, actigraphy and passive sensing]] - tested in: sensing models that work within a person but transfer poorly to new people.
 
 ## Study question
 
@@ -73,4 +77,4 @@ Where would an individual-level claim need prospective prediction to be tested, 
 ## Detailed lesson
 
 - [[Lesson - Association versus individual prediction]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

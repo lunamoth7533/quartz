@@ -47,3 +47,23 @@ Causes of neurological deficits are grouped by mechanism - vascular, infectious,
 
 An introductory textbook section about the exam as a method. It is not a clinical protocol and does not describe how findings should be weighted in a diagnosis.
 ^f33-limit
+
+## Used by
+
+- [[Anatomical axes and planes]]
+- [[Cerebellum and brainstem]]
+- [[Cerebral cortex and lobes]]
+- [[Cerebrovascular disease]]
+- [[Demyelination and multiple sclerosis]]
+- [[Differential reasoning in neurology]]
+- [[EEG and other diagnostics]]
+- [[Headache and pain]]
+- [[History and localisation]]
+- [[Neuroanatomical methods]]
+- [[Neurodegeneration and cognitive syndromes]]
+- [[Neurological examination]]
+- [[Peripheral neuropathy and neuromuscular disease]]
+- [[Seizures and epilepsy]]
+- [[Sensory and motor systems]]
+- [[Spinal cord]]
+- [[Traumatic brain injury]]

@@ -68,10 +68,17 @@ A polygenic score summarises average risks across a sample. Turning it into a st
 
 ## Used by
 
-- [[Genetic inference and polygenic scores]]
-- [[Lesson - Bipolar genetics and polygenic risk]]
-- [[Lesson - Genetic inference and polygenic scores]]
-- [[Module 02 - Neurobiology]]
+- [[Association versus individual prediction]]
+- [[Autism genetics and rare variants]]
+- [[Bipolar genetics and polygenic risk]]
+- [[Cellular energy and mitochondrial hypotheses]]
+- [[Common and rare variants]]
+- [[Gene-environment interplay and epigenetics]]
+- [[Genome-wide association studies]]
+- [[Heritability and twin studies]]
+- [[Inflammation and immune hypotheses in bipolar disorder]]
+- [[Inheritance and variation]]
+- [[Polygenic scores - methods, prediction and limits]]
 
 ## Working notes
 

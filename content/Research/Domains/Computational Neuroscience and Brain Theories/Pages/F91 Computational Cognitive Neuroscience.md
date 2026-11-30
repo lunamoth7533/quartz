@@ -47,3 +47,7 @@ The text distinguishes what a model demonstrates computationally from what it es
 
 An open textbook on computational cognitive neuroscience. It teaches modelling practice and does not report new empirical findings.
 ^f91-limit
+
+## Used by
+
+- [[Levels of analysis]]

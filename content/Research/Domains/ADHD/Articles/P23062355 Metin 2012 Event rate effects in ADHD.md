@@ -61,6 +61,7 @@ The support comes from one task family and from group averages. Showing that ene
 ## Used by
 
 - [[Cognitive models of ADHD]]
+- [[Time perception, delay aversion and temporal discounting]]
 
 ## Working notes
 

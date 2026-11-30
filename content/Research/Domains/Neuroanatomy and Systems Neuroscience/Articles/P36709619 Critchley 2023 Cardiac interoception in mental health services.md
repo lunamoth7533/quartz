@@ -60,8 +60,8 @@ Because task accuracy, confidence and self-report pulled apart, a single 'intero
 
 ## Used by
 
-- [[Interoception and autonomic pathways]]
 - [[Insula]]
+- [[Interoception and autonomic pathways]]
 
 ## Working notes
 

@@ -48,7 +48,14 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
+- [[Anatomical axes and planes]]
 - [[Brain regions and networks]]
+- [[Cerebellum and brainstem]]
+- [[Cerebral cortex and lobes]]
+- [[Cortical layers and columns]]
+- [[Nervous system divisions]]
+- [[Nervous tissue and myelin]]
+- [[Thalamus and hypothalamus]]
 
 ## Working notes
 

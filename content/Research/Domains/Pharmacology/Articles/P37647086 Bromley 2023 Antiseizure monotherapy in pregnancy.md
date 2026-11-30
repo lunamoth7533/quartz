@@ -63,8 +63,9 @@ A relative risk needs its baseline: the same ratio means a different absolute ch
 
 ## Used by
 
-- [[Antiseizure medications]]
 - [[Anticonvulsant mood stabilisers]]
+- [[Antiseizure medications]]
+- [[Perinatal and reproductive considerations in bipolar disorder]]
 
 ## Working notes
 

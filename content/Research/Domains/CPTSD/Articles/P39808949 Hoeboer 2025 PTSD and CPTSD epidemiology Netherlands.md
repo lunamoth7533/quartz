@@ -63,11 +63,11 @@ The DSM-5 and ICD-11 figures come from different instruments and algorithms, so 
 
 ## Used by
 
-- [[Trauma and stress responses]]
 - [[ICD-11 versus DSM-5 classification]]
+- [[Post-traumatic stress disorder]]
 - [[Recovery function and social context]]
 - [[Shame and guilt]]
-- [[Post-traumatic stress disorder]]
+- [[Trauma and stress responses]]
 
 ## Working notes
 

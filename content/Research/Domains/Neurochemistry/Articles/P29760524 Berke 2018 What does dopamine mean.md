@@ -49,3 +49,17 @@ It cautions against inferring what dopamine does for an individual from group-le
 
 A critical review by a dopamine researcher, published in Nature Neuroscience. It evaluates the interpretation of dopamine signals rather than reporting new experiments.
 ^p29760524-limit
+
+## Used by
+
+- [[ADHD and prefrontal catecholamines]]
+- [[Dopamine hypothesis in bipolar disorder]]
+- [[Dopamine signalling]]
+- [[Model-based and model-free control]]
+- [[Motivation and reward]]
+- [[Precision-weighting and aberrant salience models]]
+- [[Psychosis constructs]]
+- [[Reinforcement learning]]
+- [[Reinforcement learning accounts of ADHD]]
+- [[Reward prediction error]]
+- [[Substance-related constructs]]

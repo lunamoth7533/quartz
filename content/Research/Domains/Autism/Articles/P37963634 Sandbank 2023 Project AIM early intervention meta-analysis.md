@@ -60,8 +60,8 @@ Effects that shrink once reporter-rated and detection-biased outcomes are remove
 
 ## Used by
 
-- [[Intervention outcomes and autistic perspectives]]
 - [[Autism support and services]]
+- [[Intervention outcomes and autistic perspectives]]
 - [[Neurodiversity paradigm]]
 
 ## Working notes

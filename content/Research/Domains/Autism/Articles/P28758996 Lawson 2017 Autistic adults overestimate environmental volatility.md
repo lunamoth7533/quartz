@@ -60,6 +60,7 @@ Model-based conclusions depend on the model family compared; a volatility-learni
 
 ## Used by
 
+- [[Hierarchical Bayesian belief updating]]
 - [[Predictive processing accounts of autism]]
 
 ## Working notes

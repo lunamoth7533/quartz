@@ -47,3 +47,9 @@ Fear conditioning and its extinction are used as experimental models of how emot
 
 A textbook chapter presenting lesion, stimulation and conditioning evidence, largely from animal work and clinical case observation.
 ^f60-limit
+
+## Used by
+
+- [[Amygdala]]
+- [[Anxiety and fear constructs]]
+- [[Fear learning and extinction]]

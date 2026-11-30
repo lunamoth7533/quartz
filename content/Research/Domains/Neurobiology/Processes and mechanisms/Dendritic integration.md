@@ -53,4 +53,4 @@ Dendritic integration is the bridge between [[Ion gradients and membrane potenti
 ## Detailed lesson
 
 - [[Lesson - Dendritic integration]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 02 - Neurobiology|Neurobiology]]
+- Module: [[Module 06 - Neurobiology|Neurobiology]]

@@ -60,9 +60,10 @@ Group-level imaging differences and proposed biotypes are research findings; unt
 
 ## Used by
 
-- [[PTSD biology and CPTSD evidence limits]]
-- [[Prefrontal cortex]]
 - [[Default mode, salience and executive networks]]
+- [[Prefrontal cortex]]
+- [[PTSD biology and CPTSD evidence limits]]
+- [[Argument - Can neuroimaging biomarkers predict individual psychiatric treatment response]]
 
 ## Working notes
 

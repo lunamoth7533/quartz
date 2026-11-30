@@ -15,12 +15,26 @@ tags: [research/argument]
 
 ## Competing explanations
 
-- Explanation A, with source links.
-- Explanation B, with source links.
+- Explanation A in one or two sentences, with source links.
+- Explanation B in one or two sentences, with source links.
+
+## Steelmanned positions and strongest evidence for each
+
+**Position A at its strongest.** The best case for it, with the design, the population and the effect size as the source reports them. `[[Source note#^anchor|Short title]]`
+
+**Position B at its strongest.** The same for the other side.
+
+## Key moderators and boundary conditions
+
+- Where each position holds and where it fails: population, severity, setting, outcome, length of follow-up.
 
 ## Evidence that would decide
 
 - Study or measurement that could separate the explanations.
+
+## Practical implications for interpretation
+
+How this open question changes the reading of the lessons and concept notes around it; link them. Describe what the evidence supports, never what a person should do.
 
 ## Cautions
 

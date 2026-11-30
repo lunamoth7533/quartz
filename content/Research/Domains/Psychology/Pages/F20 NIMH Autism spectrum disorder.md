@@ -60,7 +60,12 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
+- [[Autism heterogeneity and support needs]]
 - [[Autism support and services]]
+- [[Developmental perspectives and attachment]]
+- [[Intervention outcomes and autistic perspectives]]
+- [[Social cognition]]
+- [[Social cognition accounts]]
 
 ## Working notes
 

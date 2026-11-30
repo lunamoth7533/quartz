@@ -62,9 +62,12 @@ Component analyses estimate average contributions across heterogeneous protocols
 
 ## Used by
 
-- [[CBT and its evidence base]]
-- [[Psychoeducation and social rhythms]]
 - [[Bipolar psychotherapy evidence]]
+- [[CBT and its evidence base]]
+- [[Circadian and social rhythm hypotheses]]
+- [[Interpersonal and social rhythm therapy and family-focused therapy]]
+- [[Psychoeducation and social rhythms]]
+- [[Therapy models overview]]
 
 ## Working notes
 

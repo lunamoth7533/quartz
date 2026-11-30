@@ -47,3 +47,15 @@ The chapter distinguishes excitatory and inhibitory synapses by morphology and s
 
 A textbook chapter on amino acid transmission. It presents the canonical excitatory/inhibitory division, which does not cover every signalling role of these molecules.
 ^f106-limit
+
+## Used by
+
+- [[Antiseizure medications]]
+- [[Circuit development and homeostasis]]
+- [[Cortical layers and columns]]
+- [[Dendritic integration]]
+- [[Excitation and inhibition balance]]
+- [[Glutamate and GABA]]
+- [[Seizures and epilepsy]]
+- [[Synaptic signalling model]]
+- [[Transmitter synthesis, release and clearance]]
