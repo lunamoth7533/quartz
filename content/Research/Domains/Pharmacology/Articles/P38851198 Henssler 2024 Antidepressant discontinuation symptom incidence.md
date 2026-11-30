@@ -60,11 +60,12 @@ Studies differ in how long people had taken the drug and how it was stopped, so 
 
 ## Used by
 
+- [[Atypical antidepressants]]
+- [[Deprescribing, discontinuation syndromes and hyperbolic tapering]]
 - [[Receptor adaptation tolerance and dependence]]
 - [[Selective serotonin reuptake inhibitors]]
 - [[Serotonin-noradrenaline reuptake inhibitors]]
 - [[Tricyclic antidepressants]]
-- [[Atypical antidepressants]]
 
 ## Working notes
 

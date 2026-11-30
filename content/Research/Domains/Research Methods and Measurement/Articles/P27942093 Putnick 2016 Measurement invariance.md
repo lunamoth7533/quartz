@@ -49,3 +49,24 @@ It argues that invariance should be tested and reported routinely, because parti
 
 A methodological review in Developmental Review aimed at psychological researchers.
 ^p27942093-limit
+
+## Used by
+
+- [[Alexithymia]]
+- [[Association versus individual prediction]]
+- [[Autism in girls and women]]
+- [[Categorical versus dimensional classification]]
+- [[Co-occurrence and differential reasoning]]
+- [[Dissociative constructs]]
+- [[Double empathy]]
+- [[Longitudinal and within-person inference]]
+- [[Masking and camouflaging]]
+- [[Measurement invariance]]
+- [[Measurement validity and reliability]]
+- [[OCD and related constructs]]
+- [[Personality constructs and traits]]
+- [[Personality models]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Rater and measurement effects in ADHD]]
+- [[Social cognition]]
+- [[Social cognition accounts]]

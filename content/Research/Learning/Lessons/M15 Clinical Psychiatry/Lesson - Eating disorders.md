@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Eating disorders
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 10 of 16
+> **Prerequisites:** [[Lesson - Mood disorders|Mood disorders]]
+> **Navigation:** ← [[Lesson - Borderline personality disorder|Borderline personality disorder]] · **Eating disorders** · [[Lesson - Substance-related constructs|Substance-related constructs]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Eating disorders]]
 
 ## Why this matters

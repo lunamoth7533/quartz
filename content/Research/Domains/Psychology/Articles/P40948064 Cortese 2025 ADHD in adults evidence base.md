@@ -59,11 +59,22 @@ The review lists objective diagnostic measures as an open question; this library
 
 ## Used by
 
-- [[Attention and executive function]]
-- [[Short-term versus long-term outcomes]]
 - [[ADHD across the lifespan]]
 - [[ADHD diagnosis and measurement]]
+- [[ADHD medication evidence]]
+- [[Adult-onset versus late-identified ADHD trajectories]]
+- [[Co-occurrence and differential reasoning]]
 - [[Cognitive models of ADHD]]
+- [[Emotion dysregulation across conditions]]
+- [[Emotional impulsivity and rejection sensitivity in ADHD]]
+- [[Executive function]]
+- [[Heterogeneity and presentations in ADHD]]
+- [[Rater and measurement effects in ADHD]]
+- [[Reading a study and matching populations]]
+- [[Reinforcement learning accounts of ADHD]]
+- [[Short-term versus long-term outcomes]]
+- [[Trauma and PTSD in autistic and ADHD people]]
+- [[Argument - Does ADHD medication change long-term outcomes]]
 
 ## Working notes
 

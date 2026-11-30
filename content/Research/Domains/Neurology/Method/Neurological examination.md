@@ -60,4 +60,4 @@ Why would a clinician order imaging only after a focal finding on examination?
 ## Detailed lesson
 
 - [[Lesson - Neurological examination]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

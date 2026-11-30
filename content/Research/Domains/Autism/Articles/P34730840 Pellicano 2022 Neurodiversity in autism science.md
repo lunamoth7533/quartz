@@ -60,8 +60,9 @@ A paradigm argument changes which questions get asked and whose knowledge counts
 
 ## Used by
 
-- [[Neurodiversity paradigm]]
 - [[Monotropism]]
+- [[Neurodiversity paradigm]]
+- [[Argument - Is the neurodiversity paradigm compatible with medical and pharmacological support]]
 
 ## Working notes
 

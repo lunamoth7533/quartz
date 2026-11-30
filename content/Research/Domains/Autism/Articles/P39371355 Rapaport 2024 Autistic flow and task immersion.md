@@ -60,6 +60,7 @@ Interviews can show that monotropism's descriptions resonate with autistic exper
 
 ## Used by
 
+- [[Executive functioning and autistic inertia]]
 - [[Monotropism]]
 
 ## Working notes

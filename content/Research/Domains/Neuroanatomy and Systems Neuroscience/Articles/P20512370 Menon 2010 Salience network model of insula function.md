@@ -60,8 +60,8 @@ The switching role is inferred largely from correlational imaging. Showing that 
 
 ## Used by
 
-- [[Insula]]
 - [[Default mode, salience and executive networks]]
+- [[Insula]]
 
 ## Working notes
 

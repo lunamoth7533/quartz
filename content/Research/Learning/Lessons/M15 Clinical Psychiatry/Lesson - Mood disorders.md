@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Mood disorders
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 3 of 16
+> **Prerequisites:** [[Lesson - Symptoms syndromes and diagnoses|Symptoms syndromes and diagnoses]], [[Lesson - Categorical versus dimensional classification|Categorical versus dimensional classification]]
+> **Navigation:** ← [[Lesson - Categorical versus dimensional classification|Categorical versus dimensional classification]] · **Mood disorders** · [[Lesson - Anxiety and fear constructs|Anxiety and fear constructs]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Mood disorders]]
 
 ## Why this matters

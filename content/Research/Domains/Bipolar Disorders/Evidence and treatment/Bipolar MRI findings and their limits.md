@@ -48,8 +48,8 @@ Observational group designs generate hypotheses rather than personal diagnostic 
 
 ## Recent research
 
-- **2026 · Multisite mediation study (JAMA Psychiatry).** Across 19 ENIGMA cohorts, brain morphology carried less than 1% of the association between reported childhood trauma and a bipolar diagnosis, through hippocampal volume and two frontal thickness measures - a measure of how little of a risk association structural differences account for. [[P42234441 Tozzi 2026 Childhood trauma and bipolar brain morphology#^p42234441-association|Tozzi 2026]] [[P42234441 Tozzi 2026 Childhood trauma and bipolar brain morphology#^p42234441-mediation|Tozzi 2026]] Cross-sectional mediation cannot fix the order of trauma, brain change and illness. [[P42234441 Tozzi 2026 Childhood trauma and bipolar brain morphology#^p42234441-caution-mediation|Appraisal: Tozzi 2026]]
-- **2023 · Multisite mega-analysis (Psychological Medicine).** In 2832 ENIGMA participants, higher body mass index and bipolar disorder were each associated with thinner cortex in overlapping regions, and medication load stayed associated with thinner cortex after controlling for BMI - adding body mass to the confounds this note lists. [[P36846964 McWhinney 2023 Obesity and cortical morphology in bipolar disorder#^p36846964-additive|McWhinney 2023]] [[P36846964 McWhinney 2023 Obesity and cortical morphology in bipolar disorder#^p36846964-medication|McWhinney 2023]] [[P36846964 McWhinney 2023 Obesity and cortical morphology in bipolar disorder#^p36846964-caution-confounds|Appraisal: McWhinney 2023]]
+- **2026 · Multisite mediation study (JAMA Psychiatry).** Across 19 ENIGMA cohorts, brain morphology carried less than 1% of the association between reported childhood trauma and a bipolar diagnosis, through hippocampal volume and two frontal thickness measures - a measure of how little of a risk association structural differences account for. [[P42234441 Tozzi 2026 Childhood trauma and bipolar brain morphology#^p42234441-association|Tozzi 2026]] [[P42234441 Tozzi 2026 Childhood trauma and bipolar brain morphology#^p42234441-mediation|Tozzi 2026]] *(abstract-checked)* Cross-sectional mediation cannot fix the order of trauma, brain change and illness. [[P42234441 Tozzi 2026 Childhood trauma and bipolar brain morphology#^p42234441-caution-mediation|Appraisal: Tozzi 2026]]
+- **2023 · Multisite mega-analysis (Psychological Medicine).** In 2832 ENIGMA participants, higher body mass index and bipolar disorder were each associated with thinner cortex in overlapping regions, and medication load stayed associated with thinner cortex after controlling for BMI - adding body mass to the confounds this note lists. [[P36846964 McWhinney 2023 Obesity and cortical morphology in bipolar disorder#^p36846964-additive|McWhinney 2023]] [[P36846964 McWhinney 2023 Obesity and cortical morphology in bipolar disorder#^p36846964-medication|McWhinney 2023]] [[P36846964 McWhinney 2023 Obesity and cortical morphology in bipolar disorder#^p36846964-caution-confounds|Appraisal: McWhinney 2023]] *(abstract-checked)*
 
 ## Connections
 
@@ -58,6 +58,8 @@ Observational group designs generate hypotheses rather than personal diagnostic 
 - [[Structural versus functional measures]] - the findings here are structural (thickness, surface area, volume), so claims about brain function need a different kind of measurement.
 - [[Neuroimaging methods]] - what structural imaging measures and the inference problems it carries, which set the ceiling on what consortium MRI results can show.
 - [[Bias and confounding]] - the general logic of confounding behind medication, illness duration and body mass as rival explanations of case-control differences.
+- [[Cognitive functioning and the neuroprogression debate]] - the neuroprogression argument that structural findings are used to support, and the longitudinal cognitive evidence against it.
+- [[Argument - Can neuroimaging biomarkers predict individual psychiatric treatment response|Can imaging predict treatment response?]] - shows why group MRI differences need not separate individuals.
 
 ## Study question
 
@@ -66,4 +68,4 @@ How would you design a study to separate medication effects from disease effects
 ## Detailed lesson
 
 - [[Lesson - Bipolar MRI findings and their limits]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 07 - Bipolar Disorders|Bipolar disorders]]
+- Module: [[Module 18 - Bipolar Disorders|Bipolar disorders]]

@@ -24,7 +24,7 @@ reviewed: 2026-09-27
 - Reviews are often produced by authors with industry ties, and the essay reports that results tend to align with sponsor interests. [[P27620683 Ioannidis 2016 Mass production of systematic reviews#^p27620683-conflict|P27620683]]
 - Misleading conclusions can be inherited from flawed included studies or created by review-level analysis choices that ignore bias. [[P27620683 Ioannidis 2016 Mass production of systematic reviews#^p27620683-misleading|P27620683]]
 - Cochrane methods require an explicit certainty rating for each important outcome and advise against coding results as significant or non-significant. [[F22 Cochrane Handbook for Systematic Reviews of Interventions#^f22-certainty|F22]]; [[F22 Cochrane Handbook for Systematic Reviews of Interventions#^f22-thresholds|F22]]
-- The complex-trauma meta-analysis in this library reports some indications of publication bias in its own evidence base and lower effects in childhood-trauma samples. [[P40154799 Hu 2025 Psychological interventions for CPTSD#^p40154799-moderators|Hu 2025 Psychological interventions for CPTSD]]
+- The complex-trauma meta-analysis in this library reports some indications of publication bias in its own evidence base and lower effects in childhood-trauma samples. [[P40154799 Hu 2025 Psychological interventions for CPTSD#^p40154799-moderators|Hu 2025 Psychological interventions for CPTSD]] *(abstract-checked)*
 - A systematic review inherits the biases of its included studies and adds selection and interpretation choices, so it is a method rather than a seal. [[P27620683 Ioannidis 2016 Mass production of systematic reviews#^p27620683-caution-use|Appraisal: P27620683]]
 
 ## How it works
@@ -41,7 +41,7 @@ reviewed: 2026-09-27
 
 **Certainty is rated, not assumed.** A review's certainty about its own estimate should be read alongside its bias assessment rather than trusting the pooled estimate alone. GRADE rates certainty separately from recommendation strength and can rate evidence down for risk of bias, inconsistency, indirectness, imprecision and publication bias. [[P18436948 Guyatt 2008 GRADE#^p18436948-certainty|GRADE]] [[P18436948 Guyatt 2008 GRADE#^p18436948-domains|GRADE certainty domains]]
 
-**Reporting.** PRISMA 2020 specifies what a systematic review should report, including search strategy, selection process, synthesis and certainty assessment, and recommends a flow diagram documenting the selection path. [[P33782057 PRISMA 2020#^p33782057-purpose|PRISMA 2020]] [[P33782057 PRISMA 2020#^p33782057-flow|PRISMA 2020]]
+**Reporting.** PRISMA 2020 specifies what a systematic review should report, including search strategy, selection process, synthesis and certainty assessment, and recommends a flow diagram documenting the selection path. [[P33782057 PRISMA 2020#^p33782057-purpose|PRISMA 2020]] [[P33782057 PRISMA 2020#^p33782057-flow|PRISMA 2020]] *(abstract-checked)*
 
 **What to read first when a review's conclusion is quoted.** The inclusion criteria, the search date, the number of studies and participants behind each pooled estimate, and the certainty rating. Those four things determine how much the quoted conclusion is entitled to say; the abstract's one-sentence summary does not carry them. [[P33782057 PRISMA 2020#^p33782057-items|PRISMA 2020]] [[P18436948 Guyatt 2008 GRADE#^p18436948-certainty|GRADE]] [[F22 Cochrane Handbook for Systematic Reviews of Interventions#^f22-effects|Cochrane Handbook]]
 
@@ -53,8 +53,8 @@ Pooled estimates describe the studies that met the inclusion criteria; they do n
 
 ## Recent research
 
-- **2024 · Meta-research study (Scandinavian Journal of Medicine & Science in Sports).** Across 866 random-effects meta-analyses, a prediction interval was reported in under 4% of articles in each field; where one could be calculated for sports-medicine reviews it was about 3.4 times wider than the confidence interval and disagreed with the reported conclusion in 60%, which sharpens the aggregation point above: a pooled mean can hide a wide spread of study effects. [[P38501202 Borg 2024 Prediction intervals rarely reported#^p38501202-reporting|Borg 2024]] [[P38501202 Borg 2024 Prediction intervals rarely reported#^p38501202-discrepancy|Borg 2024]] The samples came from sports medicine and general medical journals, not psychiatry. [[P38501202 Borg 2024 Prediction intervals rarely reported#^p38501202-limit|Borg 2024]] [[P38501202 Borg 2024 Prediction intervals rarely reported#^p38501202-caution-transfer|Appraisal: Borg 2024]]
-- **2024 · Meta-research study (PLoS One).** Correlations between sample size and effect size looked unremarkable across 150 psychology meta-analyses but were much stronger for papers' focal effects, which qualifies the publication-bias paragraph above: small-study patterns are indirect signals whose strength depends on which effects are examined. [[P38359021 Linden 2024 Sample size and effect size#^p38359021-metaanalyses|Linden 2024]] [[P38359021 Linden 2024 Sample size and effect size#^p38359021-focal|Linden 2024]] [[P38359021 Linden 2024 Sample size and effect size#^p38359021-caution-indicator|Appraisal: Linden 2024]]
+- **2024 · Meta-research study (Scandinavian Journal of Medicine & Science in Sports).** Across 866 random-effects meta-analyses, a prediction interval was reported in under 4% of articles in each field; where one could be calculated for sports-medicine reviews it was about 3.4 times wider than the confidence interval and disagreed with the reported conclusion in 60%, which sharpens the aggregation point above: a pooled mean can hide a wide spread of study effects. [[P38501202 Borg 2024 Prediction intervals rarely reported#^p38501202-reporting|Borg 2024]] [[P38501202 Borg 2024 Prediction intervals rarely reported#^p38501202-discrepancy|Borg 2024]] *(abstract-checked)* The samples came from sports medicine and general medical journals, not psychiatry. [[P38501202 Borg 2024 Prediction intervals rarely reported#^p38501202-limit|Borg 2024]] [[P38501202 Borg 2024 Prediction intervals rarely reported#^p38501202-caution-transfer|Appraisal: Borg 2024]] *(abstract-checked)*
+- **2024 · Meta-research study (PLoS One).** Correlations between sample size and effect size looked unremarkable across 150 psychology meta-analyses but were much stronger for papers' focal effects, which qualifies the publication-bias paragraph above: small-study patterns are indirect signals whose strength depends on which effects are examined. [[P38359021 Linden 2024 Sample size and effect size#^p38359021-metaanalyses|Linden 2024]] [[P38359021 Linden 2024 Sample size and effect size#^p38359021-focal|Linden 2024]] [[P38359021 Linden 2024 Sample size and effect size#^p38359021-caution-indicator|Appraisal: Linden 2024]] *(abstract-checked)*
 
 ## Connections
 
@@ -64,6 +64,8 @@ Pooled estimates describe the studies that met the inclusion criteria; they do n
 - [[Psychological interventions for complex trauma]] - a worked example in this library: its pooled psychotherapy effects come with moderators and signs of publication bias that shape how they are read.
 - [[Replication and publication bias]] - the upstream filter: meta-analyses pool what was published, so publication bias limits every pooled estimate however well it is computed.
 - [[Effect sizes and uncertainty]] - the shared vocabulary for pooling; commensurable effect measures and honest intervals are preconditions for any pooled estimate.
+- [[Bayesian inference versus frequentist testing]] - Bayesian pooling makes the choice of prior from earlier studies explicit.
+- [[Nutrition, micronutrients and mental health]] - tested in: supplement meta-analyses and an umbrella review where pooled benefit and credibility diverge.
 
 ## Study question
 
@@ -72,4 +74,4 @@ For one meta-analysis in the library, list the decisions a different review team
 ## Detailed lesson
 
 - [[Lesson - Meta-analysis and review limits]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

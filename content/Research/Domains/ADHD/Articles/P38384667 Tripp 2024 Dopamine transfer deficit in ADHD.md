@@ -57,8 +57,9 @@ The dopamine transfer deficit is a hypothesis: its support here comes largely fr
 
 ## Used by
 
-- [[Reinforcement learning accounts of ADHD]]
 - [[Cognitive models of ADHD]]
+- [[Reinforcement learning accounts of ADHD]]
+- [[Time perception, delay aversion and temporal discounting]]
 
 ## Working notes
 

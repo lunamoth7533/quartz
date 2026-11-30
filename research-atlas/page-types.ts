@@ -17,6 +17,8 @@ import {
   AtlasBasesBodyComponent,
   AtlasCanvasBodyComponent,
   AtlasContentBodyComponent,
+  HOME_NOTICE,
+  HOME_TAGLINE,
 } from "./components"
 import { createDashboardTransform } from "./dashboards"
 
@@ -87,6 +89,14 @@ export const AtlasHomePages: QuartzPageTypePlugin = () => {
     generate: ({ content }) =>
       content.some(([, file]) => file.data?.slug === "index")
         ? []
-        : [{ slug: "index" as FullSlug, title: "Research Atlas", data: {} }],
+        : [
+            {
+              slug: "index" as FullSlug,
+              title: "Research Atlas",
+              // The page body is generated, so give the content index (search,
+              // sitemap, feeds) the same words the reader sees first.
+              data: { text: `${HOME_TAGLINE} ${HOME_NOTICE}`, description: HOME_TAGLINE },
+            },
+          ],
   }
 }

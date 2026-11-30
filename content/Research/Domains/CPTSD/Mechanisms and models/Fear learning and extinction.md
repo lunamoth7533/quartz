@@ -39,10 +39,12 @@ The link from mechanism to clinical improvement is weaker than the literature of
 
 ## Recent research
 
-- **2025 · Narrative review (Biological psychiatry).** Traces treatments derived from extinction research, from consolidation and reconsolidation work to pharmacological, behavioural and device-based augmentation, and sets out the limits of this translational literature. [[P39032727 Maples-Keller 2025 Treatments derived from fear extinction#^p39032727-model|Maples-Keller 2025]] [[P39032727 Maples-Keller 2025 Treatments derived from fear extinction#^p39032727-augmentation|Maples-Keller 2025]] [[P39032727 Maples-Keller 2025 Treatments derived from fear extinction#^p39032727-limits|Maples-Keller 2025]] Laboratory-stage augmentation is a research pipeline, not established care. [[P39032727 Maples-Keller 2025 Treatments derived from fear extinction#^p39032727-caution-translation|Appraisal: Maples-Keller 2025]]
-- **2024 · Prospective cohort (Journal of anxiety disorders).** In firefighters followed for two years, generalising threat expectancy to stimuli that resembled the safety signal predicted later PTSD symptoms after adjustment for baseline symptoms, with neuroticism absorbing part of the effect: a prospective human link between a laboratory learning measure and later symptoms. [[P38484507 Lommen 2024 Fear generalization predicts PTSD symptoms#^p38484507-prediction|Lommen 2024]] [[P38484507 Lommen 2024 Fear generalization predicts PTSD symptoms#^p38484507-neuroticism|Lommen 2024]] It is a group-level risk marker, not a predictor for an individual. [[P38484507 Lommen 2024 Fear generalization predicts PTSD symptoms#^p38484507-caution-predictor|Appraisal: Lommen 2024]]
+- **2025 · Narrative review (Biological psychiatry).** Traces treatments derived from extinction research, from consolidation and reconsolidation work to pharmacological, behavioural and device-based augmentation, and sets out the limits of this translational literature. [[P39032727 Maples-Keller 2025 Treatments derived from fear extinction#^p39032727-model|Maples-Keller 2025]] [[P39032727 Maples-Keller 2025 Treatments derived from fear extinction#^p39032727-augmentation|Maples-Keller 2025]] [[P39032727 Maples-Keller 2025 Treatments derived from fear extinction#^p39032727-limits|Maples-Keller 2025]] *(abstract-checked)* Laboratory-stage augmentation is a research pipeline, not established care. [[P39032727 Maples-Keller 2025 Treatments derived from fear extinction#^p39032727-caution-translation|Appraisal: Maples-Keller 2025]]
+- **2024 · Prospective cohort (Journal of anxiety disorders).** In firefighters followed for two years, generalising threat expectancy to stimuli that resembled the safety signal predicted later PTSD symptoms after adjustment for baseline symptoms, with neuroticism absorbing part of the effect: a prospective human link between a laboratory learning measure and later symptoms. [[P38484507 Lommen 2024 Fear generalization predicts PTSD symptoms#^p38484507-prediction|Lommen 2024]] [[P38484507 Lommen 2024 Fear generalization predicts PTSD symptoms#^p38484507-neuroticism|Lommen 2024]] *(abstract-checked)* It is a group-level risk marker, not a predictor for an individual. [[P38484507 Lommen 2024 Fear generalization predicts PTSD symptoms#^p38484507-caution-predictor|Appraisal: Lommen 2024]]
 
 ## Connections
+
+- [[Smoke-detector principle and defence activation]] - the cost logic that explains why defensive responses are tuned towards false alarms.
 
 This is the mechanism reference for [[Anxiety and fear constructs]] and [[Psychological interventions for complex trauma]].
 
@@ -53,4 +55,4 @@ This is the mechanism reference for [[Anxiety and fear constructs]] and [[Psycho
 ## Detailed lesson
 
 - [[Lesson - Fear learning and extinction]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 10 - CPTSD|CPTSD]]
+- Module: [[Module 21 - CPTSD|CPTSD]]

@@ -47,3 +47,8 @@ The section distinguishes somatic and autonomic peripheral structures, including
 
 An introductory textbook section. Cranial-nerve functions are presented in summary form for teaching, not as a clinical localisation reference.
 ^f31-limit
+
+## Used by
+
+- [[Cerebellum and brainstem]]
+- [[Nervous system divisions]]

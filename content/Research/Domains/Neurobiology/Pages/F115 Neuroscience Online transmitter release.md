@@ -47,3 +47,16 @@ Release depends on both calcium availability and the state of the release machin
 
 A textbook chapter on release mechanisms, based on classical electrophysiology at the neuromuscular junction.
 ^f115-limit
+
+## Used by
+
+- [[Adenosine signalling]]
+- [[Chemical and electrical synapses]]
+- [[Glutamate and GABA]]
+- [[Neuropeptides and opioids]]
+- [[Peripheral neuropathy and neuromuscular disease]]
+- [[Short-term synaptic plasticity]]
+- [[Synapses and plasticity]]
+- [[Synaptic signalling model]]
+- [[The synaptic vesicle cycle]]
+- [[Transmitter synthesis, release and clearance]]

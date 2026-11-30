@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## CPTSD\n\nCondition hub: the ICD-11 complex PTSD construct, borrowed mechanisms with their limits, assessment, and the treatment sequencing debate.\n\n[[CPTSD Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## CPTSD\n\nCondition hub: the ICD-11 complex PTSD construct, borrowed mechanisms with their limits, assessment, and the treatment sequencing debate.\n\n[[CPTSD Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 1800,
@@ -31,13 +31,33 @@
 			"color": "#FF6B5B"
 		},
 		{
+			"id": "t0_2",
+			"type": "text",
+			"text": "**[[Developmental trauma versus single-incident trauma]]**\n*framework* - 9 sources\n\nHow repeated or early interpersonal trauma differs from a single traumatic event in exposure, ICD-11 symptom profile, course and risk factors, and what the evidence can and cannot attribute to trauma type itself.",
+			"x": 30,
+			"y": 908,
+			"width": 360,
+			"height": 274,
+			"color": "#FF6B5B"
+		},
+		{
+			"id": "t0_3",
+			"type": "text",
+			"text": "**[[CPTSD versus borderline personality disorder differential]]**\n*framework* - 15 sources\n\nThe features used to tell ICD-11 complex PTSD from borderline personality disorder, how often the two co-occur, and the instruments that assess them.",
+			"x": 30,
+			"y": 1242,
+			"width": 360,
+			"height": 226,
+			"color": "#FF6B5B"
+		},
+		{
 			"id": "g0",
 			"type": "group",
 			"label": "Constructs",
 			"x": 0,
 			"y": 310,
 			"width": 420,
-			"height": 578
+			"height": 1198
 		},
 		{
 			"id": "t1_0",
@@ -100,13 +120,23 @@
 			"color": "#FF6B5B"
 		},
 		{
+			"id": "t1_6",
+			"type": "text",
+			"text": "**[[Structural dissociation and parts-based models]]**\n*theory* - 8 sources\n\nThe theory that trauma divides the personality into dissociative parts, the clinical models built on it, and the evidence and limits behind both.",
+			"x": 490,
+			"y": 1980,
+			"width": 360,
+			"height": 226,
+			"color": "#FF6B5B"
+		},
+		{
 			"id": "g1",
 			"type": "group",
 			"label": "Mechanisms and models",
 			"x": 460,
 			"y": 310,
 			"width": 420,
-			"height": 1650
+			"height": 1936
 		},
 		{
 			"id": "t2_0",
@@ -139,18 +169,38 @@
 			"color": "#FF6B5B"
 		},
 		{
+			"id": "t2_3",
+			"type": "text",
+			"text": "**[[Pharmacotherapy in PTSD and CPTSD]]**\n*framework* - 8 sources\n\nWhat randomised trials and meta-analyses show for medicines in PTSD, how large the effects are beside psychological therapy, and how little was tested in ICD-11 complex PTSD.",
+			"x": 950,
+			"y": 1146,
+			"width": 360,
+			"height": 226,
+			"color": "#FF6B5B"
+		},
+		{
+			"id": "t2_4",
+			"type": "text",
+			"text": "**[[Somatic and body-oriented trauma therapies]]**\n*framework* - 8 sources\n\nBody-oriented approaches to post-traumatic symptoms (somatic experiencing, sensorimotor psychotherapy, trauma-sensitive yoga), the trial evidence for them, its quality and limits, and how it compares with the evidence for trauma-focused psychological therapies.",
+			"x": 950,
+			"y": 1432,
+			"width": 360,
+			"height": 298,
+			"color": "#FF6B5B"
+		},
+		{
 			"id": "g2",
 			"type": "group",
 			"label": "Assessment and treatment",
 			"x": 920,
 			"y": 310,
 			"width": 420,
-			"height": 816
+			"height": 1460
 		},
 		{
 			"id": "ev0",
 			"type": "text",
-			"text": "[[P22431063 Lanius 2012 Dissociative subtype of PTSD]]\nabstract checked - cited by 4 topics here",
+			"text": "[[P22431063 Lanius 2012 Dissociative subtype of PTSD]]\nabstract checked - cited by 5 topics here",
 			"x": 1410,
 			"y": 360,
 			"width": 360,
@@ -160,7 +210,7 @@
 		{
 			"id": "ev1",
 			"type": "text",
-			"text": "[[P30178492 Cloitre 2018 International Trauma Questionnaire]]\nabstract checked - cited by 3 topics here",
+			"text": "[[P38219762 Hoppen 2024 Single versus multiple trauma treatment]]\nabstract checked - cited by 5 topics here",
 			"x": 1410,
 			"y": 540,
 			"width": 360,
@@ -170,7 +220,7 @@
 		{
 			"id": "ev2",
 			"type": "text",
-			"text": "[[P38219762 Hoppen 2024 Single versus multiple trauma treatment]]\nabstract checked - cited by 3 topics here",
+			"text": "[[P30178492 Cloitre 2018 International Trauma Questionnaire]]\nabstract checked - cited by 4 topics here",
 			"x": 1410,
 			"y": 720,
 			"width": 360,
@@ -190,7 +240,7 @@
 		{
 			"id": "ev4",
 			"type": "text",
-			"text": "[[P39032727 Maples-Keller 2025 Treatments derived from fear extinction]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P30892562 Baldwin 2019 Prospective versus retrospective maltreatment measures]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
 			"y": 1080,
 			"width": 360,
@@ -200,29 +250,29 @@
 		{
 			"id": "ev5",
 			"type": "text",
-			"text": "[[P40652792 Fung 2025 ICD-11 PTSD and CPTSD prevalence]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P34575284 Martin 2021 Treatment guidelines for PTSD]]\nfull text checked - cited by 2 topics here",
 			"x": 1410,
 			"y": 1260,
 			"width": 360,
-			"height": 120,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[P22129456 Milad 2012 Fear extinction]]\nfull text checked - cited by 1 topic here",
+			"text": "[[P38894553 Sarr 2024 Assessment of ICD-11 CPTSD]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
-			"y": 1440,
+			"y": 1464,
 			"width": 360,
-			"height": 96,
+			"height": 120,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[P28385165 Koenen 2017 PTSD in the World Mental Health Surveys]]\nabstract checked - cited by 1 topic here",
+			"text": "[[P39032727 Maples-Keller 2025 Treatments derived from fear extinction]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
-			"y": 1596,
+			"y": 1644,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -234,7 +284,7 @@
 			"x": 1380,
 			"y": 310,
 			"width": 420,
-			"height": 1446
+			"height": 1494
 		}
 	],
 	"edges": [

@@ -1,0 +1,224 @@
+{
+	"nodes": [
+		{
+			"id": "header",
+			"type": "text",
+			"text": "## Physiology, Metabolism and Lifestyle Neuroscience\n\nDomain hub: the brain inside a living body - energy metabolism, nutrition, exercise, breathing, pain, sleep clearance and everyday psychoactive exposures.\n\n[[Physiology, Metabolism and Lifestyle Neuroscience Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
+			"x": 0,
+			"y": 0,
+			"width": 1340,
+			"height": 170,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "t0_0",
+			"type": "text",
+			"text": "**[[Cellular bioenergetics and mitochondrial function]]**\n*mechanism* - 11 sources\n\nHow cells make and spend ATP, where the brain's energy budget goes, and what mitochondria do beyond supplying energy.",
+			"x": 30,
+			"y": 360,
+			"width": 360,
+			"height": 202,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "t0_1",
+			"type": "text",
+			"text": "**[[Metabolic psychiatry and brain bioenergetics]]**\n*framework* - 7 sources\n\nThe proposal that insulin resistance, brain fuel use and whole-body metabolism bear on severe mental illness, and which parts of it are association and which have been tested.",
+			"x": 30,
+			"y": 622,
+			"width": 360,
+			"height": 250,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "t0_2",
+			"type": "text",
+			"text": "**[[Nutrition, micronutrients and mental health]]**\n*framework* - 7 sources\n\nWhat cohort studies, dietary-pattern trials and supplement meta-analyses show about diet, omega-3 fatty acids and vitamin D in depression, and why observational and randomised evidence differ.",
+			"x": 30,
+			"y": 932,
+			"width": 360,
+			"height": 250,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "g0",
+			"type": "group",
+			"label": "Energy and metabolism",
+			"x": 0,
+			"y": 310,
+			"width": 420,
+			"height": 912
+		},
+		{
+			"id": "t1_0",
+			"type": "text",
+			"text": "**[[Exercise neurobiology]]**\n*mechanism* - 6 sources\n\nWhat regular physical exercise changes in neurotrophic signalling, cerebral blood flow and hippocampal structure, and how strong the trial evidence is in depression and ADHD.",
+			"x": 490,
+			"y": 360,
+			"width": 360,
+			"height": 226,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "t1_1",
+			"type": "text",
+			"text": "**[[Respiratory physiology, carbon dioxide sensitivity and autonomic coupling]]**\n*mechanism* - 8 sources\n\nHow the brain detects carbon dioxide and controls breathing, what carbon dioxide challenges show in panic disorder, how breathing couples to heart rhythm, and what trials of breathing interventions support.",
+			"x": 490,
+			"y": 646,
+			"width": 360,
+			"height": 274,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "t1_2",
+			"type": "text",
+			"text": "**[[Pain neuroscience and central sensitisation]]**\n*mechanism* - 9 sources\n\nThe difference between nociception and pain, descending modulation, central sensitisation and nociplastic pain, and how chronic pain overlaps with depression, PTSD and ADHD.",
+			"x": 490,
+			"y": 980,
+			"width": 360,
+			"height": 250,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "t1_3",
+			"type": "text",
+			"text": "**[[Glymphatic clearance and sleep physiology]]**\n*mechanism* - 6 sources\n\nThe glymphatic hypothesis of perivascular clearance during sleep, the animal evidence for and against it, and the limits of human measurement.",
+			"x": 490,
+			"y": 1290,
+			"width": 360,
+			"height": 226,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "t1_4",
+			"type": "text",
+			"text": "**[[Caffeine, alcohol and nicotine as everyday exposures]]**\n*framework* - 7 sources\n\nMechanisms and population evidence for caffeine, alcohol and nicotine in relation to sleep, mood and attention, with the confounding problems of observational alcohol research.",
+			"x": 490,
+			"y": 1576,
+			"width": 360,
+			"height": 250,
+			"color": "#6C8DF5"
+		},
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "Body systems and lifestyle",
+			"x": 460,
+			"y": 310,
+			"width": 420,
+			"height": 1556
+		},
+		{
+			"id": "ev0",
+			"type": "text",
+			"text": "[[P22958818 Harris 2012 Synaptic energy use and supply]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 360,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev1",
+			"type": "text",
+			"text": "[[P24136970 Xie 2013 Sleep drives metabolite clearance]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 540,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev2",
+			"type": "text",
+			"text": "[[P24524926 Taylor 2014 Mental health after smoking cessation]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 720,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev3",
+			"type": "text",
+			"text": "[[P25455510 Szuhany 2015 Exercise and BDNF meta-analysis]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 900,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev4",
+			"type": "text",
+			"text": "[[P26335642 Guyenet 2015 Neural control of breathing and CO2]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1080,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev5",
+			"type": "text",
+			"text": "[[P26407790 Vancampfort 2015 Metabolic syndrome in severe mental illness]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1260,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev6",
+			"type": "text",
+			"text": "[[P26997174 Stockwell 2016 Moderate drinkers and mortality]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1440,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev7",
+			"type": "text",
+			"text": "[[P28137247 Jacka 2017 SMILES dietary improvement trial]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1620,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "g2",
+			"type": "group",
+			"label": "Most-cited evidence",
+			"x": 920,
+			"y": 310,
+			"width": 420,
+			"height": 1470
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g0",
+			"toSide": "top"
+		},
+		{
+			"id": "e1",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g1",
+			"toSide": "top"
+		},
+		{
+			"id": "e2",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g2",
+			"toSide": "top"
+		}
+	]
+}

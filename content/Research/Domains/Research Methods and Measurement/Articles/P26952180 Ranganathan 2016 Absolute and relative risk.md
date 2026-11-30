@@ -65,10 +65,8 @@ Reporting only a relative reduction can flatter a small absolute benefit, which 
 
 ## Used by
 
+- [[Association versus individual prediction]]
 - [[Effect sizes and uncertainty]]
-- [[Lesson - Effect sizes and uncertainty]]
-- [[Module 01 - Research Methods and Evidence Literacy]]
-- [[Practice and Synthesis Exercises]]
 
 ## Working notes
 

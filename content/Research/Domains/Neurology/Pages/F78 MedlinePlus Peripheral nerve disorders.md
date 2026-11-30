@@ -47,3 +47,9 @@ Symptoms described include weakness, aching, and tingling, numbness or pain that
 
 A consumer health overview. It aggregates a heterogeneous group of conditions and does not rank causes by frequency.
 ^f78-limit
+
+## Used by
+
+- [[EEG and other diagnostics]]
+- [[History and localisation]]
+- [[Peripheral neuropathy and neuromuscular disease]]

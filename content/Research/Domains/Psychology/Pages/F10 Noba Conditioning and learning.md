@@ -52,6 +52,9 @@ Educational overview written for a general audience; it simplifies and does not 
 ## Used by
 
 - [[Learning and conditioning]]
+- [[Motivation and reward]]
+- [[OCD and related constructs]]
+- [[Procedural memory and habit]]
 
 ## Working notes
 

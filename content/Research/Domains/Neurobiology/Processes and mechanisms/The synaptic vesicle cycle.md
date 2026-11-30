@@ -49,4 +49,4 @@ This note details the release step of [[Synapses and plasticity]] and the supply
 ## Detailed lesson
 
 - [[Lesson - The synaptic vesicle cycle]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 02 - Neurobiology|Neurobiology]]
+- Module: [[Module 06 - Neurobiology|Neurobiology]]

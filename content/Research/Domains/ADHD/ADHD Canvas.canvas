@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## ADHD\n\nCondition hub: ADHD heterogeneity, competing cognitive accounts, rater-dependent measurement, and the shape of the treatment evidence.\n\n[[ADHD Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## ADHD\n\nCondition hub: ADHD heterogeneity, competing cognitive accounts, rater-dependent measurement, and the shape of the treatment evidence.\n\n[[ADHD Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 1800,
@@ -61,13 +61,33 @@
 			"color": "#FF8FA3"
 		},
 		{
+			"id": "t0_5",
+			"type": "text",
+			"text": "**[[Emotional impulsivity and rejection sensitivity in ADHD]]**\n*framework* - 7 sources\n\nEmotional dysregulation and emotional impulsivity in ADHD, how they are measured, what medication trials show, and how thin the evidence is behind the popular label rejection sensitive dysphoria.",
+			"x": 30,
+			"y": 1694,
+			"width": 360,
+			"height": 250,
+			"color": "#FF8FA3"
+		},
+		{
+			"id": "t0_6",
+			"type": "text",
+			"text": "**[[Adult-onset versus late-identified ADHD trajectories]]**\n*framework* - 7 sources\n\nBirth-cohort findings of apparent adult-onset ADHD and the competing accounts: missed childhood symptoms, recall and informant effects, substance use and mimicking conditions.",
+			"x": 30,
+			"y": 2004,
+			"width": 360,
+			"height": 250,
+			"color": "#FF8FA3"
+		},
+		{
 			"id": "g0",
 			"type": "group",
 			"label": "Constructs and assessment",
 			"x": 0,
 			"y": 310,
 			"width": 420,
-			"height": 1364
+			"height": 1984
 		},
 		{
 			"id": "t1_0",
@@ -100,13 +120,33 @@
 			"color": "#FF8FA3"
 		},
 		{
+			"id": "t1_3",
+			"type": "text",
+			"text": "**[[Time perception, delay aversion and temporal discounting]]**\n*theory* - 9 sources\n\nAccounts that tie ADHD to a stronger pull of immediate rewards and to less accurate, less precise timing, with the meta-analytic effect sizes and how they sit beside the executive and reinforcement accounts.",
+			"x": 490,
+			"y": 1194,
+			"width": 360,
+			"height": 274,
+			"color": "#FF8FA3"
+		},
+		{
+			"id": "t1_4",
+			"type": "text",
+			"text": "**[[Sleep delay and circadian phase shift in ADHD]]**\n*mechanism* - 8 sources\n\nLater sleep timing and delayed circadian markers in ADHD, what actigraphy and polysomnography show, how stimulants affect sleep, and what the designs can say about causation.",
+			"x": 490,
+			"y": 1528,
+			"width": 360,
+			"height": 250,
+			"color": "#FF8FA3"
+		},
+		{
 			"id": "g1",
 			"type": "group",
 			"label": "Accounts",
 			"x": 460,
 			"y": 310,
 			"width": 420,
-			"height": 864
+			"height": 1508
 		},
 		{
 			"id": "t2_0",
@@ -149,18 +189,28 @@
 			"color": "#FF8FA3"
 		},
 		{
+			"id": "t2_4",
+			"type": "text",
+			"text": "**[[Environmental scaffolding, coaching and occupational accommodations]]**\n*framework* - 7 sources\n\nWhat the evidence shows for non-drug supports in adult ADHD beyond CBT - coaching, organisational skills training and workplace or educational accommodations - and what is untested.",
+			"x": 950,
+			"y": 1432,
+			"width": 360,
+			"height": 250,
+			"color": "#FF8FA3"
+		},
+		{
 			"id": "g2",
 			"type": "group",
 			"label": "Evidence",
 			"x": 920,
 			"y": 310,
 			"width": 420,
-			"height": 1102
+			"height": 1412
 		},
 		{
 			"id": "ev0",
 			"type": "text",
-			"text": "[[P20410727 Sonuga-Barke 2010 Beyond the dual pathway]]\nabstract checked - cited by 6 topics here",
+			"text": "[[P20410727 Sonuga-Barke 2010 Beyond the dual pathway]]\nabstract checked - cited by 7 topics here",
 			"x": 1410,
 			"y": 360,
 			"width": 360,
@@ -170,7 +220,7 @@
 		{
 			"id": "ev1",
 			"type": "text",
-			"text": "[[P41297970 Gosling 2025 Umbrella review of ADHD interventions]]\nabstract checked - cited by 3 topics here",
+			"text": "[[P38384667 Tripp 2024 Dopamine transfer deficit in ADHD]]\nabstract checked - cited by 3 topics here",
 			"x": 1410,
 			"y": 540,
 			"width": 360,
@@ -180,29 +230,29 @@
 		{
 			"id": "ev2",
 			"type": "text",
-			"text": "[[F86 NIMH ADHD]]\neducational page - cited by 3 topics here",
+			"text": "[[P41297970 Gosling 2025 Umbrella review of ADHD interventions]]\nfull text checked - cited by 3 topics here",
 			"x": 1410,
 			"y": 720,
 			"width": 360,
-			"height": 96,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev3",
 			"type": "text",
-			"text": "[[P36912839 Vandewouw 2023 Replicable transdiagnostic brain subgroups]]\nabstract checked - cited by 2 topics here",
+			"text": "[[F86 NIMH ADHD]]\neducational page - cited by 3 topics here",
 			"x": 1410,
-			"y": 876,
+			"y": 924,
 			"width": 360,
-			"height": 120,
+			"height": 96,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev4",
 			"type": "text",
-			"text": "[[P38180045 Lewczuk 2024 ADHD screener across 42 countries]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P15950006 Willcutt 2005 Executive function theory of ADHD]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
-			"y": 1056,
+			"y": 1080,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -210,9 +260,9 @@
 		{
 			"id": "ev5",
 			"type": "text",
-			"text": "[[P38384667 Tripp 2024 Dopamine transfer deficit in ADHD]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P23062355 Metin 2012 Event rate effects in ADHD]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
-			"y": 1236,
+			"y": 1260,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -220,9 +270,9 @@
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[P15950006 Willcutt 2005 Executive function theory of ADHD]]\nabstract checked - cited by 1 topic here",
+			"text": "[[P36912839 Vandewouw 2023 Replicable transdiagnostic brain subgroups]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
-			"y": 1416,
+			"y": 1440,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -230,9 +280,9 @@
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[P21382538 Lee 2011 Childhood ADHD and later substance use]]\nabstract checked - cited by 1 topic here",
+			"text": "[[P38180045 Lewczuk 2024 ADHD screener across 42 countries]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
-			"y": 1596,
+			"y": 1620,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -244,7 +294,7 @@
 			"x": 1380,
 			"y": 310,
 			"width": 420,
-			"height": 1446
+			"height": 1470
 		}
 	],
 	"edges": [

@@ -54,4 +54,4 @@ Layer and column structure connects cellular organisation in [[Neurons and glia]
 ## Detailed lesson
 
 - [[Lesson - Cortical layers and columns]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 11 - Neuroanatomy and Systems Neuroscience|Neuroanatomy and Systems Neuroscience]]
+- Module: [[Module 08 - Neuroanatomy and Systems Neuroscience|Neuroanatomy and Systems Neuroscience]]

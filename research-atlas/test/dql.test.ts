@@ -116,7 +116,10 @@ test("source selection excludes templates and unrelated notes", () => {
   }
   const templates = selectRows(rows, "Research/Templates")
   assert.equal(templates.length, 4, "the four note templates live in their own folder")
-  assert.ok(templates.some((row) => row.note_type === "source"), "a template carries the source tag")
+  assert.ok(
+    templates.some((row) => row.note_type === "source"),
+    "a template carries the source tag",
+  )
 })
 
 test("reading-queue query matches authored queue semantics", () => {
@@ -124,9 +127,7 @@ test("reading-queue query matches authored queue semantics", () => {
     `TABLE WITHOUT ID file.link AS Source, queue_tier AS Queue FROM ${SOURCES_FROM} WHERE reading_status = "queued" SORT queue_tier ASC, year DESC, file.name ASC`,
   )
   const results = evaluateQuery(query, selectRows(rows, query.source ?? query.from))
-  const expected = selectRows(rows, SOURCES).filter(
-    (row) => row.reading_status === "queued",
-  )
+  const expected = selectRows(rows, SOURCES).filter((row) => row.reading_status === "queued")
   assert.equal(results.length, expected.length)
   assert.ok(results.length > 0)
   const core = evaluateQuery(
@@ -135,17 +136,12 @@ test("reading-queue query matches authored queue semantics", () => {
     ),
     selectRows(rows, SOURCES),
   )
-  assert.equal(
-    core.length,
-    expected.filter((row) => row.queue_tier === "core").length,
-  )
+  assert.equal(core.length, expected.filter((row) => row.queue_tier === "core").length)
 })
 
 test("array membership, flatten and grouping agree with the metadata", () => {
   const adhd = evaluateQuery(
-    parseQuery(
-      `TABLE file.link AS Source FROM ${SOURCES_FROM} WHERE contains(condition, "adhd")`,
-    ),
+    parseQuery(`TABLE file.link AS Source FROM ${SOURCES_FROM} WHERE contains(condition, "adhd")`),
     selectRows(rows, SOURCES),
   )
   const manualAdhd = selectRows(rows, SOURCES).filter((row) =>
@@ -194,10 +190,7 @@ test("flatten aliases shadow same-named fields and grouped tables keep their key
   const multiValueGroups = groups.filter((group) =>
     (group.rows as QueryRow[]).some((row) => row.file.slug === multiValueNote.file.slug),
   )
-  assert.equal(
-    multiValueGroups.length,
-    (multiValueNote.condition as unknown[]).length,
-  )
+  assert.equal(multiValueGroups.length, (multiValueNote.condition as unknown[]).length)
   assert.ok(!keys.some((key) => key.includes(",")), "group keys stay scalar")
 
   const sourcesWithCondition = selectRows(rows, SOURCES).filter((row) => {
@@ -215,7 +208,10 @@ test("flatten aliases shadow same-named fields and grouped tables keep their key
 
   const keyColumn = groupKeyColumn(query)
   assert.equal(keyColumn?.label, "Condition")
-  assert.equal(groupKeyColumn(parseQuery(`TABLE key AS K FROM ${SOURCES_FROM} GROUP BY domain`)), null)
+  assert.equal(
+    groupKeyColumn(parseQuery(`TABLE key AS K FROM ${SOURCES_FROM} GROUP BY domain`)),
+    null,
+  )
 })
 
 test("grouped counts use distinct values for shared citations", () => {
@@ -264,14 +260,19 @@ test("comparison against an empty field does not match", () => {
     assert.ok(Number(row.source_count) <= 1)
     assert.ok(row.source_count != null, "empty metadata stays out of range comparisons")
   }
-  assert.ok(!results.some((row) => (row.file as { slug: string }).slug === "research/topics/unsourced"))
+  assert.ok(
+    !results.some((row) => (row.file as { slug: string }).slug === "research/topics/unsourced"),
+  )
 })
 
 test("clauses apply in authored order", () => {
   const flattenThenWhere = parseQuery(
     `TABLE file.link AS Source FROM ${SOURCES_FROM} FLATTEN condition AS Item WHERE Item`,
   )
-  const afterFlatten = evaluateQuery(flattenThenWhere, selectRows(rows, flattenThenWhere.source ?? flattenThenWhere.from))
+  const afterFlatten = evaluateQuery(
+    flattenThenWhere,
+    selectRows(rows, flattenThenWhere.source ?? flattenThenWhere.from),
+  )
   assert.equal(
     afterFlatten.length,
     selectRows(rows, SOURCES).reduce(
@@ -310,16 +311,16 @@ test("clauses apply in authored order", () => {
     "a WHERE before FLATTEN keeps whole rows, which then expand one row per value",
   )
   const allowed = new Set(
-    matchedSources.flatMap((row) => (row.condition as unknown[]).map((v) => String(v).toLowerCase())),
+    matchedSources.flatMap((row) =>
+      (row.condition as unknown[]).map((v) => String(v).toLowerCase()),
+    ),
   )
   for (const row of beforeFlattenRows) {
     // A source that lists two conditions appears once per value, so the kept
     // values are the conditions of the rows that matched.
     assert.ok(allowed.has(String(row.Item).toLowerCase()))
   }
-  assert.ok(
-    beforeFlattenRows.some((row) => String(row.Item).toLowerCase() === "adhd"),
-  )
+  assert.ok(beforeFlattenRows.some((row) => String(row.Item).toLowerCase() === "adhd"))
 })
 
 test("flatten skips null and empty list elements", () => {
@@ -335,7 +336,11 @@ test("flatten skips null and empty list elements", () => {
       slug: "research/sources/mixed",
       relativePath: "Research/Sources/Mixed.md",
       title: "Mixed",
-      frontmatter: { note_type: "source", tags: ["research/source"], condition: [null, "", "adhd"] },
+      frontmatter: {
+        note_type: "source",
+        tags: ["research/source"],
+        condition: [null, "", "adhd"],
+      },
     }),
     toQueryRow({
       slug: "research/sources/scalar",
@@ -346,10 +351,7 @@ test("flatten skips null and empty list elements", () => {
   ]
   const results = evaluateQuery(query, selectRows(synthetic, query.from))
   assert.equal(results.length, 2, "an empty list contributes no rows and blanks are skipped")
-  assert.deepEqual(
-    results.map((row) => String(row.Item)).sort(),
-    ["adhd", "cptsd"],
-  )
+  assert.deepEqual(results.map((row) => String(row.Item)).sort(), ["adhd", "cptsd"])
 })
 
 test("unsupported query shapes fail loudly instead of guessing", () => {
@@ -359,7 +361,8 @@ test("unsupported query shapes fail loudly instead of guessing", () => {
   }, /unsupported function bar/)
   assert.throws(() => parseQuery("CALENDAR something"))
   assert.throws(() => parseQuery('TABLE x FROM "a" FLATTEN length(condition)'), /requires an alias/)
-  assert.throws(() => parseQuery('TABLE x FROM "a" GROUP BY condition SORT condition ASC LIMIT 5'))
+  assert.throws(() => parseQuery('TABLE x FROM "a" GROUP BY condition LIMIT'), /LIMIT/)
+  assert.throws(() => parseQuery('TABLE x FROM "a" LIMIT 2.5'), /LIMIT/)
   assert.throws(
     () => parseQuery(`TABLE x WHERE note_type = "lesson" FROM ${SOURCES_FROM}`),
     /FROM must come before/,
@@ -369,7 +372,11 @@ test("unsupported query shapes fail loudly instead of guessing", () => {
 test("FROM sources combine tags, folders, negation and grouping as Dataview does", () => {
   const synthetic = [
     { slug: "a", relativePath: "Research/Domains/X/Articles/A.md", tags: ["research/source"] },
-    { slug: "b", relativePath: "Research/Domains/X/Pages/B.md", tags: ["Research/Source/educational"] },
+    {
+      slug: "b",
+      relativePath: "Research/Domains/X/Pages/B.md",
+      tags: ["Research/Source/educational"],
+    },
     { slug: "c", relativePath: "Research/Templates/C.md", tags: ["research/source"] },
     { slug: "d", relativePath: "Research/Domains/X/Topic D.md", tags: ["research/topic"] },
   ].map((n) => toQueryRow({ ...n, title: n.slug, frontmatter: { tags: n.tags } }))
@@ -379,10 +386,13 @@ test("FROM sources combine tags, folders, negation and grouping as Dataview does
       .sort()
   assert.deepEqual(pick(SOURCES_FROM), ["a", "b"], "nested tags match, case-insensitively")
   assert.deepEqual(pick('#research/topic OR "Research/Templates"'), ["c", "d"])
-  assert.deepEqual(pick('-(#research/source OR #research/topic)'), [])
+  assert.deepEqual(pick("-(#research/source OR #research/topic)"), [])
   assert.deepEqual(pick('"Research/Domains" AND -#research/topic'), ["a", "b"])
-  assert.deepEqual(parseSource('"Research/Learning"'), { kind: "folder", path: "Research/Learning" })
-  assert.throws(() => parseSource('#a AND'), /unsupported FROM/)
+  assert.deepEqual(parseSource('"Research/Learning"'), {
+    kind: "folder",
+    path: "Research/Learning",
+  })
+  assert.throws(() => parseSource("#a AND"), /unsupported FROM/)
 })
 
 test("negation, flatten-in-place, join and date follow Dataview", () => {
@@ -404,4 +414,94 @@ test("negation, flatten-in-place, join and date follow Dataview", () => {
   assert.equal(evaluateExpression(parseExpression("join(condition)"), row), "adhd, autism")
   assert.equal(run('LIST WHERE reviewed < date("2026-01-01")').length, 1)
   assert.equal(run('LIST WHERE reviewed < date("2025-06-01")').length, 0)
+})
+
+function linked(
+  relativePath: string,
+  frontmatter: Record<string, unknown>,
+  outlinks: string[] = [],
+): QueryRow {
+  const slug = relativePath.replace(/\.md$/, "").toLowerCase().replace(/ /g, "-")
+  return toQueryRow({
+    slug,
+    relativePath,
+    title: String(frontmatter.title ?? relativePath),
+    frontmatter,
+    outlinks: outlinks.map((target) => ({
+      slug: target.replace(/\.md$/, "").toLowerCase().replace(/ /g, "-"),
+      title: target.split("/").pop()!.replace(/\.md$/, ""),
+      path: target,
+    })),
+  })
+}
+
+const LESSON_A = "Research/Learning/Lessons/M02 Neurobiology/Lesson - Synapses.md"
+const LESSON_B = "Research/Learning/Lessons/M02 Neurobiology/Lesson - Synapses II.md"
+const linkedRows = [
+  linked(
+    "Research/Domains/Neurobiology/Cells/Synapse.md",
+    { note_type: "topic", title: "Synapse" },
+    ["Research/Domains/Neurobiology/Articles/P1 Paper.md", LESSON_A, LESSON_B],
+  ),
+  linked("Research/Domains/Neurobiology/Cells/Glia.md", { note_type: "topic", title: "Glia" }, [
+    "Research/Domains/Neurobiology/Articles/P1 Paper.md",
+  ]),
+  linked("Research/Domains/Neurobiology/Cells/Axon.md", { note_type: "topic", title: "Axon" }),
+]
+
+test("LIMIT keeps the first n rows after sorting, as Dataview does", () => {
+  const query = parseQuery(
+    `TABLE WITHOUT ID file.link AS Topic FROM #research/topic WHERE note_type = "topic" SORT year DESC, file.name ASC\nLIMIT 2`,
+  )
+  assert.deepEqual(query.steps.at(-1), { kind: "limit", count: 2 })
+  const results = evaluateQuery(parseQuery(`LIST SORT file.name ASC LIMIT 2`), linkedRows)
+  assert.deepEqual(
+    results.map((row) => (row.file as { name: string }).name),
+    ["Axon", "Glia"],
+  )
+  assert.throws(() => parseQuery(`LIST LIMIT many`), /LIMIT/)
+  assert.throws(() => parseQuery(`LIST LIMIT -1`), /LIMIT/)
+})
+
+test("filter() with a one-parameter lambda selects list items by their properties", () => {
+  const column = parseExpression(`filter(file.outlinks, (l) => contains(l.path, "/Lessons/"))`)
+  const lessons = evaluateExpression(column, linkedRows[0]!) as { path: string }[]
+  assert.deepEqual(
+    lessons.map((link) => link.path),
+    [LESSON_A, LESSON_B],
+  )
+  assert.deepEqual(evaluateExpression(column, linkedRows[1]!), [])
+  assert.deepEqual(evaluateExpression(column, linkedRows[2]!), [])
+
+  const bare = parseExpression(`filter(file.outlinks, l => contains(l.path, "/Articles/"))`)
+  assert.equal((evaluateExpression(bare, linkedRows[0]!) as unknown[]).length, 1)
+
+  const untaught = evaluateQuery(
+    parseQuery(
+      `LIST WHERE note_type = "topic" AND length(filter(file.outlinks, (l) => contains(l.path, "/Lessons/"))) = 0 SORT file.name ASC`,
+    ),
+    linkedRows,
+  )
+  assert.deepEqual(
+    untaught.map((row) => (row.file as { name: string }).name),
+    ["Axon", "Glia"],
+  )
+})
+
+test("lambdas stay a narrow form: only as filter()'s predicate, one parameter", () => {
+  assert.throws(
+    () => parseExpression(`(l) => l.path`),
+    /lambda|=>|unsupported|trailing|unexpected/i,
+  )
+  assert.throws(() => parseExpression(`contains(file.outlinks, (l) => l.path)`), /filter/)
+  assert.throws(() => parseExpression(`filter(file.outlinks, (a, b) => a)`), /one parameter/)
+  assert.throws(() => parseExpression(`filter(file.outlinks, "x")`), /lambda/)
+  assert.throws(() => parseExpression(`filter(file.outlinks)`), /filter/)
+})
+
+test("file.outlinks and file.inlinks are link values with a vault path", () => {
+  const row = linkedRows[0]!
+  assert.equal(row.file.outlinks.length, 3)
+  assert.equal(row.file.outlinks[1]!.path, LESSON_A)
+  assert.deepEqual(row.file.inlinks, [])
 })

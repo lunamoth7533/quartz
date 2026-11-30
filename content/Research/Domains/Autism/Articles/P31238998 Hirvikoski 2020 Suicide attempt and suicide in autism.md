@@ -60,9 +60,9 @@ Registers capture diagnosed autism and attempts that reached care, so undiagnose
 
 ## Used by
 
+- [[Autism in girls and women]]
 - [[Co-occurring conditions in autism]]
 - [[Suicide and self-harm]]
-- [[Autism in girls and women]]
 
 ## Working notes
 

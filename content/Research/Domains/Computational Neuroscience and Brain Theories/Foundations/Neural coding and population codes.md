@@ -27,7 +27,7 @@ Neural coding asks how stimulus or movement variables are represented in neurona
 
 **Timing matters at the synapse.** Relative spike timing can carry information that rate averages out, and it has functional consequences: presynaptic-then-postsynaptic spiking within about 50 ms favours long-term potentiation while the reverse order favours depression, so the relative timing of spikes is consequential rather than incidental. That spike-timing-dependent plasticity is the mechanistic basis for temporal-coding claims. [[P21779718 Bliss 2011 Long-term potentiation and depression#^p21779718-timing|Long-term potentiation and depression]] [[P21779718 Bliss 2011 Long-term potentiation and depression#^p21779718-properties|Long-term potentiation and depression]]
 
-**Population descriptions.** Analysing motor cortex population activity during reaching as a dynamical system showed that it occupies a low-dimensional space, and that preparatory and movement-related activity formed distinct trajectories that single-neuron rates did not capture well; the work is a primary analysis of primate recordings. [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-population|Neural population dynamics]] [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-trajectory|Neural population dynamics]] [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-limit|Neural population dynamics]]
+**Population descriptions.** Analysing motor cortex population activity during reaching as a dynamical system showed rotational dynamics in condition-averaged activity, with the rotation following from the preparatory state and not reproduced by tuning-based single-neuron models; the work is a primary analysis of primate recordings. [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-population|Neural population dynamics]] [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-trajectory|Neural population dynamics]] [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-limit|Neural population dynamics]]
 
 **Population codes changed the unit of explanation.** Because trajectories in a low-dimensional population space carry the behaviourally relevant structure - including preparatory states without movement - some computations are properties of the population that no single-neuron tuning curve captures. That does not abolish single-neuron work; it bounds it, the way the levels-of-analysis article describes: single-cell physiology answers some questions, population description answers others, and the translation needs a model. [[P22722855 Churchland 2012 Neural population dynamics#^p22722855-trajectory|Neural population dynamics]] [[Levels of analysis]]
 
@@ -41,6 +41,8 @@ Coding properties are established by recording in animals and by human electroph
 
 ## Connections
 
+- [[Information theory - entropy, mutual information and divergence]] - the measures (entropy, mutual information) used to quantify what a population response carries, and their estimation bias.
+
 This note is the representational counterpart to [[Dynamical systems models]] and connects to [[Levels of analysis]].
 
 **Cross-domain connection (curation).** Timing-based coding connects to the plasticity literature - spike-timing-dependent rules give timing functional consequences - and the identifiability article supplies the caution that competing codes can fit the same recordings. [[Long-term potentiation and depression]] [[Model comparison and identifiability]]
@@ -52,4 +54,4 @@ This note is the representational counterpart to [[Dynamical systems models]] an
 ## Detailed lesson
 
 - [[Lesson - Neural coding and population codes]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 14 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]
+- Module: [[Module 12 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]

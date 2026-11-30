@@ -61,4 +61,4 @@ Why can a drug's clinical effect appear before or after its concentration peaks?
 ## Detailed lesson
 
 - [[Lesson - Half-life and steady state]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 05 - Pharmacology|Pharmacology]]
+- Module: [[Module 16 - Pharmacology|Pharmacology]]

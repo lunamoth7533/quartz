@@ -61,6 +61,7 @@ No average worsening at one time point does not rule out transient worsening for
 ## Used by
 
 - [[Phase-based trauma therapy evidence]]
+- [[Argument - Does trauma therapy need a stabilization phase]]
 
 ## Working notes
 

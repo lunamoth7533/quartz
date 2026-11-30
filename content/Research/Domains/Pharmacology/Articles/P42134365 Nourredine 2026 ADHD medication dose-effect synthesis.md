@@ -59,8 +59,10 @@ Aggregate dose-response curves cannot set a dose for an individual, and no titra
 
 ## Used by
 
-- [[Efficacy versus tolerability]]
 - [[ADHD medication evidence]]
+- [[Efficacy versus tolerability]]
+- [[Stimulant and non-stimulant mechanisms]]
+- [[Trial endpoints, benefit and harms]]
 
 ## Working notes
 

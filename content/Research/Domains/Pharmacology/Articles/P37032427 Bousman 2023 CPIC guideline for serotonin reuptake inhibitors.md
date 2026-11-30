@@ -60,6 +60,7 @@ Guidance on how to act on a genotype result answers a different question from wh
 
 ## Used by
 
+- [[Drug-drug interactions and metabolic pathways]]
 - [[Pharmacogenomics]]
 
 ## Working notes

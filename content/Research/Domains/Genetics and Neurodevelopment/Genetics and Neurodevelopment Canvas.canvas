@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Genetics and Neurodevelopment\n\nDomain hub: genetic architecture and measurement, and the developmental programme that builds the nervous system.\n\n[[Genetics and Neurodevelopment Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Genetics and Neurodevelopment\n\nDomain hub: genetic architecture and measurement, and the developmental programme that builds the nervous system.\n\n[[Genetics and Neurodevelopment Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 1730,
@@ -53,51 +53,51 @@
 		{
 			"id": "t0_4",
 			"type": "text",
-			"text": "**[[Polygenic scores and prediction]]**\n*method* - 8 sources\n\nWhat a polygenic score estimates, how it is validated, and the boundary between group-level research use and individual prediction.",
+			"text": "**[[Polygenic scores - methods, prediction and limits]]**\n*method* - 15 sources\n\nHow polygenic scores are built from genome-wide association results, what they predict for groups and for individuals, why they transfer poorly across ancestries, and the inferential limits on reading them.",
 			"x": 30,
 			"y": 1336,
 			"width": 360,
-			"height": 202,
+			"height": 274,
 			"color": "#43C6D6"
 		},
 		{
 			"id": "t0_5",
 			"type": "text",
-			"text": "**[[Gene-environment interplay and epigenetics]]**\n*framework* - 9 sources\n\nInteraction, correlation and epigenetic marks: how environmental and genetic influences combine, and what the evidence does and does not show.",
+			"text": "**[[Gene-environment interplay and epigenetics]]**\n*framework* - 13 sources\n\nGene-environment correlation and interaction, environment as a measured exposure, and epigenetic mechanisms: how genetic and environmental influences combine, and the limits of the evidence.",
 			"x": 30,
-			"y": 1598,
+			"y": 1670,
 			"width": 360,
-			"height": 226,
+			"height": 250,
 			"color": "#43C6D6"
 		},
 		{
 			"id": "t0_6",
 			"type": "text",
-			"text": "**[[Genes, environment and polygenic risk]]**\n*framework* - 13 sources\n\nCommon variants, genome-wide association, polygenic scores, fine-mapping and gene-environment interplay as the actual methods behind inheritance claims.",
+			"text": "**[[Heritability and twin studies]]**\n*method* - 8 sources\n\nWhat heritability means and does not mean, how twin and family designs estimate it, the estimates for bipolar disorder, ADHD, autism and PTSD, and why measured variants explain less than twin studies suggest.",
 			"x": 30,
-			"y": 1884,
+			"y": 1980,
 			"width": 360,
-			"height": 202,
+			"height": 250,
 			"color": "#43C6D6"
 		},
 		{
 			"id": "t0_7",
 			"type": "text",
-			"text": "**[[Genetic inference and polygenic scores]]**\n*method* - 6 sources\n\nHow polygenic scores are built and validated, why transfer across populations is limited, and what individual-level inference they cannot support.",
+			"text": "**[[Copy number variants and synaptic gene networks]]**\n*mechanism* - 6 sources\n\nRecurrent deletions and duplications that raise risk across several neurodevelopmental and psychiatric disorders, and the synaptic and chromatin pathways where rare-variant genes converge.",
 			"x": 30,
-			"y": 2146,
+			"y": 2290,
 			"width": 360,
-			"height": 226,
+			"height": 250,
 			"color": "#43C6D6"
 		},
 		{
 			"id": "t0_8",
 			"type": "text",
-			"text": "**[[Heritability and twin studies]]**\n*method* - 8 sources\n\nWhat heritability means and does not mean, how twin and family designs estimate it, the estimates for bipolar disorder, ADHD, autism and PTSD, and why measured variants explain less than twin studies suggest.",
+			"text": "**[[Cross-disorder genetic pleiotropy]]**\n*framework* - 4 sources\n\nWhat Psychiatric Genomics Consortium cross-disorder analyses show about shared genetic risk, and what shared heritability does and does not say about shared mechanisms.",
 			"x": 420,
 			"y": 360,
 			"width": 360,
-			"height": 250,
+			"height": 226,
 			"color": "#43C6D6"
 		},
 		{
@@ -107,7 +107,7 @@
 			"x": 0,
 			"y": 310,
 			"width": 810,
-			"height": 2102
+			"height": 2270
 		},
 		{
 			"id": "t1_0",
@@ -142,11 +142,21 @@
 		{
 			"id": "t1_3",
 			"type": "text",
-			"text": "**[[Sensitive periods]]**\n*process* - 3 sources\n\nWindows of heightened experience-dependent plasticity, the circuit mechanisms that open and close them, and the limits of the evidence.",
+			"text": "**[[Sensitive periods]]**\n*process* - 10 sources\n\nWindows of heightened experience-dependent plasticity, the circuit mechanisms that open and close them, and the limits of the evidence.",
 			"x": 880,
 			"y": 1122,
 			"width": 360,
 			"height": 202,
+			"color": "#43C6D6"
+		},
+		{
+			"id": "t1_4",
+			"type": "text",
+			"text": "**[[Single-cell transcriptomics and developmental timing]]**\n*method* - 5 sources\n\nHow single-cell and single-nucleus RNA sequencing of developing and adult human brain is used to map risk genes to cell types and developmental windows, and where the method stops.",
+			"x": 880,
+			"y": 1384,
+			"width": 360,
+			"height": 250,
 			"color": "#43C6D6"
 		},
 		{
@@ -156,12 +166,12 @@
 			"x": 850,
 			"y": 310,
 			"width": 420,
-			"height": 1054
+			"height": 1364
 		},
 		{
 			"id": "ev0",
 			"type": "text",
-			"text": "[[P29844615 Schaid 2018 Fine-mapping]]\nfull text checked - cited by 6 topics here",
+			"text": "[[P29844615 Schaid 2018 Fine-mapping]]\nfull text checked - cited by 5 topics here",
 			"x": 1340,
 			"y": 360,
 			"width": 360,
@@ -171,21 +181,21 @@
 		{
 			"id": "ev1",
 			"type": "text",
-			"text": "[[F67 NHGRI GWAS fact sheet]]\neducational page - cited by 6 topics here",
+			"text": "[[P21042938 Stiles 2010 Basics of brain development]]\nfull text checked - cited by 4 topics here",
 			"x": 1340,
 			"y": 540,
 			"width": 360,
-			"height": 96,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev2",
 			"type": "text",
-			"text": "[[P21042938 Stiles 2010 Basics of brain development]]\nabstract checked - cited by 5 topics here",
+			"text": "[[F67 NHGRI GWAS fact sheet]]\neducational page - cited by 4 topics here",
 			"x": 1340,
-			"y": 696,
+			"y": 744,
 			"width": 360,
-			"height": 120,
+			"height": 96,
 			"color": "#6E7787"
 		},
 		{
@@ -193,7 +203,7 @@
 			"type": "text",
 			"text": "[[P19794405 Tau 2010 Normal development of brain circuits]]\nfull text checked - cited by 3 topics here",
 			"x": 1340,
-			"y": 876,
+			"y": 900,
 			"width": 360,
 			"height": 144,
 			"color": "#6E7787"
@@ -201,29 +211,29 @@
 		{
 			"id": "ev4",
 			"type": "text",
-			"text": "[[F68 NHGRI Polygenic risk scores]]\neducational page - cited by 3 topics here",
+			"text": "[[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis]]\nabstract checked - cited by 2 topics here",
 			"x": 1340,
-			"y": 1080,
+			"y": 1104,
 			"width": 360,
-			"height": 96,
+			"height": 120,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev5",
 			"type": "text",
-			"text": "[[F69 NHGRI Epigenomics fact sheet]]\neducational page - cited by 3 topics here",
+			"text": "[[P40469813 Malwade 2025 CNV cell types and developmental periods]]\nabstract checked - cited by 2 topics here",
 			"x": 1340,
-			"y": 1236,
+			"y": 1284,
 			"width": 360,
-			"height": 96,
+			"height": 120,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis]]\nabstract checked - cited by 2 topics here",
+			"text": "[[F117 Neuroscience Online genetics and neuronal disease]]\neducational page - cited by 2 topics here",
 			"x": 1340,
-			"y": 1392,
+			"y": 1464,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -231,11 +241,11 @@
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[F117 Neuroscience Online genetics and neuronal disease]]\neducational page - cited by 2 topics here",
+			"text": "[[F66 NHGRI Genomics fact sheet]]\neducational page - cited by 2 topics here",
 			"x": 1340,
-			"y": 1572,
+			"y": 1644,
 			"width": 360,
-			"height": 120,
+			"height": 96,
 			"color": "#6E7787"
 		},
 		{
@@ -245,7 +255,7 @@
 			"x": 1310,
 			"y": 310,
 			"width": 420,
-			"height": 1422
+			"height": 1470
 		}
 	],
 	"edges": [

@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Pharmacology\n\nDomain hub: drug exposure, target action, adaptation, safety principles, drug classes and how treatment evidence is measured.\n\n[[Pharmacology Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Pharmacology\n\nDomain hub: drug exposure, target action, adaptation, safety principles, drug classes and how treatment evidence is measured.\n\n[[Pharmacology Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 3040,
@@ -41,13 +41,23 @@
 			"color": "#F07A3C"
 		},
 		{
+			"id": "t0_3",
+			"type": "text",
+			"text": "**[[Drug-drug interactions and metabolic pathways]]**\n*mechanism* - 12 sources\n\nHow one drug changes the exposure to, or effect of, another through enzyme inhibition and induction, renal handling of lithium, serotonin toxicity and QT prolongation, read as mechanisms and not as prescribing rules.",
+			"x": 30,
+			"y": 1170,
+			"width": 360,
+			"height": 274,
+			"color": "#F07A3C"
+		},
+		{
 			"id": "g0",
 			"type": "group",
 			"label": "Exposure",
 			"x": 0,
 			"y": 310,
 			"width": 420,
-			"height": 840
+			"height": 1174
 		},
 		{
 			"id": "t1_0",
@@ -62,7 +72,7 @@
 		{
 			"id": "t1_1",
 			"type": "text",
-			"text": "**[[Target binding and dose-response]]**\n*mechanism* - 7 sources\n\nAffinity, efficacy and potency: what binding measurements establish and what they leave open.",
+			"text": "**[[Target binding and dose-response]]**\n*mechanism* - 12 sources\n\nAffinity, efficacy and potency: what binding measurements establish and what they leave open.",
 			"x": 490,
 			"y": 598,
 			"width": 360,
@@ -231,21 +241,21 @@
 		{
 			"id": "t2_14",
 			"type": "text",
-			"text": "**[[Anticonvulsant mood stabilisers]]**\n*framework* - 11 sources\n\nValproate, carbamazepine and lamotrigine in bipolar disorder: a group defined by use rather than mechanism, their different phase and polarity profiles, pregnancy and skin-reaction risks, and lithium as the comparator.",
+			"text": "**[[Anticonvulsant mood stabilisers]]**\n*framework* - 11 sources\n\nThe psychiatric evidence for valproate, lamotrigine and carbamazepine as mood stabilisers in bipolar disorder: a group defined by use, their different phase and polarity profiles, candidate mood mechanisms, lithium as the comparator, and how the class's pregnancy and skin risks bear on bipolar use.",
 			"x": 1340,
 			"y": 2268,
 			"width": 360,
-			"height": 250,
+			"height": 298,
 			"color": "#F07A3C"
 		},
 		{
 			"id": "t2_15",
 			"type": "text",
-			"text": "**[[Antiseizure medications]]**\n*framework* - 12 sources\n\nDrugs that suppress seizures by damping neuronal excitability: their mechanism families, their uses in epilepsy and in bipolar disorder, anxiety and pain, and the class-level risks in pregnancy, skin, mood and behaviour.",
+			"text": "**[[Antiseizure medications]]**\n*framework* - 14 sources\n\nDrugs that suppress seizures by damping neuronal excitability: the seizure mechanisms they act on, their ion-channel and transmitter targets, their neurological uses in epilepsy, neuropathic pain and migraine, and the drug-level risks in pregnancy, skin and behaviour.",
 			"x": 1340,
-			"y": 2578,
+			"y": 2626,
 			"width": 360,
-			"height": 250,
+			"height": 274,
 			"color": "#F07A3C"
 		},
 		{
@@ -285,7 +295,7 @@
 			"x": 920,
 			"y": 310,
 			"width": 1200,
-			"height": 2558
+			"height": 2630
 		},
 		{
 			"id": "t3_0",
@@ -318,13 +328,33 @@
 			"color": "#F07A3C"
 		},
 		{
+			"id": "t3_3",
+			"type": "text",
+			"text": "**[[Deprescribing, discontinuation syndromes and hyperbolic tapering]]**\n*framework* - 8 sources\n\nWhat the evidence shows about symptoms after stopping psychotropic drugs, how they differ from relapse, the receptor-occupancy rationale for proportional dose reduction, and what trials say about tapering strategies.",
+			"x": 2190,
+			"y": 1122,
+			"width": 360,
+			"height": 274,
+			"color": "#F07A3C"
+		},
+		{
+			"id": "t3_4",
+			"type": "text",
+			"text": "**[[Placebo and expectancy effects in psychopharmacology]]**\n*framework* - 6 sources\n\nHow large placebo responses are in antidepressant, antipsychotic and ADHD drug trials, whether they have risen, how functional unblinding may inflate apparent drug effects, and what placebo-controlled effect sizes mean.",
+			"x": 2190,
+			"y": 1456,
+			"width": 360,
+			"height": 274,
+			"color": "#F07A3C"
+		},
+		{
 			"id": "g3",
 			"type": "group",
 			"label": "Safety and evidence",
 			"x": 2160,
 			"y": 310,
 			"width": 420,
-			"height": 792
+			"height": 1460
 		},
 		{
 			"id": "ev0",
@@ -349,11 +379,11 @@
 		{
 			"id": "ev2",
 			"type": "text",
-			"text": "[[P30097390 Cortese 2018 ADHD medication efficacy and tolerability]]\nabstract checked - cited by 8 topics here",
+			"text": "[[P30097390 Cortese 2018 ADHD medication efficacy and tolerability]]\nfull text checked - cited by 8 topics here",
 			"x": 2650,
 			"y": 744,
 			"width": 360,
-			"height": 120,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
@@ -361,7 +391,7 @@
 			"type": "text",
 			"text": "[[P31299229 Kaar 2020 Antipsychotics mechanisms]]\nabstract checked - cited by 8 topics here",
 			"x": 2650,
-			"y": 924,
+			"y": 948,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -369,9 +399,9 @@
 		{
 			"id": "ev4",
 			"type": "text",
-			"text": "[[F12 NIGMS What happens to medicine in your body]]\neducational page - cited by 6 topics here",
+			"text": "[[F12 NIGMS What happens to medicine in your body]]\neducational page - cited by 7 topics here",
 			"x": 2650,
-			"y": 1104,
+			"y": 1128,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -379,9 +409,9 @@
 		{
 			"id": "ev5",
 			"type": "text",
-			"text": "[[F19 FDA Drug interactions what you should know]]\neducational page - cited by 6 topics here",
+			"text": "[[P30521236 Bruggeman 2023 Selective serotonin reuptake inhibitor toxicity]]\nabstract checked - cited by 6 topics here",
 			"x": 2650,
-			"y": 1284,
+			"y": 1308,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -389,17 +419,17 @@
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[P23789008 Griffin 2013 Benzodiazepine pharmacology]]\nfull text checked - cited by 5 topics here",
+			"text": "[[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence]]\nabstract checked - cited by 6 topics here",
 			"x": 2650,
-			"y": 1464,
+			"y": 1488,
 			"width": 360,
-			"height": 144,
+			"height": 120,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[P30521236 Bruggeman 2023 Selective serotonin reuptake inhibitor toxicity]]\nabstract checked - cited by 5 topics here",
+			"text": "[[F19 FDA Drug interactions what you should know]]\neducational page - cited by 6 topics here",
 			"x": 2650,
 			"y": 1668,
 			"width": 360,

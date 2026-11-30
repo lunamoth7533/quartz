@@ -20,14 +20,14 @@ reviewed: 2026-09-27
 
 ## Supported claims
 
-- Elevated D2/3 receptor availability and a hyperactive reward network accompany mania, while increased dopamine transporter levels accompany depression. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-state|Dopamine hypothesis of bipolar disorder]]
+- Elevated D2/3 receptor availability (reported in psychotic, not non-psychotic, mania) and a hyperactive reward network accompany mania, while increased dopamine transporter levels accompany depression. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-state|Dopamine hypothesis of bipolar disorder]]
 - Both dopamine agonists and antidopaminergics have improved bipolar depression in pharmacological studies. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-pharmacology|Dopamine hypothesis of bipolar disorder]]
 - The receptor and transporter homeostasis model is presented as speculation, not an established mechanism. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-speculative|Dopamine hypothesis of bipolar disorder]]
 - A hypothesis that organizes research questions is not a diagnostic test. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-caution-framework|Appraisal: Dopamine hypothesis of bipolar disorder]]
 
 ## How it works
 
-**What the hypothesis claims.** Converging pharmacological and imaging findings support a model in which elevated striatal D2/3 receptor availability and a hyperactive reward network accompany mania, while bipolar depression shows increased dopamine transporter availability, with inconsistent findings elsewhere. The direction of the finding therefore differs between states rather than being a single abnormality: the pattern is state-dependent rather than uniform. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-state|Dopamine hypothesis of bipolar disorder]]
+**What the hypothesis claims.** Converging pharmacological and imaging findings support a model in which elevated striatal D2/3 receptor availability (reported in psychotic mania, not in non-psychotic mania) and a hyperactive reward network accompany mania, while bipolar depression shows increased dopamine transporter availability in a field where studies conflict. The direction of the finding therefore differs between states rather than being a single abnormality: the pattern is state-dependent rather than uniform. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-state|Dopamine hypothesis of bipolar disorder]]
 
 **What the imaging measure actually reports.** The mania findings come from positron emission tomography with D2/3 ligands, so the measured quantity is receptor availability - how much binding is detectable - rather than dopamine concentration. Availability shifts can reflect receptor levels, occupancy by endogenous transmitter, or both, which is why the imaging evidence constrains the hypothesis without photographing transmitter release. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-state|Dopamine hypothesis of bipolar disorder]]
 
@@ -51,7 +51,7 @@ Imaging evidence on dopamine function is scarce, and drug studies can affect oth
 
 ## Recent research
 
-- **2025 · Randomised placebo-controlled trial, closed early (Health Technology Assessment).** The PAX-BD trial of the dopamine agonist pramipexole added to mood stabilisers in treatment-resistant bipolar depression randomised only 39 of 290 planned participants; depressive symptoms fell more than with placebo but not significantly, and hypomanic or manic symptoms were more frequent. [[P40455248 McAllister-Williams 2025 PAX-BD pramipexole trial in bipolar depression#^p40455248-primary|McAllister-Williams 2025]] [[P40455248 McAllister-Williams 2025 PAX-BD pramipexole trial in bipolar depression#^p40455248-secondary|McAllister-Williams 2025]] The agonist side of this note's pharmacological paradox therefore remains inconclusively tested rather than refuted. [[P40455248 McAllister-Williams 2025 PAX-BD pramipexole trial in bipolar depression#^p40455248-caution-power|Appraisal: McAllister-Williams 2025]]
+- **2025 · Randomised placebo-controlled trial, closed early (Health Technology Assessment).** The PAX-BD trial of the dopamine agonist pramipexole added to mood stabilisers in treatment-resistant bipolar depression randomised only 39 of 290 planned participants; depressive symptoms fell more than with placebo but not significantly, and hypomanic or manic symptoms were more frequent. [[P40455248 McAllister-Williams 2025 PAX-BD pramipexole trial in bipolar depression#^p40455248-primary|McAllister-Williams 2025]] [[P40455248 McAllister-Williams 2025 PAX-BD pramipexole trial in bipolar depression#^p40455248-secondary|McAllister-Williams 2025]] *(abstract-checked)* The agonist side of this note's pharmacological paradox therefore remains inconclusively tested rather than refuted. [[P40455248 McAllister-Williams 2025 PAX-BD pramipexole trial in bipolar depression#^p40455248-caution-power|Appraisal: McAllister-Williams 2025]]
 
 ## Connections
 
@@ -60,6 +60,7 @@ Imaging evidence on dopamine function is scarce, and drug studies can affect oth
 - [[Bipolar genetics and polygenic risk]] - genetic architecture that could test dopamine involvement independently of drug effects; implicated genes are candidates, not evidence for this hypothesis.
 - [[Reward prediction error]] - the computational account of dopamine signalling that turns the hyperactive reward network reported in mania into a testable claim about valuation.
 - [[Antipsychotic mechanisms]] - how dopamine-blocking drugs act, relevant because antidopaminergic drugs and dopamine agonists have both improved bipolar depression in studies.
+- [[Precision-weighting and aberrant salience models]] - computational reading of dopamine and salience, and its critiques, in psychosis.
 
 ## Study question
 
@@ -68,4 +69,4 @@ What kind of study could disconfirm the dopamine hypothesis rather than merely f
 ## Detailed lesson
 
 - [[Lesson - Dopamine hypothesis in bipolar disorder]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 07 - Bipolar Disorders|Bipolar disorders]]
+- Module: [[Module 18 - Bipolar Disorders|Bipolar disorders]]

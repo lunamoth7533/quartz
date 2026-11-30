@@ -7,87 +7,386 @@ tags: [research/learning, research/exercises]
 
 # Practice and Synthesis Exercises
 
-These exercises build the skills the curriculum emphasises: tracing a claim to its evidence, reasoning about
-confounding, comparing endpoints, and keeping mechanism separate from clinical evidence. Attempt each one before
-reading the worked answer, and write your answer down; the writing is where the reasoning shows itself.
+These sets turn reading into reasoning. There is one set for each stage of [[Learning Path]], and each set practises what that stage teaches: tracing claims, spotting confounding, translating numbers, separating mechanism from clinical evidence and, later, reasoning across conditions. Work a set when you finish its stage. Attempt each exercise first and write your answer down, because the writing shows where the reasoning breaks; only then read the worked answer. Every vignette is hypothetical, and no answer is a diagnosis or advice.
 
-## 1. Claim tracing
+## Stage 1 - Knowing, quantitative thinking and evidence literacy (start here)
 
-Choose any supported claim in a topic note that cites a source you have not opened. Open the source block, read it,
-and decide: does the block say what the claim says it says, or something narrower? Then rewrite the claim so that
-it matches the block exactly.
+This set practises falsifiable claims, absolute and relative risk, predictive values, confounding and how far one estimate can be trusted.
 
-**Worked answer.** In [[Bipolar psychotherapy evidence]], the claim states that adjunctive manualised
-psychotherapy was linked to lower recurrence than control, with an odds ratio attached. The block behind it
-[[P33052390 Miklowitz 2021 Adjunctive psychotherapy for bipolar disorder#^p33052390-recurrence|Miklowitz 2021]]
-reports the same association across 20 two-group trials, but it is an average across outpatient samples with
-heterogeneous protocols. A trace that keeps the number must also keep "across these trials" and "outpatients";
-dropping either turns the group association into a personal prediction, which the source does not support.
+### 1.1 Build your own falsifiable claim
 
-## 2. Confounding
+Take a claim you believe after reading a lesson, and write the sentence that would falsify it. Then name the study design and the sample that sentence implies. If you cannot write a falsifiable version, say what kind of statement the belief is instead.
 
-The imaging lesson reports thinner cortex in frontal, temporal and parietal regions in bipolar disorder, with
-medication exposure associated with the same measures.
-[[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder#^p28461699-thickness|ENIGMA cortical findings]]
-List two alternative explanations for the thickness difference and describe the study that could separate them.
+**Worked answer.** A usable version names an observation that would count against the claim, for example "if people randomised to the intervention relapse as often as controls over a year, the claim fails". That sentence implies a randomised design, a stated outcome, a time window and a population like the one the claim is about. If no observation could count against the belief, it is probably a framework rather than a finding, which [[Falsifiability and scientific realism]] treats as a different kind of statement. Such a belief belongs in `Arguments/` as an open question rather than in a concept note as a result.
 
-**Worked answer.** First, medication exposure: lithium and antipsychotics were associated with cortical measures,
-so the difference may partly reflect treatment history rather than illness alone. Second, illness duration and
-state at scanning, since longer illness was associated with reduced thickness. A design to separate them would
-follow people from first episode with repeated scanning, record treatment exposure prospectively, and compare
-patients who differ in medication trajectory while holding illness duration and symptoms as close as possible.
-That design is demanding, which is exactly why the observational finding stays a group association.
+### 1.2 Absolute and relative effects
 
-## 3. Comparing endpoints
+An intervention reduces an outcome from 4% to 3%. Another reduces it from 40% to 30%. Both are described as a "25% reduction". Work out the absolute reduction, the relative reduction and the number needed to treat for each, and say which description misleads. The figures are hypothetical; the definitions come from [[P26952180 Ranganathan 2016 Absolute and relative risk#^p26952180-rrr|Ranganathan 2016, relative risk reduction]] and [[P26952180 Ranganathan 2016 Absolute and relative risk#^p26952180-nnt|Ranganathan 2016, number needed to treat]].
 
-An adult ADHD synthesis found that stimulants and atomoxetine beat placebo on core symptoms at 12 weeks, and that
-medications were not efficacious on additional outcomes such as quality of life.
-[[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-stimulants|Ostinelli 2025, symptoms]];
-[[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Ostinelli 2025, additional outcomes]]
-Write a two-sentence summary that would be accurate in both directions.
+**Worked answer.** First intervention: absolute reduction = 4% - 3% = 1 percentage point (0.01); relative reduction = 0.01 / 0.04 = 0.25, or 25%; number needed to treat = 1 / 0.01 = 100. Second intervention: absolute reduction = 40% - 30% = 10 points (0.10); relative reduction = 0.10 / 0.40 = 0.25, or 25%; number needed to treat = 1 / 0.10 = 10. The relative figures are identical, but one intervention prevents one outcome per 100 people treated and the other one per 10. The relative figure without the baseline is the misleading one, because it hides how many people actually benefit. Each number describes a group over the trial's time window, not the chance that one person benefits.
 
-**Worked answer.** Across 113 randomised trials in adults, stimulants and atomoxetine reduced core ADHD symptoms
-at 12 weeks compared with placebo. The same synthesis did not find benefit on secondary outcomes such as quality
-of life, so a symptom improvement cannot be reported as a life improvement without evidence about that endpoint.
+### 1.3 Predictive value at low prevalence
 
-## 4. Mechanism versus clinical evidence
+A hypothetical screening test has sensitivity 90% and specificity 90%, and the condition affects 1% of the people screened. The figures are invented for the drill and come from no study. Using a natural-frequency table for 10,000 people, find the positive and negative predictive values, then repeat with a prevalence of 20%. The definitions are in [[P34065637 Monaghan 2021 Sensitivity specificity and predictive values#^p34065637-predictive|Monaghan 2021, predictive values]].
 
-Lithium affects multiple cellular signalling pathways, and the mechanism that prevents recurrence remains only
-partially understood. [[P25687772 Alda 2015 Lithium pharmacology and pharmacogenetics#^p25687772-signalling|Alda 2015, signalling]];
-[[P25687772 Alda 2015 Lithium pharmacology and pharmacogenetics#^p25687772-unknown|Alda 2015, mechanism uncertainty]]
-Explain why that uncertainty does not mean the treatment lacks evidence.
+**Worked answer.** At 1%: 100 people have the condition and 9,900 do not; the test finds 0.90 × 100 = 90 true positives and misses 10; it clears 0.90 × 9,900 = 8,910 people and wrongly flags 990. Positive predictive value = 90 / (90 + 990) = 90 / 1,080 = 8.3%; negative predictive value = 8,910 / (8,910 + 10) = 8,910 / 8,920 = 99.9%. At 20%: 2,000 have the condition, giving 1,800 true positives and 200 misses; 8,000 do not, giving 7,200 true negatives and 800 false positives. Positive predictive value = 1,800 / 2,600 = 69.2%; negative predictive value = 7,200 / 7,400 = 97.3%. The test did not change, only the prevalence, which is why predictive values shift with pre-test probability while sensitivity and specificity are treated as properties of the test ([[P34065637 Monaghan 2021 Sensitivity specificity and predictive values#^p34065637-prevalence|Monaghan 2021, prevalence]]). Counting people in this way is the natural-frequency route that [[P33599875 Binder 2021 Natural frequency trees in Bayesian reasoning#^p33599875-task|Binder 2021]] describes for working out a positive predictive value.
 
-**Worked answer.** Mechanism questions and effect questions are answered by different evidence. Randomised trials
-estimate whether recurrence changes under treatment, which does not depend on knowing the molecular pathway;
-the mechanism answer would explain how the effect arises, and its absence leaves a different gap. Confusing the
-two produces the false conclusion that weak mechanism knowledge means weak clinical evidence.
+### 1.4 Confounding and reverse causation
 
-## 5. Absolute and relative effects
+In a cohort of adolescents without significant ADHD symptoms at baseline, each extra digital media activity used many times a day was associated with higher odds of later ADHD symptoms (adjusted odds ratio 1.10). [[P30027248 Ra 2018 Digital media use and later ADHD symptoms#^p30027248-association|Ra 2018, association]] Students with no high-frequency use had a 4.6% mean rate of symptom-positive status, against 9.5% with seven such activities. [[P30027248 Ra 2018 Digital media use and later ADHD symptoms#^p30027248-absolute|Ra 2018, absolute rates]] Name two explanations other than "media use causes symptoms" and one design that would weaken each.
 
-An intervention reduces an outcome from 4% to 3%. Another reduces it from 40% to 30%. Both are described as a
-"25% reduction". Which description is misleading and why?
-[[P26952180 Ranganathan 2016 Absolute and relative risk#^p26952180-rrr|Ranganathan 2016]]
+**Worked answer.** First, reverse causation: excluding adolescents with significant symptoms reduces it but does not remove it, because sub-threshold symptoms may already drive heavy media use ([[P30027248 Ra 2018 Digital media use and later ADHD symptoms#^p30027248-caution-reverse|Appraisal: Ra 2018, reverse causation]]). Repeated measures of both variables with sub-threshold symptoms modelled at each wave would test whether symptoms predict later use as well as the reverse. Second, confounding by family or school factors (sleep, supervision, stress) that raise both use and symptoms; sibling comparisons or adjustment for measured family factors would shrink this. Both variables were also self-reported, so shared reporting style can inflate the link. The absolute rates (4.6% against 9.5%) show the size of the association, not its cause.
 
-**Worked answer.** The relative reduction is identical, but the absolute changes are one percentage point and
-ten percentage points, with numbers needed to treat of 100 and 10 respectively. The relative figure without the
-baseline is the misleading one, because it hides how many people actually benefit.
+### 1.5 Reading a replication result
 
-## 6. Classification boundaries
+A large project replicated 100 psychology studies: replication effect sizes averaged about half the originals, and 36% of replications reached significance against 97% of originals. [[P26315443 Open Science Collaboration 2015 Reproducibility#^p26315443-result|Open Science Collaboration 2015]] A friend concludes that two-thirds of the original findings were false. Say what the result does and does not show, and what it implies for the first published estimate of any effect.
 
-Two trials both claim to study "complex PTSD": one recruits people with ICD-11 complex PTSD, the other recruits
-adults exposed to complex trauma who meet a PTSD diagnosis. Both report large effects. Explain why the two
-numbers are not directly comparable and what you would record about each.
-[[P40154799 Hu 2025 Psychological interventions for CPTSD#^p40154799-caution-category|Appraisal: Hu 2025, category boundary]];
-[[F17 VA National Center for PTSD Complex PTSD history and definitions#^f17-definition|VA, symptom-based definitions]]
+**Worked answer.** A non-significant replication is not proof that the original effect is zero: a real but smaller effect can fail to reach significance in one replication. What the result shows directly is that original estimates tended to be larger than replication estimates, which is what selective publication of large, significant results would produce. The source also reports a distribution of outcomes by journal and subfield rather than a single rate ([[P26315443 Open Science Collaboration 2015 Reproducibility#^p26315443-scope|Open Science Collaboration 2015, scope]]). The practical rule is to treat a first estimate as an upper bound until it is replicated, and to read [[Meta-analysis and review limits]] with that in mind.
 
-**Worked answer.** The samples are defined by different constructs: one by a formal ICD-11 diagnosis that adds
-self-organization symptoms, the other by trauma exposure plus PTSD criteria. Reported effects describe those
-samples, so the populations, instruments and severity distributions differ. Record the diagnostic instrument,
-the recruitment definition and the baseline severity for each, and treat the numbers as evidence about two
-different groups.
+### 1.6 How often is a significant finding true?
 
-## 7. Build your own
+Imagine a field that tests 1,000 hypotheses, of which 10% are true, with 80% power and a significance threshold of 5%. These inputs are hypothetical. Work out what share of significant findings are true, then repeat with 20% power. The framework is from [[P16060722 Ioannidis 2005 Why most findings are false#^p16060722-probability|Ioannidis 2005]].
 
-Take a claim you believe after reading a lesson, and write the sentence that would falsify it. Then name the study
-design and the sample that sentence implies. If you cannot write a falsifiable version, the belief is probably a
-framework rather than a finding, and it belongs in `Arguments/` as an open question.
+**Worked answer.** True hypotheses = 0.10 × 1,000 = 100; false ones = 900. With 80% power, true positives = 0.80 × 100 = 80; false positives = 0.05 × 900 = 45; the share of significant findings that are true = 80 / (80 + 45) = 80 / 125 = 64%. With 20% power, true positives = 0.20 × 100 = 20; false positives stay at 45; the share = 20 / 65 = 30.8%. This is the predictive-value table from exercise 1.3 applied to research findings, with power as sensitivity and the threshold as the false-positive rate. The source presents this as a modelled framework, not a measured rate for any field ([[P16060722 Ioannidis 2005 Why most findings are false#^p16060722-influence|Ioannidis 2005, status]]).
+
+## Stage 2 - Evolutionary and developmental origins
+
+This set practises sorting evolutionary questions, testing adaptive stories, and reading heritability, polygenic scores and gene-environment confounding.
+
+### 2.1 Sorting the four questions
+
+Here are four hypothetical answers to "why do people feel anxious before an exam?": (a) amygdala and stress-hormone activity rise; (b) the response appears in childhood and is shaped by earlier experiences of evaluation; (c) anticipatory arousal helped ancestors prepare for threats; (d) similar threat responses are shared with other mammals. Assign each to one of Tinbergen's four questions, and say why the answers do not compete. [[P24144467 Bateson 2013 Tinbergen four questions update#^p24144467-fourq|Bateson 2013]]
+
+**Worked answer.** (a) is causation or mechanism, (b) is ontogeny or development, (c) is function or adaptive value, and (d) is evolution or phylogeny, the four levels named in [[P19963325 Lozano 2010 Evolutionary explanations in medicine#^p19963325-levels|Lozano 2010, levels]]. They do not compete because each answers a different question about the same trait, so the source treats them as complementary rather than rival explanations. A common error is to set a mechanism answer against a function answer as if one must win. Another is to forget that an answer at one level needs its own evidence: a plausible function in (c) is not established by the mechanism in (a).
+
+### 2.2 Testing an adaptive story
+
+A popular article claims that ADHD traits persist because they were advantageous, and cites a study in which a heavier ADHD polygenic burden went with having more children in a modern Icelandic population. [[P28607503 Mullins 2017 Reproductive fitness and genetic risk#^p28607503-prs|Mullins 2017]] Say whether that finding supports the adaptive story, and what prediction would separate an adaptive account from its rivals.
+
+**Worked answer.** It does not settle the question: fertility in one modern population is not ancestral fitness, polygenic scores capture a small share of liability, and the link may run through behavioural routes such as earlier childbearing ([[P28607503 Mullins 2017 Reproductive fitness and genetic risk#^p28607503-caution-prs|Appraisal: Mullins 2017, polygenic scores]]). An adaptive explanation earns its value from explicit, testable predictions that differ from those of rival hypotheses, not from sounding plausible ([[P19963325 Lozano 2010 Evolutionary explanations in medicine#^p19963325-predictions|Lozano 2010, predictions]]). A field leader also warns against treating disorders themselves as adaptations ([[P37159362 Nesse 2023 Evolutionary psychiatry foundations progress and challenges#^p37159362-warning|Nesse 2023]]). A separating prediction would say what an adaptive account expects that mismatch or mutation-selection accounts do not, for example a specific environment in which the trait improves survival or reproduction. [[Limits of evolutionary just-so stories]] collects these standards.
+
+### 2.3 Tracing a heritability claim
+
+A forum post reads: "bipolar I is 35% genetic, so a third of each person's illness comes from genes". Trace it to [[P28072414 Charney 2017 Genetic heterogeneity between bipolar subtypes#^p28072414-heritability|Charney 2017]], which reports SNP-based heritability of 0.35 for bipolar I and 0.25 for bipolar II. Rewrite the post so that it matches the source.
+
+**Worked answer.** Heritability describes how much of the variation in a population is associated with genetic differences, not how strongly genes determine one individual ([[F07 OpenStax Human genetics#^f07-heritability|OpenStax, heritability]]). SNP-based heritability is narrower still: it is the share of variation in liability tagged by the common variants measured in that sample. An accurate rewrite: "in this sample, common variants accounted for an estimated 35% of the variation in liability to bipolar I and 25% for bipolar II". Nothing in that sentence divides one person's illness into parts. The difference between subtypes is a population statement too, and depends on how cases were defined.
+
+### 2.4 Translating a polygenic score's discrimination
+
+A large bipolar genome-wide study reports that a top-quintile polygenic score gave an odds ratio near 7 against the middle quintile, with an area under the curve of 0.70, which the authors call insufficient for diagnosis. [[P39843750 O'Connell 2025 Genomics of bipolar disorder#^p39843750-prs|O'Connell 2025]] Translate the area under the curve into plain words and into an approximate standardised difference, stating the assumption. Then explain how an odds ratio of 7 and a modest area under the curve can both be true.
+
+**Worked answer.** An area under the curve of 0.70 means that if you pick one case and one control at random, the case has the higher score about 70% of the time, against 50% for a coin toss. If both groups' scores are normally distributed with equal spread, the area equals Φ(d / √2), so d = √2 × Φ⁻¹(0.70) = 1.414 × 0.524 = 0.74; that conversion is library arithmetic, not a figure the paper reports. The odds ratio compares the extremes of the distribution, while the area under the curve summarises the overlap across everyone, and most cases and controls sit in the overlapping middle. The authors therefore describe population risk architecture, not individual prediction ([[P39843750 O'Connell 2025 Genomics of bipolar disorder#^p39843750-caution-prediction|Appraisal: O'Connell 2025, prediction]]). Accuracy also falls as a person's genetic distance from the training sample grows ([[P37198491 Ding 2023 Polygenic score accuracy across ancestry#^p37198491-continuum|Ding 2023]]).
+
+### 2.5 Drift or cause?
+
+In Swedish sibling data, people with schizophrenia were more likely to live later in deprived neighbourhoods (r = 0.22), but that correlation was fully accounted for by genetic influences. [[P27138795 Sariaslan 2016 Schizophrenia and neighbourhood deprivation#^p27138795-genetic|Sariaslan 2016]] A schizophrenia polygenic score predicted later residence in deprived areas with an R-squared of 0.15%. [[P27138795 Sariaslan 2016 Schizophrenia and neighbourhood deprivation#^p27138795-replication|Sariaslan 2016, replication]] Convert both statistics to the same scale and explain what confounding the design addresses.
+
+**Worked answer.** A correlation of 0.22 corresponds to r² = 0.22 × 0.22 = 0.0484, about 4.8% of variance shared; an R-squared of 0.15% is 0.0015, which corresponds to r = √0.0015 = 0.039. The naive reading of the raw correlation is social causation or illness-driven drift. The sibling design asks whether shared genetic influences explain both outcomes, and here they accounted for the whole correlation, which the authors read as genetic selection into deprived neighbourhoods. The polygenic result points the same way but is tiny, so it shows direction rather than size. The design speaks to schizophrenia and neighbourhood only, not to the social causation of other conditions ([[P27138795 Sariaslan 2016 Schizophrenia and neighbourhood deprivation#^p27138795-caution-scope|Appraisal: Sariaslan 2016, scope]]).
+
+## Stage 3 - Cells, chemistry and structure
+
+This set practises keeping cellular mechanism, animal evidence and human clinical evidence apart.
+
+### 3.1 A mechanism claim and a treatment claim
+
+An umbrella review found no consistent support for depression being caused by lowered serotonin. [[P35854107 Moncrieff 2023 Serotonin theory of depression umbrella review#^p35854107-conclusion|Moncrieff 2023]] Someone concludes that serotonergic antidepressants therefore cannot work. Explain the error, and say what evidence would answer each question.
+
+**Worked answer.** The review tests one narrow causal claim, that low serotonin causes depression, using marker studies such as metabolite levels and transporter binding ([[P35854107 Moncrieff 2023 Serotonin theory of depression umbrella review#^p35854107-levels|Moncrieff 2023, marker levels]]). Whether a drug changes symptoms is a different question, answered by randomised trials of the drug against placebo. Finding no consistent deficit therefore does not show that serotonergic drugs lack effects or that neurochemistry is irrelevant ([[P35854107 Moncrieff 2023 Serotonin theory of depression umbrella review#^p35854107-caution-scope|Appraisal: Moncrieff 2023, scope]]). A drug can act on a system that is not the original cause, as aspirin lowers a fever that was not caused by a lack of aspirin. [[Chemical imbalance framing]] works through the same distinction.
+
+### 3.2 Tracing a plasticity claim
+
+A wellness blog says "LTP is how you learn, so stimulating your synapses will improve your memory". Trace the first half to [[P21779718 Bliss 2011 Long-term potentiation and depression#^p21779718-definition|Bliss 2011, definition]] and check the second half against what the same review says about human evidence. Rewrite the sentence so that the review would support it.
+
+**Worked answer.** The review defines LTP as an activity-dependent, persistent increase in synaptic strength, which is a cellular phenomenon, not a measurement of learning. It also states that the mechanisms come mainly from reduced animal preparations and that human non-invasive effects are only LTP-like ([[P21779718 Bliss 2011 Long-term potentiation and depression#^p21779718-translation|Bliss 2011, translation]]). LTP is the dominant cellular model of learning-related change, and a synaptic change in a slice constrains what a memory mechanism could look like without showing what any person learned ([[P21779718 Bliss 2011 Long-term potentiation and depression#^p21779718-caution-inference|Appraisal: Bliss 2011, inference]]). A supported rewrite: "LTP is a leading cellular model of how synapses change with learning; whether any non-invasive procedure improves human memory is a separate question that needs trials". The second half of the blog's sentence has no support in this source.
+
+### 3.3 From mouse critical periods to human treatment
+
+Disrupting perineuronal nets in adult animals reactivates critical-period plasticity, [[P33670945 Carulli 2021 Perineuronal nets and the control of plasticity#^p33670945-brake|Carulli 2021]] and in mice brief deprivation produced a gamma-power signature only while the critical period was open. [[P36598942 Quast 2023 Synaptic and gamma rhythm signature of critical period plasticity#^p36598942-gamma|Quast 2023]] A headline says "scientists can reopen childhood brain plasticity to treat adult disorders". List the steps between these findings and that headline.
+
+**Worked answer.** First, the findings are in animals, so the same mechanism must be shown to operate in human cortex. Second, a measurable human marker of an open critical period is needed, since a mouse gamma signature does not transfer automatically. Third, a safe way to change the brake in people must exist, and fourth, controlled trials must show that reopening plasticity improves a clinical outcome rather than only a laboratory measure. One source frames reactivation of this process as a research strategy for conditions such as amblyopia, not as an established therapy ([[P16261181 Hensch 2005 Critical period plasticity#^p16261181-reactivation|Hensch 2005]]). The headline skips from mechanism to clinical benefit, which is the jump [[Sensitive periods]] warns against.
+
+### 3.4 Cause or consequence in post-mortem tissue
+
+In post-mortem tissue, the density of parvalbumin-positive neurons carrying a perineuronal net was reduced in the globus pallidus in autism cases. [[P35493330 Brandenburg 2022 Perineuronal nets in postmortem autism brain#^p35493330-gp|Brandenburg 2022]] Give three explanations for the difference besides "net loss causes autism", and say what kind of evidence could tell them apart.
+
+**Worked answer.** First, timing: the authors state that it is unclear whether the alterations arise during development or result later from activity-dependent changes in network dynamics ([[P35493330 Brandenburg 2022 Perineuronal nets in postmortem autism brain#^p35493330-timing|Brandenburg 2022, timing]]). Second, exposures across a lifetime, such as medication, seizures or co-occurring conditions, could change the tissue. Third, post-mortem factors such as cause of death and tissue handling can differ between groups. Developmental tissue series, animal models that manipulate nets at defined ages, and post-mortem comparisons matched on exposures would each narrow one explanation. A single post-mortem comparison can show a difference; it cannot order cause and consequence.
+
+### 3.5 Stereotyped spikes, variable circuits
+
+An action potential is an all-or-none event that propagates at full strength, [[F03 OpenStax The action potential#^f03-signals|OpenStax, action potential]] yet the same transmitter can excite one cell and inhibit another. Explain why a single spike is stereotyped while a circuit's response is not, and why "dopamine does X" is an incomplete sentence.
+
+**Worked answer.** Because the spike is all-or-none, information is carried by its pattern rather than its size, while graded potentials carry stimulus strength in their amplitude ([[F51 OpenStax Function of nervous tissue#^f51-coding|OpenStax, coding]]). The postsynaptic effect depends on the receptor rather than on the transmitter alone ([[F04 OpenStax Communication between neurons#^f04-receptor|OpenStax, receptors]]). Neuromodulators also act differently depending on the circuit's current state, so a transmitter's effect cannot be summarised without that state ([[P23040802 Marder 2012 Neuromodulation#^p23040802-state|Marder 2012]]). A complete sentence names the transmitter, the receptor, the circuit and the state. [[Synaptic signalling model]] builds on this.
+
+## Stage 4 - Whole-body regulation and energy
+
+This set practises reading lifestyle and body-state evidence: number needed to treat, effect-size translation, endpoints and confounding.
+
+### 4.1 Number needed to treat for a dietary programme
+
+In a 12-week single-blind trial in adults with moderate to severe depression, remission (MADRS below 10) was reached by 32.3% of the diet-support group and 8.0% of a social-support control group. [[P28137247 Jacka 2017 SMILES dietary improvement trial#^p28137247-remission|Jacka 2017, remission]] Most participants were already using psychotherapy, medicine or both, and 56 had complete 12-week data. [[P28137247 Jacka 2017 SMILES dietary improvement trial#^p28137247-limit|Jacka 2017, scope]] Calculate the number needed to treat, and state the population, comparison and window it applies to.
+
+**Worked answer.** Absolute difference = 32.3% - 8.0% = 24.3 percentage points = 0.243. Number needed to treat = 1 / 0.243 = 4.12, which rounds up to 5; the paper reports the unrounded 4.1, with a 95% interval from 2.3 to 27.8. In words: among adults with moderate to severe depression, mostly already in treatment, about one extra remission at 12 weeks for every five people given dietary support rather than social-support visits. The figure describes a group, not the chance that any one person remits, and the wide interval shows how imprecise it is. The trial also bundles dietitian contact, structure and expectation with the food change, so it does not show that diet quality was the active ingredient ([[P28137247 Jacka 2017 SMILES dietary improvement trial#^p28137247-caution-small|Appraisal: Jacka 2017, small trial]]).
+
+### 4.2 A small standardised effect in plain words
+
+Across 26 double-blind placebo-controlled studies, omega-3 supplements gave an overall benefit for depressive symptoms with SMD = -0.28. [[P31383846 Liao 2019 Omega-3 PUFAs in depression meta-analysis#^p31383846-overall|Liao 2019]] Translate the effect into a probability of superiority, state the formula and its assumptions, and say what the number cannot tell you.
+
+**Worked answer.** The probability of superiority is the chance that a randomly chosen person from one group has a better score than a randomly chosen person from the other; with normal distributions of equal spread it equals Φ(d / √2). Here d / √2 = 0.28 / 1.414 = 0.198, and Φ(0.198) = 0.578, so a random supplement-group participant had lower symptoms than a random placebo-group participant about 58% of the time, against 50% for no effect. This is library arithmetic from the pooled estimate, not a figure the authors report, and it inherits every bias of that estimate. It cannot say who benefits, and the formulation contrast within the review comes from subgrouping across trials, so it may reflect other trial differences ([[P31383846 Liao 2019 Omega-3 PUFAs in depression meta-analysis#^p31383846-caution-composition|Appraisal: Liao 2019, formulation]]).
+
+### 4.3 A shifted distribution, not a subgroup
+
+People with depression had higher blood CRP than matched controls (g = 0.71), [[P32113908 Osimo 2020 Inflammatory markers in depression meta-analysis#^p32113908-means|Osimo 2020]] and relative variability was lower in patients, which the authors read as a shift of the whole distribution rather than a separate inflamed subgroup. [[P32113908 Osimo 2020 Inflammatory markers in depression meta-analysis#^p32113908-variability|Osimo 2020, variability]] Translate g = 0.71 into a probability of superiority, and give one reason the difference may not mean that inflammation causes depression.
+
+**Worked answer.** Assuming normal distributions with equal spread, probability of superiority = Φ(0.71 / √2) = Φ(0.502) = 0.692, so a random patient had higher CRP than a random control about 69% of the time and lower about 31% of the time. That is a clear group difference with large overlap, so CRP cannot sort individuals into patients and controls. Case-control means also cannot order marker and illness in time: illness-related changes in sleep, activity, weight or smoking could raise inflammation as easily as inflammation could raise risk ([[P32113908 Osimo 2020 Inflammatory markers in depression meta-analysis#^p32113908-caution-direction|Appraisal: Osimo 2020, direction]]). A longitudinal design measuring CRP before onset, or a trial that lowers inflammation, would address direction. [[Cytokines and inflammation in psychiatric conditions]] follows this question.
+
+### 4.4 Comparing endpoints in one review
+
+In 11 trials restricted to people with raised C-reactive protein, anti-inflammatory drugs lowered anhedonia (g = 0.40) and depressive severity (g = 0.35) more than placebo, yet response and remission rates did not differ. [[P41366844 Mac Giollabhui 2026 Anti-inflammatory treatment in inflamed depression meta-analysis#^p41366844-effects|Mac Giollabhui 2026]] Write two sentences that report both results accurately, then explain how continuous and categorical endpoints can disagree.
+
+**Worked answer.** In trials of depressed people with raised inflammation, anti-inflammatory drugs reduced average anhedonia and symptom scores more than placebo. The same trials did not show more people reaching response or remission thresholds. A modest shift in the average score can leave few people crossing a fixed threshold, and dichotomised outcomes have less statistical power, so both results can be true at once. The review also pooled prospectively selected trials with post hoc subgroups, which limits the causal reading ([[P41366844 Mac Giollabhui 2026 Anti-inflammatory treatment in inflamed depression meta-analysis#^p41366844-caution-subgroup|Appraisal: Mac Giollabhui 2026, subgroups]]). Reporting only the score change would overstate what patients would notice as recovery.
+
+### 4.5 The abstainer problem
+
+Without adjustment, low-volume drinkers showed lower all-cause mortality than abstainers (RR 0.86); after adjustment for abstainer bias and study quality, no significant reduction remained (RR 0.97, 0.88 to 1.07). [[P26997174 Stockwell 2016 Moderate drinkers and mortality#^p26997174-unadjusted|Stockwell 2016, unadjusted]]; [[P26997174 Stockwell 2016 Moderate drinkers and mortality#^p26997174-adjusted|Stockwell 2016, adjusted]] Explain how the choice of comparison group can create an apparent benefit, and draw the confounding path in words.
+
+**Worked answer.** In many cohorts the abstainer group includes former drinkers who stopped because of ill health, which makes drinkers look healthier by comparison ([[P26997174 Stockwell 2016 Moderate drinkers and mortality#^p26997174-caution-abstainer-bias|Appraisal: Stockwell 2016, abstainer bias]]). The path runs from poor health to stopping drinking and from poor health to death, so health status confounds the drinking-mortality comparison. Separating former drinkers and using lifetime abstainers as the reference removes part of that path, and here the apparent benefit disappeared. The adjustment depends on how studies reported their groups, so it reduces rather than removes the problem. The paper concerns mortality, not mood or sleep, so it says nothing directly about mental health ([[P26997174 Stockwell 2016 Moderate drinkers and mortality#^p26997174-limit|Stockwell 2016, scope]]).
+
+### 4.6 When the effect shrinks with trial quality
+
+Across 41 trials, exercise gave a large pooled reduction in depressive symptoms against non-exercising controls (SMD -0.946); keeping only the 12 studies at low risk of bias shrank it to SMD -0.666. [[P36731907 Heissel 2023 Exercise and depressive symptoms meta-analysis#^p36731907-pooled|Heissel 2023, all trials]]; [[P36731907 Heissel 2023 Exercise and depressive symptoms meta-analysis#^p36731907-lowrob|Heissel 2023, low risk of bias]] Translate both into probabilities of superiority and say which you would quote and why.
+
+**Worked answer.** Using Φ(d / √2) under the normal, equal-spread assumption: for 0.946, d / √2 = 0.669 and Φ(0.669) = 0.748; for 0.666, d / √2 = 0.471 and Φ(0.471) = 0.681. A random exerciser had fewer symptoms than a random control about 75% of the time in the full pool and about 68% in the low-bias pool. The lower-bias estimate is the one to quote, because the shrinkage shows that weaker designs inflate the pooled figure ([[P36731907 Heissel 2023 Exercise and depressive symptoms meta-analysis#^p36731907-caution-inflation|Appraisal: Heissel 2023, inflation]]). Even that estimate compares exercise with non-exercising controls that cannot be blinded, so expectancy and attention remain part of it. [[Exercise neurobiology]] covers what the mechanism studies add.
+
+## Stage 5 - Cognition, computation and the lifespan
+
+This set practises reading developmental associations, the reliability of computational measures and what model comparison can and cannot show.
+
+### 5.1 How much of an association survives adjustment?
+
+Without adjustment, childhood maltreatment showed a moderate link with later mental health problems (d = 0.56); once quasi-experimental methods accounted for confounding, a smaller link remained (d = 0.31). [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-attenuation|Baldwin 2023]] Work out what share of the raw standardised difference remains, translate both into probabilities of superiority, and say what the attenuation means.
+
+**Worked answer.** Share remaining = 0.31 / 0.56 = 0.55, so about 55% of the raw standardised difference survives and about 45% is attributed to confounding. Under the normal, equal-spread assumption, Φ(0.56 / √2) = Φ(0.396) = 0.654 and Φ(0.31 / √2) = Φ(0.219) = 0.587. The authors read the result as a small causal contribution of maltreatment, with part of the raw association reflecting wider genetic and environmental risk factors ([[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-interpretation|Baldwin 2023, interpretation]]). Agreement across twin, sibling, adoption and fixed-effects designs strengthens that reading ([[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-designs|Baldwin 2023, designs]]), though each design removes confounding only under its own assumptions. A smaller effect is still a real harm at population scale; attenuation is not exoneration.
+
+### 5.2 Is a model parameter a trait?
+
+Over two weeks, a reinforcement-learning model's learning rates were re-measured with good reliability, while its reward and punishment sensitivities were only fair. [[P38774643 Mkrtchian 2023 Reliability of reinforcement learning parameters#^p38774643-reliability|Mkrtchian 2023]] A paper reports that a clinical group has a lower punishment sensitivity than controls. List what you would want to know before treating that difference as a stable trait of the group.
+
+**Worked answer.** First, the retest reliability of that parameter, on that task, in that clinical population, because many computational measures have poor reliability and construct validity ([[P36940888 Karvelis 2023 Individual differences in computational psychiatry#^p36940888-psychometrics|Karvelis 2023]]). Second, whether the parameter was recoverable: simulated data with known values should be fitted back before any parameter is interpreted ([[P31769410 Wilson 2019 Computational modelling rules#^p31769410-fitting|Wilson 2019, fitting]]). Third, the retest interval and sample, since two-week reliability in healthy adults does not establish reliability in clinical groups or over longer intervals ([[P38774643 Mkrtchian 2023 Reliability of reinforcement learning parameters#^p38774643-caution-generalise|Appraisal: Mkrtchian 2023, generalisation]]). Fourth, whether current state, such as mood or medication, was measured at the same time. Without these, the difference may describe a testing occasion rather than a trait.
+
+### 5.3 The best-fitting model
+
+A study compares two computational models of choice in a clinical sample, and one fits better. The press release says the study "shows that the brain uses predictive coding". Say what a model comparison can and cannot show, and what would strengthen the claim.
+
+**Worked answer.** A best-fitting model is only the best of those considered, so a good fit does not show the hypothesised mechanism is the true one ([[P31769410 Wilson 2019 Computational modelling rules#^p31769410-identifiability|Wilson 2019, identifiability]]). "Predictive coding" also covers several distinct algorithms, and evidence for one is not automatically evidence for another ([[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-difference|Spratling 2017]]). Broad frameworks can be difficult to falsify in specific cases, which makes the specific prediction the useful part ([[P20068583 Friston 2010 Free-energy principle#^p20068583-status|Friston 2010]]). Strengthening steps include penalised or cross-validated comparison, a model-recovery check and a prediction that the rival model does not make ([[P31769410 Wilson 2019 Computational modelling rules#^p31769410-validation|Wilson 2019, validation]]). [[Model comparison and identifiability]] sets out the full checklist.
+
+### 5.4 Base rates in attachment research
+
+In pooled preschool and six-year-old samples, 21.5% of child-mother attachments were classified disorganised or controlling. [[P36897065 Deneault 2023 Distribution of preschool attachment classifications#^p36897065-dist|Deneault 2023]] Disorganised attachment was associated with externalising problems with d = 0.34. [[P20438450 Fearon 2010 Insecure attachment and externalizing behavior#^p20438450-disorganized|Fearon 2010]] Translate the effect size, and explain why neither number licenses a judgement about one child.
+
+**Worked answer.** Under the normal, equal-spread assumption, Φ(0.34 / √2) = Φ(0.240) = 0.595, so a random child classified disorganised had more externalising problems than a random comparison child about 60% of the time, against 50% for no association. That is a small group difference with heavy overlap, and the abstract does not establish the order in which attachment and behaviour were measured ([[P20438450 Fearon 2010 Insecure attachment and externalizing behavior#^p20438450-caution-effect-size|Appraisal: Fearon 2010, effect size]]). The 21.5% base rate comes from overwhelmingly Western samples and shifts with risk status and coding procedure ([[P36897065 Deneault 2023 Distribution of preschool attachment classifications#^p36897065-risk|Deneault 2023, risk]]). A classification common in one child in five, with a small association, is a research category and not a diagnosis. [[Attachment systems and caregiver co-regulation]] keeps these limits in view.
+
+### 5.5 Tracing "dopamine is the reward chemical"
+
+Trace the phrase "dopamine is the reward chemical" to the recordings behind it. [[P27069377 Schultz 2016 Reward prediction error#^p27069377-rpe|Schultz 2016]] Then check it against a later review of what dopamine signals, and rewrite the phrase so that both sources would accept it.
+
+**Worked answer.** The recordings show midbrain dopamine neurons responding to reward-prediction error: activation when an outcome is better than predicted and depression when it is worse. That is a teaching signal about surprise, not a signal of pleasure or reward itself. The later review argues that dopamine neurons are not a uniform reward channel, since their firing reflects several variables ([[P29760524 Berke 2018 What does dopamine mean#^p29760524-complexity|Berke 2018]]), and that different populations project to different targets and carry different signals ([[P29760524 Berke 2018 What does dopamine mean#^p29760524-heterogeneity|Berke 2018, heterogeneity]]). A supported rewrite: "some dopamine neurons signal the difference between expected and received outcomes, a signal used in learning, and dopamine carries other signals too". [[Reward prediction error]] places this in the formal model.
+
+## Stage 6 - Diagnostics, neurology and classification
+
+This set practises interpreting group brain differences, test accuracy at different prevalences and classification boundaries.
+
+### 6.1 Confounding in a group imaging finding
+
+Adults with bipolar disorder had thinner cortex in frontal, temporal and parietal regions, with Cohen's d about -0.3. [[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder#^p28461699-thickness|ENIGMA cortical findings]] Medication exposure tracked the same measures. [[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder#^p28461699-medication|ENIGMA, medication]] List two alternative explanations for the thickness difference and describe the study that could separate them.
+
+**Worked answer.** First, medication exposure: lithium went with thicker cortex and antiepileptics with thinner, so the difference may partly reflect treatment history rather than illness alone. Second, illness duration, since longer illness went with thinner cortex ([[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder#^p28461699-course|ENIGMA, course]]). A design to separate them would follow people from first episode with repeated scanning, record treatment exposure prospectively, and compare patients who differ in treatment while holding illness duration and symptoms as close as possible. A d of about 0.3 also means heavy overlap between patients and controls, so the finding cannot diagnose anyone. That design is demanding, which is why the observational finding stays a group association ([[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder#^p28461699-caution-groups|Appraisal: ENIGMA, groups]]).
+
+### 6.2 A strong bedside test at moderate prevalence
+
+For acute vestibular syndrome, the HINTS examination had pooled sensitivity 92.9% and specificity 83.4% for a central cause. [[P36453134 Shah 2023 Examination accuracy in acute vertigo#^p36453134-hints|Shah 2023, HINTS]] Suppose, hypothetically, that 10% of such patients in an emergency department have a central cause; the source gives no prevalence, so this figure is invented. Work out the positive and negative predictive values for 10,000 patients.
+
+**Worked answer.** Central cause: 0.10 × 10,000 = 1,000 patients; true positives = 0.929 × 1,000 = 929; false negatives = 71. Peripheral cause: 9,000 patients; true negatives = 0.834 × 9,000 = 7,506; false positives = 9,000 - 7,506 = 1,494. Positive predictive value = 929 / (929 + 1,494) = 929 / 2,423 = 38.3%; negative predictive value = 7,506 / (7,506 + 71) = 7,506 / 7,577 = 99.1%. At this hypothetical prevalence the test is most useful for making a central cause unlikely when it is negative, while a positive result still leaves most flagged patients with a peripheral cause. The figures hold only for that clinical question and depend on trained examiners ([[P36453134 Shah 2023 Examination accuracy in acute vertigo#^p36453134-caution-hints|Appraisal: Shah 2023, HINTS]]).
+
+### 6.3 A screening questionnaire at low prevalence
+
+In primary care or general-population samples, the Mood Disorder Questionnaire at a cut-off of 7 had sensitivity 43% and specificity 95%. [[P25451435 Carvalho 2015 Screening for bipolar spectrum disorders#^p25451435-primary|Carvalho 2015, primary care]] Assume, hypothetically, a prevalence of 2% among people screened; the source gives no prevalence for these settings. Work out the predictive values for 10,000 people and say what a positive and a negative result each do.
+
+**Worked answer.** With the condition: 0.02 × 10,000 = 200; true positives = 0.43 × 200 = 86; false negatives = 200 - 86 = 114. Without it: 9,800; false positives = 0.05 × 9,800 = 490; true negatives = 9,310. Positive predictive value = 86 / (86 + 490) = 86 / 576 = 14.9%; negative predictive value = 9,310 / (9,310 + 114) = 9,310 / 9,424 = 98.8%. Most positive screens are false here, and the screen also misses 114 of 200 cases, so a negative result is reassuring mainly because the condition is uncommon. A positive result starts an interview about past hypomania rather than making the diagnosis ([[P25451435 Carvalho 2015 Screening for bipolar spectrum disorders#^p25451435-caution-screen|Appraisal: Carvalho 2015, screening]]).
+
+### 6.4 When group differences do not classify individuals
+
+Across roughly 4 million machine-learning models using several MRI measures and a polygenic score, mean accuracy for classifying individuals as patients with depression or controls ranged from 48.1% to 62.0%. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-accuracy|Winter 2024]] Explain how this fits with published group differences in brain measures, and write one honest sentence about it.
+
+**Worked answer.** Group differences of the size usually reported leave patient and control distributions largely overlapping, so even many such differences combined may sort individuals only slightly better than chance, which is 50% for two balanced groups. Near-chance classification does not mean brain differences are absent; it shows that differences of the observed size did not separate individuals in this design ([[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-caution-null|Appraisal: Winter 2024, null result]]). The authors identified no informative individual-level biomarker for depression ([[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-conclusion|Winter 2024, conclusion]]). An honest sentence: "in this large study, brain and genetic measures did not identify which individuals had depression, even though groups differ on average". [[Interpreting group brain differences]] uses the same rule.
+
+### 6.5 Classification boundaries
+
+Two trials both claim to study "complex PTSD": one recruits people with ICD-11 complex PTSD, the other recruits adults exposed to complex trauma who meet a PTSD diagnosis. Both report large effects. Explain why the two numbers are not directly comparable and what you would record about each. [[P40154799 Hu 2025 Psychological interventions for CPTSD#^p40154799-caution-category|Appraisal: Hu 2025, category boundary]]; [[F17 VA National Center for PTSD Complex PTSD history and definitions#^f17-definition|VA, symptom-based definitions]]
+
+**Worked answer.** The samples are defined by different constructs: one by a formal ICD-11 diagnosis that adds self-organization symptoms, the other by trauma exposure plus PTSD criteria. Current definitions are symptom-based, so trauma type or duration alone does not determine the diagnosis. Reported effects describe those samples, so the populations, instruments and severity distributions differ. Record the diagnostic instrument, the recruitment definition and the baseline severity for each, and treat the numbers as evidence about two different groups. [[ICD-11 versus DSM-5 classification]] sets out the boundary.
+
+### 6.6 Hypothetical vignette: an adult referred for an autism assessment
+
+*Hypothetical.* A 34-year-old is referred for an autism assessment because of long-standing social difficulty, a strong preference for routine, recent low mood and fear of social situations. Reasoning only: list what you would want to ask, which explanations stay open, and what evidence would separate them. Do not reach a diagnosis.
+
+**Worked answer.** In a clinic sample of referred adults, affective disorders were common whether or not autism was diagnosed (48%), and phobias (33%) and personality disorders (22%) were frequent differential diagnoses ([[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-differentials|Sappok 2023, differentials]]). Open explanations therefore include autism, social anxiety, a depressive episode, a personality pattern, or more than one of these together. Useful questions concern onset (lifelong or since a definable time), whether difficulties appear across settings and when mood is good, and developmental history from an informant. Differential assessment covers neurodevelopmental, mental, physical, communication and sensory conditions ([[F24 NICE CG142 autism in adults diagnosis and management#^f24-differential|NICE CG142, differential]]). Separating evidence would be a childhood history of social and sensory differences independent of mood, and features that persist after mood improves.
+
+## Stage 7 - Intervention science
+
+This set practises number needed to treat and to harm, effect-size translation, endpoint choice, sham control and the gap between mechanism and clinical evidence.
+
+### 7.1 Number needed to treat for a device
+
+In an individual-patient meta-analysis of tDCS as the only treatment for acute depressive episodes, response was 30.9% with active stimulation and 18.9% with sham, and remission 19.9% against 11.7%. [[P31837388 Moffa 2020 tDCS for major depression individual patient data#^p31837388-response|Moffa 2020]] Calculate both numbers needed to treat, name the population, comparison and window, and say what the figures leave out.
+
+**Worked answer.** Response: absolute difference = 30.9% - 18.9% = 12.0 points = 0.120; number needed to treat = 1 / 0.120 = 8.33, rounded up to 9. Remission: 19.9% - 11.7% = 8.2 points = 0.082; 1 / 0.082 = 12.2, rounded up to 13. Both match the figures the paper reports. They apply to people in acute depressive episodes in trials of tDCS alone against sham, at the end of the trial treatment courses, which the block does not give as a single length ([[P31837388 Moffa 2020 tDCS for major depression individual patient data#^p31837388-limit|Moffa 2020, scope]]). Most people in either arm did not respond, and no predictor of response was found, so the figures describe a group and cannot say who will benefit ([[P31837388 Moffa 2020 tDCS for major depression individual patient data#^p31837388-caution-moderate|Appraisal: Moffa 2020, size]]).
+
+### 7.2 Number needed to harm for stopping symptoms
+
+Pooling 79 studies, at least one discontinuation symptom occurred in about 31% of patients after stopping an antidepressant and in about 17% after stopping placebo. [[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-incidence|Henssler 2024]] Calculate a number needed to harm, compare it with the authors' own estimate, and say what the comparison and window are.
+
+**Worked answer.** Absolute difference = 31% - 17% = 14 points = 0.14; number needed to harm = 1 / 0.14 = 7.14, or about one in seven. So, roughly, for every seven people who stop an antidepressant rather than placebo, one more reports at least one discontinuation symptom. The authors' own estimate, about one in six to seven after allowing for non-specific effects, comes from their fuller analysis rather than from these rounded percentages ([[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-severe|Henssler 2024, estimate]]). The population is people with mental, behavioural or neurodevelopmental disorders in randomised and observational studies ([[P38851198 Henssler 2024 Antidepressant discontinuation symptom incidence#^p38851198-limit|Henssler 2024, scope]]); the window is the period after stopping, which differed between studies and is not given as one length. The figure describes a pooled group and cannot predict one person's experience.
+
+### 7.3 One trial set, two translations
+
+Across 167 placebo-controlled antipsychotic trials, the drug-placebo difference was a standardised mean difference of 0.47, falling to 0.38 after allowing for small-trial effects and publication bias; a minimal response or better was seen in 51% of drug groups and 30% of placebo groups. [[P28541090 Leucht 2017 Sixty years of placebo-controlled antipsychotic trials#^p28541090-effect|Leucht 2017]] Translate both standardised differences into probabilities of superiority, calculate a number needed to treat from the response rates, and say which numbers you would put in a summary.
+
+**Worked answer.** Under the normal, equal-spread assumption: Φ(0.47 / √2) = Φ(0.332) = 0.630, and Φ(0.38 / √2) = Φ(0.269) = 0.606, so a random drug-treated participant improved more than a random placebo participant about 61-63% of the time. Response difference = 51% - 30% = 21 points = 0.21; number needed to treat = 1 / 0.21 = 4.76, rounded up to 5, for at least minimal response during acute trials in people with acute schizophrenia. A summary should carry the bias-adjusted estimate and the absolute response rates together, because the relative picture hides that 30% of placebo groups also responded. Effect sizes shrank over the decades mainly because placebo response rose while drug response stayed stable ([[P28541090 Leucht 2017 Sixty years of placebo-controlled antipsychotic trials#^p28541090-moderators|Leucht 2017, moderators]]).
+
+### 7.4 Comparing endpoints
+
+An adult ADHD synthesis found that stimulants and atomoxetine beat placebo on core symptoms at 12 weeks, [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-stimulants|Ostinelli 2025, symptoms]] and that medications were not efficacious on additional outcomes such as quality of life. [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Ostinelli 2025, additional outcomes]] Write a two-sentence summary that would be accurate in both directions.
+
+**Worked answer.** Across randomised trials in adults, stimulants and atomoxetine reduced core ADHD symptoms at 12 weeks compared with placebo, on both self-reported and clinician-reported scales. The same synthesis did not find benefit on additional outcomes such as quality of life and judged longer-term evidence underinvestigated, so a symptom improvement cannot be reported as a life improvement without evidence about that endpoint. Missing evidence for an outcome is also not evidence of no benefit for an individual ([[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-caution-absence|Appraisal: Ostinelli 2025, absence]]). [[Short-term versus long-term outcomes]] generalises the rule.
+
+### 7.5 Mechanism versus clinical evidence
+
+Lithium affects multiple cellular signalling pathways, [[P25687772 Alda 2015 Lithium pharmacology and pharmacogenetics#^p25687772-signalling|Alda 2015, signalling]] and the mechanism that prevents recurrence remains unresolved. [[P25687772 Alda 2015 Lithium pharmacology and pharmacogenetics#^p25687772-unknown|Alda 2015, mechanism uncertainty]] Explain why that uncertainty does not mean the treatment lacks evidence.
+
+**Worked answer.** Mechanism questions and effect questions are answered by different evidence. Randomised trials estimate whether recurrence changes under treatment, which does not depend on knowing the molecular pathway. The mechanism answer would explain how the effect arises, and its absence leaves a different gap. The review itself cautions that showing an effect such as neuroprotection does not show it is necessary for clinical benefit ([[P25687772 Alda 2015 Lithium pharmacology and pharmacogenetics#^p25687772-caution-synthesis|Appraisal: Alda 2015, synthesis]]). Confusing the two produces the false conclusion that weak mechanism knowledge means weak clinical evidence; [[Lithium mechanisms and uncertainty]] keeps them apart.
+
+### 7.6 What a sham arm buys
+
+In a deep brain stimulation trial, implanted participants were randomised to six months of active or sham stimulation; response over months 4-6 was 20% (12 of 60) with active and 17% (5 of 30) with sham, a difference that was not statistically significant. [[P28988904 Holtzheimer 2017 Subcallosal cingulate DBS sham-controlled trial#^p28988904-primary|Holtzheimer 2017]] Calculate the response difference from the counts and the number needed to treat it implies, then explain why that number should not be quoted, and what the sham design controls.
+
+**Worked answer.** From the counts, 12 / 60 = 20.0% and 5 / 30 = 16.7%; difference = 3.3 points = 0.0333; number needed to treat = 1 / 0.0333 = 30. From the rounded percentages (20% and 17%) the difference is 3 points and 1 / 0.03 = 33.3, rounded up to 34, which shows how unstable the figure is. Because the difference was not significant, its interval includes no benefit, and a number needed to treat built on it should not be quoted as an estimate. Sham meant an implanted device switched off, so surgery, attention and expectation were shared and any difference would isolate stimulation itself ([[P28988904 Holtzheimer 2017 Subcallosal cingulate DBS sham-controlled trial#^p28988904-caution-sham-implant|Appraisal: Holtzheimer 2017, sham]]). Blinding can still fail in other designs: in some psychedelic trials participants guessed their allocation in more than 90% of cases ([[P41984443 Orsini 2026 Blinding integrity in psychedelic trials#^p41984443-failure|Orsini 2026]]). [[Sham control, blinding and expectancy in device trials]] sets out what a sham must match.
+
+## Stage 8 - The four conditions
+
+This set practises tracing condition claims to their trials, numbers needed to treat, screening and recall accuracy, endpoints and confounding in condition research.
+
+### 8.1 Tracing a bipolar psychotherapy claim
+
+Choose a claim in [[Bipolar psychotherapy evidence]] that cites a source you have not opened. Open the source block, read it, and decide whether it says what the claim says, or something narrower. Then rewrite the claim so that it matches the block exactly.
+
+**Worked answer.** Take the claim that adjunctive manualised psychotherapy was linked to lower recurrence than control, with an odds ratio attached. The block behind it reports that association across 20 two-group trials (OR 0.56) ([[P33052390 Miklowitz 2021 Adjunctive psychotherapy for bipolar disorder#^p33052390-recurrence|Miklowitz 2021]]). It is an average across outpatient samples with heterogeneous protocols ([[P33052390 Miklowitz 2021 Adjunctive psychotherapy for bipolar disorder#^p33052390-limit|Miklowitz 2021, scope]]). A trace that keeps the number must also keep "across these trials" and "outpatients"; dropping either turns a group association into a personal prediction, which the source does not support.
+
+### 8.2 Number needed to treat in PTSD pharmacotherapy
+
+A Cochrane review found that, on treatment response, about 58% of adults with PTSD improved on an SSRI against 35% on placebo, across 8 trials with 1,078 participants. [[P42206608 Williams 2026 Pharmacotherapy for PTSD#^p42206608-ssri|Williams 2026]] Calculate the number needed to treat, name its population, comparison and window, and say whether it applies to ICD-11 complex PTSD.
+
+**Worked answer.** Absolute difference = 58% - 35% = 23 points = 0.23; number needed to treat = 1 / 0.23 = 4.35, rounded up to 5. In adults with PTSD in randomised trials, about one extra person responded for every five given an SSRI rather than placebo, over trials that lasted between 13 days and 28 weeks according to the [[P42206608 Williams 2026 Pharmacotherapy for PTSD|source note]], so there is no single window. The figure describes a group and says nothing about whether one person will respond. The trials enrolled adults with PTSD as defined when they ran, not ICD-11 complex PTSD, so the result cannot be assumed to hold for complex presentations ([[P42206608 Williams 2026 Pharmacotherapy for PTSD#^p42206608-caution-cptsd|Appraisal: Williams 2026, complex PTSD]]).
+
+### 8.3 A screen that barely moves the odds
+
+In 106 adults referred with suspected autism, the AQ had sensitivity 70% and specificity 35% against an interdisciplinary case conference. [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-aq|Sappok 2023, AQ]] Assume, hypothetically, that half of referred adults turn out to be autistic; the block gives no such proportion. Work out the predictive values for 1,000 referrals and the likelihood ratios, and say what the screen adds.
+
+**Worked answer.** Autistic: 500; true positives = 0.70 × 500 = 350; false negatives = 150. Not autistic: 500; true negatives = 0.35 × 500 = 175; false positives = 325. Positive predictive value = 350 / (350 + 325) = 350 / 675 = 51.9%; negative predictive value = 175 / (175 + 150) = 175 / 325 = 53.8%. Positive likelihood ratio = 0.70 / (1 - 0.35) = 0.70 / 0.65 = 1.08; negative likelihood ratio = (1 - 0.70) / 0.35 = 0.30 / 0.35 = 0.86, both close to 1, so the result barely shifts a 50% starting probability. In a referred sample most people already show autistic-like features, so the result bears on triage inside specialist clinics, not on population screening ([[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-caution-spectrum|Appraisal: Sappok 2023, spectrum]]).
+
+### 8.4 Recall as a test
+
+Adults' recall at 22 of their own childhood ADHD symptoms agreed with age-11 information 55.4% of the time, detected 32.8% of true cases, and 40.7% of positive recalls were correct. [[P30968792 Breda 2020 Recall of childhood ADHD symptoms in adults#^p30968792-recall|Breda 2020]] Name each figure in diagnostic-accuracy terms and say what they imply for assessments that rely on an adult's memory.
+
+**Worked answer.** 32.8% is a sensitivity: of every 100 people who had the symptoms at 11 by that reference, recall identified about 33 and missed about 67. 40.7% is a positive predictive value: of every 100 adults who recalled childhood symptoms, about 41 had them on the reference and about 59 did not. 55.4% is overall agreement, close to what guessing would achieve when both errors are common. The age-11 information is itself a screening-level reference rather than a gold standard ([[P30968792 Breda 2020 Recall of childhood ADHD symptoms in adults#^p30968792-caution-reference|Appraisal: Breda 2020, reference]]). The practical implication is that recall alone is a weak basis for dating onset, which is why [[ADHD diagnosis and measurement]] stresses records and other informants.
+
+### 8.5 A composite endpoint pointing two ways
+
+In bipolar I patients who had remitted on an adjunctive antidepressant, 31% of those who continued it and 46% of those switched to placebo at 8 weeks had a new mood episode over the year, a non-significant difference. [[P37530824 Yatham 2023 Duration of adjunctive antidepressant maintenance#^p37530824-primary|Yatham 2023]] Depressive recurrence was 17% against 40%, while mania or hypomania was 12% against 6%, with an interval for the latter that included no effect. [[P37530824 Yatham 2023 Duration of adjunctive antidepressant maintenance#^p37530824-polarity|Yatham 2023, polarity]] Work out the absolute difference for each component and explain why the composite and the components must be reported together.
+
+**Worked answer.** Depressive recurrence: 40% - 17% = 23 points, so 1 / 0.23 = 4.35, rounded up to 5 people continuing for one fewer depressive recurrence over the year. Manic or hypomanic episodes: 12% - 6% = 6 points, so 1 / 0.06 = 16.7, about one extra episode for every 17 people continuing, but that interval included no effect, so the figure is not an estimate to rely on. The composite primary outcome blends components that point in opposite directions, which can hide both. The trial also stopped short of its target, so the non-significant primary result neither shows nor excludes a modest benefit ([[P37530824 Yatham 2023 Duration of adjunctive antidepressant maintenance#^p37530824-caution-power|Appraisal: Yatham 2023, power]]). These are group figures for two drugs given as add-ons in bipolar I, and they are not guidance for any individual.
+
+### 8.6 Selection after randomisation ends
+
+The MTA study began as a 14-month randomised trial in 579 children and continued as an observational follow-up in which stimulant use was grouped as consistent, inconsistent or negligible. [[P28295312 Swanson 2017 MTA young adult outcomes#^p28295312-design|Swanson 2017, design]] At about 25 the three use groups did not differ significantly in symptom severity. [[P28295312 Swanson 2017 MTA young adult outcomes#^p28295312-symptoms|Swanson 2017, symptoms]] Explain why this null result does not show that medication had no lasting effect.
+
+**Worked answer.** After the trial ended, families chose whether to continue medication, so the groups are no longer randomised and may differ in severity, response and circumstances ([[P28295312 Swanson 2017 MTA young adult outcomes#^p28295312-caution-selection|Appraisal: Swanson 2017, selection]]). If more severely affected children were more likely to keep taking medication, a real benefit could be cancelled out by their higher starting severity. The reverse is possible too, so the direction of the bias is unknown. Only the original randomised comparison supports a causal reading, and it lasted 14 months. Read the follow-up as a description of how groups that chose differently fared, as [[ADHD across the lifespan]] does.
+
+## Stage 9 - Connecting the conditions
+
+This set practises cross-condition differential reasoning, base rates of shared features and telling a shared mechanism from a shared questionnaire.
+
+### 9.1 Hypothetical vignette: poor concentration after deployment
+
+*Hypothetical.* A 30-year-old veteran reports poor concentration, restlessness and irritability since returning from deployment, and wonders about ADHD. Reasoning only: list what you would ask, which explanations stay open and what evidence would separate them.
+
+**Worked answer.** In one veteran cohort ADHD was about 2.5 times as prevalent in those with lifetime PTSD ([[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-ptsd|Knight 2025]]), and agreement between ADHD measures was poor ([[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-measures|Knight 2025, measures]]). Open explanations include PTSD, depression, sleep loss, a head injury, ADHD present since childhood, or more than one together. The key questions are timing (were these features present in childhood, before any trauma?) and whether intrusions, avoidance and threat-related arousal accompany them. School reports or an informant's account of childhood would help separate long-standing ADHD from post-trauma change. In a trauma-exposed population, overlapping symptoms make co-occurrence hard to tell from misattribution ([[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-caution-overlap|Appraisal: Knight 2025, overlap]]).
+
+### 9.2 Hypothetical vignette: intense moods and short nights
+
+*Hypothetical.* A 22-year-old describes rapid shifts into intense anger or sadness within a day, periods of sleeping little, and lifelong distractibility. Reasoning only: list the explanations that stay open, the questions that would distinguish them, and why one questionnaire would not settle it.
+
+**Worked answer.** Open explanations include bipolar disorder, ADHD with emotion dysregulation, borderline personality disorder, or a combination; about 22% of people with bipolar disorder also had borderline personality disorder ([[P26881339 Fornaro 2016 Bipolar and borderline personality comorbidity#^p26881339-prevalence|Fornaro 2016]]). Adults with ADHD used non-adaptive regulation strategies more often than comparison groups ([[P36608036 Soler-Gutierrez 2023 Emotion dysregulation in adult ADHD#^p36608036-strategies|Soler-Gutierrez 2023]]), and people with borderline personality disorder showed more emotion dysregulation than people with bipolar disorder ([[P37842774 De Prisco 2023 Emotion dysregulation in bipolar disorder#^p37842774-bpd|De Prisco 2023]]). The distinguishing questions are about time scale: mood episodes lasting days with reduced need for sleep and raised energy point one way, shifts within hours triggered by events another, and lifelong attention problems a third. Sleep reduced through a sustained period differs from sleep lost to late-night activity, and a mood chart over weeks shows the difference better than recall. A questionnaire cannot settle it because affective instability counted toward two diagnoses inflates their overlap ([[P26881339 Fornaro 2016 Bipolar and borderline personality comorbidity#^p26881339-caution-overlap|Appraisal: Fornaro 2016, overlap]]).
+
+### 9.3 Hypothetical vignette: distress about bullying in an autistic adult
+
+*Hypothetical.* An autistic adult has intrusive memories, avoidance of the street where years of bullying took place, and strong shame, but no event that clearly meets a formal trauma criterion. Reasoning only: say which explanations stay open and what an assessment would need to consider.
+
+**Worked answer.** Autistic and non-autistic adults alike described events such as bullying as traumatic although these fall outside the formal exposure criterion ([[P41454656 Prosser 2026 Trauma appraisals in autistic adults#^p41454656-criterion|Prosser 2026, criterion]]), and PTSD symptoms and negative appraisals of shame and alienation were higher in the autistic group ([[P41454656 Prosser 2026 Trauma appraisals in autistic adults#^p41454656-severity|Prosser 2026, severity]]). Open explanations include PTSD-like responses to events outside the criterion, autistic avoidance of sensory or social demands that resembles trauma avoidance, depression with rumination, or a combination. Recorded PTSD in autistic samples is lower than screening studies suggest, which may mean current criteria miss how autistic people experience trauma ([[P40783299 Mansour 2025 PTSD prevalence in autistic people#^p40783299-discrepancy|Mansour 2025]]); it may equally reflect over-inclusive screening ([[P40783299 Mansour 2025 PTSD prevalence in autistic people#^p40783299-caution-underdiagnosis|Appraisal: Mansour 2025, under-recognition]]). Separating evidence would come from content (do the intrusions replay the events?) and from whether avoidance is tied to reminders or to sensory load. Assessment tools for PTSD in autistic people still need validation ([[P41868251 Quinton 2026 PTSD assessment and treatment in autism#^p41868251-gaps|Quinton 2026]]).
+
+### 9.4 Hypothetical vignette: a teenager who cannot fall asleep
+
+*Hypothetical.* A 15-year-old takes two hours to fall asleep on school nights, is inattentive at school, and sleeps late at weekends. Reasoning only: list the explanations that stay open and what evidence would separate them.
+
+**Worked answer.** Delayed sleep-wake phase disorder is the commonest circadian rhythm disorder of adolescence, with reported prevalence between 1% and 16%, and is often associated with ADHD and autism ([[P38054481 Narala 2024 Delayed sleep-wake phase disorder in adolescents#^p38054481-prevalence|Narala 2024]]). On actigraphy, young people with ADHD showed longer sleep latency than peers ([[P37657199 Liang 2023 Objective sleep continuity in ADHD#^p37657199-actigraphy|Liang 2023]]), and medication-naive autistic young people also showed longer latency ([[P37469173 Kim 2023 Sleep in medication-naive autistic youth#^p37469173-objective|Kim 2023]]). Open explanations therefore include a delayed body clock causing daytime inattention, ADHD with sleep difficulty, autism, anxiety, or more than one. A sleep log and actigraphy over free days and school days separate a shifted but normal-length sleep from a short one, and an account of attention in early childhood separates long-standing ADHD from inattention that tracks sleep loss. Whether delayed phase is intrinsic to a condition or a consequence of behaviour and light exposure is itself unsettled ([[P38054481 Narala 2024 Delayed sleep-wake phase disorder in adolescents#^p38054481-caution-association|Appraisal: Narala 2024, association]]).
+
+### 9.5 How common is a shared feature?
+
+Estimated prevalence of alexithymia was 49.93% in autistic samples against 4.89% in neurotypical samples. [[P30399531 Kinnaird 2019 Alexithymia in autism meta-analysis#^p30399531-prevalence|Kinnaird 2019]] Express the difference as a ratio and as an absolute difference, then say what both numbers imply for the claim that alexithymia is a feature of autism.
+
+**Worked answer.** Ratio = 49.93 / 4.89 = 10.2, so alexithymia was about ten times as common in autistic samples. Absolute difference = 49.93 - 4.89 = 45.0 percentage points. Yet 100 - 49.93 = 50.07%, about half of autistic participants, did not meet the cut-off, so alexithymia is common in autism but not part of it, as the authors conclude. The prevalence depends on a questionnaire cut-off whose measurement invariance across groups was not established, so the figures describe scale scores more securely than a trait ([[P30399531 Kinnaird 2019 Alexithymia in autism meta-analysis#^p30399531-caution-cutoff|Appraisal: Kinnaird 2019, cut-off]]). [[Alexithymia]] follows how this shapes emotion-recognition findings.
+
+### 9.6 Shared mechanism or shared questionnaire?
+
+A study finds that alexithymia scores correlate with anxiety and depression scores in two different diagnostic groups, and concludes that alexithymia is a shared mechanism. In a community factor analysis, one alexithymia questionnaire's difficulty-identifying-feelings facet cross-loaded heavily on general distress. [[P38320659 Preece 2024 Discriminant validity of alexithymia questionnaires#^p38320659-dif|Preece 2024]] Say what this does to the conclusion and what evidence would show a shared mechanism.
+
+**Worked answer.** If part of the alexithymia score measures distress, a correlation between that score and distress is partly the same thing measured twice, so it cannot by itself show a mechanism. One cross-sectional factor analysis cannot show whether distress contaminates the scores or genuinely co-varies with alexithymia ([[P38320659 Preece 2024 Discriminant validity of alexithymia questionnaires#^p38320659-caution-overlap|Appraisal: Preece 2024, overlap]]). Stronger evidence would use a measure that loads only on alexithymia, test it across groups for measurement invariance, and show that it predicts later outcomes after current distress is accounted for. A behavioural or physiological measure that does not share item content would also help. [[Co-occurrence and differential reasoning]] applies the same test to every shared feature.
+
+## Stage 10 - Social ecology and applied self-science
+
+This set practises single-case designs, calibration, regression to the mean, measurement reactivity and reading social-intervention effects.
+
+### 10.1 Designing a single-case test
+
+You notice that "a short evening walk helps my sleep". Design a single-case test that would turn the impression into evidence, naming the phases, the outcome measure and the threats you would guard against.
+
+**Worked answer.** A suitable design alternates walk and no-walk periods in a random order, for example several one-week blocks, with a stable baseline first and the same outcome each morning, such as sleep onset recorded in a log and, if available, a device. Randomised n-of-1 trials in medicine typically used about six periods, and fewer than half had a washout ([[P38622638 Hawksworth 2024 Methodological review of randomised n-of-1 trials#^p38622638-features|Hawksworth 2024]]). Carry-over and slow-onset effects, blinding and choice of analysis are named challenges ([[P30626274 Kwasnicka 2019 N-of-1 designs in health psychology#^p30626274-challenges|Kwasnicka 2019]]), and effects that take time to develop or persist after stopping threaten validity ([[P40262831 Ludwig 2025 Wash-in and washout effects#^p40262831-carryover|Ludwig 2025]]). Adjacent days are not independent, and most published n-of-1 studies ignored that autocorrelation ([[P37463877 Natesan Batley 2023 N-of-1 medical studies evidence standards#^p37463877-analysis|Natesan Batley 2023]]). Starting when sleep is at its worst would build in regression to the mean, so begin the baseline at an ordinary time. [[Single-case designs, noise and regression to the mean]] covers the analysis.
+
+### 10.2 Calibration of your own confidence
+
+*Hypothetical data.* After a study week you answer 40 practice questions and rate your confidence: 20 answers at 90% confidence, of which 13 are correct, and 20 at 60% confidence, of which 11 are correct. Work out your calibration overall and by confidence level, and your resolution, using the distinction in [[P31989482 Ackerman 2020 Metacognitive hindsight bias#^p31989482-measures|Ackerman 2020]].
+
+**Worked answer.** Mean confidence = (20 × 90% + 20 × 60%) / 40 = (18 + 12) / 40 = 75%; accuracy = (13 + 11) / 40 = 24 / 40 = 60%; overall overconfidence = 75% - 60% = 15 points. By level: high-confidence answers were right 13 / 20 = 65% of the time against 90% claimed, 25 points overconfident; low-confidence answers were right 11 / 20 = 55% against 60% claimed, 5 points overconfident. Resolution, how well confidence separates right from wrong answers, is weak: 65% against 55% is only a 10-point separation for a 30-point difference in confidence. Material that feels easy can leave people too sure they will remember it ([[P37646932 Fraundorf 2023 Strengths and weaknesses of self-assessment#^p37646932-ease|Fraundorf 2023]]), which is one reason to test yourself rather than reread. [[Metacognitive calibration and illusions of competence]] explains the routine.
+
+### 10.3 Regression to the mean in a mirror-image study
+
+In Danish registries, manic episodes fell by 48% in the year after methylphenidate began compared with the year before. [[P36584246 Jefsen 2023 Mania after methylphenidate mirror-image study#^p36584246-decrease|Jefsen 2023]] Mania had peaked about six months before the start. [[P36584246 Jefsen 2023 Mania after methylphenidate mirror-image study#^p36584246-regression|Jefsen 2023, regression]] Explain why the fall may not be a drug effect, and connect it to how people judge their own self-experiments.
+
+**Worked answer.** Treatment tends to start when things are bad, and unusually extreme periods tend to be followed by values closer to the mean whatever is done ([[P15333621 Barnett 2005 Regression to the mean#^p15333621-definition|Barnett 2005]]). Because mania had peaked shortly before treatment began, some of the fall was expected anyway, and the authors attribute it to regression to the mean rather than to the drug. The same applies to a person who starts a new habit in their worst week: improvement is likely even if the habit does nothing. Selecting a person or a period because the score was extreme builds the artefact in ([[P15333621 Barnett 2005 Regression to the mean#^p15333621-caution-selection|Appraisal: Barnett 2005, selection]]). A comparison group, or several alternating periods, is the remedy.
+
+### 10.4 When the baseline is not neutral
+
+Two small trials compared a seven-day accelerometer baseline with a following seven-day self-monitoring week; mean daily steps differed by 1,822 (d = .56) in one and by 2,338 (d = 1.36) in the other. [[P22023436 Motl 2012 Reactivity in baseline accelerometer data#^p22023436-steps|Motl 2012]] Give three explanations for the difference and say what this means for a self-tracking baseline.
+
+**Worked answer.** First, measurement reactivity: being measured may change the behaviour, which is how the authors read it. Second, the two weeks used different devices, so part of the difference may be instrumental. Third, the second week also began the intervention, with goal setting, so the change cannot be credited to monitoring alone; there was no unmonitored comparison group ([[P22023436 Motl 2012 Reactivity in baseline accelerometer data#^p22023436-caution-baseline|Appraisal: Motl 2012, baseline]]). For a personal record, a baseline period is not a neutral reading: keep the device and method constant across phases, and allow the first days of tracking to settle before counting them. [[Self-monitoring and measurement reactivity]] summarises when reactivity matters.
+
+### 10.5 Translating a classroom effect
+
+Concepts on interleaved quizzes were remembered better than those on blocked quizzes (63% against 54%, d = 0.35), and blocked quizzing beat no quizzing (54% against 47%, d = 0.30). [[P35436145 Sana 2022 Interleaved retrieval practice in science classes#^p35436145-results|Sana 2022]] Express each comparison as an absolute and a relative difference and as a probability of superiority, and say what limits transfer to your own study.
+
+**Worked answer.** Interleaved against blocked: absolute difference = 63% - 54% = 9 points; relative = 9 / 54 = 16.7%; probability of superiority = Φ(0.35 / √2) = Φ(0.247) = 0.598. Blocked against none: absolute = 54% - 47% = 7 points; relative = 7 / 47 = 14.9%; probability of superiority = Φ(0.30 / √2) = Φ(0.212) = 0.584. The probability-of-superiority figures are library arithmetic and assume normal distributions with equal spread; they mean that the better condition won a random pairing about 58-60% of the time. The setting was real science classes over four weeks with a one-month delay, and effects of this size are modest ([[P35436145 Sana 2022 Interleaved retrieval practice in science classes#^p35436145-caution-generalise|Appraisal: Sana 2022, generalisation]]). [[Retrieval practice, spacing and interleaving]] gives the wider evidence.
+
+### 10.6 An effect, its window and its comparison
+
+Pooling 17 randomised trials of cash transfers in poor settings, depression and anxiety fell modestly in recipients (d = -0.10); two to nine years after programmes ended, the pooled effect was no longer clearly present (d = -0.05, interval -0.14 to 0.04). [[P36812171 Wollburg 2023 Cash transfers and common mental disorders#^p36812171-effect|Wollburg 2023]]; [[P36812171 Wollburg 2023 Cash transfers and common mental disorders#^p36812171-durability|Wollburg 2023, durability]] Translate both effects, and say what the two time windows and the conditional-versus-unconditional contrast each tell you.
+
+**Worked answer.** Under the normal, equal-spread assumption, Φ(0.10 / √2) = Φ(0.071) = 0.528 and Φ(0.05 / √2) = Φ(0.035) = 0.514: a random recipient had fewer symptoms than a random non-recipient about 53% of the time during the programmes and about 51% later, close to the 50% of no difference. Randomisation within each trial supports a causal reading of the average effect, but the effect is small and may fade when payments stop. The later estimate's interval includes zero, so the two windows answer different questions: whether money helps while it arrives, and whether the benefit lasts. The larger benefit of unconditional transfers comes from a comparison across programmes, countries and populations, so it is open to confounding ([[P36812171 Wollburg 2023 Cash transfers and common mental disorders#^p36812171-caution-conditionality|Appraisal: Wollburg 2023, conditionality]]). [[Social determinants of mental health]] sets these findings beside the observational evidence.

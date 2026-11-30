@@ -49,3 +49,16 @@ The review notes that dopamine carries additional signals beyond reward predicti
 
 A review in Dialogues in Clinical Neuroscience by the researcher who established the paradigm. Findings are largely from animal and human electrophysiology and imaging.
 ^p27069377-limit
+
+## Used by
+
+- [[Cerebellum and brainstem]]
+- [[Dopamine hypothesis in bipolar disorder]]
+- [[Dopamine signalling]]
+- [[Model-based and model-free control]]
+- [[Motivation and reward]]
+- [[Psychosis constructs]]
+- [[Reinforcement learning]]
+- [[Reinforcement learning accounts of ADHD]]
+- [[Reward prediction error]]
+- [[Substance-related constructs]]

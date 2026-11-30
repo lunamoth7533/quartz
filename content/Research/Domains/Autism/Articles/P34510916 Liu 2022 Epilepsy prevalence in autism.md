@@ -58,6 +58,7 @@ Because epilepsy is more common where intellectual disability is present, any po
 ## Used by
 
 - [[Co-occurring conditions in autism]]
+- [[Somatic co-occurrences in autism]]
 
 ## Working notes
 

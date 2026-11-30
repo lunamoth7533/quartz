@@ -61,6 +61,7 @@ Replication at a level of the hierarchy shows that dimensional scores relate to 
 ## Used by
 
 - [[Categorical versus dimensional classification]]
+- [[HiTOP and RDoC dimensional frameworks]]
 
 ## Working notes
 

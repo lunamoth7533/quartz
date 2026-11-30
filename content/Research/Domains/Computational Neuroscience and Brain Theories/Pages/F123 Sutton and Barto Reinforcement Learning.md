@@ -47,3 +47,13 @@ The framework treats exploration and exploitation as an explicit trade-off, whic
 
 A technical textbook landing page; the full text is distributed separately as a free PDF. The framework is a formal model, not a claim about any specific neural implementation.
 ^f123-limit
+
+## Used by
+
+- [[Decision-making]]
+- [[Model-based and model-free control]]
+- [[Procedural memory and habit]]
+- [[Reinforcement learning]]
+- [[Reinforcement learning accounts of ADHD]]
+- [[Reward prediction error]]
+- [[Substance-related constructs]]

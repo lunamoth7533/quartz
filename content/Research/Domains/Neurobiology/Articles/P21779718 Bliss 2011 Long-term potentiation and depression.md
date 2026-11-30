@@ -71,11 +71,12 @@ LTP and LTD are the dominant cellular model of learning-related change, not a me
 
 ## Used by
 
-- [[Lesson - Long-term potentiation and depression]]
+- [[Circuit development and homeostasis]]
+- [[Hippocampal system]]
 - [[Long-term potentiation and depression]]
-- [[Module 02 - Neurobiology]]
-
-- [[Learning Path]]
+- [[Neural coding and population codes]]
+- [[Receptor adaptation tolerance and dependence]]
+- [[Short-term synaptic plasticity]]
 - [[Synapses and plasticity]]
 
 ## Working notes

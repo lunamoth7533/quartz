@@ -43,3 +43,8 @@ The authors propose that hallucinations and delusions can be understood together
 
 A theoretical review in a clinical-neuroscience journal. It proposes an explanatory framework for the positive symptoms of schizophrenia; a proposal of this kind is not itself evidence that the brain implements the framework, and the review reports no new experiment.
 ^p19050712-limit
+
+## Used by
+
+- [[Active inference and free energy]]
+- [[Bayesian inference and predictive processing]]

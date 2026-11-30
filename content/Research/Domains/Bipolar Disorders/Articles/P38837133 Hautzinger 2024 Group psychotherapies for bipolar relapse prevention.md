@@ -57,7 +57,11 @@ With no usual-care-only arm, equal relapse rates show only that the two active f
 
 ## Used by
 
+- [[Bipolar II disorder]]
+- [[Bipolar II treatment evidence]]
 - [[Bipolar psychotherapy evidence]]
+- [[Crisis planning, relapse prevention and safety plans]]
+- [[Interpersonal and social rhythm therapy and family-focused therapy]]
 - [[Mindfulness-based interventions]]
 
 ## Working notes

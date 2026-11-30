@@ -43,3 +43,7 @@ Epilepsy is considered resolved for individuals who either had an age-dependent 
 ## Scope and limitations
 
 Abstract-level access. Consensus definition for clinical use; not a treatment guideline.
+
+## Used by
+
+- [[Seizures and epilepsy]]

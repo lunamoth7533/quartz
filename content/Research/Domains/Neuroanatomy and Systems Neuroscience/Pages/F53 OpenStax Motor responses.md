@@ -47,3 +47,11 @@ Reflex arcs are described as the basic units of motor output: a sensory input, a
 
 An introductory textbook section. The hierarchy it presents is a useful frame, not a complete account of how voluntary movement is generated.
 ^f53-limit
+
+## Used by
+
+- [[Basal ganglia]]
+- [[Brain regions and networks]]
+- [[Cerebral cortex and lobes]]
+- [[Sensory and motor systems]]
+- [[Spinal cord]]

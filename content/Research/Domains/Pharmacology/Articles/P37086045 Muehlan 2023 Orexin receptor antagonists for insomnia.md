@@ -60,8 +60,8 @@ Fewer next-day effects and absent dependence are comparisons across separate stu
 
 ## Used by
 
-- [[Hypnotics and sleep medicines]]
 - [[Benzodiazepines and Z-drugs]]
+- [[Hypnotics and sleep medicines]]
 
 ## Working notes
 

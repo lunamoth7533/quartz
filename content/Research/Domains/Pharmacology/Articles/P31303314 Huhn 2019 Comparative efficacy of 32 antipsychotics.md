@@ -63,8 +63,8 @@ Within each generation the network shows a wide spread of harms, which is why gr
 
 ## Used by
 
-- [[Second-generation antipsychotics]]
 - [[First-generation antipsychotics]]
+- [[Second-generation antipsychotics]]
 
 ## Working notes
 

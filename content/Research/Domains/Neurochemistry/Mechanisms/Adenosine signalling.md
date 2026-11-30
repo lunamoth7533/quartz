@@ -35,7 +35,9 @@ The metabolic relationship and receptor pharmacology are established experimenta
 
 ## Connections
 
-Adenosine is a second example of non-classical signalling alongside [[Endocannabinoid signalling]], and it belongs to the homeostatic side of [[Circadian rhythms and sleep]].
+- [[Caffeine, alcohol and nicotine as everyday exposures]] - pooled experiments on what caffeine does to the following night's sleep, beside alcohol and nicotine.
+
+Adenosine is a second example of non-classical signalling alongside [[Endocannabinoid signalling]], and it belongs to the homeostatic side of [[Sleep architecture and circadian regulation]].
 
 **Cross-domain connection (curation).** This note is the cleanest case of neurochemistry meeting neuroendocrinology's homeostasis framing: both domains describe signals whose level reports accumulated state rather than moment-to-moment commands, and both warn against reading a corrective signal as a pathology. [[Allostasis and chronic stress]] [[Circadian clock biology]]
 
@@ -47,4 +49,4 @@ Adenosine is a second example of non-classical signalling alongside [[Endocannab
 ## Detailed lesson
 
 - [[Lesson - Adenosine signalling]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 03 - Neurochemistry|Neurochemistry]]
+- Module: [[Module 07 - Neurochemistry|Neurochemistry]]

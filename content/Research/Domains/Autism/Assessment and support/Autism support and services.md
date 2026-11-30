@@ -50,8 +50,8 @@ Service availability and evidence quality vary by country and age group, and thi
 
 ## Recent research
 
-- **2025 · Systematic review (Autism in Adulthood).** Across 16 studies of support in higher education, mentoring was the most common model and was linked to gains in well-being, belonging and academic self-efficacy, multimodal psychosocial programmes to lower anxiety and loneliness, and the authors call for co-designed, individually tailored support with environmental and systemic change. [[P41050147 Koops 2025 Higher education support programs#^p41050147-mentoring|Koops 2025]] [[P41050147 Koops 2025 Higher education support programs#^p41050147-multimodal|Koops 2025]] [[P41050147 Koops 2025 Higher education support programs#^p41050147-recommendation|Koops 2025]] Without pooled estimates, the size and durability of these benefits are unknown. [[P41050147 Koops 2025 Higher education support programs#^p41050147-caution-effects|Appraisal: Koops 2025]]
-- **2023 · Updated systematic review and meta-analysis (BMJ).** An updated synthesis of 252 early-childhood intervention studies found that most summary effects lost significance once reporter-rated and detection-biased outcomes were set aside, and that adverse events were poorly monitored, which qualifies the named-target evidence in children described above. [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-bias|Sandbank 2023]] [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-harms|Sandbank 2023]] [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-caution-outcomes|Appraisal: Sandbank 2023]]
+- **2025 · Systematic review (Autism in Adulthood).** Across 16 studies of support in higher education, mentoring was the most common model and was linked to gains in well-being, belonging and academic self-efficacy, multimodal psychosocial programmes to lower anxiety and loneliness, and the authors call for co-designed, individually tailored support with environmental and systemic change. [[P41050147 Koops 2025 Higher education support programs#^p41050147-mentoring|Koops 2025]] [[P41050147 Koops 2025 Higher education support programs#^p41050147-multimodal|Koops 2025]] [[P41050147 Koops 2025 Higher education support programs#^p41050147-recommendation|Koops 2025]] *(abstract-checked)* Without pooled estimates, the size and durability of these benefits are unknown. [[P41050147 Koops 2025 Higher education support programs#^p41050147-caution-effects|Appraisal: Koops 2025]]
+- **2023 · Updated systematic review and meta-analysis (BMJ).** An updated synthesis of 252 early-childhood intervention studies found that most summary effects lost significance once reporter-rated and detection-biased outcomes were set aside, and that adverse events were poorly monitored, which qualifies the named-target evidence in children described above. [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-bias|Sandbank 2023]] [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-harms|Sandbank 2023]] [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-caution-outcomes|Appraisal: Sandbank 2023]] *(abstract-checked)*
 
 ## Connections
 
@@ -60,6 +60,8 @@ Service availability and evidence quality vary by country and age group, and thi
 - [[Intervention outcomes and autistic perspectives]] - the outcome question behind every service claim here: which endpoints count as benefit, and who chose them.
 - [[Autistic burnout]] - autistic adults' term for exhaustion under chronic load without adequate support, which makes access to support part of that construct's proposed mechanism.
 - [[Neurodiversity paradigm]] - the framework behind the tension between changing environments and teaching individual skills, and behind calls for co-designed, affirming support.
+- [[Minority stress, stigma and chronic social threat]] - stigma as a barrier and a stressor that services operate within.
+- [[Disability studies, accommodations and universal design]] - the models of disability behind choices between changing settings and building skills.
 
 ## Study question
 
@@ -68,4 +70,4 @@ Which service question in your own context would need local evidence rather than
 ## Detailed lesson
 
 - [[Lesson - Autism support and services]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 09 - Autism|Autism]]
+- Module: [[Module 20 - Autism|Autism]]

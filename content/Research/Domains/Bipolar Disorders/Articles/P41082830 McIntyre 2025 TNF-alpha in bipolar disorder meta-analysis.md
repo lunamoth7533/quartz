@@ -57,8 +57,9 @@ Elevation during episodes but not in euthymia fits a state marker as well as a c
 
 ## Used by
 
-- [[Inflammation and immune hypotheses in bipolar disorder]]
 - [[Cytokines and inflammation in psychiatric conditions]]
+- [[Inflammation and immune hypotheses in bipolar disorder]]
+- [[Argument - Does neuroinflammation drive mood episodes or follow stress and sleep loss]]
 
 ## Working notes
 

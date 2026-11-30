@@ -27,7 +27,7 @@ A symptom is a reported or observed feature; a syndrome is a characteristic clus
 
 **What a classification manual actually contains.** ICD-11's clinical descriptions number each category and state essential features, boundaries with neighbouring categories and course qualifiers, written to support reliable clinical identification, so a label is a compressed statement about a pattern rather than a single symptom. The manual defines categories; it is not evidence about mechanisms or treatment effects, and its rules differ from DSM-5-TR in places, so reading a diagnosis means reading the system it came from. [[F93 WHO ICD-11 CDDR#^f93-purpose|ICD-11 CDDR]] [[F93 WHO ICD-11 CDDR#^f93-structure|ICD-11 CDDR]] [[F93 WHO ICD-11 CDDR#^f93-use|ICD-11 CDDR]]
 
-**What diagnoses are for.** Labels support communication, service planning and research eligibility; they were not designed to describe mechanisms or to guide individual treatment choices by themselves. [[P28333488 Kotov 2017 HiTOP#^p28333488-purpose|HiTOP]]
+**What diagnoses are for.** Labels support communication, service planning and research eligibility; they were not designed to describe mechanisms or to guide individual treatment choices by themselves. [[P28333488 Kotov 2017 HiTOP#^p28333488-purpose|HiTOP]] *(abstract-checked)*
 
 **Research frameworks deliberately separate description from mechanism.** NIMH's RDoC organises studies around dimensions of functioning rather than existing diagnostic categories, combining units of analysis - genes, molecules, cells, circuits, physiology, behaviour and self-report - with functional domains such as negative valence, positive valence, cognitive systems, social processes, arousal and regulatory systems, and sensorimotor systems. NIMH frames it as an approach for research on mechanisms across conditions, not a diagnostic system for clinical use. [[F121 NIMH RDoC#^f121-purpose|RDoC]] [[F121 NIMH RDoC#^f121-matrix|RDoC]] [[F122 NIMH RDoC constructs#^f122-domains|RDoC constructs]] [[F121 NIMH RDoC#^f121-scope|RDoC]]
 
@@ -35,9 +35,13 @@ A symptom is a reported or observed feature; a syndrome is a characteristic clus
 
 ## Evidence and status
 
-Diagnostic reliability varies by category and setting, and categorical boundaries are known to be imperfect; that is a documented property of the systems rather than a reason to discard them. [[P28333488 Kotov 2017 HiTOP#^p28333488-problem|HiTOP]] HiTOP argues that categorical systems suffer from arbitrary thresholds, unclear boundaries between disorders, frequent co-occurrence, within-disorder heterogeneity and diagnostic instability, and proposes grouping covarying syndromes into dimensional spectra as a research effort for measurement and aetiology. The critique is about the structure of categories, not about whether people experience impairment. [[P28333488 Kotov 2017 HiTOP#^p28333488-problem|HiTOP]] [[P28333488 Kotov 2017 HiTOP#^p28333488-structure|HiTOP]] [[P28333488 Kotov 2017 HiTOP#^p28333488-purpose|HiTOP]]
+Diagnostic reliability varies by category and setting, and categorical boundaries are known to be imperfect; that is a documented property of the systems rather than a reason to discard them. [[P28333488 Kotov 2017 HiTOP#^p28333488-problem|HiTOP]] *(abstract-checked)* HiTOP argues that categorical systems suffer from arbitrary thresholds, unclear boundaries between disorders, frequent co-occurrence, within-disorder heterogeneity and diagnostic instability, and proposes grouping covarying syndromes into dimensional spectra as a research effort for measurement and aetiology. The critique is about the structure of categories, not about whether people experience impairment. [[P28333488 Kotov 2017 HiTOP#^p28333488-problem|HiTOP]] [[P28333488 Kotov 2017 HiTOP#^p28333488-structure|HiTOP]] [[P28333488 Kotov 2017 HiTOP#^p28333488-purpose|HiTOP]] *(abstract-checked)*
 
 ## Connections
+
+- [[Cultural formulation and social determinants of psychiatric presentation]] - culture and social circumstance shape which symptoms are reported and recognised.
+- [[Facts and values in psychiatric diagnosis]] - asks which parts of a diagnostic threshold are factual claims and which are evaluative choices.
+- [[Natural kinds and practical kinds in psychiatric classification]] - the philosophical status of syndromes as kinds.
 
 This is the entry note for [[Categorical versus dimensional classification]] and [[Co-occurrence and differential reasoning]].
 

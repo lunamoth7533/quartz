@@ -47,3 +47,7 @@ The section cites evidence including studies of bodily feedback, and presents th
 
 An introductory textbook section on theories of emotion.
 ^f44-limit
+
+## Used by
+
+- [[Emotion regulation]]

@@ -49,3 +49,11 @@ The review argues that reactivating this process could support recovery of funct
 
 A theoretical review of critical-period mechanisms, largely based on visual-cortex work in animals. Access in this build was abstract-level.
 ^p16261181-limit
+
+## Used by
+
+- [[Circuit development and homeostasis]]
+- [[Developmental perspectives and attachment]]
+- [[Network and developmental formulations]]
+- [[Neurogenesis and migration]]
+- [[Sensitive periods]]

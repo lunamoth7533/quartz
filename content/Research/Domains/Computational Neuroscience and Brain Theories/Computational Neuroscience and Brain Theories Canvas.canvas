@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Computational Neuroscience and Brain Theories\n\nDomain hub: formal models of neural computation - coding, dynamics, learning, inference - and the theories of brain function built on them.\n\n[[Computational Neuroscience and Brain Theories Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Computational Neuroscience and Brain Theories\n\nDomain hub: formal models of neural computation - coding, dynamics, learning, inference - and the theories of brain function built on them.\n\n[[Computational Neuroscience and Brain Theories Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 1800,
@@ -112,7 +112,7 @@
 		{
 			"id": "t1_4",
 			"type": "text",
-			"text": "**[[Active inference and free energy]]**\n*theory* - 5 sources\n\nA framework that treats action, perception and learning as minimising a single quantity, and the criticisms that scope raises.",
+			"text": "**[[Active inference and free energy]]**\n*theory* - 9 sources\n\nA framework that treats action, perception and learning as minimising a single quantity, and the criticisms that scope raises.",
 			"x": 490,
 			"y": 1384,
 			"width": 360,
@@ -130,13 +130,33 @@
 			"color": "#7C7CF5"
 		},
 		{
+			"id": "t1_6",
+			"type": "text",
+			"text": "**[[Precision-weighting and aberrant salience models]]**\n*theory* - 8 sources\n\nPrecision-weighted prediction errors, the aberrant salience account of psychosis and its dopamine link, and the empirical tests and critiques of both.",
+			"x": 490,
+			"y": 1956,
+			"width": 360,
+			"height": 226,
+			"color": "#7C7CF5"
+		},
+		{
+			"id": "t1_7",
+			"type": "text",
+			"text": "**[[Hierarchical Bayesian belief updating]]**\n*theory* - 8 sources\n\nHierarchical Bayesian models of learning under volatility, learning-rate adaptation, findings in autism, psychosis and anxiety, and the limits of identifiability.",
+			"x": 490,
+			"y": 2242,
+			"width": 360,
+			"height": 202,
+			"color": "#7C7CF5"
+		},
+		{
 			"id": "g1",
 			"type": "group",
 			"label": "Learning and inference",
 			"x": 460,
 			"y": 310,
 			"width": 420,
-			"height": 1626
+			"height": 2174
 		},
 		{
 			"id": "t2_0",
@@ -169,18 +189,28 @@
 			"color": "#7C7CF5"
 		},
 		{
+			"id": "t2_3",
+			"type": "text",
+			"text": "**[[Attractor networks and dynamical models of mood bistability]]**\n*theory* - 10 sources\n\nAttractor-network models of working memory and decision, dynamical models of mood in bipolar disorder, and what data constrain them.",
+			"x": 950,
+			"y": 1122,
+			"width": 360,
+			"height": 226,
+			"color": "#7C7CF5"
+		},
+		{
 			"id": "g2",
 			"type": "group",
 			"label": "Networks and theories",
 			"x": 920,
 			"y": 310,
 			"width": 420,
-			"height": 792
+			"height": 1078
 		},
 		{
 			"id": "ev0",
 			"type": "text",
-			"text": "[[P31769410 Wilson 2019 Computational modelling rules]]\nabstract checked - cited by 12 topics here",
+			"text": "[[P31769410 Wilson 2019 Computational modelling rules]]\nfull text checked - cited by 15 topics here",
 			"x": 1410,
 			"y": 360,
 			"width": 360,
@@ -210,11 +240,11 @@
 		{
 			"id": "ev3",
 			"type": "text",
-			"text": "[[P22722855 Churchland 2012 Neural population dynamics]]\nabstract checked - cited by 3 topics here",
+			"text": "[[P22722855 Churchland 2012 Neural population dynamics]]\nfull text checked - cited by 4 topics here",
 			"x": 1410,
 			"y": 924,
 			"width": 360,
-			"height": 120,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
@@ -222,7 +252,7 @@
 			"type": "text",
 			"text": "[[P31078047 Doerig 2019 Unfolding argument]]\nabstract checked - cited by 3 topics here",
 			"x": 1410,
-			"y": 1104,
+			"y": 1128,
 			"width": 360,
 			"height": 96,
 			"color": "#6E7787"
@@ -232,7 +262,7 @@
 			"type": "text",
 			"text": "[[F123 Sutton and Barto Reinforcement Learning]]\neducational page - cited by 3 topics here",
 			"x": 1410,
-			"y": 1260,
+			"y": 1284,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -242,7 +272,7 @@
 			"type": "text",
 			"text": "[[P19050712 Fletcher 2009 Perceiving is believing]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
-			"y": 1440,
+			"y": 1464,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -252,7 +282,7 @@
 			"type": "text",
 			"text": "[[P24811198 Oizumi 2014 Integrated information theory]]\nabstract checked - cited by 2 topics here",
 			"x": 1410,
-			"y": 1620,
+			"y": 1644,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -264,7 +294,7 @@
 			"x": 1380,
 			"y": 310,
 			"width": 420,
-			"height": 1470
+			"height": 1494
 		}
 	],
 	"edges": [

@@ -59,6 +59,8 @@ Model-derived momentary states are not diagnosed episodes: with 20 participants 
 
 - [[Bipolar I episodes and course]]
 - [[Mood monitoring and early warning signs in bipolar disorder]]
+- [[Rapid cycling]]
+- [[Time series, autocorrelation and intensive longitudinal data]]
 
 ## Working notes
 

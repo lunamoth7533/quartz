@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Autism\n\nCondition hub: autism heterogeneity, partial cognitive and biological accounts, multi-source assessment, and support framed by autistic perspectives.\n\n[[Autism Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Autism\n\nCondition hub: autism heterogeneity, partial cognitive and biological accounts, multi-source assessment, and support framed by autistic perspectives.\n\n[[Autism Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 2190,
@@ -101,6 +101,26 @@
 			"color": "#D9467F"
 		},
 		{
+			"id": "t0_9",
+			"type": "text",
+			"text": "**[[Executive functioning and autistic inertia]]**\n*framework* - 8 sources\n\nMeta-analytic task evidence on executive function in autism, the qualitative literature on autistic inertia as difficulty starting, stopping and switching, and the gap between what is measured and what is reported.",
+			"x": 420,
+			"y": 670,
+			"width": 360,
+			"height": 274,
+			"color": "#D9467F"
+		},
+		{
+			"id": "t0_10",
+			"type": "text",
+			"text": "**[[Autism across midlife and ageing]]**\n*framework* - 6 sources\n\nWhat is known about autistic adults in midlife and older age - physical and mental health, mortality, cognition and possible dementia risk, late diagnosis - and how thin and cohort-biased that evidence is.",
+			"x": 420,
+			"y": 1004,
+			"width": 360,
+			"height": 226,
+			"color": "#D9467F"
+		},
+		{
 			"id": "g0",
 			"type": "group",
 			"label": "Description",
@@ -120,13 +140,23 @@
 			"color": "#D9467F"
 		},
 		{
+			"id": "t1_1",
+			"type": "text",
+			"text": "**[[Interoception and sensory gating in autism]]**\n*mechanism* - 8 sources\n\nWhat case-control studies and syntheses show about interoceptive accuracy, sensibility and habituation in autistic people, why heartbeat tasks and questionnaires disagree, and how alexithymia complicates the picture.",
+			"x": 880,
+			"y": 622,
+			"width": 360,
+			"height": 274,
+			"color": "#D9467F"
+		},
+		{
 			"id": "g1",
 			"type": "group",
 			"label": "Biology",
 			"x": 850,
 			"y": 310,
 			"width": 420,
-			"height": 292
+			"height": 626
 		},
 		{
 			"id": "t2_0",
@@ -179,30 +209,50 @@
 			"color": "#D9467F"
 		},
 		{
+			"id": "t2_5",
+			"type": "text",
+			"text": "**[[Autistic communication, pragmatics and AAC]]**\n*framework* - 6 sources\n\nPragmatic language differences, minimally verbal and nonspeaking autistic people, the evidence for augmentative and alternative communication, and the evidence against facilitated communication.",
+			"x": 1340,
+			"y": 1742,
+			"width": 360,
+			"height": 250,
+			"color": "#D9467F"
+		},
+		{
+			"id": "t2_6",
+			"type": "text",
+			"text": "**[[Somatic co-occurrences in autism]]**\n*condition* - 9 sources\n\nPhysical health conditions that accompany autism - epilepsy, gastrointestinal problems, sleep problems, joint hypermobility and autonomic differences - with prevalence estimates and the limits of how they were ascertained.",
+			"x": 1340,
+			"y": 2052,
+			"width": 360,
+			"height": 250,
+			"color": "#D9467F"
+		},
+		{
 			"id": "g2",
 			"type": "group",
 			"label": "Assessment and support",
 			"x": 1310,
 			"y": 310,
 			"width": 420,
-			"height": 1412
+			"height": 2032
 		},
 		{
 			"id": "ev0",
 			"type": "text",
-			"text": "[[P28527095 Hull 2017 Social camouflaging]]\nabstract checked - cited by 6 topics here",
+			"text": "[[P28527095 Hull 2017 Social camouflaging]]\nfull text checked - cited by 6 topics here",
 			"x": 1800,
 			"y": 360,
 			"width": 360,
-			"height": 96,
+			"height": 120,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev1",
 			"type": "text",
-			"text": "[[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis]]\nabstract checked - cited by 3 topics here",
+			"text": "[[P37913872 Micai 2023 Co-occurring conditions in autism]]\nabstract checked - cited by 3 topics here",
 			"x": 1800,
-			"y": 516,
+			"y": 540,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -210,9 +260,9 @@
 		{
 			"id": "ev2",
 			"type": "text",
-			"text": "[[P31238998 Hirvikoski 2020 Suicide attempt and suicide in autism]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis]]\nabstract checked - cited by 3 topics here",
 			"x": 1800,
-			"y": 696,
+			"y": 720,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -220,9 +270,9 @@
 		{
 			"id": "ev3",
 			"type": "text",
-			"text": "[[P34730840 Pellicano 2022 Neurodiversity in autism science]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P31238998 Hirvikoski 2020 Suicide attempt and suicide in autism]]\nabstract checked - cited by 2 topics here",
 			"x": 1800,
-			"y": 876,
+			"y": 900,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -230,9 +280,9 @@
 		{
 			"id": "ev4",
 			"type": "text",
-			"text": "[[P37160157 Sappok 2023 Adult autism differentials and AQ utility]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P34510916 Liu 2022 Epilepsy prevalence in autism]]\nabstract checked - cited by 2 topics here",
 			"x": 1800,
-			"y": 1056,
+			"y": 1080,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -240,9 +290,9 @@
 		{
 			"id": "ev5",
 			"type": "text",
-			"text": "[[P37913872 Micai 2023 Co-occurring conditions in autism]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P34730840 Pellicano 2022 Neurodiversity in autism science]]\nabstract checked - cited by 2 topics here",
 			"x": 1800,
-			"y": 1236,
+			"y": 1260,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -250,9 +300,9 @@
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[P39370528 Klein 2025 Social camouflaging systematic review]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P37160157 Sappok 2023 Adult autism differentials and AQ utility]]\nabstract checked - cited by 2 topics here",
 			"x": 1800,
-			"y": 1416,
+			"y": 1440,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -260,9 +310,9 @@
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[P40017336 Martini 2025 Psychiatric diagnoses preceding autism by sex]]\nabstract checked - cited by 2 topics here",
+			"text": "[[P39370528 Klein 2025 Social camouflaging systematic review]]\nabstract checked - cited by 2 topics here",
 			"x": 1800,
-			"y": 1596,
+			"y": 1620,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
@@ -274,7 +324,7 @@
 			"x": 1770,
 			"y": 310,
 			"width": 420,
-			"height": 1446
+			"height": 1470
 		}
 	],
 	"edges": [

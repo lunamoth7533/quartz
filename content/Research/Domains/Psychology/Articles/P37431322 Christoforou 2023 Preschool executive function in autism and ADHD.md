@@ -57,7 +57,8 @@ The ADHD side rests on ten studies, and the stronger effects on informant rating
 
 ## Used by
 
-- [[Attention and executive function]]
+- [[Executive function]]
+- [[Executive functioning and autistic inertia]]
 
 ## Working notes
 

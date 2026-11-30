@@ -47,3 +47,9 @@ The page emphasises immediate emergency care and rehabilitation afterwards, and 
 
 A consumer health overview. It describes presentation, risk and urgency at a general level without trial detail.
 ^f74-limit
+
+## Used by
+
+- [[Cerebrovascular disease]]
+- [[History and localisation]]
+- [[Neuronal cell biology and energetics]]

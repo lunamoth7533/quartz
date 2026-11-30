@@ -1,0 +1,218 @@
+{
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1716,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nAre psilocybin and MDMA-assisted therapy benefits specific and lasting, or explained by unblinding, expectancy and the accompanying psychotherapy?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 162,
+      "color": "2",
+      "text": "### Overreach guard\n\nUnblinding shows effects could be inflated, not that they are; within-group follow-up figures are not controlled evidence of lasting benefit."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P38692686 Metaxa 2024 Psilocybin for depression.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P37709999 Mitchell 2023 MDMA-assisted therapy phase 3 trial for PTSD.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P38247730 Szigeti 2024 Expectancy and suggestibility in psilocybin versus escitalopram.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-3",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P35166158 Gukasyan 2022 Psilocybin 12-month follow-up in depression.md",
+      "x": 0,
+      "y": 1070,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P41984443 Orsini 2026 Blinding integrity in psychedelic trials.md",
+      "x": 2350,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P36322843 Goodwin 2022 Single-dose psilocybin for treatment-resistant depression.md",
+      "x": 2350,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/Pharmacology/Articles/P40047545 Goodwin 2025 Psilocybin 52-week observational follow-up.md",
+      "x": 2350,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-3",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P41825162 Fares-Otero 2026 MDMA-assisted therapy for PTSD.md",
+      "x": 2350,
+      "y": 1070,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Do psychedelic-assisted therapies produce durable benefits beyond expectancy.md",
+      "x": 1165,
+      "y": 535,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1370,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nTrials recording guesses and expectancy after each session, active placebos with remote raters, randomised follow-up to 12 months or more, and factorial drug-by-therapy designs."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Pooled g = 0.66",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Phase 3 d = 0.7",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Expectancy did not predict",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-3",
+      "fromNode": "for-3",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Gains held at 12 months",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Blinding fails above 85%",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "No sustained week-12 response",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Most relapse by week 12",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-3",
+      "fromNode": "against-3",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Very low certainty",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
+}

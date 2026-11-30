@@ -61,6 +61,7 @@ Without an unexposed ADHD comparison group, these proportions cannot be separate
 ## Used by
 
 - [[Mania]]
+- [[Argument - Should stimulants be used in co-occurring bipolar disorder and ADHD]]
 
 ## Working notes
 

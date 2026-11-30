@@ -60,4 +60,4 @@ Sketch how a small depolarising input could fail to trigger firing in one contex
 ## Detailed lesson
 
 - [[Lesson - Ion gradients and membrane potential]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 02 - Neurobiology|Neurobiology]]
+- Module: [[Module 06 - Neurobiology|Neurobiology]]

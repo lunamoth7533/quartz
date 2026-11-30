@@ -52,4 +52,4 @@ This article pairs with [[Basal ganglia]] in the motor domain and with [[Autonom
 ## Detailed lesson
 
 - [[Lesson - Cerebellum and brainstem]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 11 - Neuroanatomy and Systems Neuroscience|Neuroanatomy and Systems Neuroscience]]
+- Module: [[Module 08 - Neuroanatomy and Systems Neuroscience|Neuroanatomy and Systems Neuroscience]]

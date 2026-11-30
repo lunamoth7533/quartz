@@ -63,6 +63,7 @@ Pooled prevalence across heterogeneous samples tells a service what to look for,
 - [[Autism heterogeneity and support needs]]
 - [[Co-occurring conditions in autism]]
 - [[Eating disorders]]
+- [[Somatic co-occurrences in autism]]
 
 ## Working notes
 

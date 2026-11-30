@@ -47,3 +47,8 @@ Treatment approaches described include psychotherapy, medication and combination
 
 An official public education page covering a family of disorders at an overview level.
 ^f81-limit
+
+## Used by
+
+- [[Anxiety and fear constructs]]
+- [[Mood disorders]]

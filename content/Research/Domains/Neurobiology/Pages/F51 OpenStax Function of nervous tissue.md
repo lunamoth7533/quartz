@@ -47,3 +47,12 @@ Because graded potentials vary in amplitude, they carry information about stimul
 
 An introductory textbook section. It describes the classical model of summation and does not cover dendritic computation in detail.
 ^f51-limit
+
+## Used by
+
+- [[Action potentials]]
+- [[Dendritic integration]]
+- [[Ion gradients and membrane potential]]
+- [[Neural coding and population codes]]
+- [[Neurons and glia]]
+- [[Short-term synaptic plasticity]]

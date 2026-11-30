@@ -47,3 +47,9 @@ It presents gene identification as a step that enables diagnosis and mechanism r
 
 A textbook chapter on genetics in neurology, written from a 1990s-2000s vantage point; techniques have advanced since.
 ^f117-limit
+
+## Used by
+
+- [[Axon guidance and synaptogenesis]]
+- [[DNA RNA and gene expression]]
+- [[Membrane transport and ion channels]]

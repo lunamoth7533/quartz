@@ -31,19 +31,21 @@ Decision-making research studies how people choose between options, particularly
 
 **Correlation is not mechanism.** Observational designs describe what co-occurs, while experimental designs manipulate a variable and can support causal inference when assignment and control are sound; the same logic applies to choice behaviour, where a correlate of a decision is not a cause of it. [[F09 Noba Research designs#^f09-designs|Research Designs]] [[F09 Noba Research designs#^f09-correlation|Research Designs]]
 
-**Reading rule.** Name the task, the model, the parameter and the population before trusting a decision-science claim; and check whether the finding has been replicated with a design that could have failed. [[P26315443 Open Science Collaboration 2015 Reproducibility#^p26315443-limit|Reproducibility in psychology]]
+**Reading rule.** Name the task, the model, the parameter and the population before trusting a decision-science claim; and check whether the finding has been replicated with a design that could have failed. [[P26315443 Open Science Collaboration 2015 Reproducibility#^p26315443-limit|Reproducibility in psychology]] *(abstract-checked)*
 
 ## Evidence and status
 
 Framing and anchoring effects replicate in large samples, while some classic priming and depletion findings have fared less well, so the field distinguishes stable effects from fragile ones. [[P33954258 Munafo 2017 Reproducible science#^p33954258-metadata|A manifesto for reproducible science]]
 
-Evidence about decisions is subject to the general replication problem. Many classic findings were established in small samples, and a large multi-team replication project found replication effect sizes averaging about half the original magnitudes, so effect sizes should be read with the same caution as elsewhere in psychology - a caution that applies with force to laboratory decision paradigms. [[P26315443 Open Science Collaboration 2015 Reproducibility#^p26315443-result|Estimating the reproducibility of psychological science]] The reproducible-science literature attributes such patterns to incentives, publication practices and analysis flexibility rather than to individual misconduct. [[P33954258 Munafo 2017 Reproducible science#^p33954258-metadata|A manifesto for reproducible science]]
+Evidence about decisions is subject to the general replication problem. Many classic findings were established in small samples, and a large multi-team replication project found replication effect sizes averaging about half the original magnitudes, so effect sizes should be read with the same caution as elsewhere in psychology - a caution that applies with force to laboratory decision paradigms. [[P26315443 Open Science Collaboration 2015 Reproducibility#^p26315443-result|Estimating the reproducibility of psychological science]] *(abstract-checked)* The reproducible-science literature attributes such patterns to incentives, publication practices and analysis flexibility rather than to individual misconduct. [[P33954258 Munafo 2017 Reproducible science#^p33954258-metadata|A manifesto for reproducible science]]
 
 ## Connections
 
 This note connects to [[Motivation and reward]] and to the clinical material on impulsive choice in the ADHD domain.
 
 - [[Drift diffusion models]] - formalises fast two-choice decisions as evidence accumulation, separating the quality of the evidence from how cautious the decision is.
+- [[Metacognitive calibration and illusions of competence]] - underlies: confidence in what one knows feeds the choices made on it.
+- [[Decision hygiene and debiasing]] - applied side: bias, noise and the limited transfer of debiasing training.
 
 **Cross-domain connection (curation).** Computational neuroscience's reinforcement-learning and Bayesian models are the formal descendants of this literature, specifying the computations the heuristics approximate; the interval between a bias demonstrated in a questionnaire and a model fitted to choices is exactly the level-of-analysis gap this library keeps flagging. [[Reinforcement learning]] [[Model comparison and identifiability]]
 
@@ -54,4 +56,4 @@ This note connects to [[Motivation and reward]] and to the clinical material on 
 ## Detailed lesson
 
 - [[Lesson - Decision-making]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 04 - Psychology|Psychology]]
+- Module: [[Module 11 - Psychology|Psychology]]

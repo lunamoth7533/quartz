@@ -50,4 +50,4 @@ The hippocampal system is the anatomical setting for [[Memory and trauma]], [[Ep
 ## Detailed lesson
 
 - [[Lesson - Hippocampal system]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 11 - Neuroanatomy and Systems Neuroscience|Neuroanatomy and Systems Neuroscience]]
+- Module: [[Module 08 - Neuroanatomy and Systems Neuroscience|Neuroanatomy and Systems Neuroscience]]

@@ -49,3 +49,10 @@ The result revised the view that resting microglia are quiescent, which changed 
 
 A primary imaging study in rodents, published in Science. Access in this build was abstract-level; the observations are from animal cortex.
 ^p15831717-limit
+
+## Used by
+
+- [[Blood-brain barrier]]
+- [[Glial cell types]]
+- [[Neuroimmune interactions and microglia]]
+- [[Neurons and glia]]

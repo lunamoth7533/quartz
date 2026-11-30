@@ -47,3 +47,9 @@ It is maintained as a public educational page by the institute that funds genomi
 
 A government fact sheet written for a general audience. It explains concepts and programmes rather than reporting specific effect estimates.
 ^f66-limit
+
+## Used by
+
+- [[Autism genetics and rare variants]]
+- [[Inheritance and variation]]
+- [[Polygenic scores - methods, prediction and limits]]

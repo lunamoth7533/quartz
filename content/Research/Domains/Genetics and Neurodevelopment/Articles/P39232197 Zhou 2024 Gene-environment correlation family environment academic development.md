@@ -49,3 +49,7 @@ Family-environment measures were more robustly linked to noncognitive than cogni
 
 A twin-and-sibling study of academic achievement in one United Kingdom cohort using polygenic scores. The outcome is achievement rather than a psychiatric condition, and mediation is a decomposition of effects within this sample.
 ^p39232197-limit
+
+## Used by
+
+- [[Gene-environment interplay and epigenetics]]

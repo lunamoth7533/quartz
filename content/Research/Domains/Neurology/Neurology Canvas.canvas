@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Neurology\n\nDomain hub: localisation, examination and diagnostic reasoning, with the main neurological disorder categories and their mechanisms.\n\n[[Neurology Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Neurology\n\nDomain hub: localisation, examination and diagnostic reasoning, with the main neurological disorder categories and their mechanisms.\n\n[[Neurology Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 2190,
@@ -13,7 +13,7 @@
 		{
 			"id": "t0_0",
 			"type": "text",
-			"text": "**[[History and localisation]]**\n*method* - 7 sources\n\nLocalisation as clinical reasoning: using history, examination and anatomy together to infer where a problem is.",
+			"text": "**[[History and localisation]]**\n*method* - 18 sources\n\nLocalisation as clinical reasoning: using history, examination and anatomy together to infer where a problem is.",
 			"x": 30,
 			"y": 360,
 			"width": 360,
@@ -240,7 +240,7 @@
 		{
 			"id": "ev2",
 			"type": "text",
-			"text": "[[F112 Neuroscience Online motor disorders]]\neducational page - cited by 5 topics here",
+			"text": "[[F112 Neuroscience Online motor disorders]]\neducational page - cited by 6 topics here",
 			"x": 1800,
 			"y": 744,
 			"width": 360,
@@ -260,11 +260,11 @@
 		{
 			"id": "ev4",
 			"type": "text",
-			"text": "[[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder]]\nabstract checked - cited by 4 topics here",
+			"text": "[[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder]]\nfull text checked - cited by 4 topics here",
 			"x": 1800,
 			"y": 1056,
 			"width": 360,
-			"height": 120,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
@@ -272,7 +272,7 @@
 			"type": "text",
 			"text": "[[F75 MedlinePlus Multiple sclerosis]]\neducational page - cited by 4 topics here",
 			"x": 1800,
-			"y": 1236,
+			"y": 1260,
 			"width": 360,
 			"height": 96,
 			"color": "#6E7787"
@@ -280,19 +280,19 @@
 		{
 			"id": "ev6",
 			"type": "text",
-			"text": "[[F95 NICE Epilepsies NG217]]\neducational page - cited by 3 topics here",
+			"text": "[[F78 MedlinePlus Peripheral nerve disorders]]\neducational page - cited by 3 topics here",
 			"x": 1800,
-			"y": 1392,
+			"y": 1416,
 			"width": 360,
-			"height": 96,
+			"height": 120,
 			"color": "#6E7787"
 		},
 		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[F73 MedlinePlus Epilepsy]]\neducational page - cited by 2 topics here",
+			"text": "[[F95 NICE Epilepsies NG217]]\neducational page - cited by 3 topics here",
 			"x": 1800,
-			"y": 1548,
+			"y": 1596,
 			"width": 360,
 			"height": 96,
 			"color": "#6E7787"
@@ -304,7 +304,7 @@
 			"x": 1770,
 			"y": 310,
 			"width": 420,
-			"height": 1374
+			"height": 1422
 		}
 	],
 	"edges": [

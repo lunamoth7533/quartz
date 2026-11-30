@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # OCD and related constructs
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 5 of 16
+> **Prerequisites:** [[Lesson - Anxiety and fear constructs|Anxiety and fear constructs]]
+> **Navigation:** ← [[Lesson - Anxiety and fear constructs|Anxiety and fear constructs]] · **OCD and related constructs** · [[Lesson - Psychosis constructs|Psychosis constructs]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[OCD and related constructs]]
 
 ## Why this matters

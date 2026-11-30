@@ -3,7 +3,7 @@
 		{
 			"id": "header",
 			"type": "text",
-			"text": "## Clinical Psychiatry and Psychopathology\n\nDomain hub: how psychopathology is described and classified, the main construct families, and the limits of assessment and evidence.\n\n[[Clinical Psychiatry and Psychopathology Map|Open the domain map]] - snapshot of 2026-09-27; the map's *In this folder* section is the live view.",
+			"text": "## Clinical Psychiatry and Psychopathology\n\nDomain hub: how psychopathology is described and classified, the main construct families, and the limits of assessment and evidence.\n\n[[Clinical Psychiatry and Psychopathology Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
 			"x": 0,
 			"y": 0,
 			"width": 2190,
@@ -51,13 +51,23 @@
 			"color": "#F2C14E"
 		},
 		{
+			"id": "t0_4",
+			"type": "text",
+			"text": "**[[HiTOP and RDoC dimensional frameworks]]**\n*framework* - 9 sources\n\nThe Hierarchical Taxonomy of Psychopathology and the Research Domain Criteria: what each is, the evidence for hierarchical dimensions and a general factor, clinical utility so far, and critiques.",
+			"x": 30,
+			"y": 1408,
+			"width": 360,
+			"height": 226,
+			"color": "#F2C14E"
+		},
+		{
 			"id": "g0",
 			"type": "group",
 			"label": "Description and classification",
 			"x": 0,
 			"y": 310,
 			"width": 420,
-			"height": 1078
+			"height": 1364
 		},
 		{
 			"id": "t1_0",
@@ -199,22 +209,42 @@
 			"color": "#F2C14E"
 		},
 		{
+			"id": "t2_4",
+			"type": "text",
+			"text": "**[[Placebo, nocebo and common factors in clinical care]]**\n*framework* - 6 sources\n\nPlacebo and nocebo effects in clinical encounters and the common-factors account of psychotherapy: effect sizes, open-label placebo, and what these findings do and do not license.",
+			"x": 1340,
+			"y": 1528,
+			"width": 360,
+			"height": 250,
+			"color": "#F2C14E"
+		},
+		{
+			"id": "t2_5",
+			"type": "text",
+			"text": "**[[Cultural formulation and social determinants of psychiatric presentation]]**\n*framework* - 6 sources\n\nThe DSM-5 Cultural Formulation Interview and its field-trial evidence, cultural concepts of distress, and how social determinants shape presentation, help-seeking and diagnosis.",
+			"x": 1340,
+			"y": 1838,
+			"width": 360,
+			"height": 250,
+			"color": "#F2C14E"
+		},
+		{
 			"id": "g2",
 			"type": "group",
 			"label": "Formulation and context",
 			"x": 1310,
 			"y": 310,
 			"width": 420,
-			"height": 1198
+			"height": 1818
 		},
 		{
 			"id": "ev0",
 			"type": "text",
-			"text": "[[P28333488 Kotov 2017 HiTOP]]\nabstract checked - cited by 9 topics here",
+			"text": "[[P28333488 Kotov 2017 HiTOP]]\nabstract checked - cited by 10 topics here",
 			"x": 1800,
 			"y": 360,
 			"width": 360,
-			"height": 96,
+			"height": 120,
 			"color": "#6E7787"
 		},
 		{
@@ -222,7 +252,7 @@
 			"type": "text",
 			"text": "[[F93 WHO ICD-11 CDDR]]\neducational page - cited by 8 topics here",
 			"x": 1800,
-			"y": 516,
+			"y": 540,
 			"width": 360,
 			"height": 96,
 			"color": "#6E7787"
@@ -230,27 +260,27 @@
 		{
 			"id": "ev2",
 			"type": "text",
-			"text": "[[F47 OpenStax Psychology 2e psychological disorders]]\neducational page - cited by 5 topics here",
+			"text": "[[P23488505 Hatzenbuehler 2013 Stigma as fundamental cause]]\nfull text checked - cited by 5 topics here",
 			"x": 1800,
-			"y": 672,
-			"width": 360,
-			"height": 120,
-			"color": "#6E7787"
-		},
-		{
-			"id": "ev3",
-			"type": "text",
-			"text": "[[P23488505 Hatzenbuehler 2013 Stigma as fundamental cause]]\nfull text checked - cited by 4 topics here",
-			"x": 1800,
-			"y": 852,
+			"y": 696,
 			"width": 360,
 			"height": 144,
 			"color": "#6E7787"
 		},
 		{
+			"id": "ev3",
+			"type": "text",
+			"text": "[[F121 NIMH RDoC]]\neducational page - cited by 5 topics here",
+			"x": 1800,
+			"y": 900,
+			"width": 360,
+			"height": 96,
+			"color": "#6E7787"
+		},
+		{
 			"id": "ev4",
 			"type": "text",
-			"text": "[[P28127906 Borsboom 2017 Network theory]]\nfull text checked - cited by 4 topics here",
+			"text": "[[F47 OpenStax Psychology 2e psychological disorders]]\neducational page - cited by 5 topics here",
 			"x": 1800,
 			"y": 1056,
 			"width": 360,
@@ -260,31 +290,31 @@
 		{
 			"id": "ev5",
 			"type": "text",
-			"text": "[[F121 NIMH RDoC]]\neducational page - cited by 4 topics here",
+			"text": "[[P28127906 Borsboom 2017 Network theory]]\nfull text checked - cited by 4 topics here",
 			"x": 1800,
 			"y": 1236,
-			"width": 360,
-			"height": 96,
-			"color": "#6E7787"
-		},
-		{
-			"id": "ev6",
-			"type": "text",
-			"text": "[[P38110995 Bemmouna 2023 Emotion dysregulation in autistic adults]]\nabstract checked - cited by 3 topics here",
-			"x": 1800,
-			"y": 1392,
 			"width": 360,
 			"height": 120,
 			"color": "#6E7787"
 		},
 		{
+			"id": "ev6",
+			"type": "text",
+			"text": "[[F122 NIMH RDoC constructs]]\neducational page - cited by 4 topics here",
+			"x": 1800,
+			"y": 1416,
+			"width": 360,
+			"height": 96,
+			"color": "#6E7787"
+		},
+		{
 			"id": "ev7",
 			"type": "text",
-			"text": "[[F122 NIMH RDoC constructs]]\neducational page - cited by 3 topics here",
+			"text": "[[P38110995 Bemmouna 2023 Emotion dysregulation in autistic adults]]\nfull text checked - cited by 3 topics here",
 			"x": 1800,
 			"y": 1572,
 			"width": 360,
-			"height": 96,
+			"height": 144,
 			"color": "#6E7787"
 		},
 		{
@@ -294,7 +324,7 @@
 			"x": 1770,
 			"y": 310,
 			"width": 420,
-			"height": 1398
+			"height": 1446
 		}
 	],
 	"edges": [

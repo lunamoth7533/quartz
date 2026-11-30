@@ -47,3 +47,10 @@ Extrastriate and association areas are then described as stages that build on pr
 
 A textbook chapter on visual cortical processing, largely based on animal electrophysiology.
 ^f104-limit
+
+## Used by
+
+- [[Cerebral cortex and lobes]]
+- [[Cortical layers and columns]]
+- [[Perception]]
+- [[Thalamus and hypothalamus]]

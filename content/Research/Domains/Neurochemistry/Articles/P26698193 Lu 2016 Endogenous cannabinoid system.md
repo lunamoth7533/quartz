@@ -49,3 +49,9 @@ The review covers the system's role across the brain and body, including its inv
 
 An introductory review of endocannabinoid biology written for a psychiatry audience.
 ^p26698193-limit
+
+## Used by
+
+- [[Endocannabinoid signalling]]
+- [[Neuromodulation and circuit state]]
+- [[Synaptic signalling model]]

@@ -59,8 +59,8 @@ Mediation in cross-sectional data is a statistical decomposition, not evidence t
 
 ## Used by
 
-- [[Trauma and PTSD in autistic and ADHD people]]
 - [[Shame and guilt]]
+- [[Trauma and PTSD in autistic and ADHD people]]
 
 ## Working notes
 

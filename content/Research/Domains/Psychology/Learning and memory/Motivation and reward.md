@@ -54,4 +54,4 @@ This note links to [[Reinforcement learning]] and is referenced from the bipolar
 ## Detailed lesson
 
 - [[Lesson - Motivation and reward]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 04 - Psychology|Psychology]]
+- Module: [[Module 11 - Psychology|Psychology]]

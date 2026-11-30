@@ -123,7 +123,7 @@ test("note-derived values are escaped", () => {
   )
   assert.ok(!rendered.html.includes("<script>"), "raw HTML from a note title must not survive")
   assert.match(rendered.html, /&lt;script&gt;/)
-  assert.equal(escapeHtml('a"b<c>\'d&'), "a&quot;b&lt;c&gt;&#39;d&amp;")
+  assert.equal(escapeHtml("a\"b<c>'d&"), "a&quot;b&lt;c&gt;&#39;d&amp;")
 })
 
 test("empty results render an honest empty state", () => {
@@ -290,4 +290,169 @@ test("deduplicating a body title keeps its anchor and drops the duplicate TOC ro
   } as never)
   assert.equal((otherTree.children[0] as Element).tagName, "h1")
   assert.equal(otherToc.length, 1)
+})
+
+function withLinks(entry: QuartzPluginData, links: string[]): QuartzPluginData {
+  return { ...entry, links } as unknown as QuartzPluginData
+}
+
+const linkedFiles = [
+  withLinks(
+    file(
+      "research/domains/neurobiology/cells/synapse",
+      "Research/Domains/Neurobiology/Cells/Synapse.md",
+      {
+        note_type: "topic",
+        title: "Synapse",
+        tags: ["research/topic"],
+      },
+    ),
+    [
+      "research/learning/lessons/m02/lesson---synapse",
+      "research/domains/neurobiology/articles/p1-paper",
+      "research/visualizations/",
+      "research/missing-note",
+    ],
+  ),
+  withLinks(
+    file(
+      "research/domains/neurobiology/cells/glia",
+      "Research/Domains/Neurobiology/Cells/Glia.md",
+      {
+        note_type: "topic",
+        title: "Glia",
+        tags: ["research/topic"],
+      },
+    ),
+    ["research/domains/neurobiology/articles/p1-paper"],
+  ),
+  file(
+    "research/learning/lessons/m02/lesson---synapse",
+    "Research/Learning/Lessons/M02/Lesson - Synapse.md",
+    { note_type: "lesson", title: "Synapse" },
+  ),
+  file(
+    "research/domains/neurobiology/articles/p1-paper",
+    "Research/Domains/Neurobiology/Articles/P1 Paper.md",
+    {
+      note_type: "source",
+      title: "P1 Paper",
+    },
+  ),
+  file("research/visualizations/index", "Research/Visualizations/Visualizations.md", {
+    note_type: "hub",
+    title: "Visualizations",
+  }),
+]
+
+test("dashboard rows carry resolved outlinks and inlinks with vault paths", () => {
+  const index = buildDashboardIndex(linkedFiles)
+  const synapse = index.rows.find((row) => row.file.name === "Synapse")!
+  assert.deepEqual(
+    synapse.file.outlinks.map((link) => link.path),
+    [
+      "Research/Learning/Lessons/M02/Lesson - Synapse.md",
+      "Research/Domains/Neurobiology/Articles/P1 Paper.md",
+      "Research/Visualizations/Visualizations.md",
+    ],
+    "links that resolve to no page are left out",
+  )
+  const paper = index.rows.find((row) => row.file.name === "P1 Paper")!
+  assert.deepEqual(paper.file.inlinks.map((link) => link.title).sort(), ["Glia", "Synapse"])
+})
+
+test("the coverage matrix lesson column lists each concept's lesson", () => {
+  const index = buildDashboardIndex(linkedFiles)
+  const block: AtlasDashboardBlock = {
+    language: "dataview",
+    source:
+      'TABLE WITHOUT ID file.link AS Concept, filter(file.outlinks, (l) => contains(l.path, "/Lessons/")) AS Lesson\nFROM #research/topic\nWHERE note_type = "topic"\nSORT file.name ASC',
+  }
+  const rendered = renderBlock(
+    block,
+    index,
+    "research/learning/learning-coverage-matrix" as FullSlug,
+  )
+  assert.equal(rendered.status, "rendered")
+  assert.equal(rendered.rowCount, 2)
+  assert.ok(
+    /synapse">Synapse<\/a><\/td><td><a class="internal" href="..\/..\/research\/learning\/lessons\/m02\/lesson---synapse">Lesson - Synapse<\/a>/.test(
+      rendered.html,
+    ),
+    rendered.html,
+  )
+})
+
+function lessonTree(firstStrong: string): Root {
+  const el = (tagName: string, children: Root["children"] = [], properties = {}): Element => ({
+    type: "element",
+    tagName,
+    properties,
+    children: children as Element["children"],
+  })
+  const text = (value: string) => ({ type: "text" as const, value })
+  return {
+    type: "root",
+    children: [
+      el("h1", [text("Lesson - Synapses")], { id: "lesson---synapses" }),
+      text("\n"),
+      el("blockquote", [
+        text("\n"),
+        el("p", [
+          el("strong", [text(firstStrong)]),
+          text(" M02 Neurobiology, lesson 3 of 9"),
+          el("br"),
+          text("\n"),
+          el("strong", [text("Prerequisites:")]),
+          text(" Neurons"),
+          el("br"),
+          text("\n"),
+          el("strong", [text("Navigation:")]),
+          text(" previous, next"),
+        ]),
+        text("\n"),
+      ]),
+      el("h2", [text("Why this matters")]),
+      el("blockquote", [el("p", [el("strong", [text("Path:")]), text(" a later quote stays")])]),
+    ],
+  }
+}
+
+function runTransform(root: Root, frontmatter: Record<string, unknown>) {
+  const transform = createDashboardTransform()
+  transform(
+    root,
+    "research/learning/lessons/m02/lesson---synapses" as FullSlug,
+    {
+      fileData: {
+        slug: "research/learning/lessons/m02/lesson---synapses",
+        relativePath: "Research/Learning/Lessons/M02/Lesson - Synapses.md",
+        frontmatter: { title: "Lesson - Synapses", ...frontmatter },
+      },
+      allFiles: [],
+    } as never,
+  )
+  return root.children
+    .filter((child) => child.type === "element")
+    .map((child) => (child as Element).tagName)
+}
+
+test("the authored Path blockquote under a lesson's title is removed", () => {
+  const tags = runTransform(lessonTree("Path:"), { note_type: "lesson" })
+  assert.deepEqual(tags, ["span", "h2", "blockquote"], "the first quote goes, the later one stays")
+})
+
+test("other quotes and other note types keep their blockquote", () => {
+  assert.deepEqual(runTransform(lessonTree("Note:"), { note_type: "lesson" }), [
+    "span",
+    "blockquote",
+    "h2",
+    "blockquote",
+  ])
+  assert.deepEqual(runTransform(lessonTree("Path:"), { note_type: "topic" }), [
+    "span",
+    "blockquote",
+    "h2",
+    "blockquote",
+  ])
 })

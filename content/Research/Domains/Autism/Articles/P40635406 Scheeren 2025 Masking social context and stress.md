@@ -61,6 +61,7 @@ Concurrent within-person associations show that masking and stress rise together
 ## Used by
 
 - [[Autistic burnout]]
+- [[Argument - Does masking cause autistic burnout or reflect cumulative overload]]
 
 ## Working notes
 

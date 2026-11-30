@@ -57,6 +57,7 @@ Most of the replications were meta-analyses, which may pool the original trial, 
 
 ## Used by
 
+- [[P-values and statistical significance]]
 - [[Replication and publication bias]]
 
 ## Working notes

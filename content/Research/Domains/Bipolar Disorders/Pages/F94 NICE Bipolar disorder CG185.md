@@ -47,3 +47,15 @@ Recommendations are graded and tied to the evidence review the committee used, w
 
 UK national guidance for health services. It reflects the evidence base and service context at publication and update, and does not transfer automatically to other systems.
 ^f94-limit
+
+## Used by
+
+- [[Anticonvulsant mood stabilisers]]
+- [[Bipolar I episodes and course]]
+- [[Bipolar psychotherapy evidence]]
+- [[CBT and its evidence base]]
+- [[Monoamine reuptake and degradation]]
+- [[Neuronal cell biology and energetics]]
+- [[Phase-specific bipolar treatment evidence]]
+- [[Psychoeducation and social rhythms]]
+- [[Reviews, guidelines and preprints]]

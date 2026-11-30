@@ -49,3 +49,12 @@ Proposed routes include cytokine signalling, altered tryptophan metabolism and v
 
 A mechanistic review proposing a pathway from inflammation to mood. The causal claim is a model the review advances, not an established mechanism for depression generally.
 ^p18073775-limit
+
+## Used by
+
+- [[Cytokines and inflammation in psychiatric conditions]]
+- [[Inflammation and immune hypotheses in bipolar disorder]]
+- [[Microbiome-gut-brain axis]]
+- [[Neuroimmune interactions and microglia]]
+- [[Trauma and stress responses]]
+- [[Argument - Does neuroinflammation drive mood episodes or follow stress and sleep loss]]

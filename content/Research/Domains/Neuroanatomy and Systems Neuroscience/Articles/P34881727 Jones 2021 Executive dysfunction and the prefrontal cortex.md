@@ -57,8 +57,8 @@ The subregion list summarises tendencies from lesion and imaging work. The same 
 
 ## Used by
 
-- [[Prefrontal cortex]]
 - [[Default mode, salience and executive networks]]
+- [[Prefrontal cortex]]
 
 ## Working notes
 

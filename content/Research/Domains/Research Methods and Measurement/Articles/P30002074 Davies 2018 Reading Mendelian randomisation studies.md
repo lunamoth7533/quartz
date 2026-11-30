@@ -46,3 +46,8 @@ The guide sets out the checks and sensitivity analyses a reader should expect - 
 
 A methodological guide written for clinicians reading published studies, illustrated with examples rather than reporting a new analysis. It describes when the design is informative and what its assumptions require.
 ^p30002074-limit
+
+## Used by
+
+- [[Gene-environment interplay and epigenetics]]
+- [[Polygenic scores - methods, prediction and limits]]

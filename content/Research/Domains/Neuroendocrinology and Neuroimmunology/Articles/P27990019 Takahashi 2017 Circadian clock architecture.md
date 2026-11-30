@@ -49,3 +49,11 @@ Clock output influences metabolism, physiology and behaviour, which is why disru
 
 A review in Nature Reviews Genetics describing molecular clock architecture, primarily from animal models.
 ^p27990019-limit
+
+## Used by
+
+- [[Circadian and social rhythm hypotheses]]
+- [[Circadian clock biology]]
+- [[Psychoeducation and social rhythms]]
+- [[Sleep disorders]]
+- [[Thalamus and hypothalamus]]

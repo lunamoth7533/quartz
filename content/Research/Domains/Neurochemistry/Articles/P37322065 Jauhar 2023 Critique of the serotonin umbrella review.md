@@ -58,6 +58,7 @@ Part of the dispute is which claim is under test: 'the serotonin system is impli
 ## Used by
 
 - [[Chemical imbalance framing]]
+- [[Argument - Is chemical imbalance a useful explanation]]
 
 ## Working notes
 

@@ -47,3 +47,19 @@ It is written to support reliable clinical identification and to accompany, not 
 
 An official WHO manual. It defines categories; it is not evidence about mechanisms or treatment effects, and its rules differ from DSM-5-TR in places.
 ^f93-limit
+
+## Used by
+
+- [[Anxiety and fear constructs]]
+- [[Bipolar depression and mixed features]]
+- [[Bipolar I episodes and course]]
+- [[Categorical versus dimensional classification]]
+- [[CPTSD and disturbances in self-organization]]
+- [[ICD-11 versus DSM-5 classification]]
+- [[Mania]]
+- [[Mood disorders]]
+- [[OCD and related constructs]]
+- [[Post-traumatic stress disorder]]
+- [[Psychosis constructs]]
+- [[Substance-related constructs]]
+- [[Symptoms syndromes and diagnoses]]

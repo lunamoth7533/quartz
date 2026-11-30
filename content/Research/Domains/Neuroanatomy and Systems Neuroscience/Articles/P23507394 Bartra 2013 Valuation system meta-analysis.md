@@ -57,8 +57,8 @@ Consistent value-related signal in a region shows where value tracks activity ac
 
 ## Used by
 
-- [[Prefrontal cortex]]
 - [[Insula]]
+- [[Prefrontal cortex]]
 
 ## Working notes
 

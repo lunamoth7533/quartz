@@ -60,6 +60,8 @@ The review is not presented as a systematic synthesis, and agreement with polyso
 
 ## Used by
 
+- [[Digital phenotyping, actigraphy and passive sensing]]
+- [[Sleep architecture and circadian regulation]]
 - [[Sleep disorders]]
 
 ## Working notes

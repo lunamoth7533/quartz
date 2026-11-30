@@ -49,3 +49,12 @@ The paper describes practical workflows, including registering analysis plans an
 
 A perspective article in PNAS describing research practice reform.
 ^p29531091-limit
+
+## Used by
+
+- [[Bias and confounding]]
+- [[Causality and counterfactuals]]
+- [[Experimental designs]]
+- [[P-values and statistical significance]]
+- [[Preregistration, multiverse analysis and open science]]
+- [[Replication and publication bias]]

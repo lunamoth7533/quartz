@@ -60,6 +60,7 @@ A predicted metaboliser category is a genotype-based estimate; other medicines a
 
 ## Used by
 
+- [[Drug-drug interactions and metabolic pathways]]
 - [[Pharmacogenomics]]
 
 ## Working notes

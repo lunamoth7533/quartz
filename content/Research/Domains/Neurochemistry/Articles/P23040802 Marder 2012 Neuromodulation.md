@@ -49,3 +49,22 @@ Because modulation depends on the current state of the circuit, a transmitter's 
 
 A review of circuit-level neuromodulation, drawing heavily on crustacean and vertebrate preparations. It makes a conceptual rather than clinical argument.
 ^p23040802-limit
+
+## Used by
+
+- [[Association cortex and networks]]
+- [[Basal ganglia]]
+- [[Dendritic integration]]
+- [[Dynamical systems models]]
+- [[Excitation and inhibition balance]]
+- [[Ion gradients and membrane potential]]
+- [[Levels of analysis]]
+- [[Long-term potentiation and depression]]
+- [[Membrane transport and ion channels]]
+- [[Model comparison and identifiability]]
+- [[Network and connectome models]]
+- [[Neuromodulation and circuit state]]
+- [[Short-term synaptic plasticity]]
+- [[Synaptic signalling model]]
+- [[Thalamus and hypothalamus]]
+- [[White matter and tracts]]

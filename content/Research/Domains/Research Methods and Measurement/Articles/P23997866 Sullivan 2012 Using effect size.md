@@ -65,8 +65,12 @@ Small, medium and large labels are context-dependent. A small standardized diffe
 
 ## Used by
 
+- [[Association versus individual prediction]]
 - [[Effect sizes and uncertainty]]
-- [[Lesson - Effect sizes and uncertainty]]
+- [[Interpreting group brain differences]]
+- [[P-values and statistical significance]]
+- [[Perception]]
+- [[Trial endpoints, benefit and harms]]
 
 ## Working notes
 

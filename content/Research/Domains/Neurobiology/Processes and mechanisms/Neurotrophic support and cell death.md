@@ -53,4 +53,4 @@ This process is the reason [[Circuit development and homeostasis]] is framed as 
 ## Detailed lesson
 
 - [[Lesson - Neurotrophic support and cell death]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 02 - Neurobiology|Neurobiology]]
+- Module: [[Module 06 - Neurobiology|Neurobiology]]

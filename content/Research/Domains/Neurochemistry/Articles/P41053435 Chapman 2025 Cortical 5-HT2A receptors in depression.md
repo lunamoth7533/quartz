@@ -60,8 +60,8 @@ Lower receptor binding is a receptor-level group difference whose meaning depend
 
 ## Used by
 
-- [[Serotonin signalling]]
 - [[Chemical imbalance framing]]
+- [[Serotonin signalling]]
 
 ## Working notes
 

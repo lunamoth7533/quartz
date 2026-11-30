@@ -47,3 +47,9 @@ Attitudes, persuasion and group influence are treated as core topics, showing th
 
 An introductory textbook section on social psychology's questions and findings.
 ^f46-limit
+
+## Used by
+
+- [[Decision-making]]
+- [[Personality models]]
+- [[Social cognition]]

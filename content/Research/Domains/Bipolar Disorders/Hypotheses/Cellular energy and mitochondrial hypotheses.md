@@ -39,10 +39,12 @@ Peripheral and post-mortem findings are consistent enough to sustain research pr
 
 ## Recent research
 
-- **2025 · Case-control study with repeated measures (Journal of Affective Disorders).** Platelet respiration in 52 patients and 66 controls was lower in patients even in remission on some measures and shifted between episode and remission on others, leading the authors to propose candidate trait and state markers. [[P40684948 Hroudova 2025 Platelet mitochondrial respiration in bipolar disorder#^p40684948-remission|Hroudová 2025]] [[P40684948 Hroudova 2025 Platelet mitochondrial respiration in bipolar disorder#^p40684948-markers|Hroudová 2025]] It is a peripheral, medication-exposed proxy rather than a measure of brain energetics. [[P40684948 Hroudova 2025 Platelet mitochondrial respiration in bipolar disorder#^p40684948-caution-peripheral|Appraisal: Hroudová 2025]]
-- **2025 · Post-mortem brain DNA study (Molecular Psychiatry).** Single-molecule sequencing of 163 brain samples found ultra-rare heteroplasmic mitochondrial variants enriched in bipolar disorder without a general rise in low-level variants, pointing to a possible subgroup rather than a disorder-wide defect. [[P40442452 Ohtani 2025 Brain mitochondrial DNA variants in bipolar disorder#^p40442452-rare|Ohtani 2025]] [[P40442452 Ohtani 2025 Brain mitochondrial DNA variants in bipolar disorder#^p40442452-general|Ohtani 2025]] [[P40442452 Ohtani 2025 Brain mitochondrial DNA variants in bipolar disorder#^p40442452-caution-subset|Appraisal: Ohtani 2025]]
+- **2025 · Case-control study with repeated measures (Journal of Affective Disorders).** Platelet respiration in 52 patients and 66 controls was lower in patients even in remission on some measures and shifted between episode and remission on others, leading the authors to propose candidate trait and state markers. [[P40684948 Hroudova 2025 Platelet mitochondrial respiration in bipolar disorder#^p40684948-remission|Hroudová 2025]] [[P40684948 Hroudova 2025 Platelet mitochondrial respiration in bipolar disorder#^p40684948-markers|Hroudová 2025]] *(abstract-checked)* It is a peripheral, medication-exposed proxy rather than a measure of brain energetics. [[P40684948 Hroudova 2025 Platelet mitochondrial respiration in bipolar disorder#^p40684948-caution-peripheral|Appraisal: Hroudová 2025]]
+- **2025 · Post-mortem brain DNA study (Molecular Psychiatry).** Single-molecule sequencing of 163 brain samples found ultra-rare heteroplasmic mitochondrial variants enriched in bipolar disorder without a general rise in low-level variants, pointing to a possible subgroup rather than a disorder-wide defect. [[P40442452 Ohtani 2025 Brain mitochondrial DNA variants in bipolar disorder#^p40442452-rare|Ohtani 2025]] [[P40442452 Ohtani 2025 Brain mitochondrial DNA variants in bipolar disorder#^p40442452-general|Ohtani 2025]] [[P40442452 Ohtani 2025 Brain mitochondrial DNA variants in bipolar disorder#^p40442452-caution-subset|Appraisal: Ohtani 2025]] *(abstract-checked)*
 
 ## Connections
+
+- [[Cellular bioenergetics and mitochondrial function]] - part of: the general cell physiology that the bipolar-disorder energy hypotheses build on.
 
 This is one of the biological hypotheses that should be read alongside [[Bipolar genetics and polygenic risk]] and [[Inflammation and immune hypotheses in bipolar disorder]].
 
@@ -53,4 +55,4 @@ This is one of the biological hypotheses that should be read alongside [[Bipolar
 ## Detailed lesson
 
 - [[Lesson - Cellular energy and mitochondrial hypotheses]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 07 - Bipolar Disorders|Bipolar Disorders]]
+- Module: [[Module 18 - Bipolar Disorders|Bipolar Disorders]]

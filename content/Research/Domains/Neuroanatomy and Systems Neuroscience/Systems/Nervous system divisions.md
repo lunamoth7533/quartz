@@ -49,7 +49,7 @@ Anatomical divisions are teaching aids; function crosses them constantly.
 
 - [[Neurons and glia]] - the cellular reason the divisions behave differently: central and peripheral tissue use different myelinating glia, which shapes disease patterns and regeneration.
 - [[Neurological examination]] - the clinical use of the divisions: examination reasons from which division and level a sign implicates, making the scheme diagnostic as well as descriptive.
-- [[Stress response and the HPA axis]] - the fast sympathetic branch of the autonomic division pairs with the slower hormonal HPA axis there, so the stress response spans this map and the endocrine one.
+- [[HPA axis]] - the fast sympathetic branch of the autonomic division pairs with the slower hormonal HPA axis there, so the stress response spans this map and the endocrine one.
 - [[Interoception and autonomic pathways]] - the afferent and central arm of the autonomic division: how bodily signals reach the insula and how the central autonomic network controls the outflow described here.
 - [[Spinal cord]] - where central meets peripheral: segmental organisation and the reasoning that links the level of an injury to its deficit.
 
@@ -60,4 +60,4 @@ Give an example of a process that cannot be assigned cleanly to one division of 
 ## Detailed lesson
 
 - [[Lesson - Nervous system divisions]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

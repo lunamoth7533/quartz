@@ -47,3 +47,7 @@ Social motives such as belonging and achievement are treated as organised patter
 
 An introductory textbook section on theories of motivation.
 ^f43-limit
+
+## Used by
+
+- [[Motivation and reward]]

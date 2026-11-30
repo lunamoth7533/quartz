@@ -47,3 +47,8 @@ Symptoms may begin in childhood or adulthood, vary over time, and often co-occur
 
 An official public education page. It describes the clinical pattern and treatment logic rather than research detail.
 ^f82-limit
+
+## Used by
+
+- [[Anxiety and fear constructs]]
+- [[OCD and related constructs]]

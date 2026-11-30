@@ -57,7 +57,6 @@ A reciprocal model predicts associations in both directions, so cross-sectional 
 
 ## Used by
 
-- [[Circadian rhythms and sleep]]
 - [[Sleep and circadian disruption across conditions]]
 
 ## Working notes

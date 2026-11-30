@@ -24,8 +24,8 @@ reviewed: 2026-09-27
 - WHODAS 2.0 is an official generic instrument linked to the ICF that covers cognition, mobility, self-care, getting along, life activities and participation. [[F23 WHO International Classification of Functioning#^f23-domains|F23]]
 - The instrument's development included cross-cultural application and reliability and validity field studies, which is why its scores are interpretable but bounded to what they measure. [[F23 WHO International Classification of Functioning#^f23-instrument|F23]]
 - A functioning score summarises reported activity and participation rather than symptom severity or capacity. [[F23 WHO International Classification of Functioning#^f23-caution-impairment|Appraisal: F23]]
-- ICD-11 complex PTSD identifies a group with more multiple and sustained traumas and greater functional impairment than PTSD alone. [[P29029837 Brewin 2017 ICD-11 PTSD proposals review#^p29029837-impairment|Brewin 2017 ICD-11 PTSD proposals review]]
-- In adult ADHD, a large intervention synthesis found that medications were not efficacious on additional outcomes such as quality of life, which are the outcomes closest to daily functioning. [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Ostinelli 2025 Comparative interventions for ADHD]]
+- ICD-11 complex PTSD identifies a group with more multiple and sustained traumas and greater functional impairment than PTSD alone. [[P29029837 Brewin 2017 ICD-11 PTSD proposals review#^p29029837-impairment|Brewin 2017 ICD-11 PTSD proposals review]] *(abstract-checked)*
+- In adult ADHD, a large intervention synthesis found that medications were not efficacious on additional outcomes such as quality of life, which are the outcomes closest to daily functioning. [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Ostinelli 2025 Comparative interventions for ADHD]] *(abstract-checked)*
 
 ## How it works
 
@@ -39,9 +39,9 @@ reviewed: 2026-09-27
 
 **Symptoms and functioning diverge.** Symptom scales and functional measures diverge: a person can have reduced symptoms and unchanged participation, or the reverse, so treatment claims should specify which outcome improved. [[F23 WHO International Classification of Functioning#^f23-caution-impairment|Appraisal: International Classification of Functioning]]
 
-**Functioning is not the same as diagnosis.** ICD-11 PTSD detects some impaired people missed by other systems, and complex PTSD identifies a group with greater functional impairment - so impairment is correlated with, but not identical to, a category. Impairment must be assessed rather than inferred from a label. [[P29029837 Brewin 2017 ICD-11 PTSD proposals review#^p29029837-impairment|ICD-11 PTSD proposals review]]
+**Functioning is not the same as diagnosis.** ICD-11 PTSD detects some impaired people missed by other systems, and complex PTSD identifies a group with greater functional impairment - so impairment is correlated with, but not identical to, a category. Impairment must be assessed rather than inferred from a label. [[P29029837 Brewin 2017 ICD-11 PTSD proposals review#^p29029837-impairment|ICD-11 PTSD proposals review]] *(abstract-checked)*
 
-**Treatment evidence often stops at symptoms.** Pooled psychotherapy effects for complex trauma are reported for symptom outcomes, and the ADHD synthesis found medications not efficacious on additional outcomes such as quality of life - which is a statement about what was measured rather than about a person's life. [[P40154799 Hu 2025 Psychological interventions for CPTSD#^p40154799-improvement|Psychological interventions for CPTSD]] [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Comparative interventions for ADHD]]
+**Treatment evidence often stops at symptoms.** Pooled psychotherapy effects for complex trauma are reported for symptom outcomes, and the ADHD synthesis found medications not efficacious on additional outcomes such as quality of life - which is a statement about what was measured rather than about a person's life. [[P40154799 Hu 2025 Psychological interventions for CPTSD#^p40154799-improvement|Psychological interventions for CPTSD]] [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Comparative interventions for ADHD]] *(abstract-checked)*
 
 **Autism outcomes.** In autism research, participation and quality of life have become explicit outcomes, reflecting a shift away from treating measured traits as the endpoint. [[P41993846 Fernandez 2026 Quality-of-life assessment in autistic adults#^p41993846-validity|Quality-of-life assessment in autistic adults]]
 
@@ -60,6 +60,7 @@ Self-report and informant-report functioning measures carry rater and recall lim
 - [[ADHD across the lifespan]] - where function is kept apart from symptom counts across ages, and where defining functional impairment remains an open question.
 - [[CPTSD and disturbances in self-organization]] - a construct linked to impairment: complex PTSD identifies a group with greater functional impairment than PTSD.
 - [[Recovery function and social context]] - the trauma-specific application: recovery measured as functioning and participation alongside symptom change, with social conditions inside the outcome picture.
+- [[Environmental scaffolding, coaching and occupational accommodations]] - supports aimed at work and study function, where outcome data are largely missing.
 
 ## Study question
 
@@ -68,4 +69,4 @@ For one condition in this library, name a symptom outcome and a functioning outc
 ## Detailed lesson
 
 - [[Lesson - Functional outcomes and measurement]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

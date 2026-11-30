@@ -47,3 +47,19 @@ Barrier function is selective rather than absolute: gases diffuse freely while i
 
 A textbook chapter on barrier structure and cerebral metabolism. Findings derive substantially from animal and cell studies.
 ^f105-limit
+
+## Used by
+
+- [[Blood-brain barrier]]
+- [[Cellular energy and mitochondrial hypotheses]]
+- [[Cytokines and inflammation in psychiatric conditions]]
+- [[Demyelination and multiple sclerosis]]
+- [[Glial cell types]]
+- [[Glutamate and GABA]]
+- [[Histamine signalling]]
+- [[Membrane transport and ion channels]]
+- [[Microbiome-gut-brain axis]]
+- [[Neuroimmune interactions and microglia]]
+- [[Neuronal cell biology and energetics]]
+- [[Neurons and glia]]
+- [[Pharmacokinetics and ADME]]

@@ -31,7 +31,7 @@ Movement disorders are conditions of abnormal movement without primary weakness,
 
 **The Parkinson's example.** Parkinson's disease is described as a progressive disorder in which dopamine-producing neurons degenerate, producing the cardinal motor features, and treatment targets dopaminergic transmission. [[F76 MedlinePlus Parkinson's disease#^f76-mechanism|Parkinson's Disease]] There is no single definitive test as described: diagnosis rests on history and examination, with tests used to support or exclude alternatives, because the degeneration is not directly observable in life and imaging modalities measure structure and metabolism rather than the specific nigrostriatal loss. That keeps the movement-disorder examination - the phenomenology described above - central to diagnosis rather than a preliminary to technology, and makes the combination of a well-understood neurotransmitter loss and a clinical diagnosis the clearest illustration of mechanism not equalling test. [[F76 MedlinePlus Parkinson's disease#^f76-diagnosis|Parkinson's Disease]] [[Neurological examination]]
 
-**Drug-induced movement signs share the mechanism.** Dopamine-blocking drugs can produce extrapyramidal effects: striatal dopamine D2 receptor blockade is the shared mechanism behind antipsychotic clinical response and also behind endocrine and motor side effects, which is why receptor occupancy and side effects are linked in antipsychotic pharmacology and implies a therapeutic window rather than a simple dose logic. A movement sign in someone taking an antipsychotic is therefore a mechanistic prediction, not an unrelated event. [[P31299229 Kaar 2020 Antipsychotics mechanisms#^p31299229-d2|Antipsychotics mechanisms]] [[P31299229 Kaar 2020 Antipsychotics mechanisms#^p31299229-offtarget|Antipsychotics mechanisms]]
+**Drug-induced movement signs share the mechanism.** Dopamine-blocking drugs can produce extrapyramidal effects: striatal dopamine D2 receptor blockade is the shared mechanism behind antipsychotic clinical response and also behind endocrine and motor side effects, which is why receptor occupancy and side effects are linked in antipsychotic pharmacology and implies a therapeutic window rather than a simple dose logic. A movement sign in someone taking an antipsychotic is therefore a mechanistic prediction, not an unrelated event. [[P31299229 Kaar 2020 Antipsychotics mechanisms#^p31299229-d2|Antipsychotics mechanisms]] [[P31299229 Kaar 2020 Antipsychotics mechanisms#^p31299229-offtarget|Antipsychotics mechanisms]] *(abstract-checked)*
 
 **Reading rule.** Name the sign, the circuit it implicates, and the evidence class - examination pattern, pharmacological response, imaging - before quoting a diagnosis. Movement disorders are the domain where the classical pathway model has been most refined since, so the textbook account is a starting frame rather than the final description. [[F56 Neuroscience Online basal ganglia#^f56-limit|Basal Ganglia]] [[F112 Neuroscience Online motor disorders#^f112-limit|Motor Disorders]]
 
@@ -45,6 +45,7 @@ This article links [[Basal ganglia]] and [[Cerebellum and brainstem]] to the cli
 
 - [[Tic disorders and Tourette syndrome]] - the childhood-onset hyperkinetic disorder in this family, notable for how often ADHD and OCD accompany it.
 - [[Monoamine oxidase inhibitors]] - the antidepressant class whose selective MAO-B members, such as selegiline, are also used in Parkinson disease.
+- [[Thalamocortical loops and basal ganglia-cortical circuits]] - the circuit account tested by pallidotomy and subthalamic stimulation outcomes.
 
 **Cross-domain connection (curation).** The pharmacology domain's antipsychotic article meets this territory from the other side: drug-induced parkinsonism and dyskinesia are the same D2-occupancy pharmacology producing movement-system effects, a two-direction bridge between the condition and the drug class. [[Antipsychotic mechanisms]] [[Stimulant and non-stimulant mechanisms]]
 
@@ -55,4 +56,4 @@ This article links [[Basal ganglia]] and [[Cerebellum and brainstem]] to the cli
 ## Detailed lesson
 
 - [[Lesson - Movement disorders]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

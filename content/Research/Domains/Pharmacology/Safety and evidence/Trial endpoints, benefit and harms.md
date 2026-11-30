@@ -41,6 +41,9 @@ Endpoint and rater effects are well documented in the meta-analytic literature; 
 
 ## Connections
 
+- [[Placebo, nocebo and common factors in clinical care]] - placebo-arm change and nocebo reports are part of how trial benefit and harm are read.
+- [[Placebo and expectancy effects in psychopharmacology]] - part of: the comparator arm that determines what a reported drug effect means.
+
 This framework is applied in the condition domains and in [[Efficacy versus tolerability]].
 
 **Cross-domain connection (curation).** The trial-endpoint and benefit-harm framework described here is what the pharmacology domain uses to organise drug evidence and what the clinical-psychiatry and ADHD domains use to interpret treatment claims; it also depends on the methods domain's effect-size and certainty conventions to interpret endpoint results. Reading them together makes the endpoint choice, the effect measure and the certainty rating a single interpretive chain rather than separate facts. [[Effect sizes and uncertainty]] [[ADHD medication evidence]]
@@ -52,4 +55,4 @@ This framework is applied in the condition domains and in [[Efficacy versus tole
 ## Detailed lesson
 
 - [[Lesson - Trial endpoints, benefit and harms]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 05 - Pharmacology|Pharmacology]]
+- Module: [[Module 16 - Pharmacology|Pharmacology]]

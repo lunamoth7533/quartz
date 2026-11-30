@@ -1,0 +1,224 @@
+{
+	"nodes": [
+		{
+			"id": "header",
+			"type": "text",
+			"text": "## Philosophy of Science and Mind\n\nDomain hub: what makes a claim scientific, how explanations at different levels relate, and how psychiatric categories, consciousness and values are argued about.\n\n[[Philosophy of Science and Mind Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
+			"x": 0,
+			"y": 0,
+			"width": 1340,
+			"height": 170,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "t0_0",
+			"type": "text",
+			"text": "**[[Falsifiability and scientific realism]]**\n*framework* - 6 sources\n\nPopper's falsifiability criterion and its critics, realism versus instrumentalism about theoretical entities, and how both standards are applied to psychiatric and neuroscientific theories.",
+			"x": 30,
+			"y": 360,
+			"width": 360,
+			"height": 226,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "t0_1",
+			"type": "text",
+			"text": "**[[Reductionism, emergence and multiple realizability]]**\n*framework* - 6 sources\n\nWhat reduction between sciences would require, how emergence and multiple realizability are argued, and what follows for relating psychological and biological explanations.",
+			"x": 30,
+			"y": 646,
+			"width": 360,
+			"height": 250,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "t0_2",
+			"type": "text",
+			"text": "**[[Levels of explanation and mechanistic explanation]]**\n*framework* - 6 sources\n\nMechanistic explanation, how levels of mechanism differ from Marr's levels of analysis, and the experiments that discover mechanisms; complements the Computational note on Marr's levels.",
+			"x": 30,
+			"y": 956,
+			"width": 360,
+			"height": 250,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "t0_3",
+			"type": "text",
+			"text": "**[[Causation and explanatory pluralism in psychiatry]]**\n*framework* - 5 sources\n\nInterventionist accounts of causation, explanatory pluralism and what counts as a cause of a psychiatric condition.",
+			"x": 30,
+			"y": 1266,
+			"width": 360,
+			"height": 202,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "g0",
+			"type": "group",
+			"label": "Science and explanation",
+			"x": 0,
+			"y": 310,
+			"width": 420,
+			"height": 1198
+		},
+		{
+			"id": "t1_0",
+			"type": "text",
+			"text": "**[[Natural kinds and practical kinds in psychiatric classification]]**\n*framework* - 5 sources\n\nEssentialist kinds, property clusters and practical kinds as accounts of what psychiatric categories are.",
+			"x": 490,
+			"y": 360,
+			"width": 360,
+			"height": 202,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "t1_1",
+			"type": "text",
+			"text": "**[[Consciousness and the hard problem]]**\n*theory* - 8 sources\n\nThe explanatory gap, the main philosophical positions on consciousness and how the problem bears on scientific theories.",
+			"x": 490,
+			"y": 622,
+			"width": 360,
+			"height": 178,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "t1_2",
+			"type": "text",
+			"text": "**[[Facts and values in psychiatric diagnosis]]**\n*framework* - 5 sources\n\nNaturalist and normativist concepts of mental disorder, the harmful dysfunction analysis and its critics, the line between disorder and deviance, and values-based practice.",
+			"x": 490,
+			"y": 860,
+			"width": 360,
+			"height": 250,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "t1_3",
+			"type": "text",
+			"text": "**[[Epistemic injustice in healthcare]]**\n*framework* - 6 sources\n\nTestimonial and hermeneutical injustice applied to patients, the qualitative and conceptual literature in psychiatry, autism and ADHD, and critiques of the concept.",
+			"x": 490,
+			"y": 1170,
+			"width": 360,
+			"height": 202,
+			"color": "#D9C23E"
+		},
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "Mind and classification",
+			"x": 460,
+			"y": 310,
+			"width": 420,
+			"height": 1102
+		},
+		{
+			"id": "ev0",
+			"type": "text",
+			"text": "[[P38727058 Stein 2024 Philosophy of psychiatry]]\nabstract checked - cited by 2 topics here",
+			"x": 950,
+			"y": 360,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev1",
+			"type": "text",
+			"text": "[[P10845075 Searle 2000 Consciousness]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 540,
+			"width": 360,
+			"height": 96,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev2",
+			"type": "text",
+			"text": "[[P15149262 Cacioppo 2004 Realism and instrumentalism in psychology]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 696,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev3",
+			"type": "text",
+			"text": "[[P1562108 Wakefield 1992 Harmful dysfunction]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 876,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev4",
+			"type": "text",
+			"text": "[[P18182126 Di Francesco 2007 Explanation reduction and emergence]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1056,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev5",
+			"type": "text",
+			"text": "[[P20860872 Kendler 2011 What kinds of things are psychiatric disorders]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1236,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev6",
+			"type": "text",
+			"text": "[[P22577305 Sturm 2012 Arguments against reductive physicalism]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1416,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev7",
+			"type": "text",
+			"text": "[[P22992551 Woodbridge-Dodd 2012 Values-based practice]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1596,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "g2",
+			"type": "group",
+			"label": "Most-cited evidence",
+			"x": 920,
+			"y": 310,
+			"width": 420,
+			"height": 1446
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g0",
+			"toSide": "top"
+		},
+		{
+			"id": "e1",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g1",
+			"toSide": "top"
+		},
+		{
+			"id": "e2",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g2",
+			"toSide": "top"
+		}
+	]
+}

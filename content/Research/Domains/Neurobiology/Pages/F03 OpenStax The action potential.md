@@ -54,8 +54,12 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Ion gradients and membrane potential]]
 - [[Action potentials]]
+- [[Ion gradients and membrane potential]]
+- [[Membrane transport and ion channels]]
+- [[Myelin and saltatory conduction]]
+- [[Neural coding and population codes]]
+- [[Neuronal cell biology and energetics]]
 
 ## Working notes
 

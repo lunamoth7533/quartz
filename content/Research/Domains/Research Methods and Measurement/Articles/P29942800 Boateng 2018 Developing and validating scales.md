@@ -65,9 +65,13 @@ Reliability is not validity. An instrument can produce consistent scores that co
 
 ## Used by
 
-- [[Lesson - Measurement validity and reliability]]
+- [[Association versus individual prediction]]
+- [[Measurement invariance]]
 - [[Measurement validity and reliability]]
-- [[Module 01 - Research Methods and Evidence Literacy]]
+- [[Personality constructs and traits]]
+- [[Personality models]]
+- [[Qualitative designs]]
+- [[Rater and measurement effects in ADHD]]
 
 ## Working notes
 

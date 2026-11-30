@@ -49,3 +49,12 @@ Rankings are estimates with uncertainty, and the review advises reading them alo
 
 An introductory methods article in Internal and Emergency Medicine aimed at clinicians reading syntheses.
 ^p27913917-limit
+
+## Used by
+
+- [[Causality and counterfactuals]]
+- [[Co-occurrence and differential reasoning]]
+- [[Efficacy versus tolerability]]
+- [[Experimental designs]]
+- [[Meta-analysis and review limits]]
+- [[Short-term versus long-term outcomes]]

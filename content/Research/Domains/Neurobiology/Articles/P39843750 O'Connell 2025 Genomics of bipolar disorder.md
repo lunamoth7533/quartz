@@ -15,9 +15,9 @@ pmid: "39843750"
 pmcid: "PMC12163093"
 source_url: "https://doi.org/10.1038/s41586-024-08468-9"
 first_online: "2025-01-22"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-24
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,22 +33,25 @@ tags: [research/source, research/recent, research/condition/bipolar-i, research/
 
 **Identifiers.** DOI [10.1038/s41586-024-08468-9](https://doi.org/10.1038/s41586-024-08468-9) · PMID [39843750](https://pubmed.ncbi.nlm.nih.gov/39843750/) · PMCID [PMC12163093](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12163093/)
 
-**Verification.** Abstract-level check via the Europe PMC core API on 2026-09-24 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-The multi-ancestry meta-analysis identified 298 genome-wide significant loci and 36 credible genes, a fourfold increase over previous findings, plus one ancestry-specific association in the East Asian cohort.
+The multi-ancestry meta-analysis (158,036 cases) found 298 genome-wide significant loci (a fourfold increase; 267 new), plus 36 credible genes and one East Asian-specific locus.
 ^p39843750-loci
 
-The authors report differences in genetic architecture depending on the source of patient ascertainment and on bipolar subtype (type I or type II).
+Common-variant heritability and genetic correlations differed by case ascertainment (clinical, community, self-report) and between types I and II, largely through subtype mix.
 ^p39843750-ascertainment
 
-Cell-type analyses implicate GABAergic interneurons and medium spiny neurons, and common and rare variant signals converge on the same genes.
+Enrichment pointed to GABAergic interneurons and medium spiny neurons; genes near fine-mapped variants carried excess ultra-rare damaging variants in exome data, so common and rare signals converged.
 ^p39843750-cells
+
+A top-quintile polygenic score gave an odds ratio near 7 against the middle quintile (AUC 0.70), which the authors call insufficient for diagnosis.
+^p39843750-prs
 
 ## Scope as reported
 
-Case-control genomic association study. The authors note high heritability (60-80%) while stating that most underlying determinants remained unknown before this analysis.
+Case-control genome-wide association meta-analysis of 79 cohorts: clinical interview, community (records, registries, questionnaires) and self-reported cases. About 82% of effective sample size was European ancestry; East Asian, African American and Latino groups were smaller, and only the East Asian analysis added an ancestry-specific locus. Subtype analyses reused earlier type I and II summary statistics. The authors list limits: no in-sample linkage-disequilibrium estimates for all cohorts (a European reference panel was used), and minimally phenotyped samples that may give lower-specificity signals and include less severely affected people. They also note the self-reported group may hold many type II cases and that outpatient diagnoses may be over-applied. SNP-based heritability (liability scale) ranged from 0.05 to 0.22 across the ascertainment groups. The authors note that bipolar disorder has high heritability (60-80%) while most of its underlying genetic determinants remained unknown before this analysis.
 ^p39843750-limit
 
 ## Library appraisal
@@ -57,12 +60,23 @@ These paragraphs are this library's own methodological appraisal, not statements
 Risk architecture is statistical and polygenic; it describes populations and does not predict an individual's course or justify personal genetic prediction.
 ^p39843750-caution-prediction
 
+The full text shows that the strongest design contrast is between ascertainment groups, so a pooled locus count mixes cohorts of differing phenotype quality; gene prioritisation rests on several statistical mapping methods, not on functional tests, and cell-type enrichment is a heritability pattern, not a demonstration of mechanism.
+^p39843750-caution-design
+
 ## Used by
 
 - [[Association versus individual prediction]]
-- [[Genes, environment and polygenic risk]]
+- [[Autism genetics and rare variants]]
+- [[Bipolar depression and mixed features]]
 - [[Bipolar genetics and polygenic risk]]
+- [[Bipolar II disorder]]
+- [[Cellular energy and mitochondrial hypotheses]]
+- [[Common and rare variants]]
+- [[Heritability and twin studies]]
+- [[Lithium mechanisms and uncertainty]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Psychosis in bipolar disorder]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

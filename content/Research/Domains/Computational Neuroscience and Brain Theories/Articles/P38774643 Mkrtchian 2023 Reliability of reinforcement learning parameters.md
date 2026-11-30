@@ -57,8 +57,8 @@ Two-week reliability in 50 healthy adults does not establish reliability in clin
 
 ## Used by
 
-- [[Reinforcement learning]]
 - [[Computational psychiatry]]
+- [[Reinforcement learning]]
 
 ## Working notes
 

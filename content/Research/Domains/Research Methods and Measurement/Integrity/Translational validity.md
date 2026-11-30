@@ -39,6 +39,8 @@ Translation is where many well-supported mechanisms fail: effects present in mod
 
 ## Connections
 
+- [[Reductionism, emergence and multiple realizability]] - the bridge between lower-level findings and higher-level claims that reduction requires.
+
 This note is the bridge between the biological domains and the clinical ones, and it is the reason claims in this vault are labelled by the level at which they were established.
 
 **Cross-domain connection (curation).** The critical-period and fear-extinction articles are the library's strongest translation candidates - machinery partly conserved, human evidence accumulating - and both carry the scope language this article generalises. [[Sensitive periods]] [[Fear learning and extinction]]
@@ -50,4 +52,4 @@ This note is the bridge between the biological domains and the clinical ones, an
 ## Detailed lesson
 
 - [[Lesson - Translational validity]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

@@ -497,47 +497,62 @@ export function modulePathway(allFiles: QuartzComponentProps["allFiles"]): Modul
     .sort((a, b) => a.order - b.order)
 }
 
+/** Authored targets of the home page's entry cards; counts are filled in at render time. */
+export const HOME_ENTRY_POINTS: { label: string; detail: string; authoredPath: string }[] = [
+  {
+    label: "Start learning",
+    detail:
+      "Modules that build research literacy first, then neurobiology through to the conditions.",
+    authoredPath: "Research/Learning/Learning Path",
+  },
+  {
+    label: "Browse evidence",
+    detail:
+      "Every source record keeps reported findings, scope limits and the library's own appraisal separate.",
+    authoredPath: "Research/Hubs/Library",
+  },
+  {
+    label: "Explore maps",
+    detail: "Canvases and dashboards for coverage, reading queue, arguments and synthesis.",
+    authoredPath: "Research/Visualizations/Research Synthesis Map.canvas",
+  },
+]
+
+/** Smaller links beside the entry cards: the vault's own front door, guide and dashboards. */
+export const HOME_QUICK_LINKS: { label: string; authoredPath: string }[] = [
+  { label: "Research home", authoredPath: "Research/Home" },
+  { label: "How to use this vault", authoredPath: "Research/Hubs/How to use this vault" },
+  { label: "Visualizations", authoredPath: "Research/Visualizations/Visualizations" },
+]
+
+export const HOME_TAGLINE =
+  "A source-backed library for learning how the evidence on bipolar I and II, ADHD, autism and complex PTSD was produced, what it can support and where it is still thin."
+
+export const HOME_NOTICE =
+  "This library is educational material. It is not a diagnosis, dosing guidance or an individual treatment plan."
+
+function entryNote(label: string, counts: Counts): string {
+  if (label === "Start learning") return `${counts.modules} modules, ${counts.lessons} lessons`
+  if (label === "Browse evidence") return `${counts.sources} source records`
+  return `${counts.canvases} canvases`
+}
+
 const AtlasHome: QuartzComponent = ({ fileData, allFiles, displayClass }: QuartzComponentProps) => {
   if (fileData.slug !== "index") return null
   const counts = countContent(allFiles)
   const modules = modulePathway(allFiles)
   // Targets are authored vault paths: resolve them to the slugs this build
   // emitted instead of casting them to a FullSlug (which they are not).
-  const entryPoints: { label: string; detail: string; authoredPath: string; note: string }[] = [
-    {
-      label: "Start learning",
-      detail:
-        "Ten modules that build research literacy first, then neurobiology through to the conditions.",
-      authoredPath: "Research/Learning/Learning Hub",
-      note: `${counts.modules} modules, ${counts.lessons} lessons`,
-    },
-    {
-      label: "Browse evidence",
-      detail:
-        "Every source record keeps reported findings, scope limits and analyst cautions separate.",
-      authoredPath: "Research/Library",
-      note: `${counts.sources} source records`,
-    },
-    {
-      label: "Explore maps",
-      detail: "Canvases and dashboards for coverage, reading queue, arguments and synthesis.",
-      authoredPath: "Research/Maps/Research Synthesis Map.canvas",
-      note: `${counts.canvases} canvases`,
-    },
-  ]
+  const here = String(fileData.slug ?? "")
   return (
     <div class={classNames(displayClass, "atlas-home")}>
-      <p class="atlas-home-tagline">
-        A source-backed library for learning how the evidence on bipolar I, ADHD, autism and complex
-        PTSD was produced, what it can support and where it is still thin.
+      <p class="atlas-home-tagline">{HOME_TAGLINE}</p>
+      <p class="atlas-home-notice" role="note">
+        {HOME_NOTICE}
       </p>
       <div class="atlas-entries">
-        {entryPoints.map((entry) => {
-          const target = resolveAuthoredHref(
-            String(fileData.slug ?? ""),
-            allFiles,
-            entry.authoredPath,
-          )
+        {HOME_ENTRY_POINTS.map((entry) => {
+          const target = resolveAuthoredHref(here, allFiles, entry.authoredPath)
           return (
             <a
               class="internal atlas-entry"
@@ -547,11 +562,26 @@ const AtlasHome: QuartzComponent = ({ fileData, allFiles, displayClass }: Quartz
             >
               <span class="atlas-entry-label">{entry.label}</span>
               <span class="atlas-entry-detail">{entry.detail}</span>
-              <span class="atlas-entry-note">{entry.note}</span>
+              <span class="atlas-entry-note">{entryNote(entry.label, counts)}</span>
             </a>
           )
         })}
       </div>
+      <nav class="atlas-quick-links" aria-label="Start here">
+        {HOME_QUICK_LINKS.map((link) => {
+          const target = resolveAuthoredHref(here, allFiles, link.authoredPath)
+          return (
+            <a
+              class="internal"
+              href={target.href}
+              data-atlas-unresolved={target.resolved ? undefined : "true"}
+              key={link.label}
+            >
+              {link.label}
+            </a>
+          )
+        })}
+      </nav>
       <dl class="atlas-counts" aria-label="Library coverage">
         <div>
           <dt>Sources</dt>
@@ -607,25 +637,25 @@ interface NavItem {
   description: string
 }
 
-const ATLAS_NAV_ITEMS: NavItem[] = [
+export const ATLAS_NAV_ITEMS: NavItem[] = [
   { key: "home", label: "Home", authoredPath: "index", description: "Research Atlas home" },
   {
     key: "learn",
     label: "Learn",
-    authoredPath: "Research/Learning/Learning Hub",
-    description: "The ten-module study pathway",
+    authoredPath: "Research/Learning/Learning Path",
+    description: "The module-by-module study pathway",
   },
   {
     key: "evidence",
     label: "Evidence",
-    authoredPath: "Research/Library",
+    authoredPath: "Research/Hubs/Library",
     description: "Source records, topics and the article library",
   },
   {
     key: "maps",
     label: "Maps",
-    authoredPath: "Research/Maps/Research Synthesis Map.canvas",
-    description: "Canvases and synthesis maps",
+    authoredPath: "Research/Visualizations/Research Synthesis Map.canvas",
+    description: "Canvases, dashboards and synthesis maps",
   },
 ]
 
@@ -633,7 +663,7 @@ const ATLAS_NAV_ITEMS: NavItem[] = [
 export function sectionForSlug(slug: string): string {
   if (slug === "index") return "home"
   if (slug.startsWith("research/learning")) return "learn"
-  if (slug.endsWith(".canvas") || slug.startsWith("research/maps")) return "maps"
+  if (slug.endsWith(".canvas") || slug.startsWith("research/visualizations/")) return "maps"
   return "evidence"
 }
 

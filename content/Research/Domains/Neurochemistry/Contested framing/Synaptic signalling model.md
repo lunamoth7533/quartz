@@ -61,4 +61,4 @@ Name two ways a drug could change synaptic signalling without changing transmitt
 ## Detailed lesson
 
 - [[Lesson - Synaptic signalling model]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 03 - Neurochemistry|Neurochemistry]]
+- Module: [[Module 07 - Neurochemistry|Neurochemistry]]

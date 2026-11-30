@@ -47,3 +47,10 @@ Because neural tissue depends on continuous perfusion and has limited storage, i
 
 An introductory textbook section on circulation. It describes anatomy and general principles rather than the molecular regulation of barrier permeability.
 ^f30-limit
+
+## Used by
+
+- [[Cerebrovascular disease]]
+- [[Glial cell types]]
+- [[Nervous tissue and myelin]]
+- [[Neuronal cell biology and energetics]]

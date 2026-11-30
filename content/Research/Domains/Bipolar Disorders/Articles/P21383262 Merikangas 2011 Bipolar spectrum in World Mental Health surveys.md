@@ -63,9 +63,10 @@ Lay interviewers working from a fully structured schedule can over- or under-cou
 
 ## Used by
 
+- [[Bipolar II disorder]]
 - [[Cyclothymia and the bipolar spectrum]]
 - [[Hypomania]]
-- [[Bipolar II disorder]]
+- [[Argument - Is bipolar disorder a discrete category or a spectrum]]
 
 ## Working notes
 

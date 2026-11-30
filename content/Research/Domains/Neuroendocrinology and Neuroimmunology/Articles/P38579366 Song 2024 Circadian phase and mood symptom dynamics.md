@@ -57,7 +57,8 @@ Temporal precedence in observational series is compatible with causation but doe
 
 ## Used by
 
-- [[Circadian rhythms and sleep]]
+- [[Bipolar II disorder]]
+- [[Mania]]
 - [[Sleep and circadian disruption across conditions]]
 
 ## Working notes

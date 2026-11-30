@@ -60,8 +60,8 @@ Trait scores in a general population are not diagnoses, and an association that 
 
 ## Used by
 
-- [[Trauma and PTSD in autistic and ADHD people]]
 - [[Network and developmental formulations]]
+- [[Trauma and PTSD in autistic and ADHD people]]
 
 ## Working notes
 

@@ -60,8 +60,9 @@ The analysis choice is the point for this library: by restricting to raters prob
 
 ## Used by
 
-- [[Rater and measurement effects in ADHD]]
 - [[Neural oscillations]]
+- [[Neurofeedback and biofeedback]]
+- [[Rater and measurement effects in ADHD]]
 
 ## Working notes
 

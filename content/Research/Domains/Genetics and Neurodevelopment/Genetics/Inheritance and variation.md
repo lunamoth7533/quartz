@@ -49,7 +49,7 @@ This is the conceptual bridge between [[DNA RNA and gene expression]] and [[Comm
 
 - [[Heritability and twin studies]] - takes this note's heritability paragraph further: how twin designs produce the estimates, the figures for the library's conditions, and the gap between twin and molecular estimates.
 
-**Cross-domain connection (curation).** The pharmacology domain's pharmacogenomics interest and this note's complex-inheritance limits meet at the same boundary: single-gene prediction works where single genes are decisive, and psychiatric-relevant traits sit mostly on the polygenic side of that line. [[Genetic inference and polygenic scores]] [[Drug classes and mechanisms overview]]
+**Cross-domain connection (curation).** The pharmacology domain's pharmacogenomics interest and this note's complex-inheritance limits meet at the same boundary: single-gene prediction works where single genes are decisive, and psychiatric-relevant traits sit mostly on the polygenic side of that line. [[Polygenic scores - methods, prediction and limits]] [[Drug classes and mechanisms overview]]
 
 ## Uncertainties
 
@@ -58,4 +58,4 @@ This is the conceptual bridge between [[DNA RNA and gene expression]] and [[Comm
 ## Detailed lesson
 
 - [[Lesson - Inheritance and variation]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 12 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]]
+- Module: [[Module 05 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]]

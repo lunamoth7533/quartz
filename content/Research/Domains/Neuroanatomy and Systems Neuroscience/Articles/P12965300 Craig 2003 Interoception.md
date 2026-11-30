@@ -49,3 +49,13 @@ A re-representation in the right anterior insula is proposed as a basis for the 
 
 A conceptual synthesis in Current Opinion in Neurobiology. Access in this build was abstract-level; the anatomical mapping is a model supported by converging evidence.
 ^p12965300-limit
+
+## Used by
+
+- [[Alexithymia]]
+- [[Autonomic measurement and heart rate variability]]
+- [[Autonomic regulation]]
+- [[Emotion regulation]]
+- [[Insula]]
+- [[Interoception and autonomic pathways]]
+- [[Psychophysiology methods]]

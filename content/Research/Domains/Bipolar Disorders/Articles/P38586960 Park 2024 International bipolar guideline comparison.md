@@ -57,8 +57,9 @@ Divergent rankings for the same phase show that a guideline's order partly refle
 
 ## Used by
 
-- [[Phase-specific bipolar treatment evidence]]
 - [[Antidepressants in bipolar disorder]]
+- [[Bipolar II treatment evidence]]
+- [[Phase-specific bipolar treatment evidence]]
 
 ## Working notes
 

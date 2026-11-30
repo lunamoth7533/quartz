@@ -54,6 +54,7 @@ Psychometric quality is population- and purpose-specific: an instrument validate
 - [[Association versus individual prediction]] - prediction assumes the measure keeps its meaning in the target population, so an unreliable or non-transferable measure limits individual prediction.
 - [[Measurement invariance]] - extends validity to comparison: whether an instrument measures the same construct in the same way across groups or time before scores are compared.
 - [[Rater and measurement effects in ADHD]] - raters as part of the instrument: parent, teacher, clinician and self-report measures of ADHD diverge systematically rather than as noise.
+- [[Digital phenotyping, actigraphy and passive sensing]] - tested in: sensor-derived sleep and activity features checked against polysomnography and clinical labels.
 
 ## Study question
 
@@ -62,4 +63,4 @@ Pick a scale used in one of this library's sources and ask what population, purp
 ## Detailed lesson
 
 - [[Lesson - Measurement validity and reliability]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

@@ -61,6 +61,7 @@ A modest residential sample, with arms that differ in format (group skills sessi
 ## Used by
 
 - [[Phase-based trauma therapy evidence]]
+- [[Argument - Does trauma therapy need a stabilization phase]]
 
 ## Working notes
 

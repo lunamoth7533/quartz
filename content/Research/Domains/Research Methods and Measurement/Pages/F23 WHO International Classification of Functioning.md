@@ -60,8 +60,17 @@ A functioning score summarises reported activity and participation; it is not a 
 
 ## Used by
 
+- [[ADHD across the lifespan]]
+- [[ADHD diagnosis and measurement]]
+- [[CBT for adult ADHD]]
+- [[Disability studies, accommodations and universal design]]
 - [[Functional outcomes and measurement]]
-- [[Lesson - Functional outcomes and measurement]]
+- [[Intervention outcomes and autistic perspectives]]
+- [[Neurodegeneration and cognitive syndromes]]
+- [[Reading a study and matching populations]]
+- [[Recovery function and social context]]
+- [[Short-term versus long-term outcomes]]
+- [[Trial endpoints, benefit and harms]]
 
 ## Working notes
 

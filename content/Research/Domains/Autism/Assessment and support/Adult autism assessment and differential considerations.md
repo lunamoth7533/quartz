@@ -51,8 +51,8 @@ Assessment pathways, instruments and eligibility differ by country and age group
 
 ## Recent research
 
-- **2024 · Conceptual analysis (Autism in Adulthood).** The review argues that autistic girls and women without intellectual disability are often diagnosed late and after earlier misdiagnoses, with borderline personality disorder a particularly common mislabel, and it sets out features that look alike but may have different drivers. [[P40018062 McQuaid 2024 Borderline personality and missed autism diagnosis#^p40018062-misdiagnosis|McQuaid 2024]] [[P40018062 McQuaid 2024 Borderline personality and missed autism diagnosis#^p40018062-distinctions|McQuaid 2024]] It explains why the presentations are confusable but supplies no accuracy figures. [[P40018062 McQuaid 2024 Borderline personality and missed autism diagnosis#^p40018062-caution-conceptual|Appraisal: McQuaid 2024]]
-- **2023 · Clinical cohort study (Psychiatrische Praxis).** In 106 adults referred with suspected autism, affective disorders, phobias and personality disorders were frequent differentials, and the AQ barely separated those later diagnosed from those not (area under the curve 0.527), so the authors favour interdisciplinary assessment with standardised scales over questionnaire triage. [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-differentials|Sappok 2023]] [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-aq|Sappok 2023]] [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-conclusion|Sappok 2023]] Screening accuracy inside a referral clinic is not the same as accuracy in the community. [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-caution-spectrum|Appraisal: Sappok 2023]]
+- **2024 · Conceptual analysis (Autism in Adulthood).** The review argues that autistic girls and women without intellectual disability are often diagnosed late and after earlier misdiagnoses, with borderline personality disorder a particularly common mislabel, and it sets out features that look alike but may have different drivers. [[P40018062 McQuaid 2024 Borderline personality and missed autism diagnosis#^p40018062-misdiagnosis|McQuaid 2024]] [[P40018062 McQuaid 2024 Borderline personality and missed autism diagnosis#^p40018062-distinctions|McQuaid 2024]] *(abstract-checked)* It explains why the presentations are confusable but supplies no accuracy figures. [[P40018062 McQuaid 2024 Borderline personality and missed autism diagnosis#^p40018062-caution-conceptual|Appraisal: McQuaid 2024]]
+- **2023 · Clinical cohort study (Psychiatrische Praxis).** In 106 adults referred with suspected autism, affective disorders, phobias and personality disorders were frequent differentials, and the AQ barely separated those later diagnosed from those not (area under the curve 0.527), so the authors favour interdisciplinary assessment with standardised scales over questionnaire triage. [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-differentials|Sappok 2023]] [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-aq|Sappok 2023]] [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-conclusion|Sappok 2023]] *(abstract-checked)* Screening accuracy inside a referral clinic is not the same as accuracy in the community. [[P37160157 Sappok 2023 Adult autism differentials and AQ utility#^p37160157-caution-spectrum|Appraisal: Sappok 2023]]
 
 ## Connections
 
@@ -64,6 +64,7 @@ Assessment pathways, instruments and eligibility differ by country and age group
 - [[Autistic burnout]] - a differential in its own right: it is defined as distinct from depression, and people report earlier misdiagnoses with mood and personality conditions.
 - [[Autism in girls and women]] - why many women reach adult assessment late and after earlier psychiatric diagnoses, and which instrument and referral biases the assessment has to allow for.
 - [[Co-occurring conditions in autism]] - prevalence ranges for the co-occurring conditions this assessment must cover, and diagnostic overshadowing in both directions.
+- [[Autism across midlife and ageing]] - late diagnosis has no shared definition, which affects who is counted in older-adult studies.
 
 ## Study question
 
@@ -72,4 +73,4 @@ What does a screening instrument contribute to adult autism assessment, and what
 ## Detailed lesson
 
 - [[Lesson - Adult autism assessment and differential considerations]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 09 - Autism|Autism]]
+- Module: [[Module 20 - Autism|Autism]]

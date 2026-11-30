@@ -1,9 +1,8 @@
 /**
  * Renders the vault's authored Dataview dashboard panels on the site.
  *
- * Two authored pages contain ```dataview fences:
- *   - `Research/Visualizations.md`
- *   - `Research/Learning Dashboard.md`
+ * Authored notes (Home, the hubs, the learning dashboards, Visualizations)
+ * contain ```dataview fences.
  *
  * Dataview is an Obsidian plugin and is not rendered by the
  * Obsidian-flavoured-Markdown transformer, so those fences would otherwise ship
@@ -14,8 +13,10 @@
  *   2. resolves every placeholder at render time from the real note metadata
  *      (the page-type tree transform), where `allFiles` is available.
  *
- * `dataviewjs` fences are never executed; they are replaced by an explicit
- * "not executed" panel. Nothing here evaluates JavaScript from the vault.
+ * `dataviewjs` fences are never executed. One keyed `// atlas-view: <key>` is
+ * drawn by the typed renderer registered for that key in `views.tsx`; any other
+ * is replaced by an explicit "not executed" panel. Nothing here evaluates
+ * JavaScript from the vault.
  */
 
 import { fromHtml } from "hast-util-from-html"
@@ -28,6 +29,7 @@ import type {
   TreeTransform,
 } from "@quartz-community/types"
 import { ContentPage } from "@quartz-community/content-page"
+import { simplifySlug } from "../quartz/util/path"
 import type { FullSlug } from "../quartz/util/path"
 import {
   evaluateQuery,
@@ -35,9 +37,11 @@ import {
   selectRows,
   toQueryRow,
   UnsupportedQueryError,
+  type QueryLink,
   type QueryRow,
 } from "./dql"
-import { renderDashboard, renderUnsupported, type RenderContext } from "./render"
+import { escapeHtml, renderDashboard, renderUnsupported, type RenderContext } from "./render"
+import { ATLAS_VIEWS, atlasViewKey } from "./views"
 import { isTemplatePath } from "./notes"
 
 export interface AtlasDashboardBlock {
@@ -173,10 +177,66 @@ interface DashboardIndex {
 
 let cachedIndex: { files: readonly QuartzPluginData[]; index: DashboardIndex } | null = null
 
+/**
+ * A page as a link value, labelled by its file name as Dataview labels links (a
+ * lesson shares its concept's title but not its file name). Canvas and Base
+ * pages keep their own file path, not the `.md` stand-in.
+ */
+function linkValue(file: QuartzPluginData): QueryLink {
+  const slug = String(file.slug)
+  const relativePath = String(file.relativePath ?? `${slug}.md`).replace(
+    /\.(canvas|base)\.md$/,
+    ".$1",
+  )
+  const name = (relativePath.split("/").pop() ?? slug).replace(/\.md$/, "")
+  return { slug, title: name, path: relativePath }
+}
+
+/**
+ * Outgoing and incoming links per page, from the links the build recorded for
+ * each note (`file.links`, simple slugs). A link that resolves to no page in the
+ * build is left out, and each target is listed once.
+ */
+function linkGraph(allFiles: readonly QuartzPluginData[]) {
+  const bySimple = new Map<string, QuartzPluginData>()
+  for (const file of allFiles) {
+    if (!file.slug) continue
+    const key = simplifySlug(file.slug as FullSlug)
+    const existing = bySimple.get(key)
+    // A canvas arrives as its file and as a virtual page; either names the same target.
+    if (!existing || /\.(canvas|base)\.md$/.test(String(existing.relativePath ?? ""))) {
+      bySimple.set(key, file)
+    }
+  }
+  const outlinks = new Map<string, QueryLink[]>()
+  const inlinks = new Map<string, QueryLink[]>()
+  for (const file of allFiles) {
+    if (!file.slug || !String(file.relativePath ?? "").endsWith(".md")) continue
+    const links = (file as { links?: unknown }).links
+    if (!Array.isArray(links) || links.length === 0) continue
+    const from = String(file.slug)
+    if (outlinks.has(from)) continue
+    const seen = new Set<string>()
+    const out: QueryLink[] = []
+    for (const raw of links) {
+      const target = bySimple.get(String(raw))
+      if (!target || seen.has(String(target.slug))) continue
+      seen.add(String(target.slug))
+      out.push(linkValue(target))
+      const list = inlinks.get(String(target.slug)) ?? []
+      list.push(linkValue(file))
+      inlinks.set(String(target.slug), list)
+    }
+    outlinks.set(from, out)
+  }
+  return { outlinks, inlinks }
+}
+
 export function buildDashboardIndex(allFiles: readonly QuartzPluginData[]): DashboardIndex {
   if (cachedIndex && cachedIndex.files === allFiles) return cachedIndex.index
   const rows: QueryRow[] = []
   const slugs = new Set<string>()
+  const graph = linkGraph(allFiles)
   for (const file of allFiles) {
     const slug = file.slug
     const relativePath = file.relativePath
@@ -197,6 +257,8 @@ export function buildDashboardIndex(allFiles: readonly QuartzPluginData[]): Dash
         relativePath,
         title: String(frontmatter.title ?? slug.split("/").pop() ?? slug),
         frontmatter,
+        outlinks: graph.outlinks.get(slug) ?? [],
+        inlinks: graph.inlinks.get(slug) ?? [],
       }),
     )
   }
@@ -212,9 +274,22 @@ export function renderBlock(
   currentSlug: FullSlug,
 ): { html: string; status: string; rowCount: number } {
   if (block.language === "dataviewjs") {
+    // Vault JavaScript is never run. A block keyed `// atlas-view: <key>` is drawn
+    // by the typed renderer registered for that key (views.tsx).
+    const key = atlasViewKey(block.source)
+    const view = key ? ATLAS_VIEWS[key] : undefined
+    if (view) {
+      const shown = view({ rows: index.rows, currentSlug, source: block.source })
+      const authored = `<details class="atlas-query"><summary>Authored view</summary><pre><code class="language-dataviewjs">${escapeHtml(
+        block.source,
+      )}</code></pre></details>`
+      return { html: `${shown.html}${authored}`, status: "rendered", rowCount: shown.rowCount }
+    }
     const rendered = renderUnsupported(
       block.source,
-      "This panel uses dataviewjs (JavaScript). The site does not execute vault JavaScript.",
+      key
+        ? `This panel uses dataviewjs (JavaScript) and names the view "${key}", which has no site renderer. The site does not execute vault JavaScript.`
+        : "This panel uses dataviewjs (JavaScript). The site does not execute vault JavaScript.",
     )
     return { html: rendered.html, status: rendered.status, rowCount: 0 }
   }
@@ -237,10 +312,9 @@ export function renderBlock(
 
 export function createDashboardTransform(): TreeTransform {
   return (root, slug, componentData) => {
+    stripLessonPathBlock(root, componentData)
     dedupeBodyTitle(root, componentData)
-    const blocks = componentData.fileData.atlasDashboardBlocks as
-      | AtlasDashboardBlock[]
-      | undefined
+    const blocks = componentData.fileData.atlasDashboardBlocks as AtlasDashboardBlock[] | undefined
     if (!blocks || blocks.length === 0) return
     const index = buildDashboardIndex(componentData.allFiles)
     const walk = (parent: Root | Element) => {
@@ -265,6 +339,42 @@ export function createDashboardTransform(): TreeTransform {
     }
     walk(root)
   }
+}
+
+/**
+ * Lesson notes open with a blockquote under the H1 whose first line starts with
+ * `**Path:**` (Path, Prerequisites, Navigation). The site shows the same
+ * information in `LessonContext` above the article, so that one blockquote is
+ * removed from lesson pages at render time. Only a lesson note, and only a
+ * blockquote that is the first element after the H1 and whose first paragraph
+ * begins with a strong `Path:`, is touched; the vault file keeps it.
+ */
+export function stripLessonPathBlock(root: Root, componentData: { fileData: QuartzPluginData }) {
+  const frontmatter = (componentData.fileData.frontmatter ?? {}) as Record<string, unknown>
+  if (frontmatter.note_type !== "lesson") return
+  const children = root.children ?? []
+  const h1 = children.findIndex((child) => child.type === "element" && child.tagName === "h1")
+  if (h1 < 0) return
+  const next = children.findIndex(
+    (child, index) => index > h1 && !(child.type === "text" && child.value.trim().length === 0),
+  )
+  const quote = children[next]
+  if (!quote || quote.type !== "element" || quote.tagName !== "blockquote") return
+  if (startsWithPathLabel(quote)) children.splice(next, 1)
+}
+
+function startsWithPathLabel(quote: Element): boolean {
+  const paragraph = elementChildren(quote)[0]
+  if (!paragraph || paragraph.tagName !== "p") return false
+  const first = (paragraph.children ?? []).find(
+    (child) => !(child.type === "text" && child.value.trim().length === 0),
+  )
+  if (!first || first.type !== "element" || first.tagName !== "strong") return false
+  const label = extractText(first).trim()
+  if (/^path\s*:/i.test(label)) return true
+  // `**Path**: ...` keeps the colon outside the strong text.
+  const after = paragraph.children[paragraph.children.indexOf(first) + 1]
+  return /^path$/i.test(label) && after?.type === "text" && after.value.trimStart().startsWith(":")
 }
 
 /**
@@ -331,8 +441,7 @@ function dropDuplicateTocEntry(
   anchorId: string | null,
 ) {
   const toc = componentData.fileData.toc as
-    | { depth: number; text: string; slug: string }[]
-    | undefined
+    { depth: number; text: string; slug: string }[] | undefined
   if (!Array.isArray(toc) || toc.length === 0) return
   const first = toc[0]
   if (!first) return

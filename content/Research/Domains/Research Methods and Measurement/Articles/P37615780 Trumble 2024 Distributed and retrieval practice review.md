@@ -65,7 +65,8 @@ The finding supports using retrieval and spacing as a personal study routine; it
 
 ## Used by
 
-- [[Study Workflow]]
+- [[Memory processes]]
+- [[Retrieval practice, spacing and interleaving]]
 
 ## Working notes
 

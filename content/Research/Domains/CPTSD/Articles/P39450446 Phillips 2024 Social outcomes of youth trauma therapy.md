@@ -63,8 +63,8 @@ The evidence concerns children and young people with PTSD rather than adults wit
 
 ## Used by
 
-- [[Recovery function and social context]]
 - [[EMDR]]
+- [[Recovery function and social context]]
 
 ## Working notes
 

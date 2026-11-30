@@ -49,3 +49,8 @@ It discusses anti-inflammatory strategies as experimental treatment directions t
 
 A review written for immunology readers. Treatment implications are presented as research directions.
 ^p26711676-limit
+
+## Used by
+
+- [[Cytokines and inflammation in psychiatric conditions]]
+- [[Inflammation and immune hypotheses in bipolar disorder]]

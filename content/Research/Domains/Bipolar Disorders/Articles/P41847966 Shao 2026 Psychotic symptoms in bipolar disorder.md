@@ -63,8 +63,8 @@ Pooling 285 studies mixes diagnostic systems, settings and definitions of mood i
 
 ## Used by
 
-- [[Psychosis in bipolar disorder]]
 - [[Mania]]
+- [[Psychosis in bipolar disorder]]
 
 ## Working notes
 

@@ -61,6 +61,7 @@ Larger effects on self-report scales and in people with previous psychedelic use
 ## Used by
 
 - [[Psychedelics and MDMA-assisted therapy]]
+- [[Argument - Do psychedelic-assisted therapies produce durable benefits beyond expectancy]]
 
 ## Working notes
 

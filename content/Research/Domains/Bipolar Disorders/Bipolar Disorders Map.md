@@ -23,9 +23,9 @@ Bipolar I is defined by mania and bipolar II by hypomania with major depression;
 
 - **Bipolar I:** [[Bipolar I episodes and course]], [[Mania]], [[Psychosis in bipolar disorder]]
 - **Bipolar II:** [[Hypomania]], [[Bipolar II disorder]], [[Bipolar II treatment evidence]]
-- **Course and features:** [[Bipolar depression and mixed features]], [[Co-occurrence and differential reasoning]], [[Cyclothymia and the bipolar spectrum]], [[Rapid cycling]]
-- **Hypotheses:** [[Dopamine hypothesis in bipolar disorder]], [[Circadian and social rhythm hypotheses]], [[Inflammation and immune hypotheses in bipolar disorder]], [[Cellular energy and mitochondrial hypotheses]]
-- **Evidence and treatment:** [[Bipolar genetics and polygenic risk]], [[Bipolar MRI findings and their limits]], [[Phase-specific bipolar treatment evidence]], [[Bipolar psychotherapy evidence]], [[Lithium mechanisms and uncertainty]], [[Psychoeducation and social rhythms]], [[Mood monitoring and early warning signs in bipolar disorder]], [[Antidepressants in bipolar disorder]]
+- **Course and features:** [[Bipolar depression and mixed features]], [[Co-occurrence and differential reasoning]], [[Cyclothymia and the bipolar spectrum]], [[Rapid cycling]], [[Perinatal and reproductive considerations in bipolar disorder]], [[Metabolic and cardiovascular health in bipolar disorder]]
+- **Hypotheses:** [[Dopamine hypothesis in bipolar disorder]], [[Circadian and social rhythm hypotheses]], [[Inflammation and immune hypotheses in bipolar disorder]], [[Cellular energy and mitochondrial hypotheses]], [[Cognitive functioning and the neuroprogression debate]]
+- **Evidence and treatment:** [[Bipolar genetics and polygenic risk]], [[Bipolar MRI findings and their limits]], [[Phase-specific bipolar treatment evidence]], [[Bipolar psychotherapy evidence]], [[Lithium mechanisms and uncertainty]], [[Psychoeducation and social rhythms]], [[Mood monitoring and early warning signs in bipolar disorder]], [[Antidepressants in bipolar disorder]], [[Crisis planning, relapse prevention and safety plans]]
 
 ## Overview
 
@@ -57,7 +57,7 @@ are group-level and confounded by medication and course. [[Circadian and social 
 **Genetics describes architecture, not destiny.** Common-variant contribution is polygenic and
 aggregated into scores whose individual interpretation requires calibration; rare variants of
 larger effect exist but explain a minority of cases. [[Bipolar genetics and polygenic risk]]
-[[Genes, environment and polygenic risk]]
+[[Polygenic scores - methods, prediction and limits]]
 
 **Treatment evidence is phase-specific.** Acute mania, acute bipolar depression and maintenance
 each have their own evidence base, and conclusions from one phase do not transfer to another;
@@ -77,7 +77,7 @@ Bipolar I disorder is defined by mania and described across a lifetime course. T
 
 Episode description is standardised. ICD-11 describes depressive, manic, mixed and hypomanic episodes before the disorder categories, and bipolar I is defined by the occurrence of mania with depressive episodes common but not required. [[F93 WHO ICD-11 CDDR#^f93-structure|ICD-11 CDDR]] [[F16 NIMH Bipolar disorder#^f16-mania|Bipolar disorder]] Because depressive time often dominates, first recognition frequently happens in a depressive episode, which is why history-taking covers past activation. [[F80 NIMH Depression#^f80-patterns|Depression]]
 
-Mechanistic hypotheses are multiple and none is established. Dopamine findings are state-dependent - elevated D2/3 availability with mania, increased transporter levels with depression - and both agonists and antidopaminergic drugs have shown effects in bipolar depression, which resists a single-direction account. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-state|Dopamine hypothesis of bipolar disorder]] [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-pharmacology|Dopamine hypothesis of bipolar disorder]] Circadian accounts propose that life events disrupt rhythms, and the evaluating review reports limited direct support while considering an internal pacemaker alternative. [[P16904251 Grandin 2006 Social zeitgeber theory#^p16904251-theory|The social zeitgeber theory]] [[P16904251 Grandin 2006 Social zeitgeber theory#^p16904251-evaluation|The social zeitgeber theory]] Immune findings are group-level marker differences with substantial confounds. [[P22749156 Munkholm 2013 Cytokines in bipolar disorder#^p22749156-finding|Cytokines in bipolar disorder]] [[P22749156 Munkholm 2013 Cytokines in bipolar disorder#^p22749156-caution|Cytokines in bipolar disorder]]
+Mechanistic hypotheses are multiple and none is established. Dopamine findings are state-dependent - elevated D2/3 availability with psychotic mania, increased transporter levels with depression - and both agonists and antidopaminergic drugs have shown effects in bipolar depression, which resists a single-direction account. [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-state|Dopamine hypothesis of bipolar disorder]] [[P28289283 Ashok 2017 Dopamine hypothesis of bipolar disorder#^p28289283-pharmacology|Dopamine hypothesis of bipolar disorder]] Circadian accounts propose that life events disrupt rhythms, and the evaluating review reports limited direct support while considering an internal pacemaker alternative. [[P16904251 Grandin 2006 Social zeitgeber theory#^p16904251-theory|The social zeitgeber theory]] [[P16904251 Grandin 2006 Social zeitgeber theory#^p16904251-evaluation|The social zeitgeber theory]] Immune findings are group-level marker differences with substantial confounds. [[P22749156 Munkholm 2013 Cytokines in bipolar disorder#^p22749156-finding|Cytokines in bipolar disorder]] [[P22749156 Munkholm 2013 Cytokines in bipolar disorder#^p22749156-caution|Cytokines in bipolar disorder]]
 
 Genetic architecture is polygenic with substantial sharing with other conditions, which informs aetiological research rather than diagnosis. [[P39843750 O'Connell 2025 Genomics of bipolar disorder#^p39843750-loci|Genomics of bipolar disorder]] [[P39843750 O'Connell 2025 Genomics of bipolar disorder#^p39843750-ascertainment|Genomics of bipolar disorder]] Imaging findings are reproducible group differences with overlap between groups and confounds that cannot be removed. [[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder#^p28461699-thickness|ENIGMA cortical abnormalities in bipolar disorder]] [[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder#^p28461699-medication|ENIGMA cortical abnormalities in bipolar disorder]]
 
@@ -87,7 +87,7 @@ Treatment evidence is organised by phase, and guidelines attach recommendation s
 
 - Neurochemistry supplies dopamine and receptor material: [[Dopamine signalling]], [[Receptor families and second messengers]].
 - Neuroendocrinology supplies rhythm and immune material: [[Circadian clock biology]], [[Cytokines and inflammation in psychiatric conditions]].
-- Methods govern interpretation of imaging and genetic findings: [[Neuroimaging methods]], [[Polygenic scores and prediction]].
+- Methods govern interpretation of imaging and genetic findings: [[Neuroimaging methods]], [[Polygenic scores - methods, prediction and limits]].
 
 ## Evidence boundaries
 
@@ -97,7 +97,7 @@ This domain contains group-level findings with substantial heterogeneity, and gu
 
 ### Neurobiology
 
-Topics: [[Bipolar genetics and polygenic risk]], [[Genes, environment and polygenic risk]]
+Topics: [[Bipolar genetics and polygenic risk]], [[Polygenic scores - methods, prediction and limits]]
 
 Open question: How much of bipolar risk architecture is shared with other conditions, and what would that change about classification?
 
@@ -137,7 +137,7 @@ Which phase of bipolar I has the weakest evidence base for the treatment decisio
 
 ## Learning layer
 
-- [[Module 07 - Bipolar Disorders]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 18 - Bipolar Disorders]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - Bipolar Disorders.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

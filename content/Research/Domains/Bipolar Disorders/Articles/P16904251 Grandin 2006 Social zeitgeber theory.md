@@ -49,3 +49,10 @@ Circadian disruption is treated as a plausible contributing process rather than 
 
 A narrative review in Clinical Psychology Review. Access in this build was abstract-level; the paper's own conclusion emphasises limited data.
 ^p16904251-limit
+
+## Used by
+
+- [[Circadian and social rhythm hypotheses]]
+- [[Interpersonal and social rhythm therapy and family-focused therapy]]
+- [[Psychoeducation and social rhythms]]
+- [[Sleep and circadian disruption across conditions]]

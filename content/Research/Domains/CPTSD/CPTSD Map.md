@@ -21,9 +21,9 @@ Complex PTSD is an ICD-11 construct combining PTSD symptoms with disturbances in
 
 ## Concept register
 
-- **Constructs:** [[CPTSD and disturbances in self-organization]], [[ICD-11 versus DSM-5 classification]], [[Dissociative constructs]], [[Post-traumatic stress disorder]]
-- **Mechanisms and models:** [[Trauma and stress responses]], [[Stress response and the HPA axis]], [[Fear learning and extinction]], [[Memory and trauma]], [[PTSD biology and CPTSD evidence limits]], [[Trauma and PTSD in autistic and ADHD people]], [[Adverse childhood experiences]]
-- **Assessment and treatment:** [[Phase-based trauma therapy evidence]], [[Psychological interventions for complex trauma]], [[Recovery function and social context]]
+- **Constructs:** [[CPTSD and disturbances in self-organization]], [[ICD-11 versus DSM-5 classification]], [[Dissociative constructs]], [[Post-traumatic stress disorder]], [[Developmental trauma versus single-incident trauma]], [[CPTSD versus borderline personality disorder differential]]
+- **Mechanisms and models:** [[Trauma and stress responses]], [[HPA axis]], [[Fear learning and extinction]], [[Memory and trauma]], [[PTSD biology and CPTSD evidence limits]], [[Trauma and PTSD in autistic and ADHD people]], [[Adverse childhood experiences]], [[Structural dissociation and parts-based models]]
+- **Assessment and treatment:** [[Phase-based trauma therapy evidence]], [[Psychological interventions for complex trauma]], [[Recovery function and social context]], [[Pharmacotherapy in PTSD and CPTSD]], [[Somatic and body-oriented trauma therapies]]
 
 ## Overview
 
@@ -42,7 +42,7 @@ diagnosis, and instruments built for one system do not measure the other. [[CPTS
 **Mechanisms are shared with PTSD and general stress science.** Fear conditioning and extinction
 explain how threat associations form and how exposure works, with the qualifier that extinction is
 new learning rather than erasure; memory research explains intrusions and fragmentation; and HPA
-axis findings are heterogeneous with single cortisol measures as weak indices. [[Fear learning and extinction]] [[Memory and trauma]] [[Stress response and the HPA axis]] [[P22129456 Milad 2012 Fear extinction#^p22129456-newlearning|Fear extinction]]
+axis findings are heterogeneous with single cortisol measures as weak indices. [[Fear learning and extinction]] [[Memory and trauma]] [[HPA axis]] [[P22129456 Milad 2012 Fear extinction#^p22129456-newlearning|Fear extinction]]
 
 **Biology: what is specific and what is borrowed.** Structural and functional differences reported
 in PTSD are group-level and heterogeneous; complex-PTSD-specific biological evidence is thinner
@@ -94,13 +94,13 @@ CPTSD-specific biological evidence is limited, and much of what is cited is PTSD
 
 ### Neurobiology
 
-Topics: [[PTSD biology and CPTSD evidence limits]], [[Stress response and the HPA axis]]
+Topics: [[PTSD biology and CPTSD evidence limits]], [[HPA axis]]
 
 Open question: What would CPTSD-specific (rather than PTSD-general) biological evidence look like?
 
 ### Neurochemistry
 
-Topics: [[Stress response and the HPA axis]], [[Circadian rhythms and sleep]]
+Topics: [[HPA axis]], [[Sleep architecture and circadian regulation]]
 
 Open question: Which stress-axis findings replicate, and how should daily rhythm be measured?
 
@@ -118,7 +118,7 @@ Open question: Where does medication sit relative to psychotherapy in trauma-rel
 
 ### Neurology
 
-Topics: [[Structural versus functional measures]], [[Stress response and the HPA axis]]
+Topics: [[Structural versus functional measures]], [[HPA axis]]
 
 Open question: Which physiological measures are stable enough to be used in treatment research?
 
@@ -134,7 +134,7 @@ What evidence would justify changing clinical guidance on phase-based sequencing
 
 ## Learning layer
 
-- [[Module 10 - CPTSD]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 21 - CPTSD]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - CPTSD.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

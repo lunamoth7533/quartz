@@ -56,3 +56,14 @@ The abstract adds that the class spans drugs of different potency and duration o
 
 A pharmacology review in The Ochsner Journal aimed at clinicians. It describes mechanisms and risks, not prescriptive advice.
 ^p23789008-limit
+
+## Used by
+
+- [[Benzodiazepines and Z-drugs]]
+- [[Glutamate and GABA]]
+- [[Monoamine reuptake and degradation]]
+- [[Muscarinic antipsychotics]]
+- [[Pharmacodynamics and receptors]]
+- [[Receptor adaptation tolerance and dependence]]
+- [[Receptor families and second messengers]]
+- [[Target binding and dose-response]]

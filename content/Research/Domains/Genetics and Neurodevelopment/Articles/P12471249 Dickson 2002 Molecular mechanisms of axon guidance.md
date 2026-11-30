@@ -49,3 +49,7 @@ Regulatory mechanisms ensure the right axon responds to the right cue at the rig
 
 A review article from 2002. Its statements reflect the state of the field then; families named are still current but details have advanced.
 ^p12471249-limit
+
+## Used by
+
+- [[Axon guidance and synaptogenesis]]

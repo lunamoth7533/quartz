@@ -49,3 +49,9 @@ Reporting quality is not the same as study quality: a fully reported study can s
 
 A reporting guideline with commentary. It improves transparency and does not validate causal claims.
 ^p17941715-limit
+
+## Used by
+
+- [[Evidence types and causal inference]]
+- [[Longitudinal and within-person inference]]
+- [[Observational designs]]

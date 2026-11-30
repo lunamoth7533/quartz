@@ -25,7 +25,7 @@ reviewed: 2026-09-27
 - Registry data cited in the review associate co-occurrence with lower quality of life and poorer adaptive functioning than either condition alone. [[P24808851 Leitner 2014 Co-occurrence of autism and ADHD#^p24808851-frequency|P24808851]]
 - Family and twin evidence suggests partly shared familial and genetic contributions between the two conditions. [[P24808851 Leitner 2014 Co-occurrence of autism and ADHD#^p24808851-shared|P24808851]]
 - Current ICD-11 and DSM-5 definitions are symptom-based; trauma type or duration alone does not determine a trauma-related diagnosis. [[F17 VA National Center for PTSD Complex PTSD history and definitions#^f17-definition|VA National Center for PTSD Complex PTSD history and definitions]]
-- Defining functional impairment remains an open question in adult ADHD, which matters because impairment is part of how the condition is assessed. [[P40948064 Cortese 2025 ADHD in adults evidence base#^p40948064-open|Cortese 2025 ADHD in adults evidence base]]
+- Defining functional impairment remains an open question in adult ADHD, which matters because impairment is part of how the condition is assessed. [[P40948064 Cortese 2025 ADHD in adults evidence base#^p40948064-open|Cortese 2025 ADHD in adults evidence base]] *(abstract-checked)*
 - Co-occurrence is a group-level, definition-dependent observation and does not establish that one condition causes another. [[P24808851 Leitner 2014 Co-occurrence of autism and ADHD#^p24808851-caution-label|Appraisal: P24808851]]
 
 ## How it works
@@ -54,8 +54,8 @@ Overlap statistics depend on the sample, the informant and the diagnostic instru
 
 ## Recent research
 
-- **2025 · Cohort study (Military medicine).** In combat-deployed veterans, ADHD was about twice as common in those with current PTSD, yet ADHD self-report measures agreed poorly with each other and with prior diagnosis, an overlap that makes co-occurrence hard to separate from misattribution. [[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-ptsd|Knight 2025]] [[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-measures|Knight 2025]] [[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-caution-overlap|Appraisal: Knight 2025]]
-- **2024 · Systematic review (Personality disorders).** Most studies comparing complex PTSD with borderline personality disorder found distinct profiles despite shared affect, self and relationship features, and people with both conditions reported earlier and more frequent interpersonal trauma and more impairment. [[P38753372 Atkinson 2024 CPTSD versus borderline personality disorder#^p38753372-distinct|Atkinson 2024]] [[P38753372 Atkinson 2024 CPTSD versus borderline personality disorder#^p38753372-comorbid|Atkinson 2024]] Group-level distinctness does not settle how one person's presentation is labelled. [[P38753372 Atkinson 2024 CPTSD versus borderline personality disorder#^p38753372-caution-distinct|Appraisal: Atkinson 2024]]
+- **2025 · Cohort study (Military medicine).** In combat-deployed veterans, ADHD was about twice as common in those with current PTSD, yet ADHD self-report measures agreed poorly with each other and with prior diagnosis, an overlap that makes co-occurrence hard to separate from misattribution. [[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-ptsd|Knight 2025]] [[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-measures|Knight 2025]] [[P39607449 Knight 2025 ADHD and PTSD in veterans#^p39607449-caution-overlap|Appraisal: Knight 2025]] *(abstract-checked)*
+- **2024 · Systematic review (Personality disorders).** Most studies comparing complex PTSD with borderline personality disorder found distinct profiles despite shared affect, self and relationship features, and people with both conditions reported earlier and more frequent interpersonal trauma and more impairment. [[P38753372 Atkinson 2024 CPTSD versus borderline personality disorder#^p38753372-distinct|Atkinson 2024]] [[P38753372 Atkinson 2024 CPTSD versus borderline personality disorder#^p38753372-comorbid|Atkinson 2024]] *(abstract-checked)* Group-level distinctness does not settle how one person's presentation is labelled. [[P38753372 Atkinson 2024 CPTSD versus borderline personality disorder#^p38753372-caution-distinct|Appraisal: Atkinson 2024]]
 
 ## Connections
 
@@ -67,6 +67,12 @@ Overlap statistics depend on the sample, the informant and the diagnostic instru
 - [[Emotion dysregulation across conditions]] - a feature described in ADHD, bipolar disorder, autism and complex PTSD, and so a common source of differential confusion.
 - [[Traumatic brain injury]] - a neurological case of the same problem: poor concentration after injury can be post-concussive, posttraumatic or pre-existing ADHD, and pre-injury history decides between them.
 - [[Co-occurring conditions in autism]] - an applied case with pooled prevalence for mental-health, neurological and physical conditions, and diagnostic overshadowing that runs in both directions.
+- [[Argument - How distinct is ICD-11 CPTSD from borderline personality disorder|How distinct is CPTSD from borderline personality disorder?]] - a worked case of a differential whose answer changes with sample trauma load and criteria set.
+- [[Adult-onset versus late-identified ADHD trajectories]] - worked case of differential reasoning: substance use, mood and other conditions mimic late-onset ADHD.
+- [[HiTOP and RDoC dimensional frameworks]] - HiTOP's spectra are built to explain comorbidity as shared dimensional variation.
+- [[CPTSD versus borderline personality disorder differential]] - worked case: two diagnoses that share affect dysregulation and can both fit one person.
+- [[Argument - Is adult-onset ADHD a distinct trajectory or missed childhood ADHD|Adult-onset ADHD argument]] - a worked case of mimicking conditions competing with a developmental explanation.
+- [[Decision hygiene and debiasing]] - diagnostic reasoning is a setting where checklists and debiasing have been tried, with mixed results.
 
 ## Study question
 
@@ -75,4 +81,4 @@ How would you reason about a presentation that fits two categories without forci
 ## Detailed lesson
 
 - [[Lesson - Co-occurrence and differential reasoning]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 22 - Transdiagnostic Synthesis and Cross-Condition Mechanisms|Transdiagnostic Synthesis and Cross-Condition Mechanisms]]

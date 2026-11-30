@@ -49,3 +49,8 @@ The chapter explains effect measures, pooling methods, heterogeneity and sensiti
 ## Scope and limitations
 
 A methodological handbook; it specifies how to conduct meta-analysis, not what any particular clinical finding means.
+
+## Used by
+
+- [[Meta-analysis and review limits]]
+- [[Reviews, guidelines and preprints]]

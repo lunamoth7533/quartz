@@ -1,25 +1,218 @@
 {
-	"nodes":[
-		{"id":"frame","type":"group","x":-80,"y":-80,"width":2874,"height":1288,"color":"6","label":"Argument synthesis"},
-		{"id":"argument","type":"file","x":1127,"y":454,"width":460,"height":220,"file":"Research/Arguments/Argument - Does trauma therapy need a stabilization phase.md"},
-		{"id":"question","type":"text","x":1127,"y":0,"width":460,"height":116,"color":"2","text":"### Question\n\nDoes the comparative evidence support requiring stabilization before trauma processing?"},
-		{"id":"deciding","type":"text","x":1127,"y":954,"width":460,"height":174,"color":"6","text":"### Evidence that would decide\n\nTrials that randomise the sequence of the same components rather than comparing packaged protocols, with baseline moderator analyses for dissociation and affect regulation, and full harm and dropout reporting."},
-		{"id":"guard","type":"text","x":2274,"y":0,"width":440,"height":116,"color":"2","text":"### Overreach guard\n\nThe comparison is between protocols, not a randomised test of sequencing inside one protocol."},
-		{"id":"legend","type":"text","x":0,"y":0,"width":440,"height":174,"color":"5","text":"### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof."},
-		{"id":"for-0","type":"file","x":0,"y":334,"width":440,"height":200,"file":"Research/Domains/Psychology/Articles/P41949043 Lee 2026 Phase-based versus non-phase-based trauma therapy.md"},
-		{"id":"for-1","type":"file","x":0,"y":594,"width":440,"height":200,"file":"Research/Learning/Lessons/M10 CPTSD/Lesson - Phase-based trauma therapy evidence.md"},
-		{"id":"against-0","type":"file","x":2274,"y":334,"width":440,"height":200,"file":"Research/Domains/Psychology/Articles/P41949043 Lee 2026 Phase-based versus non-phase-based trauma therapy.md"},
-		{"id":"against-1","type":"file","x":2274,"y":594,"width":440,"height":200,"file":"Research/Learning/Lessons/M10 CPTSD/Lesson - Psychological interventions for complex trauma.md"}
-	],
-	"edges":[
-		{"id":"edge-for-0","fromNode":"for-0","fromSide":"right","toNode":"argument","toSide":"left","label":"multi-phase designs did better on some outcomes","color":"4"},
-		{"id":"edge-for-1","fromNode":"for-1","fromSide":"right","toNode":"argument","toSide":"left","label":"how to read the contrast","color":"4"},
-		{"id":"edge-against-0","fromNode":"against-0","fromSide":"left","toNode":"argument","toSide":"right","label":"no clear difference across most outcomes","color":"2"},
-		{"id":"edge-against-1","fromNode":"against-1","fromSide":"left","toNode":"argument","toSide":"right","label":"pooled effects and moderators","color":"2"},
-		{"id":"edge-deciding","fromNode":"deciding","fromSide":"top","toNode":"argument","toSide":"bottom","label":"would settle","color":"6"}
-	],
-	"metadata":{
-		"version":"1.0-1.0",
-		"frontmatter":{}
-	}
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1722,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nDoes the comparative evidence support requiring stabilization before trauma-focused processing in complex PTSD?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 186,
+      "color": "2",
+      "text": "### Overreach guard\n\nNull contrasts between packaged protocols in few small trials are weak evidence of equivalence; neither side shows that sequencing itself changes outcomes."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P22147449 Cloitre 2011 ISTSS expert survey on complex PTSD treatment.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P32284816 Lewis 2020 Dropout from psychological therapies for PTSD.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/Psychology/Articles/P32697288 Bohus 2020 DBT-PTSD versus cognitive processing therapy.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-3",
+      "type": "file",
+      "file": "Research/Domains/Psychology/Articles/P41949043 Lee 2026 Phase-based versus non-phase-based trauma therapy.md",
+      "x": 0,
+      "y": 1070,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P37871452 Sele 2023 Phase-based versus exposure RCT.md",
+      "x": 2350,
+      "y": 296,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P30857567 Karatzias 2019 Psychological interventions for ICD-11 CPTSD symptoms.md",
+      "x": 2350,
+      "y": 556,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P39270371 Purnell 2024 Mid-treatment PTSD symptoms.md",
+      "x": 2350,
+      "y": 816,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-3",
+      "type": "file",
+      "file": "Research/Domains/CPTSD/Articles/P26840244 De Jongh 2016 Critical analysis of CPTSD treatment guidelines.md",
+      "x": 2350,
+      "y": 1076,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Does trauma therapy need a stabilization phase.md",
+      "x": 1165,
+      "y": 538,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1376,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nTrials randomizing the order of identical components with equal format and dose, in diagnosed ICD-11 complex PTSD, with session-level deterioration and dropout by arm and follow-up beyond a year."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "84% of experts favoured sequencing",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Higher dropout with trauma focus",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Phase-based DBT-PTSD lower dropout",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-3",
+      "fromNode": "for-3",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Structured designs better on affect",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Exposure beat phase-based sequence",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Trauma-focused therapy helps self-organisation",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "No average mid-treatment worsening",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-3",
+      "fromNode": "against-3",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "No rigorous case for phase",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
 }

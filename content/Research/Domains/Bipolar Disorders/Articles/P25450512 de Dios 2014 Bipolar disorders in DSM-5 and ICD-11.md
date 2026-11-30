@@ -60,10 +60,11 @@ Statements about ICD-11 describe the draft, so the approved text should be check
 
 ## Used by
 
-- [[Mania]]
-- [[Hypomania]]
 - [[Cyclothymia and the bipolar spectrum]]
+- [[Hypomania]]
+- [[Mania]]
 - [[Rapid cycling]]
+- [[Argument - Is bipolar disorder a discrete category or a spectrum]]
 
 ## Working notes
 

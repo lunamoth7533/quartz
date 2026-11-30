@@ -20,13 +20,13 @@ reviewed: 2026-09-25
 
 ## Supported claims
 
-- The CANMAT and ISBD summary translates evidence into first-, second- and third-line recommendations across illness phases. [[P38695002 Keramatian 2023 CANMAT and ISBD bipolar treatment guidelines#^p38695002-phases|CANMAT and ISBD bipolar treatment guidelines]]
+- The CANMAT and ISBD summary translates evidence into first-, second- and third-line recommendations across illness phases. [[P38695002 Keramatian 2023 CANMAT and ISBD bipolar treatment guidelines#^p38695002-phases|CANMAT and ISBD bipolar treatment guidelines]] *(abstract-checked)*
 - The ADHD consensus statement curates 208 assertions using stated inclusion rules. [[P33549739 Faraone 2021 World Federation ADHD consensus statement#^p33549739-methods|World Federation ADHD consensus statement]]
 - Consensus statements reflect judgment about a changing literature; treatment questions should also check newer primary studies. [[P33549739 Faraone 2021 World Federation ADHD consensus statement#^p33549739-caution-consensus|Appraisal: World Federation ADHD consensus statement]]
 
 ## How it works
 
-**Systematic reviews.** A systematic review is a method: it follows an explicit protocol and search strategy, and where those are missing the review is closer to a long narrative article. PRISMA specifies what such a review should report so readers can assess what was done, including a flow diagram documenting how records were identified, screened, excluded and included. Reporting completeness governs auditability, not quality - a review can be fully reported and still rest on biased studies. [[P33782057 PRISMA 2020#^p33782057-purpose|PRISMA 2020]] [[P33782057 PRISMA 2020#^p33782057-items|PRISMA 2020]] [[P33782057 PRISMA 2020#^p33782057-flow|PRISMA 2020]] [[P33782057 PRISMA 2020#^p33782057-limit|PRISMA 2020]]
+**Systematic reviews.** A systematic review is a method: it follows an explicit protocol and search strategy, and where those are missing the review is closer to a long narrative article. PRISMA specifies what such a review should report so readers can assess what was done, including a flow diagram documenting how records were identified, screened, excluded and included. Reporting completeness governs auditability, not quality - a review can be fully reported and still rest on biased studies. [[P33782057 PRISMA 2020#^p33782057-purpose|PRISMA 2020]] [[P33782057 PRISMA 2020#^p33782057-items|PRISMA 2020]] [[P33782057 PRISMA 2020#^p33782057-flow|PRISMA 2020]] [[P33782057 PRISMA 2020#^p33782057-limit|PRISMA 2020]] *(abstract-checked)*
 
 **Reviews of reviews.** Reviews of the same question can disagree because of inclusion criteria, outcome selection and synthesis method, so reading the methods section is not optional. [[F129 Cochrane Handbook Chapter 10#^f129-overview|Cochrane Handbook chapter 10]]
 
@@ -60,4 +60,4 @@ Choose one recommendation in the bipolar guideline note and trace which study ty
 ## Detailed lesson
 
 - [[Lesson - Reviews, guidelines and preprints]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

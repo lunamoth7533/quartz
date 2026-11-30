@@ -46,3 +46,8 @@ It recommends collecting and where possible controlling for alcohol use, medicat
 
 A methodological review of field measurement of salivary cortisol in occupational settings. Its recommendations are measurement guidance, and several of its controls are stated to rest on judgement rather than evidence.
 ^p18609093-limit
+
+## Used by
+
+- [[HPA axis]]
+- [[Psychophysiology methods]]

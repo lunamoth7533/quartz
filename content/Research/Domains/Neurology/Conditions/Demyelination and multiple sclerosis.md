@@ -48,4 +48,4 @@ This is the clinical case for [[Myelin and saltatory conduction]] and for the st
 ## Detailed lesson
 
 - [[Lesson - Demyelination and multiple sclerosis]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

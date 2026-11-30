@@ -1,0 +1,224 @@
+{
+	"nodes": [
+		{
+			"id": "header",
+			"type": "text",
+			"text": "## Neuromodulation, Chronotherapy and Emerging Interventions\n\nDomain hub: device-based, circadian and digital interventions - what each does, how well it is tested and where sham control and blinding limit the evidence.\n\n[[Neuromodulation, Chronotherapy and Emerging Interventions Map|Open the domain map]] - snapshot of 2026-11-30; the map's *In this folder* section is the live view.",
+			"x": 0,
+			"y": 0,
+			"width": 1340,
+			"height": 170,
+			"color": "#E8862E"
+		},
+		{
+			"id": "t0_0",
+			"type": "text",
+			"text": "**[[Electroconvulsive therapy]]**\n*framework* - 6 sources\n\nWhat electroconvulsive therapy is, what trials show for depression, bipolar disorder, catatonia and relapse after a course, its cognitive effects and the open question of mechanism.",
+			"x": 30,
+			"y": 360,
+			"width": 360,
+			"height": 226,
+			"color": "#E8862E"
+		},
+		{
+			"id": "t0_1",
+			"type": "text",
+			"text": "**[[Repetitive transcranial magnetic stimulation and theta-burst protocols]]**\n*framework* - 7 sources\n\nHow repetitive transcranial magnetic stimulation and theta-burst protocols are thought to act, what sham-controlled and non-inferiority trials show in depression, accelerated schedules and what remains unreplicated.",
+			"x": 30,
+			"y": 646,
+			"width": 360,
+			"height": 274,
+			"color": "#E8862E"
+		},
+		{
+			"id": "t0_2",
+			"type": "text",
+			"text": "**[[Transcranial direct and alternating current stimulation]]**\n*framework* - 8 sources\n\nWhat transcranial direct and alternating current stimulation deliver physically, what sham-controlled trials show in depression and ADHD, and why results vary between studies and people.",
+			"x": 30,
+			"y": 980,
+			"width": 360,
+			"height": 250,
+			"color": "#E8862E"
+		},
+		{
+			"id": "t0_3",
+			"type": "text",
+			"text": "**[[Deep brain stimulation and vagus nerve stimulation]]**\n*framework* - 9 sources\n\nWhat implanted deep brain stimulation and implanted or transcutaneous vagus nerve stimulation have shown in treatment-resistant depression and obsessive-compulsive disorder, and why the randomised and open-label results diverge.",
+			"x": 30,
+			"y": 1290,
+			"width": 360,
+			"height": 274,
+			"color": "#E8862E"
+		},
+		{
+			"id": "t0_4",
+			"type": "text",
+			"text": "**[[Sham control, blinding and expectancy in device trials]]**\n*method* - 12 sources\n\nHow sham conditions are built for stimulation trials, how well they hide allocation, how large sham responses are, and what that means for reading device effect sizes.",
+			"x": 30,
+			"y": 1624,
+			"width": 360,
+			"height": 250,
+			"color": "#E8862E"
+		},
+		{
+			"id": "g0",
+			"type": "group",
+			"label": "Brain stimulation",
+			"x": 0,
+			"y": 310,
+			"width": 420,
+			"height": 1604
+		},
+		{
+			"id": "t1_0",
+			"type": "text",
+			"text": "**[[Chronotherapy - bright light, dark therapy and sleep deprivation]]**\n*framework* - 10 sources\n\nTiming-based treatments for mood disorders - bright light, evening blue-blocking in mania, sleep deprivation and their combination - with the trial evidence, comparator problems and switch risk.",
+			"x": 490,
+			"y": 360,
+			"width": 360,
+			"height": 250,
+			"color": "#E8862E"
+		},
+		{
+			"id": "t1_1",
+			"type": "text",
+			"text": "**[[Neurofeedback and biofeedback]]**\n*framework* - 8 sources\n\nHow neurofeedback and heart-rate-variability biofeedback work as trained skills, and what blinded and sham-controlled trials show.",
+			"x": 490,
+			"y": 670,
+			"width": 360,
+			"height": 202,
+			"color": "#E8862E"
+		},
+		{
+			"id": "t1_2",
+			"type": "text",
+			"text": "**[[Digital phenotyping, actigraphy and passive sensing]]**\n*method* - 9 sources\n\nActigraphy and smartphone or wearable sensing of sleep, activity and behaviour, and the validity, privacy and generalisation limits on predicting mood episodes.",
+			"x": 490,
+			"y": 932,
+			"width": 360,
+			"height": 226,
+			"color": "#E8862E"
+		},
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "Timing and digital",
+			"x": 460,
+			"y": 310,
+			"width": 420,
+			"height": 888
+		},
+		{
+			"id": "ev0",
+			"type": "text",
+			"text": "[[P28988904 Holtzheimer 2017 Subcallosal cingulate DBS sham-controlled trial]]\nabstract checked - cited by 2 topics here",
+			"x": 950,
+			"y": 360,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev1",
+			"type": "text",
+			"text": "[[P29040922 Huang 2017 Plasticity induced by non-invasive brain stimulation]]\nabstract checked - cited by 2 topics here",
+			"x": 950,
+			"y": 540,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev2",
+			"type": "text",
+			"text": "[[P36515461 Mutz 2023 Brain stimulation treatment for bipolar disorder]]\nabstract checked - cited by 2 topics here",
+			"x": 950,
+			"y": 720,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev3",
+			"type": "text",
+			"text": "[[P39197490 Reddy 2024 DBS for treatment-resistant depression meta-analysis]]\nabstract checked - cited by 2 topics here",
+			"x": 950,
+			"y": 900,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev4",
+			"type": "text",
+			"text": "[[P40505983 Courr\u00e8ges 2025 Neurofeedback, tDCS and TMS in adult ADHD]]\nabstract checked - cited by 2 topics here",
+			"x": 950,
+			"y": 1080,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev5",
+			"type": "text",
+			"text": "[[P41171999 Giacobbe 2026 Subgenual cingulate DBS crossover trial]]\nabstract checked - cited by 2 topics here",
+			"x": 950,
+			"y": 1260,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev6",
+			"type": "text",
+			"text": "[[P23399312 Berlim 2013 Blinding integrity in sham rTMS trials]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1440,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "ev7",
+			"type": "text",
+			"text": "[[P27226262 Henriksen 2016 Blue-blocking glasses for mania]]\nabstract checked - cited by 1 topic here",
+			"x": 950,
+			"y": 1620,
+			"width": 360,
+			"height": 120,
+			"color": "#6E7787"
+		},
+		{
+			"id": "g2",
+			"type": "group",
+			"label": "Most-cited evidence",
+			"x": 920,
+			"y": 310,
+			"width": 420,
+			"height": 1470
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g0",
+			"toSide": "top"
+		},
+		{
+			"id": "e1",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g1",
+			"toSide": "top"
+		},
+		{
+			"id": "e2",
+			"fromNode": "header",
+			"fromSide": "bottom",
+			"toNode": "g2",
+			"toSide": "top"
+		}
+	]
+}

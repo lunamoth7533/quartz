@@ -60,10 +60,12 @@ Register admissions capture severe relapse only, and a within-person design remo
 
 ## Used by
 
-- [[Phase-specific bipolar treatment evidence]]
-- [[Lithium mechanisms and uncertainty]]
-- [[Selective serotonin reuptake inhibitors]]
+- [[Anticonvulsant mood stabilisers]]
 - [[Antidepressants in bipolar disorder]]
+- [[Lithium mechanisms and uncertainty]]
+- [[Mania]]
+- [[Phase-specific bipolar treatment evidence]]
+- [[Selective serotonin reuptake inhibitors]]
 
 ## Working notes
 

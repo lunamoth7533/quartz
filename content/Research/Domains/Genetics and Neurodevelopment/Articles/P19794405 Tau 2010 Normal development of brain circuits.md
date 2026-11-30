@@ -49,3 +49,17 @@ Different systems mature on different schedules, which is why age of onset and s
 
 A review of normal circuit development in animals and humans. It synthesises developmental neuroscience; it does not test a clinical hypothesis.
 ^p19794405-limit
+
+## Used by
+
+- [[Circuit development and homeostasis]]
+- [[Developmental perspectives and attachment]]
+- [[Myelin and saltatory conduction]]
+- [[Nervous tissue and myelin]]
+- [[Network and developmental formulations]]
+- [[Neuroanatomical methods]]
+- [[Neurogenesis and migration]]
+- [[Neurotrophic support and cell death]]
+- [[Sensitive periods]]
+- [[Synaptic pruning and myelination]]
+- [[White matter and tracts]]

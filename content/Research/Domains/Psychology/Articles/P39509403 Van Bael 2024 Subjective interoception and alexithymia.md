@@ -59,6 +59,7 @@ Both constructs were measured by self-report, so shared method variance and over
 
 - [[Alexithymia]]
 - [[Insula]]
+- [[Interoception and sensory gating in autism]]
 
 ## Working notes
 

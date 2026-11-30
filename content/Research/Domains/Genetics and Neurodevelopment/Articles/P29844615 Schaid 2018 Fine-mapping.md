@@ -49,3 +49,16 @@ Fine-mapping narrows candidates; it does not by itself establish the mechanism b
 
 A methodological review in Nature Reviews Genetics about statistical fine-mapping.
 ^p29844615-limit
+
+## Used by
+
+- [[Autism genetics and rare variants]]
+- [[Bipolar genetics and polygenic risk]]
+- [[Common and rare variants]]
+- [[DNA RNA and gene expression]]
+- [[Evidence types and causal inference]]
+- [[Genome-wide association studies]]
+- [[Inheritance and variation]]
+- [[Membrane transport and ion channels]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Receptor families and second messengers]]

@@ -62,4 +62,4 @@ Which layer of measurement would you choose for a question about moment-to-momen
 ## Detailed lesson
 
 - [[Lesson - Structural versus functional measures]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

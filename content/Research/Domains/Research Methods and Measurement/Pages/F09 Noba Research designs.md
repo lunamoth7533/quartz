@@ -51,8 +51,18 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Evidence types and causal inference]]
+- [[Attention]]
 - [[Bias and confounding]]
+- [[Causality and counterfactuals]]
+- [[Decision-making]]
+- [[Emotion regulation]]
+- [[Evidence types and causal inference]]
+- [[Executive function]]
+- [[Experimental designs]]
+- [[Longitudinal and within-person inference]]
+- [[Observational designs]]
+- [[Reading a study and matching populations]]
+- [[Working memory]]
 
 ## Working notes
 

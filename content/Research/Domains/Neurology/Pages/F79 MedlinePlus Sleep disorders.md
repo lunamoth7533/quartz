@@ -47,3 +47,7 @@ The page links sleep studies and other evaluations as tools rather than describi
 
 A consumer health overview. It orients readers to categories and assessment without diagnostic criteria.
 ^f79-limit
+
+## Used by
+
+- [[Sleep disorders]]

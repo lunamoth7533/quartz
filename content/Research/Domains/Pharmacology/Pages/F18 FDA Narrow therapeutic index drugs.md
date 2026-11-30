@@ -48,8 +48,10 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Therapeutic index, monitoring and interactions]]
 - [[Lithium mechanisms and uncertainty]]
+- [[Monoamine reuptake and degradation]]
+- [[Pharmacokinetics and ADME]]
+- [[Therapeutic index, monitoring and interactions]]
 
 ## Working notes
 

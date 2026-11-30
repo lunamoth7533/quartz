@@ -47,3 +47,9 @@ Pain information is transmitted to the central nervous system through defined pa
 
 A textbook chapter on pain physiology. It covers nociceptive mechanisms and does not address chronic pain management.
 ^f111-limit
+
+## Used by
+
+- [[Headache and pain]]
+- [[Pain neuroscience and central sensitisation]]
+- [[Sensory and motor systems]]

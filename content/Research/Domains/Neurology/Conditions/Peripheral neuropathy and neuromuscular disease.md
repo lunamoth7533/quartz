@@ -56,4 +56,4 @@ This article pairs with [[Spinal cord]] for localisation and with [[Sensory and 
 ## Detailed lesson
 
 - [[Lesson - Peripheral neuropathy and neuromuscular disease]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

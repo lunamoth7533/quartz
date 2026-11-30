@@ -47,3 +47,9 @@ Climbing-fibre input and parallel-fibre activity together support forms of plast
 
 A textbook chapter on cerebellar structure and function, based largely on animal physiology.
 ^f57-limit
+
+## Used by
+
+- [[Cerebellum and brainstem]]
+- [[Movement disorders]]
+- [[Sensory and motor systems]]

@@ -32,7 +32,7 @@ reviewed: 2026-09-27
 
 **Certainty and rater effects.** Certainty was low or very low for most comparisons because trials were small and outcome measures heterogeneous. Outcome also depended on the rater - clinician-reported and self-reported results differed - so a benefit claim should name who rated the outcome. [[P29566425 Lopez 2018 Cognitive behavioural interventions for ADHD#^p29566425-certainty|Cognitive behavioural interventions for ADHD]] [[P29566425 Lopez 2018 Cognitive behavioural interventions for ADHD#^p29566425-caution-rater|Appraisal: Cognitive behavioural interventions for ADHD]]
 
-**Wider adult evidence.** In the broader 2025 adult component synthesis, non-pharmacological interventions, including psychological components, were better than placebo only on clinician-reported measures, and medications were not efficacious on additional outcomes such as quality of life. [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-nonpharm|Comparative efficacy of ADHD interventions in adults]] [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Comparative efficacy of ADHD interventions in adults]]
+**Wider adult evidence.** In the broader 2025 adult component synthesis, non-pharmacological interventions, including psychological components, were better than placebo only on clinician-reported measures, and medications were not efficacious on additional outcomes such as quality of life. [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-nonpharm|Comparative efficacy of ADHD interventions in adults]] [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Comparative efficacy of ADHD interventions in adults]] *(abstract-checked)*
 
 **Secondary outcomes.** Some secondary outcomes improved, including self-reported depression and anxiety, while quality-of-life results varied - a reminder that a symptom-scale result and a life-quality result are separate claims. [[P29566425 Lopez 2018 Cognitive behavioural interventions for ADHD#^p29566425-secondary|Cognitive behavioural interventions for ADHD]] [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-longterm|Comparative interventions for ADHD]]
 
@@ -56,6 +56,7 @@ Low-certainty, short-term evidence with varied outcome measures leaves durabilit
 - [[Rater and measurement effects in ADHD]] - the measurement account behind this note's rater caution: several psychological components beat placebo only on clinician-reported scales, a rater-dependent pattern analysed there.
 - [[ADHD medication evidence]] - the comparator context: CBT is usually added to medication in these trials, so medication alone is the comparator whose short-term, rater-specific evidence frames the added benefit.
 - [[Mindfulness-based interventions]] - mindfulness shared CBT's pattern in the adult ADHD network meta-analysis, beating placebo only on clinician-reported scales.
+- [[Environmental scaffolding, coaching and occupational accommodations]] - the non-drug supports outside CBT, whose trial evidence is thinner still.
 
 ## Study question
 
@@ -64,4 +65,4 @@ What outcome would make a short-term CBT trial more clinically meaningful?
 ## Detailed lesson
 
 - [[Lesson - CBT for adult ADHD]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 08 - ADHD|ADHD]]
+- Module: [[Module 19 - ADHD|ADHD]]

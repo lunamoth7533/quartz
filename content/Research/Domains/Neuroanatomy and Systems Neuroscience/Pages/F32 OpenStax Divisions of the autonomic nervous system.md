@@ -47,3 +47,12 @@ The two divisions are described as cooperative as well as opposing, with most or
 
 An introductory textbook section. The division into 'fight or flight' and 'rest and digest' is a teaching shorthand that omits organ-specific exceptions.
 ^f32-limit
+
+## Used by
+
+- [[Autonomic measurement and heart rate variability]]
+- [[Autonomic regulation]]
+- [[Interoception and autonomic pathways]]
+- [[Nervous system divisions]]
+- [[Noradrenaline signalling]]
+- [[Psychophysiology methods]]

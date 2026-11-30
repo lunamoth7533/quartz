@@ -61,6 +61,7 @@ Strong correlations with depression and fatigue are as consistent with overlap a
 ## Used by
 
 - [[Autistic burnout]]
+- [[Argument - Does masking cause autistic burnout or reflect cumulative overload]]
 
 ## Working notes
 

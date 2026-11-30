@@ -53,4 +53,4 @@ This note explains why [[Receptor families and second messengers]] matter for ne
 ## Detailed lesson
 
 - [[Lesson - Neuromodulation and circuit state]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 03 - Neurochemistry|Neurochemistry]]
+- Module: [[Module 07 - Neurochemistry|Neurochemistry]]

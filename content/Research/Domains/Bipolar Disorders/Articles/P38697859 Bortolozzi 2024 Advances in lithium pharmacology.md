@@ -58,6 +58,7 @@ The mechanistic support comes largely from cellular and animal models, so 'stren
 ## Used by
 
 - [[Lithium mechanisms and uncertainty]]
+- [[Thyroid axis and mood]]
 
 ## Working notes
 

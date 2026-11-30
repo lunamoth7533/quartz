@@ -66,15 +66,30 @@ Summation is the usual route to firing, not a universal rule: some cells release
 
 ## Used by
 
+- [[Acetylcholine signalling]]
+- [[Action potentials]]
+- [[Adenosine signalling]]
+- [[Adrenergic blockers in psychiatry]]
+- [[Basal ganglia]]
+- [[Chemical and electrical synapses]]
+- [[Chemical imbalance framing]]
+- [[Dendritic integration]]
+- [[Dopamine signalling]]
+- [[Excitation and inhibition balance]]
+- [[Glutamate and GABA]]
 - [[Ion gradients and membrane potential]]
+- [[Membrane transport and ion channels]]
+- [[Neuromodulation and circuit state]]
+- [[Neuropeptides and opioids]]
+- [[Noradrenaline signalling]]
+- [[Pharmacodynamics and receptors]]
+- [[Receptor families and second messengers]]
+- [[Serotonin signalling]]
 - [[Synapses and plasticity]]
 - [[Synaptic signalling model]]
-- [[Dopamine signalling]]
-- [[Glutamate and GABA]]
-- [[Acetylcholine signalling]]
-- [[Excitation and inhibition balance]]
-- [[Pharmacodynamics and receptors]]
-- [[Adrenergic blockers in psychiatry]]
+- [[Target binding and dose-response]]
+- [[The synaptic vesicle cycle]]
+- [[Transmitter synthesis, release and clearance]]
 
 ## Working notes
 

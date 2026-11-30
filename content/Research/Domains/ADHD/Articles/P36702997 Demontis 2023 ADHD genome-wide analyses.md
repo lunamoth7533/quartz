@@ -62,6 +62,7 @@ Enrichment in midbrain dopaminergic neurons is compatible with catecholamine acc
 
 - [[ADHD and prefrontal catecholamines]]
 - [[Common and rare variants]]
+- [[Cross-disorder genetic pleiotropy]]
 
 ## Working notes
 

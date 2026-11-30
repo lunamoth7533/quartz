@@ -1,11 +1,11 @@
 {
 	"nodes":[
-		{"id":"c0ffee0000000000","type":"group","x":-210,"y":1200,"width":3140,"height":370,"color":"4","label":"Biology and chemistry"},
+		{"id":"c0ffee0000000000","type":"group","x":-210,"y":1440,"width":3140,"height":620,"color":"4","label":"Biology and chemistry"},
 		{"id":"c0ffee0000000004","type":"group","x":-210,"y":-60,"width":3140,"height":260,"color":"1","label":"Conditions"},
 		{"id":"c0ffee0000000003","type":"group","x":-210,"y":380,"width":3140,"height":260,"color":"2","label":"Clinical and applied"},
-		{"id":"c0ffee0000000002","type":"group","x":-210,"y":820,"width":3140,"height":260,"color":"5","label":"Mind, computation and method"},
+		{"id":"c0ffee0000000002","type":"group","x":-210,"y":820,"width":3140,"height":480,"color":"5","label":"Mind, computation, society and method"},
 		{"id":"c0ffee0000000001","type":"group","x":-950,"y":450,"width":460,"height":640,"color":"6","label":"Reference spine"},
-		{"id":"a1b2c3d4e5f60008","type":"file","file":"Research/Domains/Neurochemistry/Neurochemistry Map.md","x":530,"y":1320,"width":300,"height":140,"color":"4"},
+		{"id":"a1b2c3d4e5f60008","type":"file","file":"Research/Domains/Neurochemistry/Neurochemistry Map.md","x":530,"y":1560,"width":300,"height":140,"color":"4"},
 		{"id":"a1b2c3d4e5f60016","type":"file","file":"Research/Domains/Neurology/Neurology Map.md","x":1890,"y":440,"width":300,"height":140,"color":"2"},
 		{"id":"a1b2c3d4e5f60017","type":"file","file":"Research/Domains/Clinical Psychiatry and Psychopathology/Clinical Psychiatry and Psychopathology Map.md","x":2295,"y":440,"width":300,"height":140,"color":"2"},
 		{"id":"a1b2c3d4e5f60018","type":"file","file":"Research/Domains/Bipolar Disorders/Bipolar Disorders Map.md","x":530,"y":0,"width":300,"height":140,"color":"1"},
@@ -13,15 +13,23 @@
 		{"id":"a1b2c3d4e5f60020","type":"file","file":"Research/Domains/Autism/Autism Map.md","x":-150,"y":0,"width":300,"height":140,"color":"1"},
 		{"id":"a1b2c3d4e5f60021","type":"file","file":"Research/Domains/CPTSD/CPTSD Map.md","x":2570,"y":0,"width":300,"height":140,"color":"1"},
 		{"id":"a1b2c3d4e5f60000","type":"file","file":"Research/Home.md","x":-890,"y":510,"width":340,"height":160,"color":"6"},
-		{"id":"a1b2c3d4e5f60007","type":"file","file":"Research/Domains/Neurobiology/Neurobiology Map.md","x":1210,"y":1320,"width":300,"height":140,"color":"4"},
-		{"id":"a1b2c3d4e5f60009","type":"file","file":"Research/Domains/Neuroanatomy and Systems Neuroscience/Neuroanatomy and Systems Neuroscience Map.md","x":1890,"y":1320,"width":300,"height":140,"color":"4"},
-		{"id":"a1b2c3d4e5f60010","type":"file","file":"Research/Domains/Genetics and Neurodevelopment/Genetics and Neurodevelopment Map.md","x":-150,"y":1320,"width":300,"height":140,"color":"4"},
+		{"id":"a1b2c3d4e5f60007","type":"file","file":"Research/Domains/Neurobiology/Neurobiology Map.md","x":1210,"y":1560,"width":300,"height":140,"color":"4"},
+		{"id":"a1b2c3d4e5f60009","type":"file","file":"Research/Domains/Neuroanatomy and Systems Neuroscience/Neuroanatomy and Systems Neuroscience Map.md","x":1890,"y":1560,"width":300,"height":140,"color":"4"},
+		{"id":"a1b2c3d4e5f60010","type":"file","file":"Research/Domains/Genetics and Neurodevelopment/Genetics and Neurodevelopment Map.md","x":-150,"y":1560,"width":300,"height":140,"color":"4"},
 		{"id":"a1b2c3d4e5f60012","type":"file","file":"Research/Domains/Psychology/Psychology Map.md","x":1210,"y":880,"width":300,"height":140,"color":"5"},
 		{"id":"a1b2c3d4e5f60013","type":"file","file":"Research/Domains/Computational Neuroscience and Brain Theories/Computational Neuroscience and Brain Theories Map.md","x":750,"y":880,"width":300,"height":140,"color":"5"},
 		{"id":"a1b2c3d4e5f60014","type":"file","file":"Research/Domains/Research Methods and Measurement/Research Methods and Measurement Map.md","x":1670,"y":880,"width":300,"height":140,"color":"5"},
 		{"id":"a1b2c3d4e5f60015","type":"file","file":"Research/Domains/Pharmacology/Pharmacology Map.md","x":530,"y":440,"width":300,"height":140,"color":"2"},
 		{"id":"a1b2c3d4e5f60001","type":"file","file":"Research/Hubs/Reference Index.md","x":-890,"y":870,"width":340,"height":160,"color":"6"},
-		{"id":"a1b2c3d4e5f60011","type":"file","file":"Research/Domains/Neuroendocrinology and Neuroimmunology/Neuroendocrinology and Neuroimmunology Map.md","x":2595,"y":1265,"width":300,"height":250,"color":"4"}
+		{"id":"a1b2c3d4e5f60011","type":"file","file":"Research/Domains/Neuroendocrinology and Neuroimmunology/Neuroendocrinology and Neuroimmunology Map.md","x":2595,"y":1505,"width":300,"height":250,"color":"4"},
+		{"id":"a1b2c3d4e5f60100","type":"file","file":"Research/Domains/Social, Cultural and Environmental Systems/Social, Cultural and Environmental Systems Map.md","x":-170,"y":880,"width":300,"height":140,"color":"5"},
+		{"id":"a1b2c3d4e5f60101","type":"file","file":"Research/Domains/Lifespan Development, Attachment and Family Systems/Lifespan Development, Attachment and Family Systems Map.md","x":290,"y":880,"width":300,"height":140,"color":"5"},
+		{"id":"a1b2c3d4e5f60102","type":"file","file":"Research/Domains/Philosophy of Science and Mind/Philosophy of Science and Mind Map.md","x":1210,"y":1100,"width":300,"height":140,"color":"5"},
+		{"id":"a1b2c3d4e5f60103","type":"file","file":"Research/Domains/Mathematical, Statistical and Complex Systems Foundations/Mathematical, Statistical and Complex Systems Foundations Map.md","x":1670,"y":1100,"width":300,"height":140,"color":"5"},
+		{"id":"a1b2c3d4e5f60104","type":"file","file":"Research/Domains/Applied Metacognition, Learning Science and N-of-1 Self-Science/Applied Metacognition, Learning Science and N-of-1 Self-Science Map.md","x":2130,"y":1100,"width":300,"height":140,"color":"5"},
+		{"id":"a1b2c3d4e5f60105","type":"file","file":"Research/Domains/Neuromodulation, Chronotherapy and Emerging Interventions/Neuromodulation, Chronotherapy and Emerging Interventions Map.md","x":1210,"y":440,"width":300,"height":140,"color":"2"},
+		{"id":"a1b2c3d4e5f60106","type":"file","file":"Research/Domains/Evolutionary Biology and Psychiatry/Evolutionary Biology and Psychiatry Map.md","x":-150,"y":1800,"width":300,"height":140,"color":"4"},
+		{"id":"a1b2c3d4e5f60107","type":"file","file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Physiology, Metabolism and Lifestyle Neuroscience Map.md","x":530,"y":1800,"width":300,"height":140,"color":"4"}
 	],
 	"edges":[
 		{"id":"f0e1d2c3b4a50000","fromNode":"a1b2c3d4e5f60000","fromSide":"bottom","toNode":"a1b2c3d4e5f60001","toSide":"top","label":"index of"},
@@ -42,10 +50,14 @@
 		{"id":"61495d65eeb09393","fromNode":"a1b2c3d4e5f60000","fromSide":"right","toNode":"c0ffee0000000004","toSide":"left","label":"domain"},
 		{"id":"bc3a34d5092cefa6","fromNode":"a1b2c3d4e5f60000","fromSide":"right","toNode":"c0ffee0000000003","toSide":"left","label":"domain"},
 		{"id":"57289923008cb829","fromNode":"a1b2c3d4e5f60000","fromSide":"right","toNode":"c0ffee0000000002","toSide":"left","label":"domain"},
-		{"id":"bdbe9a91ab80df7f","fromNode":"a1b2c3d4e5f60000","fromSide":"right","toNode":"c0ffee0000000000","toSide":"left","label":"domain"}
-	],
-	"metadata":{
-		"version":"1.0-1.0",
-		"frontmatter":{}
-	}
+		{"id":"bdbe9a91ab80df7f","fromNode":"a1b2c3d4e5f60000","fromSide":"right","toNode":"c0ffee0000000000","toSide":"left","label":"domain"},
+		{"id":"f0e1d2c3b4a50100","fromNode":"a1b2c3d4e5f60010","fromSide":"bottom","toNode":"a1b2c3d4e5f60106","toSide":"top","label":"supplies"},
+		{"id":"f0e1d2c3b4a50101","fromNode":"a1b2c3d4e5f60008","fromSide":"bottom","toNode":"a1b2c3d4e5f60107","toSide":"top","label":"supplies"},
+		{"id":"f0e1d2c3b4a50102","fromNode":"a1b2c3d4e5f60015","fromSide":"right","toNode":"a1b2c3d4e5f60105","toSide":"left","label":"shares"},
+		{"id":"f0e1d2c3b4a50103","fromNode":"a1b2c3d4e5f60014","fromSide":"bottom","toNode":"a1b2c3d4e5f60104","toSide":"top","label":"measures"},
+		{"id":"f0e1d2c3b4a50104","fromNode":"a1b2c3d4e5f60014","fromSide":"bottom","toNode":"a1b2c3d4e5f60102","toSide":"top","label":"measures"},
+		{"id":"f0e1d2c3b4a50105","fromNode":"a1b2c3d4e5f60103","fromSide":"top","toNode":"a1b2c3d4e5f60014","toSide":"bottom","label":"supplies"},
+		{"id":"f0e1d2c3b4a50106","fromNode":"a1b2c3d4e5f60010","fromSide":"top","toNode":"a1b2c3d4e5f60101","toSide":"bottom","label":"supplies"},
+		{"id":"f0e1d2c3b4a50107","fromNode":"a1b2c3d4e5f60100","fromSide":"top","toNode":"a1b2c3d4e5f60020","toSide":"bottom","label":"applies"}
+	]
 }

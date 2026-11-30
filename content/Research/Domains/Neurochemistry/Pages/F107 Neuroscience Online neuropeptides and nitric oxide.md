@@ -47,3 +47,10 @@ Peptidergic and gaseous messengers are described as signalling in ways that exte
 
 A textbook chapter on peptide and gaseous signalling.
 ^f107-limit
+
+## Used by
+
+- [[Neuropeptides and opioids]]
+- [[Oxytocin and vasopressin]]
+- [[Synaptic signalling model]]
+- [[Transmitter synthesis, release and clearance]]

@@ -57,12 +57,22 @@ The chapter presents the biological-imbalance perspective as one psychological p
 
 ## Used by
 
-- [[Synaptic signalling model]]
-- [[Serotonin signalling]]
 - [[Acetylcholine signalling]]
+- [[Chemical and electrical synapses]]
 - [[Chemical imbalance framing]]
+- [[Dopamine signalling]]
+- [[Excitation and inhibition balance]]
+- [[Membrane transport and ion channels]]
+- [[Monoamine reuptake and degradation]]
+- [[Noradrenaline signalling]]
+- [[Receptor families and second messengers]]
 - [[Selective serotonin reuptake inhibitors]]
+- [[Serotonin signalling]]
 - [[Serotonin-noradrenaline reuptake inhibitors]]
+- [[Synapses and plasticity]]
+- [[Synaptic signalling model]]
+- [[Transmitter synthesis, release and clearance]]
+- [[Argument - Is chemical imbalance a useful explanation]]
 
 ## Working notes
 

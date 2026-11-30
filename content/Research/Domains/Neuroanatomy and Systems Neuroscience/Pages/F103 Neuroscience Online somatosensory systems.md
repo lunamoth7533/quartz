@@ -47,3 +47,10 @@ The chapter relates receptor properties to clinical examination: testing vibrati
 
 A textbook chapter on somatosensory pathways and receptor physiology.
 ^f103-limit
+
+## Used by
+
+- [[Cerebral cortex and lobes]]
+- [[History and localisation]]
+- [[Perception]]
+- [[Sensory and motor systems]]

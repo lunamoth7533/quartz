@@ -47,3 +47,9 @@ Biomedical treatments are described in parallel, and the section notes that psyc
 
 An introductory textbook section on treatment types. It describes approaches rather than comparing their effect sizes.
 ^f49-limit
+
+## Used by
+
+- [[CBT and its evidence base]]
+- [[CBT for adult ADHD]]
+- [[Therapy models overview]]

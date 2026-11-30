@@ -60,9 +60,9 @@ A negative result does not remove the risk of serious skin reactions, which also
 
 ## Used by
 
-- [[Pharmacogenomics]]
 - [[Anticonvulsant mood stabilisers]]
 - [[Antiseizure medications]]
+- [[Pharmacogenomics]]
 
 ## Working notes
 

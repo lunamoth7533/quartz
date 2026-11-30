@@ -58,6 +58,9 @@ Transitions in one retrospectively staged clinic sample describe that sample's c
 ## Used by
 
 - [[Bipolar I episodes and course]]
+- [[Bipolar II disorder]]
+- [[Cognitive functioning and the neuroprogression debate]]
+- [[Mania]]
 
 ## Working notes
 

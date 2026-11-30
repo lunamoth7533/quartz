@@ -64,6 +64,7 @@ Thirteen short trials with few switches give wide intervals, so a risk that is n
 ## Used by
 
 - [[Antidepressants in bipolar disorder]]
+- [[Argument - Do antidepressants cause affective switching or rapid cycling in bipolar II]]
 
 ## Working notes
 

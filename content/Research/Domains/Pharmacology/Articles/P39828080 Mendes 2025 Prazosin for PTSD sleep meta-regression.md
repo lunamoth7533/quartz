@@ -65,6 +65,7 @@ The pooled benefit on nightmares coexists with a null result in the largest sing
 
 - [[Adrenergic blockers in psychiatry]]
 - [[Hypnotics and sleep medicines]]
+- [[Pharmacotherapy in PTSD and CPTSD]]
 
 ## Working notes
 

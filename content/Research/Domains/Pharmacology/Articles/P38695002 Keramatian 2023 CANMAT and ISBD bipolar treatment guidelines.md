@@ -56,9 +56,16 @@ Phase-specific medication detail lives in the full guideline. This record is a s
 
 ## Used by
 
-- [[Reviews, guidelines and preprints]]
-- [[Phase-specific bipolar treatment evidence]]
+- [[Anticonvulsant mood stabilisers]]
+- [[Bipolar depression and mixed features]]
 - [[Bipolar I episodes and course]]
+- [[Bipolar II treatment evidence]]
+- [[Circadian and social rhythm hypotheses]]
+- [[Mania]]
+- [[Mood disorders]]
+- [[Phase-specific bipolar treatment evidence]]
+- [[Reviews, guidelines and preprints]]
+- [[Second-generation antipsychotics]]
 
 ## Working notes
 

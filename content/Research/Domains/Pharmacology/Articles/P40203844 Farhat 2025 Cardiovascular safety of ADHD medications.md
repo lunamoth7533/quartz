@@ -63,10 +63,10 @@ Reading these results by molecular route rather than by the stimulant label is t
 
 ## Used by
 
-- [[Stimulant and non-stimulant mechanisms]]
-- [[Short-term versus long-term outcomes]]
-- [[Serotonin-noradrenaline reuptake inhibitors]]
 - [[Adrenergic blockers in psychiatry]]
+- [[Serotonin-noradrenaline reuptake inhibitors]]
+- [[Short-term versus long-term outcomes]]
+- [[Stimulant and non-stimulant mechanisms]]
 
 ## Working notes
 

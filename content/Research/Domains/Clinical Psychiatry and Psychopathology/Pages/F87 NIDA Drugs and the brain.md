@@ -47,3 +47,13 @@ It notes that response varies with the drug, the route, the amount, genetics and
 
 An official public education page summarising addiction neuroscience in general terms. It is not a treatment guide.
 ^f87-limit
+
+## Used by
+
+- [[Adenosine signalling]]
+- [[ADHD and substance use]]
+- [[Dopamine signalling]]
+- [[Motivation and reward]]
+- [[Procedural memory and habit]]
+- [[Substance-related constructs]]
+- [[The synaptic vesicle cycle]]

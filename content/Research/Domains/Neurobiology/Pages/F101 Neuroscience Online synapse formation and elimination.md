@@ -47,3 +47,14 @@ Receptor subunit composition at the junction changes during development, so the 
 
 A textbook chapter on developmental synapse formation and elimination, based on animal preparations.
 ^f101-limit
+
+## Used by
+
+- [[Axon guidance and synaptogenesis]]
+- [[Circuit development and homeostasis]]
+- [[Cortical layers and columns]]
+- [[Neuroanatomical methods]]
+- [[Neurotrophic support and cell death]]
+- [[Synapses and plasticity]]
+- [[Synaptic pruning and myelination]]
+- [[White matter and tracts]]
