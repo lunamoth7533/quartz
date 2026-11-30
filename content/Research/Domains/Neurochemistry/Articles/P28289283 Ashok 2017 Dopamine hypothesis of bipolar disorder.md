@@ -43,7 +43,7 @@ Imaging and pharmacology tentatively point to higher striatal D2/3 receptor avai
 Both dopamine agonists such as pramipexole and D2/3-blocking drugs have helped bipolar depression; the authors suggest actions at other receptors may explain the blockers.
 ^p28289283-pharmacology
 
-The transporter-and-receptor homeostasis model is conjectural, with no longitudinal test across mood phases yet.
+The transporter-and-receptor homeostasis model is conjectural, with treatment implications if confirmed and no longitudinal test across mood phases yet.
 ^p28289283-speculative
 
 ## Scope as reported

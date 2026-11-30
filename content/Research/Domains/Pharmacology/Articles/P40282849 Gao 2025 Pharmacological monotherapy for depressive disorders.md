@@ -40,7 +40,7 @@ tags: [research/source, research/recent, research/domain/pharmacology]
 Citing a network meta-analysis, the review reports similar efficacy against placebo but different acceptability for SSRIs, SNRIs, tricyclics, mirtazapine, agomelatine and bupropion, which it groups as a dopamine reuptake inhibitor.
 ^p40282849-classes
 
-Dextromethorphan-bupropion, ketamine infusion and intranasal esketamine acted faster than monoamine antidepressants, with efficacy the review calls similar; esketamine's overall effect sizes were small. Zuranolone worked in postpartum depression, but its effect in major depression was too small for FDA approval.
+Dextromethorphan-bupropion, ketamine infusion and intranasal esketamine acted faster than monoamine antidepressants, with efficacy the review calls similar; esketamine's overall effect sizes were small. Brexanolone and zuranolone worked in postpartum depression, but its effect in major depression was too small for FDA approval.
 ^p40282849-rapid
 
 Psychedelics, still investigational, showed rapid onset, large effects and durability in phase II data, pending phase III trials.

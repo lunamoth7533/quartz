@@ -47,7 +47,7 @@ But dopamine also carries salience and movement-related information across diffe
 critical review warns against reading a group-level finding as a statement about what dopamine does for one
 person.
 [[P29760524 Berke 2018 What does dopamine mean#^p29760524-complexity|Berke 2018]]
-[[P29760524 Berke 2018 What does dopamine mean#^p29760524-caution|Appraisal: Berke 2018]]
+[[P29760524 Berke 2018 What does dopamine mean#^p29760524-caution|Berke 2018]]
 
 **Behavioural evidence in ADHD.** Children with ADHD learned an instrumental response more slowly than controls
 under both continuous and partial reinforcement, and showed a weaker partial-reinforcement extinction effect - a

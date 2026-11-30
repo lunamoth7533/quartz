@@ -22,7 +22,7 @@ test("the checked-in redirect map is a valid, empty-or-filled object", () => {
   }
 })
 
-/** Slugs of the notes checked out under content/, as the build publishes them. */
+/** Slugs of the notes checked out under content/, as the build publishes them, and of their folder listings. */
 function contentSlugs(): Set<string> {
   const root = path.join(process.cwd(), "content")
   const slugs = new Set<string>()
@@ -30,9 +30,13 @@ function contentSlugs(): Set<string> {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
       if (entry.name.startsWith(".")) continue
       const full = path.join(dir, entry.name)
-      if (entry.isDirectory()) walk(full)
-      else if (/\.(md|canvas|base)$/.test(entry.name)) {
-        slugs.add(slugifyFilePath(path.relative(root, full).split(path.sep).join("/") as FilePath))
+      const relative = path.relative(root, full).split(path.sep).join("/")
+      if (entry.isDirectory()) {
+        // The build writes a listing page for every folder, at <folder>/index.
+        slugs.add(slugifyFilePath(`${relative}/index.md` as FilePath))
+        walk(full)
+      } else if (/\.(md|canvas|base)$/.test(entry.name)) {
+        slugs.add(slugifyFilePath(relative as FilePath))
       }
     }
   }

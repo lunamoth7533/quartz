@@ -37,13 +37,13 @@ tags: [research/source, research/condition/autism, research/domain/psychology, r
 
 ## Reported findings (checked full text)
 
-Autism is a heterogeneous neurodevelopmental condition combining early social-communication differences with repetitive, restricted or sensory features; the 2010 Global Burden of Disease estimate was 1 in 132 (just under 1%), with no clear community rise from 1990 to 2010.
+Autism is a heterogeneous neurodevelopmental condition of early social-communication differences with repetitive, restricted or sensory features; the 2010 Global Burden of Disease estimate was 1 in 132 (just under 1%), with no clear community rise from 1990 to 2010.
 ^p31949163-construct
 
-Imaging, electrophysiology and post-mortem studies show subtle differences that are not yet definitive, replication is limited, and genetic findings are heterogeneous.
+Gross brain pathology is not characteristic; imaging, electrophysiology and post-mortem studies show subtle differences that are not yet definitive, replication is limited, and genetic findings are heterogeneous.
 ^p31949163-biology
 
-Early psychosocial interventions give mixed results, some improving joint engagement or language and others changing no child outcome; direct comparisons are scarce, and families carry much of the support.
+Early psychosocial interventions gave mixed results, some improving joint engagement or language, others no child outcome; direct comparisons are scarce; families carry much support; the authors call for long-term research and autistic perspectives.
 ^p31949163-support
 
 ## Scope as reported

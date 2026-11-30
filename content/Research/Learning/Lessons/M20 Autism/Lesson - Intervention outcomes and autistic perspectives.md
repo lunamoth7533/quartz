@@ -25,7 +25,7 @@ tags: [research/lesson, research/module/m20]
 
 ## Why this matters
 
-Every intervention study chooses what counts as success before it starts, and that choice is a value judgement, not just a technical one. In autism research the people who historically chose the outcomes - clinicians, parents, teachers - are not the people living with the results. This closing lesson asks a question that applies to every claim in the module: who chose this outcome, and does a positive result on it mean what the headline says?
+Every intervention study chooses what counts as success before it starts, and that choice is a value judgement, not just a technical one. In autism research the people who historically chose the outcomes - clinicians, parents, teachers - are not the people living with the results. This lesson asks a question that applies to every claim in the module: who chose this outcome, and does a positive result on it mean what the headline says?
 
 ## The core model
 

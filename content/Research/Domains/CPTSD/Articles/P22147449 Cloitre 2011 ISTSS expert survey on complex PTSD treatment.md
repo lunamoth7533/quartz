@@ -37,16 +37,16 @@ tags: [research/source, research/domain/cptsd, research/domain/psychology, resea
 
 ## Reported findings (checked abstract)
 
-In a survey run by an ISTSS complex trauma task force, 84% of the responding experts rated a phase-based or sequenced therapy, tailored to particular symptoms, as the most fitting approach for complex PTSD.
+In a survey by an ISTSS complex trauma task force, 84% of responding experts rated a phase-based or sequenced therapy, tailored to particular symptoms, as the most fitting approach for complex PTSD.
 ^p22147449-phase
 
-Interventions rated first-line for particular symptoms were emotion regulation strategies, narrating what happened, cognitive restructuring, interpersonal skills, and managing stress and anxiety.
+First-line interventions for particular symptoms were emotion regulation strategies, narrating what happened, cognitive restructuring, interpersonal skills, and managing stress and anxiety.
 ^p22147449-interventions
 
 The experts did not agree on how improvement should be expected to unfold or on how long treatment should last.
 ^p22147449-disagreement
 
-The authors present the results as grounds for research comparing traditional trauma-focused therapies with sequenced multicomponent approaches across symptom profiles, with monitoring during treatment and long follow-up.
+They present the results as grounds for research comparing traditional trauma-focused therapies with sequenced multicomponent approaches across symptom profiles, with in-treatment monitoring and long follow-up.
 ^p22147449-research
 
 ## Scope as reported

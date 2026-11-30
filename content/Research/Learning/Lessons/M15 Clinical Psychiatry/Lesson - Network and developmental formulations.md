@@ -44,8 +44,7 @@ only which diagnosis applies. That is a way of framing a study, not yet a settle
 
 The developmental formulation describes how risk and protective factors accumulate over time. Brain development
 proceeds through processes - forming new cells, moving them into place, growing connections and pruning and
-insulating them - that overlap in time across brain regions rather than completing in a fixed sequence, so how
-structure relates to function keeps shifting with age.
+insulating them - that overlap in time across brain regions rather than completing in a fixed sequence.
 [[P21042938 Stiles 2010 Basics of brain development#^p21042938-processes|The basics of brain development]]
 [[P21042938 Stiles 2010 Basics of brain development#^p21042938-overlap|The basics of brain development]] Early
 experience interacts with genetically guided development, so variation in outcome is the expected result rather
@@ -104,7 +103,7 @@ to a claim about one person, and timing findings from one brain system do not tr
 1. Overlap between two symptom networks rather than two separate co-occurring entities.
 2. That the links between symptoms are causal; confounding and a phenomenon called positivity were rarely
    discussed.
-3. Because structure-function relations shift with age as processes overlap, so a finding tied to one age or
+3. Because processes overlap in time and differ across systems, so a finding tied to one age or
    system does not automatically hold for another.
 
 ## Next steps

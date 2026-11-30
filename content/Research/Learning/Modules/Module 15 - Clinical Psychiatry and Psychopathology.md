@@ -22,7 +22,7 @@ The vocabulary and construct families of clinical psychiatry: how a symptom beco
 diagnosis, the categorical-versus-dimensional argument that runs underneath every category in this domain, the
 major construct families (mood, anxiety, OCD, psychosis, dissociative, personality and borderline personality
 disorder, eating, substance-related), the network and developmental formulations that read a presentation
-without a single hidden cause, emotion dysregulation as a dimension that cuts across diagnoses, and suicide and
+without a single hidden cause, dimensions that cut across diagnoses, and suicide and
 self-harm read at the level evidence actually supports: group risk, not individual prediction.
 
 ## Learning objectives
@@ -37,8 +37,8 @@ self-harm read at the level evidence actually supports: group risk, not individu
    disorders, and the separated constructs of substance use.
 4. Read a network or developmental formulation for what mechanism and level it actually claims, and what it
    leaves open.
-5. Recognise emotion dysregulation as a dimension reported across ADHD, bipolar disorder, autism and complex
-   PTSD rather than a feature owned by one diagnosis.
+5. Recognise when a feature is better described as a dimension that crosses diagnoses than as a property of
+   one; the worked case, emotion dysregulation, is taught in [[Module 22 - Transdiagnostic Synthesis and Cross-Condition Mechanisms|the capstone module]].
 6. Separate three different questions in any suicide or self-harm claim: raised group risk, individual
    prediction, and intervention effect.
 

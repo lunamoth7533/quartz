@@ -39,7 +39,7 @@ tags: [research/source, research/domain/research-methods]
 The authors argue the threats to reproducibility are systemic and cultural (low power, analytic flexibility, publication bias, incentives), not simply individual failings.
 ^p33954258-metadata
 
-Proposed measures span methods, reporting, reproducibility, evaluation and incentives: training, team science, preregistration and registered reports, reporting checklists, open data and code, and reformed peer review.
+Proposed measures span methods, reporting, reproducibility, evaluation and incentives: training, team science for higher-powered multi-site studies, preregistration and registered reports, reporting checklists, open data and code, and reformed peer review.
 ^p33954258-practices
 
 It is a position paper; it says all measures show some effectiveness yet may prove ineffective or even harmful, and that evaluation must continue.
@@ -47,7 +47,7 @@ It is a position paper; it says all measures show some effectiveness yet may pro
 
 ## Scope as reported
 
-Position paper in Nature Human Behaviour (2017) by ten authors. It proposes measures grouped by theme and stakeholder, with a table rating current adoption, and is not an empirical study or systematic review. The authors caution that solutions may be ineffective or cause unforeseen behavioural change, and that replication alone may not remove false results. Funding and conflicts are not stated in the retrieved text.
+Position paper in Nature Human Behaviour (2017) by ten authors. It proposes measures grouped by theme and stakeholder, with a table in which the authors estimate current adoption in four bands (under 5 per cent to over 60 per cent; most measures fall in the lowest band, and pre-registration reaches the highest only for clinical trials), and is not an empirical study or systematic review. The authors caution that solutions may be ineffective or cause unforeseen behavioural change, and that replication alone may not remove false results. Funding and conflicts are not stated in the retrieved text.
 ^p33954258-limit
 
 ## Used by

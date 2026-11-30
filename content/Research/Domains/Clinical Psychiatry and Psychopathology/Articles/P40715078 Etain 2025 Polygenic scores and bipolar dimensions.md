@@ -48,7 +48,7 @@ In that exploratory model, affect intensity and affective lability were linked t
 
 ## Scope as reported
 
-Cross-sectional analysis of 852 European-ancestry outpatients from a French specialist network (bipolar I 48%, II 46%), adjusted for age, sex, bipolar type, depressive symptoms and ancestry components; polygenic scores were computed for bipolar disorder, schizophrenia, depression and ADHD. Bonferroni correction (84 tests) applied except to the exploratory path model, which included 533 people with complete data. No score moderated the link of maltreatment to suicide attempt, anxiety or the dimensions. The authors note moderate sample size, retrospective self-report and possible recall bias.
+Cross-sectional analysis of 852 European-ancestry outpatients from a French specialist network (bipolar I 48%, II 46%), adjusted for age, sex, bipolar type, depressive symptoms and ancestry components; polygenic scores were computed for bipolar disorder, schizophrenia, depression and ADHD. Bonferroni correction (84 tests) applied except to the exploratory path model, which included 533 people with complete data. Childhood maltreatment itself stayed associated with suicide attempt and anxiety disorders after correction; in the exploratory model the depression score, like the ADHD score, was linked to the childhood measures, and the authors suggest low power and different score-building methods may explain the failure to replicate earlier clinical associations. No score moderated the link of maltreatment to suicide attempt, anxiety or the dimensions. The authors note moderate sample size, retrospective self-report and possible recall bias.
 ^p40715078-limit
 
 ## Library appraisal

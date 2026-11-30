@@ -47,7 +47,7 @@ Neither genes nor input alone determines outcome; expected experience and altere
 
 ## Scope as reported
 
-A narrative review written for a neuropsychology audience, summarising a book-length treatment by the same first author; it describes typical development and states no search method. Much of the mechanistic evidence comes from animal studies (ferret, monkey, rodent), and the authors say the human postnatal time course is extrapolated from other species and limited post-mortem material, so its timing and sequence remain uncertain. They also say the tissue changes behind MRI findings of cortical thinning are still speculative. The retrieved text carries no funding or conflict statement.
+A narrative review written for a neuropsychology audience, summarising a book-length treatment by the same first author; it describes typical development, as generalisations across samples, and states no search method. Much of the mechanistic evidence comes from animal studies (ferret, monkey, rodent), and the authors say the human postnatal time course is extrapolated from other species and limited post-mortem material, so its timing and sequence remain uncertain. They also say the tissue changes behind MRI findings of cortical thinning are still speculative. The retrieved text carries no funding or conflict statement.
 ^p21042938-limit
 
 ## Used by

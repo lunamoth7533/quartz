@@ -43,12 +43,12 @@ Emotion dysregulation and its behavioural correlates, such as self-harm, were hi
 Borderline traits, emotional vulnerability and alexithymia predicted emotion dysregulation in all three groups (adjusted R-squared 0.55 in the autistic group, 0.40 borderline, 0.67 controls).
 ^p38110995-shared
 
-Sensory sensitivity and camouflaging ranked next in the autistic group's machine-learning model but were not significant in regression (sensory sensitivity only a trend); autistic women reported more risk factors without higher dysregulation scores.
+Sensory sensitivity and camouflaging ranked next in the autistic group's machine-learning model but were not significant in regression (sensory sensitivity only a trend); autistic women reported more risk factors, including sexual abuse and camouflaging, without higher dysregulation scores.
 ^p38110995-specific
 
 ## Scope as reported
 
-Online French-language survey of adults aged 18 or older; the 724 analysed participants were the 49% of 2,151 starters with complete data who met group criteria, and co-occurring autism and borderline diagnoses were excluded. Diagnoses were self-reported and not verified, and the cross-sectional design cannot establish direction or causality. The authors also list a modest sample split across three groups, group age differences (controls youngest, mostly students), self-report measures only and a general-population autistic group.
+Online French-language survey of adults aged 18 or older; the 724 analysed participants were the 49% of 2,151 starters with complete data who met group criteria, and co-occurring autism and borderline diagnoses were excluded. The groups were 154 autistic adults, 111 with borderline personality disorder and 459 controls; 71 per cent of the autistic group reported another psychiatric or developmental diagnosis (34 per cent ADHD), so findings are not specific to autism alone. Diagnoses were self-reported and not verified, and the cross-sectional design cannot establish direction or causality. The authors also list a modest sample split across three groups, group age differences (controls youngest, mostly students), self-report measures only and a general-population autistic group.
 ^p38110995-limit
 
 ## Library appraisal

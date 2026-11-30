@@ -37,7 +37,7 @@ tags: [research/source, research/domain/pharmacology]
 
 ## Reported findings (checked full text)
 
-The review describes agomelatine as an agonist at melatonergic MT1 and MT2 receptors and an antagonist at serotonin 5-HT2B and 5-HT2C receptors, and calls it a paradox because its profile sits uneasily within the antidepressant family.
+The review describes agomelatine as an agonist at melatonergic MT1 and MT2 receptors and an antagonist at serotonin 5-HT2B and 5-HT2C receptors, and calls it a paradox because it fits none of the existing antidepressant classes.
 ^p31211282-agomelatine
 
 It places vortioxetine among serotonin-receptor antagonists with only weak serotonin reuptake inhibition, and vilazodone as a reuptake inhibitor with partial agonism at 5-HT1A autoreceptors.

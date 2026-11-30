@@ -68,4 +68,4 @@ As a questionnaire score, alexithymia is consistently higher in autistic than in
 ## Detailed lesson
 
 - [[Lesson - Alexithymia]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 11 - Psychology|Psychology]]
+- Module: [[Module 22 - Transdiagnostic Synthesis and Cross-Condition Mechanisms|Transdiagnostic Synthesis and Cross-Condition Mechanisms]]

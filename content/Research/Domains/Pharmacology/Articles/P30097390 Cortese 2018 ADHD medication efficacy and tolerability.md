@@ -43,12 +43,12 @@ At about 12 weeks, on clinicians' ratings all drugs beat placebo in children and
 Amphetamines were less well tolerated than placebo (side-effect dropout) in both age groups, guanfacine only in children, and atomoxetine, methylphenidate and modafinil only in adults; active drugs did not differ from one another on tolerability.
 ^p30097390-tolerability
 
-Data at 26 and 52 weeks were too sparse to analyse; the authors say findings inform short-term choice only.
+Data at 26 and 52 weeks were too sparse to analyse; the authors say findings inform short-term choice only and call for urgent research on long-term effects.
 ^p30097390-longterm
 
 ## Scope as reported
 
-Short-term randomized evidence: 133 double-blind trials (about 14,300 children and adolescents, 10,300 adults), searched to April 2017 with enrichment-design trials excluded, drug monotherapy only, registered in PROSPERO. Overall risk of bias was low in about a quarter of trials. Of 42 mixed comparisons, confidence was high in one, moderate in ten and low or very low in 31; indirect comparisons were mostly very low. The authors note few head-to-head trials, a small lisdexamfetamine subset and a late search date, and report no funder role in the analysis.
+Short-term randomized evidence: 133 double-blind trials (about 14,300 children and adolescents, 10,300 adults), searched to April 2017 with enrichment-design trials excluded, drug monotherapy only, registered in PROSPERO. Overall risk of bias was low in about a quarter of trials (unclear in most). The results tables show gaps: no teacher ratings for amphetamines or clonidine, and no adult trials of guanfacine or clonidine, so those drugs cannot be compared with the others on those measures. Of 42 mixed comparisons, confidence was high in one, moderate in ten and low or very low in 31; indirect comparisons were mostly very low. The authors note few head-to-head trials, a small lisdexamfetamine subset and a late search date, and report no funder role in the analysis.
 ^p30097390-limit
 
 ## Library appraisal

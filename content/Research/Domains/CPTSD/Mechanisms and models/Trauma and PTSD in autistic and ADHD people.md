@@ -70,4 +70,4 @@ Prevalence evidence for autism is meta-analytic but rests on recorded diagnoses,
 ## Detailed lesson
 
 - [[Lesson - Trauma and PTSD in autistic and ADHD people]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 21 - CPTSD|CPTSD]]
+- Module: [[Module 22 - Transdiagnostic Synthesis and Cross-Condition Mechanisms|Transdiagnostic Synthesis and Cross-Condition Mechanisms]]

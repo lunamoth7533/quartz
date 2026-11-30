@@ -37,10 +37,10 @@ tags: [research/source, research/condition/autism, research/domain/neurobiology]
 
 ## Reported findings (checked full text)
 
-The analysis implicated 102 risk genes (false discovery rate 0.1 or less; 30 new), 58 with gene-regulation roles and 24 with neuronal-communication roles; regulation genes lean towards prenatal expression.
+The analysis implicated 102 risk genes (false discovery rate 0.1 or less; 60 not found earlier, 30 of them truly novel), 58 with gene-regulation roles and 24 with neuronal-communication roles; most risk genes are expressed early in brain development, with regulation genes leaning towards prenatal expression.
 ^p31981491-genes
 
-By relative frequency of disruptive de novo variants, 53 genes were autism-predominant and 49 were shared with severe developmental delay; carriers in the latter walked later and had lower average IQ.
+Disruptive de novo variants were more frequent in 53 genes among people ascertained for autism and in 49 among people ascertained for severe developmental delay; carriers in the latter group walked later and had lower average IQ.
 ^p31981491-subgroups
 
 Risk-gene expression was enriched in maturing excitatory and inhibitory neurons, which the authors link to several routes towards an excitation-inhibition imbalance.
@@ -48,7 +48,7 @@ Risk-gene expression was enriched in maturing excitatory and inhibitory neurons,
 
 ## Scope as reported
 
-Genetic association study of 35,584 exomes from 32 sample sets: 6,430 autism cases with both parents plus 2,179 unaffected siblings (family-based) and 5,556 cases with 8,809 controls (case-control). Gene discovery used an extended Bayesian model (TADA) combining de novo, inherited and case-control variants, with simulations checking the false discovery rate. The authors state that X-chromosome de novo variants were not analysed, that larger cohorts are needed to separate genes specific to autism from those shared with developmental delay, and that the autism GWAS was underpowered for overlap tests. The partition into the two gene groups is a matter of degree, not a sharp line; individual carriers vary widely in IQ. Case-control samples were matched on inferred ancestry; no funding statement appeared in the retrieved text.
+Genetic association study of 35,584 exomes from 32 sample sets: 6,430 autism cases with both parents plus 2,179 unaffected siblings (family-based) and 5,556 cases with 8,809 controls (case-control). Gene discovery used an extended Bayesian model (TADA) combining de novo, inherited and case-control variants, with simulations checking the false discovery rate. The authors state that X-chromosome de novo variants were not analysed, that larger cohorts are needed to separate genes specific to autism from those shared with developmental delay, and that the autism GWAS was underpowered for overlap tests. The partition into the two gene groups is a matter of degree, not a sharp line; individual carriers vary widely in IQ. Case-control samples were matched on inferred ancestry; the heterogeneity between autism-predominant and developmental-delay genes was significant after correction for only two of the 102 genes (ANKRD11, ASXL3), and 69 per cent of cases had IQ of 70 or more, with excess de novo burden in that group too; no funding statement appeared in the retrieved text.
 ^p31981491-limit
 
 ## Library appraisal

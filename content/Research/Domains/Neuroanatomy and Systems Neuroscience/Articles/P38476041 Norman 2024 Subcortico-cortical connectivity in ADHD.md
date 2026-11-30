@@ -43,7 +43,7 @@ Compared with controls, youths with ADHD showed stronger resting-state coupling 
 The caudate showed the most widespread associations, and it was the only seed whose group difference survived controlling for the other seeds. ADHD traits partly echoed the diagnosis pattern, and alternative seed definitions gave similar results.
 ^p38476041-caudate
 
-Results held after matching on head motion and were not shared with internalising problems, but effects were small (peak d about 0.15). Connectivity showed minimal links to neuropsychological task performance.
+Results held after matching on head motion and were not shared with internalising or other externalising problems, but effects were small (peak d about 0.15). Connectivity showed minimal links to neuropsychological task performance.
 ^p38476041-effect
 
 ## Scope as reported

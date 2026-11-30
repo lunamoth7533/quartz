@@ -21,7 +21,7 @@ reviewed: 2026-09-27
 ## Supported claims
 
 - The use of objective diagnostic measures is listed among the open questions in adult ADHD. [[P40948064 Cortese 2025 ADHD in adults evidence base#^p40948064-open|ADHD in adults review]] *(abstract-checked)*
-- Evidence from included studies came from large samples and specific meta-analysis rules. [[P33549739 Faraone 2021 World Federation ADHD consensus statement#^p33549739-methods|World Federation ADHD consensus statement]] *(abstract-checked)*
+- Evidence from included studies came from large samples and specific meta-analysis rules. [[P33549739 Faraone 2021 World Federation ADHD consensus statement#^p33549739-methods|World Federation ADHD consensus statement]]
 - Non-pharmacological interventions showed benefit only on clinician-rated measures in a 2025 adult synthesis. [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-nonpharm|Comparative efficacy of ADHD interventions in adults]] *(abstract-checked)*
 - Clinician-reported and self-reported outcomes can disagree, so a benefit claim should name the rater. [[P29566425 Lopez 2018 Cognitive behavioural interventions for ADHD#^p29566425-caution-rater|Appraisal: CBT for ADHD (Cochrane review)]]
 
@@ -35,7 +35,7 @@ reviewed: 2026-09-27
 
 **Rater and setting change the answer.** In the medication network meta-analysis every drug beat placebo on clinicians' ratings in children and adolescents while only two did on teachers' ratings, and the Cochrane review of psychological interventions reports that clinician-reported and self-reported results differed. A measurement claim in this domain should name the informant. [[P30097390 Cortese 2018 ADHD medication efficacy and tolerability#^p30097390-efficacy|ADHD medication efficacy and tolerability]] [[P29566425 Lopez 2018 Cognitive behavioural interventions for ADHD#^p29566425-caution-rater|Appraisal: Cognitive behavioural interventions for ADHD]]
 
-**Evidence thresholds shape what is asserted.** The consensus statement included studies with more than 2000 participants or meta-analyses meeting comparable thresholds, and excluded meta-analyses without a publication-bias assessment except for prevalence - a documented inclusion rule that explains part of the apparent certainty of consensus documents. [[P33549739 Faraone 2021 World Federation ADHD consensus statement#^p33549739-methods|ADHD consensus statement]] [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-nonpharm|Comparative interventions for ADHD]] *(abstract-checked)*
+**Evidence thresholds shape what is asserted.** The consensus statement included studies with more than 2000 participants or meta-analyses meeting comparable thresholds, and excluded meta-analyses without a publication-bias assessment except for prevalence - a documented inclusion rule that explains part of the apparent certainty of consensus documents. [[P33549739 Faraone 2021 World Federation ADHD consensus statement#^p33549739-methods|ADHD consensus statement]] [[P39701638 Ostinelli 2025 Comparative interventions for ADHD#^p39701638-nonpharm|Comparative interventions for ADHD]]
 
 **Reading rule.** For any ADHD claim, state the age group, the informant, the classification system and whether impairment was assessed; a functioning measure answers a different question from a symptom measure. [[F23 WHO International Classification of Functioning#^f23-framework|International Classification of Functioning]] [[P20410727 Sonuga-Barke 2010 Beyond the dual pathway#^p20410727-design|Beyond the dual pathway model]]
 

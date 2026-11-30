@@ -37,7 +37,7 @@ tags: [research/source, research/recent, research/domain/bipolar-disorders, rese
 
 ## Reported findings (checked full text)
 
-Across 57 studies, depression went with reduced mobility and social contact, later or more variable sleep and less daytime light; mania and hypomania with more variable activity, shorter or advanced sleep and more communication.
+Across 57 studies, depression went with reduced mobility and social contact, later or more variable sleep and less daytime light; mania and hypomania with more and more variable activity, shorter or advanced sleep and more communication.
 ^p42594348-patterns
 
 Circadian features from sleep and activity repeatedly aided prediction; several machine-learning studies reported strong classification, though one week-ahead depression forecast was modest.
@@ -46,12 +46,12 @@ Circadian features from sleep and activity repeatedly aided prediction; several 
 None of the 23 predictive-model studies validated externally; samples were small, monitoring short, labels sparse or misaligned, missing data rarely modelled.
 ^p42594348-gaps
 
-The authors call for longer monitoring, matched label timing, preregistration, external validation and minimal data collection for privacy.
+The authors call for longer within-person monitoring, matched label timing, preregistration, external validation and minimal data collection for privacy.
 ^p42594348-priorities
 
 ## Scope as reported
 
-PROSPERO-registered, PRISMA-guided review of five databases searched on 16 February 2026, with two independent reviewers; English-language adult bipolar I or II studies relying only on active measures were excluded. Of 23,727 records, 57 studies were included: 60% enrolled 50 or fewer participants (range 6 to 207), 81% monitored for a year or less, 19% sensed only in clinic, and 37% used machine learning. Risk of bias (PROBAST for 23 predictive studies, Newcastle-Ottawa Scale for 34 others) was at least some risk in every predictive study's analysis domain, mostly from small samples and complex models. The authors also note eight device types with proprietary algorithms, exclusion of unipolar depression, and too little cyclothymia to generalise beyond bipolar I and II.
+PROSPERO-registered, PRISMA-guided review of five databases searched on 16 February 2026, with two independent reviewers; English-language adult bipolar I or II studies relying only on active measures were excluded. Of 23,727 records, 57 studies were included: 60% enrolled 50 or fewer participants (range 6 to 207), 81% monitored for a year or less, 19% sensed only in clinic, and 37% used machine learning. Risk of bias (PROBAST for 23 predictive studies, Newcastle-Ottawa Scale for 34 others) was at least some risk in every predictive study's analysis domain, mostly from small samples and complex models; of the 34 others, 19 were rated high quality and 15 moderate on the Newcastle-Ottawa Scale. The week-ahead depression forecast came from a cohort mixing major depression and bipolar disorder (AUROC about 0.57), and four of the multi-feature classifiers came from one research group using the same wearable and phone setup, so they are not fully independent. The authors also note eight device types with proprietary algorithms, exclusion of unipolar depression, and too little cyclothymia to generalise beyond bipolar I and II.
 ^p42594348-limit
 
 ## Library appraisal

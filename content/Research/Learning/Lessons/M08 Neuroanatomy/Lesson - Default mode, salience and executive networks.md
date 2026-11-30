@@ -26,7 +26,7 @@ tags: [research/lesson, research/module/m08]
 ## Why this matters
 
 These three named networks are what every condition domain in this vault reaches for when discussing
-group-level brain-imaging findings. This closing lesson applies the discipline built across this module - name
+group-level brain-imaging findings. This lesson applies the discipline built across this module - name
 the definition, the sample, the state and the effect size - to all four conditions the vault covers at once,
 so the temptation to average them into "one broken circuit" can be checked directly.
 

@@ -25,7 +25,7 @@ tags: [research/lesson, research/module/m11]
 
 ## Why this matters
 
-EMDR is unusual among trauma therapies because its defining component - eye movements paired with recalling a distressing memory - has been dismantled and tested on its own. This closing lesson uses EMDR to practise two skills the module builds toward: testing whether a component earns its place in a package, and reading a trial's primary outcome before its secondary ones.
+EMDR is unusual among trauma therapies because its defining component - eye movements paired with recalling a distressing memory - has been dismantled and tested on its own. This lesson uses EMDR to practise two skills the module builds toward: testing whether a component earns its place in a package, and reading a trial's primary outcome before its secondary ones.
 
 ## The core model
 

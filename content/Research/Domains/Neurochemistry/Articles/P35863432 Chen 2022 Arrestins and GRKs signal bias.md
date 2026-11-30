@@ -37,13 +37,13 @@ tags: [research/source, research/domain/neurochemistry, research/domain/pharmaco
 
 ## Reported findings (checked abstract)
 
-Agonist-bound GPCRs are engaged by GPCR kinases and arrestins, which drive desensitisation and downregulation and also start signalling cascades distinct from those of heterotrimeric G proteins.
+Agonist-bound GPCRs are engaged by GPCR kinases and arrestins, which drive desensitisation and downregulation and start signalling cascades distinct from those of heterotrimeric G proteins.
 ^p35863432-desens
 
-One route to biased agonism is a ligand that stabilises receptor conformations favouring GRK or arrestin binding over G protein binding, and the review tests the idea by setting G protein complexes beside arrestin and GRK complexes.
+One route to biased agonism is a ligand that stabilises receptor conformations favouring GRK or arrestin binding over G protein binding, and the review tests this by setting G protein complexes beside arrestin and GRK complexes.
 ^p35863432-bias
 
-Arrestin and GRK complexes are conformationally heterogeneous and hard to stabilise for study, so mechanisms of bias are only beginning to emerge; GRKs write phosphorylation patterns on receptor loops and tails that arrestins are thought to read as a barcode.
+Arrestin and GRK complexes are conformationally heterogeneous and hard to stabilise, so mechanisms of bias are only beginning to emerge; GRKs write phosphorylation patterns on receptor loops and tails that arrestins are thought to read as a barcode.
 ^p35863432-barcode
 
 ## Scope as reported

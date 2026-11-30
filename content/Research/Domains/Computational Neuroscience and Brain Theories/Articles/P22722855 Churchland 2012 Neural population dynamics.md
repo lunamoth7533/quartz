@@ -36,10 +36,10 @@ tags: [research/source, research/domain/computational-brain-theories, research/d
 
 ## Reported findings (checked full text)
 
-Condition-averaged motor and premotor cortex activity during reaching shows rotational dynamics: the population state rotates in a consistent direction across reach conditions, and a leading plane carries about 28% of the variance.
+Condition-averaged motor and premotor cortex activity during reaching, viewed in a low-dimensional space, shows rotational dynamics: the population state rotates in a consistent direction across reach conditions, and a leading plane carries about 28% of the variance.
 ^p22722855-population
 
-The rotation follows from the preparatory state. Simulated tuning-based populations and recorded muscle activity did not show consistent rotations, while a rotation-based generator model fitted muscle activity closely.
+The rotation follows from the preparatory state. Simulated tuning-based populations and recorded muscle activity did not show consistent rotations, so single-neuron tuning descriptions did not capture it, while a rotation-based generator model fitted muscle activity closely.
 ^p22722855-trajectory
 
 The authors present this as a descriptive population-level finding; they state that the circuit producing the dynamics (local, recurrent or feedback) is unclear.

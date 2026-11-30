@@ -64,7 +64,7 @@ Off on purpose (installed; one line to turn back on):
 | Plugin                                                            | Why it is off                                                                                             |
 | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | `latex`                                                           | No note uses math. On, every page loads KaTeX's stylesheet and script from cdn.jsdelivr.net.              |
-| `mermaid` (option of `obsidian-flavored-markdown`)                | No note has a mermaid block. On, every page preconnects to cdnjs.cloudflare.com.                          |
+| `mermaid` (option of `obsidian-flavored-markdown`)                | One note has a mermaid block (the flowchart in *How to use this vault*), which the site shows as code. On, every page preconnects to cdnjs.cloudflare.com. |
 | `citations`                                                       | Needs a bibliography file. Without one every build fails.                                                 |
 | `canvas-page`, `bases-page`                                       | Canvas and Base pages come from `research-atlas/page-types.ts`, which adds the site navigation.           |
 | `@quartz-themes/core`                                             | Replaces the Research Atlas palette the graph and charts are checked against.                             |
@@ -132,17 +132,19 @@ Site layer (`research-atlas/`):
   An old slug a page still occupies, or a new slug the build does not emit, is
   skipped with a warning in the build log. Slugs are the lower-case paths pages
   are published under (spaces become hyphens), not the vault's letter case: an
-  entry written as `Research/Learning/...` matches nothing. A test checks the
-  checked-in map against the files in `content/`, so a wrong entry fails
-  `npm test` before a build. When notes are renamed or modules renumbered in
-  the vault, add one entry per page that moved.
+  entry written as `Research/Learning/...` matches nothing. A test checks each
+  checked-in entry against `content/`: the old slug must be lower-case and no
+  longer a page, and the new slug must be a page or a folder listing
+  (`<folder>/index`). It cannot tell whether the target is the right page, or
+  that an entry is missing. When notes are renamed or modules renumbered in the
+  vault, add one entry per page that moved, and one per folder that was renamed.
 
 One core file differs from upstream Quartz: `quartz/components/Head.tsx` only
 preconnects to cdnjs.cloudflare.com when `theme.cdnCaching` is on (it is off
 here, and nothing on this site loads from cdnjs). Keep that line when running
 `npx quartz upgrade`.
 
-`npm test` passes (245 tests). `research-atlas/test/dql.test.ts`,
+`npm test` passes (246 tests). `research-atlas/test/dql.test.ts`,
 `views.test.ts` and `navigation.test.ts` read the live vault: a new query shape
 the site cannot render, a keyed view with no renderer, or a navigation target
 that was refiled fails there before it reaches the site.

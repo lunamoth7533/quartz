@@ -37,13 +37,13 @@ tags: [research/source, research/recent, research/condition/bipolar-i, research/
 
 ## Reported findings (checked full text)
 
-The multi-ancestry meta-analysis (158,036 cases) found 298 genome-wide significant loci, 267 of them new, plus 36 credible genes and one East Asian-specific locus.
+The multi-ancestry meta-analysis (158,036 cases) found 298 genome-wide significant loci (a fourfold increase; 267 new), plus 36 credible genes and one East Asian-specific locus.
 ^p39843750-loci
 
 Common-variant heritability and genetic correlations differed by case ascertainment (clinical, community, self-report) and between types I and II, largely through subtype mix.
 ^p39843750-ascertainment
 
-Enrichment pointed to GABAergic interneurons and medium spiny neurons; genes near fine-mapped variants carried excess ultra-rare damaging variants in exome data.
+Enrichment pointed to GABAergic interneurons and medium spiny neurons; genes near fine-mapped variants carried excess ultra-rare damaging variants in exome data, so common and rare signals converged.
 ^p39843750-cells
 
 A top-quintile polygenic score gave an odds ratio near 7 against the middle quintile (AUC 0.70), which the authors call insufficient for diagnosis.
@@ -51,7 +51,7 @@ A top-quintile polygenic score gave an odds ratio near 7 against the middle quin
 
 ## Scope as reported
 
-Case-control genome-wide association meta-analysis of 79 cohorts: clinical interview, community (records, registries, questionnaires) and self-reported cases. About 82% of effective sample size was European ancestry; East Asian, African American and Latino groups were smaller, and only the East Asian analysis added an ancestry-specific locus. Subtype analyses reused earlier type I and II summary statistics. The authors list limits: no in-sample linkage-disequilibrium estimates for all cohorts (a European reference panel was used), and minimally phenotyped samples that may give lower-specificity signals and include less severely affected people. They also note the self-reported group may hold many type II cases and that outpatient diagnoses may be over-applied. SNP-based heritability (liability scale) ranged from 0.05 to 0.22 across the ascertainment groups.
+Case-control genome-wide association meta-analysis of 79 cohorts: clinical interview, community (records, registries, questionnaires) and self-reported cases. About 82% of effective sample size was European ancestry; East Asian, African American and Latino groups were smaller, and only the East Asian analysis added an ancestry-specific locus. Subtype analyses reused earlier type I and II summary statistics. The authors list limits: no in-sample linkage-disequilibrium estimates for all cohorts (a European reference panel was used), and minimally phenotyped samples that may give lower-specificity signals and include less severely affected people. They also note the self-reported group may hold many type II cases and that outpatient diagnoses may be over-applied. SNP-based heritability (liability scale) ranged from 0.05 to 0.22 across the ascertainment groups. The authors note that bipolar disorder has high heritability (60-80%) while most of its underlying genetic determinants remained unknown before this analysis.
 ^p39843750-limit
 
 ## Library appraisal

@@ -29,10 +29,10 @@ Many autistic people learn, deliberately or automatically, to hide or manage the
 
 ## The core model
 
-Masking or camouflaging covers strategies used to manage or hide autistic features socially, ranging from a deliberate, rehearsed performance to a habitual, almost automatic compensation. The foundational qualitative study analysed accounts from 92 autistic adults and found several motivations, most commonly fitting in and connecting with others, and found that camouflaging blends distinct masking and compensation techniques rather than being one behaviour.
+Masking or camouflaging covers strategies used to manage or hide autistic features socially, ranging from a deliberate, rehearsed performance to a habitual, almost automatic compensation. The foundational qualitative study analysed accounts from 92 autistic adults and found several motivations, including fitting in and connecting with others, and found that camouflaging blends distinct masking and compensation techniques rather than being one behaviour.
 [[P28527095 Hull 2017 Social camouflaging#^p28527095-method|Social camouflaging]] [[P28527095 Hull 2017 Social camouflaging#^p28527095-strategies|Social camouflaging]]
 
-Participants described camouflaging as demanding, linking it to exhaustion and a reduced sense of self - language that treats it as a substantial burden, not a harmless social skill.
+Participants linked camouflaging to exhaustion and a reduced sense of self - language that treats it as a substantial burden, not a harmless social skill.
 [[P28527095 Hull 2017 Social camouflaging#^p28527095-consequence|Social camouflaging]]
 
 This is why camouflaging complicates assessment. Adult guidance expects assessment to be considered when autistic features come with functional difficulties, and a screening score above threshold routes someone to a full, team-based assessment rather than straight to a diagnosis. Because features can be concealed in a clinical setting, that fuller assessment leans on informant history and behaviour across contexts rather than a single observation.

@@ -63,7 +63,7 @@ Working definitions for the vocabulary this vault uses. Each term links to the l
 | Heart rate variability (HRV) | Beat-to-beat variation in heart timing, summarised by time-domain, frequency-domain or non-linear metrics. | [[Lesson - Autonomic regulation]] |
 | LF/HF ratio | A contested frequency-domain ratio sometimes labelled sympathovagal balance; it is sensitive to respiration and other influences. | [[Lesson - Autonomic regulation]] |
 | Circadian rhythm | An approximately daily internal timing system that interacts with sleep pressure and light exposure. | [[Lesson - Sleep architecture and circadian regulation]] |
-| Attention | Selection and prioritisation of information, supported by control processes that hold goals and suppress distraction. | [[Lesson - Executive function]] |
+| Attention | Selection and prioritisation of information, supported by control processes that hold goals and suppress distraction. | [[Lesson - Attention]] |
 | Executive function | Control processes including inhibition, working memory and switching, measured through narrow laboratory proxies. | [[Lesson - Executive function]] |
 | Classical conditioning | Learning in which a neutral cue comes to evoke a response after pairing with a meaningful stimulus. | [[Lesson - Learning and conditioning]] |
 | Operant conditioning | Learning through consequences, where reinforcement increases and punishment decreases a behaviour. | [[Lesson - Learning and conditioning]] |

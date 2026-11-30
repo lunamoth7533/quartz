@@ -47,7 +47,7 @@ The argument is a modelled framework with illustrative simulations, not an empir
 
 ## Scope as reported
 
-A conceptual essay in PLOS Medicine. It derives the positive predictive value of a claimed finding from a two-by-two table and tabulates simulated values for assumed combinations of power, pre-study odds and bias. The inputs (pre-study odds, bias) are assumptions the author calls subjective, and bias is treated as independent of whether a relationship is true. The essay reports no data on how often each combination occurs, and notes that the factors interact and that reverse bias could also occur. It targets claimed findings that reached significance, not null findings.
+A conceptual essay in PLOS Medicine. It derives the positive predictive value of a claimed finding from a two-by-two table and tabulates simulated values for assumed combinations of power, pre-study odds and bias. The inputs (pre-study odds, bias) are assumptions the author calls subjective, and bias is treated as independent of whether a relationship is true. A boxed worked example is hypothetical: a genome-wide scan of 100,000 variants in which about ten are truly associated, where a barely significant hit has a post-study probability of roughly 0.1 per cent, and a lower figure still under bias. The essay reports no data on how often each combination occurs, and notes that the factors interact and that reverse bias could also occur. It targets claimed findings that reached significance, not null findings.
 ^p16060722-limit
 
 ## Used by

@@ -31,7 +31,7 @@ When two people misunderstand each other, it is tempting to locate the problem i
 
 The prediction is precise: if misunderstanding arises between people with different social expectations and styles rather than sitting inside one group, information should transfer more efficiently within a group than across groups, and any difficulty should run in both directions rather than only one. That is what makes the account testable rather than simply a generous re-description - it can fail if cross-group understanding turns out to be lopsided.
 
-Qualitative evidence motivates the idea without settling it. Autistic adults report managing self-presentation and compensating for expectations placed on them, at a cost in effort and self-concept, consistent with the difficulty being relational rather than located entirely in the autistic person.
+Qualitative evidence motivates the idea without settling it. Autistic adults report managing self-presentation and compensating for expectations placed on them, at a cost in exhaustion and self-concept, consistent with the difficulty being relational rather than located entirely in the autistic person.
 [[P28527095 Hull 2017 Social camouflaging#^p28527095-strategies|Social camouflaging]] [[P28527095 Hull 2017 Social camouflaging#^p28527095-consequence|Social camouflaging]]
 
 The sharpest part of the account is a design rule: a study that only measures autistic people against non-autistic norms will find differences by construction, so a fair test needs both directions built in from the start.

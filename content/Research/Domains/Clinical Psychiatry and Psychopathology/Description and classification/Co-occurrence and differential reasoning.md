@@ -81,4 +81,4 @@ How would you reason about a presentation that fits two categories without forci
 ## Detailed lesson
 
 - [[Lesson - Co-occurrence and differential reasoning]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 22 - Transdiagnostic Synthesis and Cross-Condition Mechanisms|Transdiagnostic Synthesis and Cross-Condition Mechanisms]]

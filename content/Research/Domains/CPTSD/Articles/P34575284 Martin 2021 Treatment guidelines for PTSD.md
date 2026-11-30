@@ -40,10 +40,10 @@ tags: [research/source, research/domain/cptsd, research/condition/cptsd]
 Fourteen guidelines (2004-2020) were found; only five were under five years old. The abstract says three scored highly on every AGREE II domain, while the discussion lists five above 50% on all domains and two not recommended.
 ^p34575284-guidelines
 
-All fourteen named cognitive behavioural therapy first-line; all but one (a nightmare-specific guideline) named an SSRI first-line drug; five put drugs second to psychotherapy.
+Most counted both psychological and drug therapies as first-line; all fourteen named cognitive behavioural therapy first-line; all but one (a nightmare-specific guideline) named an SSRI first-line drug; five put drugs second to psychotherapy.
 ^p34575284-firstline
 
-Eight guidelines did not cover nightmare treatment; the six that did all mentioned prazosin, with strength varying from none to first-line.
+Recommendations for core PTSD symptoms differed little. Eight guidelines did not cover nightmare treatment; the six that did all mentioned prazosin, with strength varying from none to first-line.
 ^p34575284-nightmares
 
 ## Scope as reported

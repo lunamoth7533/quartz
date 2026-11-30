@@ -36,13 +36,13 @@ tags: [research/source, research/domain/computational-brain-theories, research/d
 
 ## Reported findings (checked full text)
 
-Model-based analysis of behaviour means fitting candidate models and comparing them, but parameters should only be interpreted after a recovery check on simulated data with known values.
+Model-based analysis means fitting and comparing candidate models; interpret parameters only after a recovery check on simulated data with known values.
 ^p31769410-fitting
 
-The paper recommends penalising or cross-validating model comparison to avoid overfitting, checking model recovery with a confusion matrix, and reporting how many participants each model fits best.
+Compare models with a penalty or cross-validation against overfitting, check model recovery with a confusion matrix, and report how many participants each model fits best, with the inversion matrix showing confidence in the winner.
 ^p31769410-validation
 
-A best-fitting model is only the best of those considered, and even successful recovery is a best case, so a good fit does not show the hypothesised mechanism is the true one; the winning model must also reproduce the data's key patterns when simulated.
+Models can be hard to tell apart, and the best-fitting model is only the best of those considered, so a good fit does not show the hypothesised mechanism is true; the winner must also reproduce key data patterns when simulated.
 ^p31769410-identifiability
 
 ## Scope as reported

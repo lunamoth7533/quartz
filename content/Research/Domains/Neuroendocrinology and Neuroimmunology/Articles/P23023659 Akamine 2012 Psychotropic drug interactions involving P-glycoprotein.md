@@ -43,7 +43,7 @@ P-glycoprotein (MDR1, ABCB1) sits in the luminal membrane of the small intestine
 Its transport is saturable and can be inhibited or induced, which can change the pharmacokinetics, efficacy or safety of substrates, and many psychotropic P-gp substrates are also CYP3A4 substrates.
 ^p23023659-modulation
 
-Variation in the ABCB1 gene has attracted interest as a predictor of pharmacokinetics or treatment outcome for antidepressants and antipsychotics, and the authors state that information on P-gp-related psychotropic interactions is still insufficient.
+ABCB1 variation has attracted interest as a predictor of pharmacokinetics or treatment outcome for antidepressants and antipsychotics, and the authors state that information on P-gp-related psychotropic interactions is still insufficient.
 ^p23023659-abcb1
 
 ## Scope as reported

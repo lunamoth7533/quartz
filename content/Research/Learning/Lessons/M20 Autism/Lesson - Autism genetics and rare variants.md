@@ -108,4 +108,4 @@ supports interpreting a personal genetic result, and this vault gives no genetic
 ## Next steps
 
 - Continue to [[Lesson - Autism support and services]].
-- Re-read [[Polygenic scores - methods, prediction and limits]] in Module 03 for the method framing.
+- Re-read [[Polygenic scores - methods, prediction and limits]] in Module 05 for the method framing.

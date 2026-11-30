@@ -27,7 +27,7 @@ Neurochemistry covers how signals are transmitted, how the same molecule perform
 1. Explain the synaptic signalling model and where drugs or disease could act on it.
 2. Describe at least two transmitters with different jobs in different circuits.
 3. Explain excitation and inhibition as a balance at the integration point rather than a global quantity.
-4. Describe the HPA axis, the fast sympathetic response and what cortisol does and does not measure.
+4. Describe the fast sympathetic response to a stressor and say what a slower hormonal axis adds; the HPA axis and what cortisol does and does not measure are taught in [[Module 09 - Neuroendocrinology and Neuroimmunology|Neuroendocrinology and Neuroimmunology]].
 5. Explain why a single autonomic measurement cannot be read as stress or as one branch's activity.
 
 ## Lesson sequence
@@ -91,7 +91,7 @@ Neurochemistry covers how signals are transmitted, how the same molecule perform
 ## Common confusions
 
 - Transmitter names are not moods; the same molecule does different jobs in different circuits.
-- Cortisol is not a synonym for stress.
+- Cortisol is not a synonym for stress; the HPA axis itself is taught in [[Module 09 - Neuroendocrinology and Neuroimmunology|Neuroendocrinology and Neuroimmunology]].
 - A heart-rate-variability ratio is not a direct measure of autonomic balance.
 
 ## Module assessment

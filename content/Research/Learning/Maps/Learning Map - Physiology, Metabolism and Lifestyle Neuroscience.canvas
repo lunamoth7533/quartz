@@ -1,6 +1,6 @@
 {
 	"nodes":[
-		{"id":"frame","type":"group","x":-260,"y":-80,"width":2960,"height":2270,"color":"5","label":"Module 10 - Physiology, Metabolism and Lifestyle Neuroscience"},
+		{"id":"frame","type":"group","x":-260,"y":-80,"width":2960,"height":2990,"color":"5","label":"Module 10 - Physiology, Metabolism and Lifestyle Neuroscience"},
 		{"id":"module-guide","type":"file","x":0,"y":349,"width":460,"height":200,"file":"Research/Learning/Modules/Module 10 - Physiology, Metabolism and Lifestyle Neuroscience.md"},
 		{"id":"legend","type":"text","x":0,"y":0,"width":460,"height":292,"color":"5","text":"### Legend\n\nCyan: curriculum hierarchy (module guide to lesson).\nBlue: lesson to atomic topic.\nGreen: topic grounds in a source record (each green edge reads \"grounded by\").\nOrange: uncertainty and limits.\nPurple: hypotheses and open questions.\n\nAn edge records a relationship in this library; it is never a causal claim."},
 		{"id":"lesson-0","type":"file","x":760,"y":0,"width":420,"height":200,"file":"Research/Learning/Lessons/M10 Physiology and Metabolism/Lesson - Cellular bioenergetics and mitochondrial function.md"},
@@ -15,6 +15,10 @@
 		{"id":"topic-4","type":"file","x":1480,"y":1040,"width":420,"height":200,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Body systems and lifestyle/Respiratory physiology, carbon dioxide sensitivity and autonomic coupling.md"},
 		{"id":"lesson-5","type":"file","x":760,"y":1300,"width":420,"height":200,"file":"Research/Learning/Lessons/M10 Physiology and Metabolism/Lesson - Pain neuroscience and central sensitisation.md"},
 		{"id":"topic-5","type":"file","x":1480,"y":1300,"width":420,"height":200,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Body systems and lifestyle/Pain neuroscience and central sensitisation.md"},
+		{"id":"lesson-6","type":"file","x":760,"y":1560,"width":420,"height":200,"file":"Research/Learning/Lessons/M10 Physiology and Metabolism/Lesson - Glymphatic clearance and sleep physiology.md"},
+		{"id":"topic-6","type":"file","x":1480,"y":1560,"width":420,"height":200,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Body systems and lifestyle/Glymphatic clearance and sleep physiology.md"},
+		{"id":"lesson-7","type":"file","x":760,"y":1820,"width":420,"height":200,"file":"Research/Learning/Lessons/M10 Physiology and Metabolism/Lesson - Caffeine, alcohol and nicotine as everyday exposures.md"},
+		{"id":"topic-7","type":"file","x":1480,"y":1820,"width":420,"height":200,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Body systems and lifestyle/Caffeine, alcohol and nicotine as everyday exposures.md"},
 		{"id":"source-F171","type":"file","x":2200,"y":0,"width":420,"height":130,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Pages/F171 OpenStax Energy in living systems.md"},
 		{"id":"source-F172","type":"file","x":2200,"y":180,"width":420,"height":130,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Pages/F172 OpenStax Glycolysis.md"},
 		{"id":"source-P32034911","type":"file","x":2200,"y":360,"width":420,"height":130,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Articles/P32034911 Morris 2020 Induced ketosis in neuroprogressive disorders.md"},
@@ -27,9 +31,13 @@
 		{"id":"source-P35777519","type":"file","x":2200,"y":1620,"width":420,"height":130,"file":"Research/Domains/Neuroendocrinology and Neuroimmunology/Articles/P35777519 Taylor 2022 Vertebrate cardiorespiratory control and polyvagal theory.md"},
 		{"id":"source-F111","type":"file","x":2200,"y":1800,"width":420,"height":130,"file":"Research/Domains/Neurology/Pages/F111 Neuroscience Online pain principles.md"},
 		{"id":"source-P39560415","type":"file","x":2200,"y":1980,"width":420,"height":130,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Articles/P39560415 Kosek 2024 Concept of nociplastic pain.md"},
+		{"id":"source-P33949874","type":"file","x":2200,"y":2160,"width":420,"height":130,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Articles/P33949874 Rasmussen 2022 Fluid transport in the brain.md"},
+		{"id":"source-P38741022","type":"file","x":2200,"y":2340,"width":420,"height":130,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Articles/P38741022 Miao 2024 Brain clearance reduced in sleep and anaesthesia.md"},
+		{"id":"source-P36870101","type":"file","x":2200,"y":2520,"width":420,"height":130,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Articles/P36870101 Gardiner 2023 Caffeine and subsequent sleep.md"},
+		{"id":"source-P39631226","type":"file","x":2200,"y":2700,"width":420,"height":130,"file":"Research/Domains/Physiology, Metabolism and Lifestyle Neuroscience/Articles/P39631226 Gardiner 2025 Alcohol and subsequent sleep.md"},
 		{"id":"uncertainty","type":"text","x":0,"y":609,"width":460,"height":306,"color":"2","text":"### Uncertainty\n\n- A mechanism demonstrated in cells or mice is not a human function: the glymphatic pump\n- A cohort association or a pooled effect from nonclinical, unblinded or short trials is not a treatment effect: diet, vitamin D\n- An acute experimental effect is not a habitual one, and a comparison group can manufacture a benefit, as the abstainer-bias reanalysis of alcohol and mortality shows"},
 		{"id":"hypothesis","type":"text","x":0,"y":975,"width":460,"height":282,"color":"6","text":"### Open questions\n\n- No source here measures ATP turnover in identified human neurons, so cell-type allocation of the budget remains modelled\n- Direction of effect: whether insulin resistance contributes to episodes, results from them, or both reflect shared drivers is not established\n- Which element of a dietary programme matters (food change, contact, structure) is not identified"},
-		{"id":"evidence-basis","type":"text","x":0,"y":1317,"width":460,"height":378,"color":"4","text":"### Evidence basis\n\nF171: public-page, educational_checked\nF172: public-page, educational_checked\nP32034911: abstract-only, abstract_checked\nP26407790: abstract-only, abstract_checked\nP40158860: abstract-only, abstract_checked\nP30254236: abstract-only, abstract_checked\nP40157803: abstract-only, abstract_checked\nP25455510: abstract-only, abstract_checked\nP26335642: abstract-only, abstract_checked\nP35777519: abstract-only, abstract_checked\nF111: public-page, educational_checked\nP39560415: abstract-only, abstract_checked"}
+		{"id":"evidence-basis","type":"text","x":0,"y":1317,"width":460,"height":474,"color":"4","text":"### Evidence basis\n\nF171: public-page, educational_checked\nF172: public-page, educational_checked\nP32034911: abstract-only, abstract_checked\nP26407790: abstract-only, abstract_checked\nP40158860: abstract-only, abstract_checked\nP30254236: abstract-only, abstract_checked\nP40157803: abstract-only, abstract_checked\nP25455510: abstract-only, abstract_checked\nP26335642: abstract-only, abstract_checked\nP35777519: abstract-only, abstract_checked\nF111: public-page, educational_checked\nP39560415: abstract-only, abstract_checked\nP33949874: abstract-only, abstract_checked\nP38741022: abstract-only, abstract_checked\nP36870101: abstract-only, abstract_checked\nP39631226: abstract-only, abstract_checked"}
 	],
 	"edges":[
 		{"id":"edge-guide-0","fromNode":"module-guide","fromSide":"right","toNode":"lesson-0","toSide":"left","label":"teaches","color":"5"},
@@ -56,6 +64,14 @@
 		{"id":"edge-topic-5","fromNode":"lesson-5","fromSide":"right","toNode":"topic-5","toSide":"left","label":"expands","color":"6"},
 		{"id":"edge-src-5-F111","fromNode":"topic-5","fromSide":"right","toNode":"source-F111","toSide":"left","color":"4"},
 		{"id":"edge-src-5-P39560415","fromNode":"topic-5","fromSide":"right","toNode":"source-P39560415","toSide":"left","color":"4"},
+		{"id":"edge-guide-6","fromNode":"module-guide","fromSide":"right","toNode":"lesson-6","toSide":"left","label":"teaches","color":"5"},
+		{"id":"edge-topic-6","fromNode":"lesson-6","fromSide":"right","toNode":"topic-6","toSide":"left","label":"expands","color":"6"},
+		{"id":"edge-src-6-P33949874","fromNode":"topic-6","fromSide":"right","toNode":"source-P33949874","toSide":"left","color":"4"},
+		{"id":"edge-src-6-P38741022","fromNode":"topic-6","fromSide":"right","toNode":"source-P38741022","toSide":"left","color":"4"},
+		{"id":"edge-guide-7","fromNode":"module-guide","fromSide":"right","toNode":"lesson-7","toSide":"left","label":"teaches","color":"5"},
+		{"id":"edge-topic-7","fromNode":"lesson-7","fromSide":"right","toNode":"topic-7","toSide":"left","label":"expands","color":"6"},
+		{"id":"edge-src-7-P36870101","fromNode":"topic-7","fromSide":"right","toNode":"source-P36870101","toSide":"left","color":"4"},
+		{"id":"edge-src-7-P39631226","fromNode":"topic-7","fromSide":"right","toNode":"source-P39631226","toSide":"left","color":"4"},
 		{"id":"edge-uncertainty","fromNode":"module-guide","fromSide":"left","toNode":"uncertainty","toSide":"left","label":"limits","color":"2"},
 		{"id":"edge-hypothesis","fromNode":"module-guide","fromSide":"left","toNode":"hypothesis","toSide":"left","label":"open question","color":"6"},
 		{"id":"edge-basis","fromNode":"module-guide","fromSide":"left","toNode":"evidence-basis","toSide":"left","label":"evidence level","color":"4"}

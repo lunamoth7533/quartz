@@ -37,7 +37,7 @@ tags: [research/source, research/domain/learning-science, research/domain/psycho
 
 ## Reported findings (checked abstract)
 
-In the theory's model of cognitive architecture, working memory has little capacity while long-term memory is unlimited, and learning means building schemas there and making them automatic.
+In the theory's cognitive architecture, working memory has little capacity while long-term memory is unlimited, and learning means building schemas there and making them automatic.
 ^p20078759-arch
 
 It separates intrinsic load (set by task complexity and the learner's expertise), extraneous load (from superfluous processes) and germane load (from processes that deal with intrinsic load).
@@ -46,7 +46,7 @@ It separates intrinsic load (set by task complexity and the learner's expertise)
 Fifteen design guidelines are discussed; worked examples, completion tasks, goal-free tasks, integrated information sources, multiple modalities and reduced redundancy are offered as ways to lower extraneous load.
 ^p20078759-guidelines
 
-Guidelines suited to novices differ from those for more experienced learners, which the authors link to the expertise reversal effect.
+Guidelines for novices differ from those for experienced learners, which the authors link to the expertise reversal effect.
 ^p20078759-reversal
 
 ## Scope as reported

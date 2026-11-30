@@ -40,7 +40,7 @@ tags: [research/source, research/recent, research/domain/adhd, research/domain/p
 In the short term in children and adolescents, alpha-2 agonists, amphetamines, atomoxetine, methylphenidate and viloxazine reduced symptoms with medium to large effects at moderate or high certainty; methylphenidate's benefit held across raters, while amphetamines were less well tolerated than placebo.
 ^p41297970-children
 
-In adults, atomoxetine, methylphenidate and cognitive behavioural therapy had at least moderate-certainty evidence of medium-sized benefit, and the two drugs were less well tolerated than placebo.
+In adults, atomoxetine, methylphenidate and cognitive behavioural therapy had at least moderate-certainty evidence of medium-sized symptom benefit, and the two drugs were less well tolerated than placebo.
 ^p41297970-adults
 
 At 26 to 52 weeks no intervention had moderate or high certainty evidence.
@@ -48,7 +48,7 @@ At 26 to 52 weeks no intervention had moderate or high certainty evidence.
 
 ## Scope as reported
 
-Preregistered umbrella review: six databases searched to January 2025 for meta-analyses of randomised trials in people with a diagnosed ADHD, results shown separately for preschoolers, children and adolescents, and adults. It re-estimated 221 meta-analyses (31 interventions, 24 outcomes) against passive controls; 59% were rated high quality on AMSTAR-2, 34% low or critically low. Certainty used an algorithmic GRADE, with high risk of bias judged on randomisation, outcome measurement and outcome selection. Authors name limits: group-level findings only, no stratification by sex or age at diagnosis, residual inconsistency between overlapping meta-analyses, and few behavioural-intervention meta-analyses. Funding and conflict statements are not in the retrieved text.
+Preregistered umbrella review: six databases searched to January 2025 for meta-analyses of randomised trials in people with a diagnosed ADHD, results shown separately for preschoolers, children and adolescents, and adults. Symptom outcomes were analysed by rater (clinician, parent, teacher or self) and at 12, 26 and 52 weeks. It re-estimated 221 meta-analyses (31 interventions, 24 outcomes) against passive controls; 59% were rated high quality on AMSTAR-2, 34% low or critically low. Certainty used an algorithmic GRADE, with high risk of bias judged on randomisation, outcome measurement and outcome selection. Authors name limits: group-level findings only, no stratification by sex or age at diagnosis, residual inconsistency between overlapping meta-analyses, and few behavioural-intervention meta-analyses. Funding and conflict statements are not in the retrieved text.
 ^p41297970-limit
 
 ## Library appraisal

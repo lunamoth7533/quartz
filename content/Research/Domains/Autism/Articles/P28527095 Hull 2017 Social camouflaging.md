@@ -39,7 +39,7 @@ tags: [research/source, research/domain/autism, research/domain/clinical-psychia
 Thematic analysis of 92 diagnosed autistic adults' survey answers gave seven themes in three stages: motivations, camouflaging, consequences.
 ^p28527095-method
 
-Motivations were assimilation and wanting to know and be known; camouflaging combined masking and compensation; 86 of 92 reported ever camouflaging.
+Motivations were assimilation (fitting in) and wanting to know and be known (connecting with others); camouflaging combined masking and compensation; 86 of 92 reported ever camouflaging.
 ^p28527095-strategies
 
 The vast majority described some unwanted consequence, including exhaustion, anxiety and feeling not their true self; some also described reaching work goals.
@@ -47,7 +47,7 @@ The vast majority described some unwanted consequence, including exhaustion, anx
 
 ## Scope as reported
 
-Online questionnaire (23 closed, 20 open questions) completed by 92 adults aged 18-79 (55 female, 30 male, 7 other gender), recruited from a research database and social media; diagnoses were self-reported as clinician-made and not independently verified (three self-diagnosed people excluded). Analysis was inductive thematic analysis with an independent audit of codes and member checking by six participants. The authors list limits: self-selected sample with many women diagnosed late, intellectual ability not measured and written-English responders only, no non-autistic comparison group, no tested gender differences, and no assessment of how successful camouflaging was. It documents what participants describe and does not establish prevalence or clinical causality.
+Online questionnaire (23 closed, 20 open questions) completed by 92 adults aged 18-79 (55 female, 30 male, 7 other gender), recruited from a research database and social media; diagnoses were self-reported as clinician-made and not independently verified (three self-diagnosed people excluded). Analysis was inductive thematic analysis with an independent audit of codes and member checking by six participants. The authors list limits: self-selected sample with many women diagnosed late, intellectual ability not measured and written-English responders only, no non-autistic comparison group, no tested gender differences, and no assessment of how successful camouflaging was. The theme-count table shows each theme raised by 31 to 49 of the 92 respondents (for example 44 for the 'I fall to pieces' consequence theme), so the statement that the vast majority reported unwanted consequences is the authors' summary across themes, not a single count; 15 respondents (9 male, 6 female) described relief or satisfaction after camouflaging. It documents what participants describe and does not establish prevalence or clinical causality.
 ^p28527095-limit
 
 ## Library appraisal

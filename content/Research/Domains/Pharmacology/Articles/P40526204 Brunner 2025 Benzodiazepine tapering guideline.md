@@ -40,10 +40,10 @@ tags: [research/source, research/recent, research/domain/pharmacology]
 The guideline asks clinicians to reassess the risks and benefits of continued benzodiazepine use regularly, ideally at least every three months, and to plan any taper with patients through shared decision-making (consensus statements).
 ^p40526204-review
 
-It advises against abrupt discontinuation in people likely to be physically dependent (low-certainty evidence, strong recommendation) and calls for tapers tailored and adjusted to each person's response (consensus).
+It advises against stopping abruptly where physical dependence is likely and withdrawal is a risk (low-certainty evidence, strong recommendation) and calls for tapers tailored and adjusted to each person's response (consensus).
 ^p40526204-abrupt
 
-It recommends offering behavioural interventions such as cognitive behavioural therapy alongside tapering (low-certainty evidence, strong recommendation).
+It recommends offering adjunctive psychosocial interventions such as cognitive behavioural therapy alongside tapering (low-certainty evidence, strong recommendation).
 ^p40526204-support
 
 Its systematic review found no trials comparing tapering strategies; most recommendations are consensus-based and three rest on low-certainty evidence.
@@ -51,7 +51,7 @@ Its systematic review found no trials comparing tapering strategies; most recomm
 
 ## Scope as reported
 
-Joint guideline from ten professional societies, overseen by the American Society of Addiction Medicine, with FDA input on content that did not dictate it and a panel of people with lived experience of tapering. Method: systematic review (57 articles), modified GRADE where evidence allowed, a modified Delphi process for consensus statements, and public comment in June 2024. It covers adults taking benzodiazepines regularly and at risk of physical dependence, once risks outweigh benefits; it excludes use under two weeks, irregular use, Z-drugs, barbiturates, children and palliative care. The authors state that evidence on tapering is scarce and that further research is urgently needed. Conflict-of-interest disclosures sit in supplementary material that was not read. This library reproduces none of its schedules.
+Joint guideline from ten professional societies, overseen by the American Society of Addiction Medicine, with FDA input on content that did not dictate it and a panel of people with lived experience of tapering. Method: systematic review (57 articles), modified GRADE where evidence allowed, a modified Delphi process for consensus statements, and public comment in June 2024. It covers adults taking benzodiazepines regularly and at risk of physical dependence, once risks outweigh benefits; it excludes use under two weeks, irregular use, Z-drugs, barbiturates, children and palliative care. The review found no direct evidence comparing tapering strategies; the only trials it describes are two small ones (70 participants, unclear risk of bias, tapers of 7 to 8 days) that compared tapering with abrupt stopping, and the guideline's recommendation tables mark each statement as consensus or low certainty. The authors state that evidence on tapering is scarce and that further research is urgently needed. Conflict-of-interest disclosures sit in supplementary material that was not read. This library reproduces none of its schedules.
 ^p40526204-limit
 
 ## Library appraisal

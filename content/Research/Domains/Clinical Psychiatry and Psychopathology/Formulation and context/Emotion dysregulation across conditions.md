@@ -72,4 +72,4 @@ The strongest comparative evidence is one meta-analysis that could pool only the
 ## Detailed lesson
 
 - [[Lesson - Emotion dysregulation across conditions]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]]
+- Module: [[Module 22 - Transdiagnostic Synthesis and Cross-Condition Mechanisms|Transdiagnostic Synthesis and Cross-Condition Mechanisms]]

@@ -37,16 +37,16 @@ tags: [research/source, research/domain/cptsd, research/domain/psychology, resea
 
 ## Reported findings (checked abstract)
 
-Against usual care, CBT, exposure on its own and EMDR all reduced PTSD symptoms, with effects from g = -0.90 for CBT (k = 27, moderate quality) to g = -1.26 for EMDR (k = 4, low quality).
+Against usual care, CBT, exposure alone and EMDR all reduced PTSD symptoms, with effects from g = -0.90 for CBT (k = 27, moderate quality) to g = -1.26 for EMDR (k = 4, low quality).
 ^p30857567-ptsd
 
-CBT and exposure alone each showed moderate-large or large effects on negative self-concept, and all three showed moderate or moderate-large effects on disturbed relationships; few trials reported affect dysregulation.
+CBT and exposure alone each showed moderate-large or large effects on negative self-concept, all three showed moderate or moderate-large effects on disturbed relationships; few reported affect dysregulation.
 ^p30857567-dso
 
 Benefits were smaller against non-specific comparators such as befriending, and in meta-regression childhood-onset trauma went with poorer outcome.
 ^p30857567-moderators
 
-The authors call for research on flexible choice, ordering and delivery of interventions according to clinical need and preference.
+The authors call for research on flexible choice, ordering and delivery of interventions by clinical need and preference.
 ^p30857567-conclusion
 
 ## Scope as reported

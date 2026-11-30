@@ -14,7 +14,7 @@ This library is built to be learned from, not just stored. Ideas live in **conce
 
 ```mermaid
 flowchart LR
-  H[Home] --> M[15 domain maps]
+  H[Home] --> M[23 domain maps]
   M --> C[Concept notes]
   C <-->|explained connections| C
   C --> S[Source notes]

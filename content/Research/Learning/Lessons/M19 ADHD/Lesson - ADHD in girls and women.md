@@ -115,5 +115,5 @@ association.
 ## Next steps
 
 - Continue to [[Lesson - Cognitive models of ADHD]].
-- See also [[Trauma and PTSD in autistic and ADHD people]] in Module 21, where the adult female excess in
+- See also [[Trauma and PTSD in autistic and ADHD people]] in Module 22, where the adult female excess in
   diagnosed ADHD-PTSD comorbidity is weighed against exposure, recognition and referral.

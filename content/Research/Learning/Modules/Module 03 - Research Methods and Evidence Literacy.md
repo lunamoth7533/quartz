@@ -28,7 +28,7 @@ Research literacy is the module that makes the other nine readable. It teaches h
 2. Read an effect together with its uncertainty, its absolute and relative forms, and the population it came from.
 3. Judge a measurement by its validity, reliability and rater rather than by its familiarity.
 4. Explain why a systematic review inherits the biases of its studies and adds its own choices.
-5. Describe how genetic inference moves from heritability to polygenic scores without becoming personal prediction.
+5. Explain why a group-level association does not become a prediction about one person; the genetic case, from heritability to polygenic scores, is taught in [[Module 05 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]].
 
 ## Lesson sequence
 

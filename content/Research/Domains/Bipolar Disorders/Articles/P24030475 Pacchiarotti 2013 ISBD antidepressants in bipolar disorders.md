@@ -37,10 +37,10 @@ tags: [research/source, research/domain/bipolar-disorders, research/condition/bi
 
 ## Reported findings (checked full text)
 
-Antidepressants are in common use for bipolar disorder on thin, inconsistent evidence: trials did not support monotherapy, and adding paroxetine or bupropion to mood stabilisers gave no benefit in the largest adjunctive trial. Long-term preventive value was poorly studied.
+Antidepressants are widely used in bipolar disorder on thin, inconsistent evidence: trials did not support monotherapy, and the largest adjunctive trial found no benefit from adding paroxetine or bupropion to mood stabilisers. Long-term prevention was poorly studied, and evidence for adding them to mood stabilisers was insufficient.
 ^p24030475-evidence
 
-Tricyclics, tetracyclics and venlafaxine seemed to carry the greatest switch risk; most modern antidepressants somewhat less, on evidence graded C.
+Switching into hypomania, mania or mixed states was a major concern. Tricyclics, tetracyclics and SNRIs (venlafaxine especially) seemed riskiest; SSRIs, bupropion and most modern antidepressants somewhat less, on evidence graded C.
 ^p24030475-switch
 
 Mood elevation looked more frequent and severe in bipolar I than II; for bipolar I the panel held that antidepressants belong alongside a mood stabiliser.
@@ -48,7 +48,7 @@ Mood elevation looked more frequent and severe in bipolar I than II; for bipolar
 
 ## Scope as reported
 
-Task force chosen by citation record on the topic (76% of those invited agreed), working from a PubMed review of human studies rated with the Jadad scale and Australian NHMRC evidence grades A to D. Twelve of 25 Delphi items reached 80% agreement over three anonymous rounds. Evidence on both benefit and risk was described as remarkably limited and often methodologically weak, so no firm evidence-based recommendations were possible and antidepressants were neither condemned nor endorsed. Switch attribution is hard because spontaneous mood elevation is common, and rapid-cycling patients were often excluded from trials. Non-antidepressant options (lithium, lamotrigine, olanzapine, quetiapine, lurasidone) were to be considered first. Funding came solely from the Spanish government.
+Task force chosen by citation record on the topic (76% of those invited agreed), working from a PubMed review of human studies rated with the Jadad scale and Australian NHMRC evidence grades A to D. Twelve of 25 Delphi items reached 80% agreement over three anonymous rounds. Evidence on both benefit and risk was described as remarkably limited and often methodologically weak, so no firm evidence-based recommendations were possible and antidepressants were neither condemned nor endorsed, though the panel acknowledged that individual patients may benefit. Switch attribution is hard because spontaneous mood elevation is common, and rapid-cycling patients were often excluded from trials. Non-antidepressant options (lithium, lamotrigine, olanzapine, quetiapine, lurasidone) were to be considered first. Funding came solely from the Spanish government.
 ^p24030475-limit
 
 ## Library appraisal

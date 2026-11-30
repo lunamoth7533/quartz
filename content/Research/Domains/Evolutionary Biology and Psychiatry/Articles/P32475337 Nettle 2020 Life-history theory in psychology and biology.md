@@ -37,13 +37,13 @@ tags: [research/source, research/domain/evolutionary-biology, research/domain/ps
 
 ## Reported findings (checked abstract)
 
-The authors argue that life-history theory as used in psychology and as used in evolutionary biology are different research programmes that are not well integrated.
+The authors argue that life-history theory as used in psychology and in evolutionary biology are different research programmes, not well integrated.
 ^p32475337-two
 
 The biological core is ultimate explanation by explicit mathematical modelling of how selection drives divergence under different demographies and ecologies. The psychological core is measuring how psychological traits covary across individuals, the proximate goals they serve and their relation to childhood experience.
 ^p32475337-cores
 
-Some links between the two are described as false friends: elements marginal in one are central in the other, and nuance is lost when principles are transferred. The authors see room for closer integration through modelling and empirical work.
+Some links are described as false friends: elements marginal in one are central in the other, and nuance is lost when principles are transferred. They see room for closer integration through modelling and empirical work.
 ^p32475337-falsefriends
 
 ## Scope as reported

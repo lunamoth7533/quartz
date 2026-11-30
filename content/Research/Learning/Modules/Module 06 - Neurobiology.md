@@ -28,7 +28,7 @@ Neurobiology supplies the physical vocabulary for everything else: how cells hol
 2. Explain how ion gradients produce a resting potential and how a threshold produces an all-or-none spike.
 3. Distinguish short-term transmission from long-term plasticity, including LTP, LTD and metaplasticity.
 4. Describe brain organisation in terms of networks and hubs rather than single structures.
-5. Explain what heritability and polygenic findings do and do not license.
+5. Describe how glial cells, blood supply and energy metabolism support and constrain neuronal signalling.
 
 ## Lesson sequence
 
@@ -94,7 +94,7 @@ Neurobiology supplies the physical vocabulary for everything else: how cells hol
 
 - An all-or-none spike does not mean all-or-none signalling; graded potentials and release rates carry information.
 - A thinner cortex or a bigger structure is not automatically 'less' or 'more' function.
-- Heritability is a population statistic, not a personal proportion.
+- A blood-flow signal is not neural firing: it reflects oxygen use and supply, which several cell types and states can change.
 
 ## Module assessment
 
@@ -108,9 +108,9 @@ Answer from memory first; the parent lesson holds the supporting detail.
    - *Working answer.* The preparation is reduced and often non-human; it constrains mechanism but does not show what any person learned, and human proxy measures still need to demonstrate the defining features.
    - *Answer sources.* [[P21779718 Bliss 2011 Long-term potentiation and depression#^p21779718-translation|Long-term potentiation and long-term depression]]
 
-3. State one claim that heritability data can support and one it cannot.
-   - *Working answer.* It can support statements about how much variation in a studied population is associated with genetic differences; it cannot say how much of one person's trait is genetic.
-   - *Answer sources.* [[P28686856 Visscher 2017 10 years of GWAS discovery#^p28686856-heritability|10 Years of GWAS Discovery]]
+3. Give two reasons a BOLD difference between groups need not mean a difference in neural firing.
+   - *Working answer.* The signal integrates oxygen use and blood supply, and several cell types and states such as arousal, ageing or disease can alter either, so it can differ while firing does not.
+   - *Answer sources.* [[P33190598 Howarth 2021 Cell types shaping the BOLD response#^p33190598-celltypes|Howarth 2021]]
 
 ## Source boundaries
 

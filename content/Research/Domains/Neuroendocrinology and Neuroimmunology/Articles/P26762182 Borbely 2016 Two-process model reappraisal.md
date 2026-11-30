@@ -37,13 +37,13 @@ tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, rese
 
 ## Reported findings (checked abstract)
 
-The model holds that a homeostatic Process S, which builds with waking, interacts with a Process C governed by the circadian pacemaker, and simulations based on it reproduce when sleep occurs and how deep it is across varied experimental protocols.
+The model holds that a homeostatic Process S, which builds with waking, interacts with Process C, governed by the circadian pacemaker, and simulations reproduce when sleep occurs and its depth across varied protocols.
 ^p26762182-model
 
-Recordings from the suprachiasmatic nuclei suggest the two processes interact continuously rather than running in parallel, and oscillators tied to energy metabolism outside the nuclei can drift away from the central rhythm.
+Suprachiasmatic nuclei recordings suggest the two processes interact continuously rather than running in parallel, and oscillators tied to energy metabolism outside the nuclei can drift from the central rhythm.
 ^p26762182-interaction
 
-The authors note that a Process S deficiency was once proposed to explain depressive sleep changes and the antidepressant effect of sleep deprivation, and that the model informed non-drug treatments that manipulate circadian phase, sleep and light.
+They note that a Process S deficiency was once proposed to explain depressive sleep changes and the antidepressant effect of sleep deprivation, and that the model informed non-drug treatments manipulating circadian phase, sleep and light.
 ^p26762182-psychiatry
 
 ## Scope as reported

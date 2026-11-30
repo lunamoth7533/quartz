@@ -37,10 +37,10 @@ tags: [research/source, research/domain/psychology]
 
 ## Reported findings (checked abstract)
 
-Executive functions are described as higher-level processes, often tied to the frontal lobes, that steer lower-level processing towards goals; the abilities named include response inhibition, interference control, updating of working memory and set shifting.
+Executive functions are described as higher-level processes, often tied to the frontal lobes, that steer lower-level processing towards goals; named abilities include response inhibition, interference control, updating of working memory and set shifting.
 ^p27251123-definition
 
-Measured as latent variables, the commonly studied executive functions correlate strongly yet remain separable across ages and populations - the pattern the authors call unity and diversity - and they are not equivalent to general intelligence.
+Measured as latent variables, the commonly studied executive functions correlate strongly yet remain separable across ages and populations - the authors' unity and diversity - and are not equivalent to general intelligence.
 ^p27251123-unity
 
 At the latent level the functions are highly heritable and appear highly polygenic, and they engage both shared and function-specific brain regions, with individual differences tied to neural activation, volume and connectivity.

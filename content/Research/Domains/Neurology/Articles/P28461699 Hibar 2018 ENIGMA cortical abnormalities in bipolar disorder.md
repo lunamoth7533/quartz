@@ -51,7 +51,7 @@ Bipolar I and II adults did not differ in thickness or surface area.
 
 ## Scope as reported
 
-Cross-sectional pooled MRI analysis from 28 cohorts: 2447 patients and 4056 controls, with adult comparisons of 1837 patients and 2582 controls (age 25 or older) and a separate younger group. Harmonised FreeSurfer processing; site modelled as a random effect. The authors list as limitations heterogeneous sites, small effect sizes, medication known only as a snapshot at scanning, no longitudinal data, unmeasured factors such as alcohol and smoking, few type II patients (345) and too few manic or mixed scans to compare.
+Cross-sectional pooled MRI analysis from 28 cohorts: 2447 patients and 4056 controls, with adult comparisons of 1837 patients and 2582 controls (age 25 or older) and a separate younger group. Harmonised FreeSurfer processing; site modelled as a random effect. The authors describe the work as an extensive analysis of potential confounding variables. They list as limitations heterogeneous sites, small effect sizes, medication known only as a snapshot at scanning, no longitudinal data, unmeasured factors such as alcohol and smoking, few type II patients (345) and too few manic or mixed scans to compare.
 ^p28461699-limit
 
 ## Library appraisal

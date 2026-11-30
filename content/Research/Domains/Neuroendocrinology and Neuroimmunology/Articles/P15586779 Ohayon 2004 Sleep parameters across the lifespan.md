@@ -37,10 +37,10 @@ tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, rese
 
 ## Reported findings (checked abstract)
 
-In healthy adults, older age went with less total sleep, lower sleep efficiency, a smaller share of slow-wave and REM sleep and shorter REM latency, and with longer sleep latency, more stage 1 and stage 2 sleep and more waking after sleep onset.
+In healthy adults, older age went with less total sleep, lower sleep efficiency, a smaller share of slow-wave and REM sleep and shorter REM latency, and longer sleep latency, more stage 1 and stage 2 sleep and more waking after sleep onset.
 ^p15586779-adults
 
-In children and adolescents the slow-wave share fell with age, and total sleep time declined with age only in studies recorded on school days; after 60, only sleep efficiency kept falling significantly.
+In children and adolescents the slow-wave share fell with age, and total sleep time declined only in studies recorded on school days; after 60, only sleep efficiency kept falling significantly.
 ^p15586779-youth
 
 Effect sizes changed markedly with how carefully participants were screened for mental and physical illness, substance use and sleep disorders, sometimes shrinking or hiding the age associations.

@@ -42,12 +42,12 @@ The barrier is not a wall but a set of properties of brain endothelial cells (ti
 The review is organised around unanswered questions: what crosses the healthy barrier, how dynamically it responds to stimuli, how regionally heterogeneous it is, and how it is maintained, disrupted and repaired in disease.
 ^p32211826-open
 
-It cautions that integrity is not simply open or closed: altering one property such as a transporter can change the brain environment, and nonspecific leakage differs from active leukocyte entry.
+It cautions that integrity is not simply open or closed: regulated transport, nonspecific leakage and active leukocyte entry are distinct, and altering one property such as a transporter can change the brain environment.
 ^p32211826-permeability
 
 ## Scope as reported
 
-A review article that deliberately foregrounds open questions. It is a research agenda as much as a summary of settled findings. The text is a narrative review of the barrier's development, regulation and dysfunction in multiple sclerosis, stroke, epilepsy and Alzheimer disease, with no stated search method; much of the mechanistic evidence it cites comes from rodent models, and it notes that human studies of barrier change in disease use differing methods.
+A review article that deliberately foregrounds open questions. It is a research agenda as much as a summary of settled findings. The text is a narrative review of the barrier's development, regulation and dysfunction in multiple sclerosis, stroke, epilepsy and Alzheimer disease, with no stated search method; a boxed section notes that the choroid plexus and the circumventricular organs lack an endothelial barrier and rely on glial or epithelial barriers instead, so the barrier is not uniform across the brain; much of the mechanistic evidence it cites comes from rodent models, and it notes that human studies of barrier change in disease use differing methods.
 ^p32211826-limit
 
 ## Library appraisal

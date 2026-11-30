@@ -36,7 +36,7 @@ tags: [research/source, research/domain/neuroendocrinology-neuroimmunology]
 
 ## Reported findings (checked full text)
 
-The review sets out allostasis (stability through change) as the way mediators respond to daily demands.
+The review sets out allostasis (stability through change rather than a constant set point) as the way mediators respond to daily demands.
 ^p17290796-allostasis
 
 Allostatic load is the wear and tear from too much stress or poorly shut-off responses, in four patterns: repeated hits, no adaptation, delayed shutdown, inadequate response; the brain both judges threat and is changed by it.

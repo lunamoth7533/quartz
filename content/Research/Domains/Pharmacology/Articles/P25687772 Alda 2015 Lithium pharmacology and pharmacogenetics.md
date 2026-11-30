@@ -43,12 +43,12 @@ Lithium acts at many points in cell signalling, tending to dampen excessive (sti
 Which effect underlies recurrence prevention is still unresolved: hypotheses are not settled, animal models are poor, and much work uses in vitro or peripheral tissue.
 ^p25687772-unknown
 
-Pharmacogenetic findings are small-sample and unreplicated (only one genome-wide hit, in an East Asian sample, not replicated); the author argues responders may be a distinct subtype.
+Pharmacogenetic findings are described as promising but small-sample and unreplicated (only one genome-wide hit, in an East Asian sample, not replicated); the author argues responders may be a distinct subtype.
 ^p25687772-pharmacogenetics
 
 ## Scope as reported
 
-Narrative mechanistic and pharmacogenetic review by a single author; the text describes no systematic search or study-selection method. It covers clinical effects, membrane transport, monoamine and glutamate signalling, second messengers, GSK3, neuroprotection, chronobiology and response prediction. It reports no randomized trial data of its own and gives no dosing or monitoring guidance. Stated limits: most mechanistic work comes from animals, post-mortem tissue and peripheral cells; animal models of bipolar disorder are poorly developed; inferring pathophysiology from drug effects is circular; and candidate-gene studies are mostly small (few exceed 200 people), with no positive finding replicated in two samples of 200 or more. No funding or conflict statement appeared in the retrieved text.
+Narrative mechanistic and pharmacogenetic review by a single author; the text describes no systematic search or study-selection method. It covers clinical effects, membrane transport, monoamine and glutamate signalling, second messengers, GSK3, neuroprotection, chronobiology and response prediction. It reports no randomized trial data of its own and gives no dosing or monitoring guidance. Stated limits: most mechanistic work comes from animals, post-mortem tissue and peripheral cells; animal models of bipolar disorder are poorly developed; inferring pathophysiology from drug effects is circular; and candidate-gene studies are mostly small (few exceed 200 people), with no positive finding replicated in two samples of 200 or more. Its boxed limitations list adds that some cell and animal work used higher-than-therapeutic lithium levels and that post-mortem brain samples mostly came from non-responders. No funding or conflict statement appeared in the retrieved text.
 ^p25687772-limit
 
 ## Library appraisal

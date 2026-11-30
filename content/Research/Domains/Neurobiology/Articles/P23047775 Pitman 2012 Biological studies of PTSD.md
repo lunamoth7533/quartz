@@ -37,7 +37,7 @@ tags: [research/source, research/condition/cptsd, research/domain/neurobiology, 
 
 ## Reported findings (checked full text)
 
-The review presents PTSD as a disorder whose cause, a traumatic event, is regarded as known, and surveys psychophysiological, neuroimaging, endocrine, genetic and animal-model findings.
+The review presents PTSD as a disorder whose cause, a threatening event evoking intense fear, helplessness or horror, is regarded as known, and surveys psychophysiological, neuroimaging, endocrine, genetic and molecular findings in humans and animal models.
 ^p23047775-layers
 
 Smaller hippocampal volume is the most replicated structural finding, but twin data suggest it may be a pre-trauma risk factor, and the risk-versus-acquired debate is unresolved.

@@ -40,10 +40,10 @@ tags: [research/source, research/domain/pharmacology]
 All 21 antidepressants gave more responders than placebo in adults with major depression (odds ratios 1.37 for reboxetine to 2.13 for amitriptyline), a mostly modest effect.
 ^p29477251-placebo
 
-Only agomelatine and fluoxetine beat placebo on all-cause dropout and clomipramine did worse; head-to-head, agomelatine, escitalopram, sertraline and vortioxetine were among the more tolerable, amitriptyline, venlafaxine and trazodone among the least.
+Only agomelatine and fluoxetine beat placebo on all-cause dropout and clomipramine did worse; head-to-head, agomelatine, escitalopram, sertraline and vortioxetine were among the more tolerable, amitriptyline, clomipramine, duloxetine, trazodone and venlafaxine among the least.
 ^p29477251-acceptability
 
-Between-drug differences were small when all trials were pooled and shrank after adjusting for a novelty effect (newer drugs looked better); most comparisons had wide credible intervals.
+Between-drug differences were small when all trials were pooled, shrank once placebo-controlled trials were included, and shrank further after adjusting for a novelty effect (newer drugs looked better); most comparisons had wide credible intervals.
 ^p29477251-comparisons
 
 ## Scope as reported

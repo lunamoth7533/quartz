@@ -37,13 +37,13 @@ tags: [research/source, research/domain/psychology, research/domain/neuroanatomy
 
 ## Reported findings (checked abstract)
 
-Cognitive control and executive function are defined by contrast with habits and with automatic processing, and are related to prefrontal cortex and its connected networks.
+Cognitive control and executive function are defined by contrast with habits and automatic processing, and are related to prefrontal cortex and its connected networks.
 ^p34408280-habit
 
 Psychometric work shows three components in the most studied constructs: a common control factor, plus factors specific to set shifting and to working-memory updating; the common factor is separate from general intelligence and closely tied to response inhibition.
 ^p34408280-components
 
-The review discusses control impairments as possible causes and consequences of psychiatric symptoms and relates them to the general psychopathology factor and to dimensions such as impulsivity, including a distinction between cool and hot, motivation-linked forms of control.
+The review discusses control impairments as possible causes and consequences of psychiatric symptoms and relates them to the general psychopathology factor and to dimensions such as impulsivity, including cool versus hot, motivation-linked control.
 ^p34408280-psychopathology
 
 ## Scope as reported

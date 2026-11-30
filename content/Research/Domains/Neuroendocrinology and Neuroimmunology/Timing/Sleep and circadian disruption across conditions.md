@@ -75,4 +75,4 @@ Descriptive evidence is the strongest layer: meta-analyses establish objective s
 ## Detailed lesson
 
 - [[Lesson - Sleep and circadian disruption across conditions]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 09 - Neuroendocrinology and Neuroimmunology|Neuroendocrinology and Neuroimmunology]]
+- Module: [[Module 22 - Transdiagnostic Synthesis and Cross-Condition Mechanisms|Transdiagnostic Synthesis and Cross-Condition Mechanisms]]

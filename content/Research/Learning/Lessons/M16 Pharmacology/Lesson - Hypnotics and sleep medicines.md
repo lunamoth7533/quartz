@@ -119,5 +119,5 @@ trial.
 ## Next steps
 
 - Continue to [[Lesson - Adrenergic blockers in psychiatry]].
-- See [[Sleep architecture and circadian regulation]] in Module 09 for the two-system account that separates timing drugs from
+- See [[Sleep architecture and circadian regulation]] in Module 07 for the two-system account that separates timing drugs from
   sedating ones.

@@ -26,7 +26,7 @@ tags: [research/lesson, research/module/m03]
 ## Why this matters
 
 This module has spent twelve lessons on trusting a finding in the setting it was actually studied.
-This last lesson asks what comes after: does a finding from one system - an animal model, a
+This lesson asks what comes after: does a finding from one system - an animal model, a
 laboratory task, an early biomarker - support a conclusion about a different system, up to a human
 clinical outcome. A well-designed, well-replicated study can still fail this test.
 
