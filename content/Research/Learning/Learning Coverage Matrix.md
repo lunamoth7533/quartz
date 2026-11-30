@@ -12,6 +12,7 @@ Which concepts have lessons, which module teaches them, and how deep the evidenc
 ## Coverage at a glance
 
 ```dataviewjs
+// atlas-view: coverage-glance
 const topics = dv.pages('#research/topic').where(p => p.note_type === "topic" && !p.file.path.includes("/Templates/"));
 const lessons = dv.pages('#research/lesson').where(p => p.note_type === "lesson");
 const sources = dv.pages('#research/source').where(p => p.note_type === "source" && !p.file.path.includes("/Templates/"));

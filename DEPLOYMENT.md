@@ -61,15 +61,15 @@ its comments, so the reasons for the non-default choices live here.
 
 Off on purpose (installed; one line to turn back on):
 
-| Plugin | Why it is off |
-| --- | --- |
-| `latex` | No note uses math. On, every page loads KaTeX's stylesheet and script from cdn.jsdelivr.net. |
-| `mermaid` (option of `obsidian-flavored-markdown`) | No note has a mermaid block. On, every page preconnects to cdnjs.cloudflare.com. |
-| `citations` | Needs a bibliography file. Without one every build fails. |
-| `canvas-page`, `bases-page` | Canvas and Base pages come from `research-atlas/page-types.ts`, which adds the site navigation. |
-| `@quartz-themes/core` | Replaces the Research Atlas palette the graph and charts are checked against. |
-| `obsidian-plugin-leaflet` | No note has a map; on, its template code adds a script and stylesheet to every page. |
-| `tui` | The terminal plugin manager (`npx quartz tui`), not a site plugin. |
+| Plugin                                                            | Why it is off                                                                                             |
+| ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `latex`                                                           | No note uses math. On, every page loads KaTeX's stylesheet and script from cdn.jsdelivr.net.              |
+| `mermaid` (option of `obsidian-flavored-markdown`)                | No note has a mermaid block. On, every page preconnects to cdnjs.cloudflare.com.                          |
+| `citations`                                                       | Needs a bibliography file. Without one every build fails.                                                 |
+| `canvas-page`, `bases-page`                                       | Canvas and Base pages come from `research-atlas/page-types.ts`, which adds the site navigation.           |
+| `@quartz-themes/core`                                             | Replaces the Research Atlas palette the graph and charts are checked against.                             |
+| `obsidian-plugin-leaflet`                                         | No note has a map; on, its template code adds a script and stylesheet to every page.                      |
+| `tui`                                                             | The terminal plugin manager (`npx quartz tui`), not a site plugin.                                        |
 | `explicit-publish`, `ox-hugo`, `roam`, `comments`, `recent-notes` | Would hide unmarked notes, re-parse Obsidian syntax, need a comments service, or list notes by sync date. |
 
 Site layer (`research-atlas/`):
@@ -87,16 +87,57 @@ Site layer (`research-atlas/`):
   years, study designs, depth of checking, reading state, topic support and
   loose ends.
 - **Home.** When the vault has no root `index.md`, the site root is generated
-  (the Atlas home) so GitHub Pages does not fall back to the RSS feed.
+  (the Atlas home) so GitHub Pages does not fall back to the RSS feed. It shows
+  the scope notice (educational material, not a diagnosis, dosing guidance or an
+  individual treatment plan), the three entry cards and quick links to
+  `Research/Home`, `How to use this vault` and `Visualizations`; the tagline and
+  notice are also its content-index text, so search and crawlers see them.
+- **Navigation targets.** The nav, the home cards and the quick links name vault
+  paths (`ATLAS_NAV_ITEMS`, `HOME_ENTRY_POINTS`, `HOME_QUICK_LINKS` in
+  `components.tsx`) and resolve them against the pages the build emits; a path
+  that moved still resolves by its unique file name, compared case-insensitively.
+  `test/navigation.test.ts` walks `content/` and fails when a target no longer
+  names a file, so a refile shows up in `npm test` before it 404s on the site.
 - **Dashboards.** Authored `dataview` blocks render at build time, including
-  `FROM #tag AND -"folder"` sources, `!` negation, `FLATTEN field`, `join()` and
-  `date()`.
+  `FROM #tag AND -"folder"` sources, `!` negation, `FLATTEN field`, `join()`,
+  `date()`, `LIMIT n`, `file.outlinks` / `file.inlinks` (link values with
+  `.path`, from the links the build recorded) and `filter(list, (x) => predicate)`.
+  The lambda is a narrow typed form: one parameter, only as `filter()`'s
+  predicate, with a body from the same subset.
+- **Keyed dataviewjs views.** `dataviewjs` blocks are never executed. A block
+  whose first line is `// atlas-view: <key>` is drawn at build time by the typed
+  renderer registered for that key in `research-atlas/views.tsx`, which computes
+  the same quantities as the authored code and draws them with the insight
+  charts (`Bars`, `Columns`, `Heatmap`, `DataTable`), each with its numbers as a
+  table. Keys today: `coverage-glance` (Learning Coverage Matrix) and
+  `library-shape`, `evidence-checking`, `evidence-age`, `concept-kinds`,
+  `evidence-reach`, `domain-connections` (Visualizations). Domains are the
+  folders under `Research/Domains`, in the order the block's `const order` names
+  them and then alphabetically. To add a view, write a renderer in `views.tsx`,
+  add it to `ATLAS_VIEWS` and add a fixture case to `test/views.test.ts`. An
+  unknown key or an unkeyed block keeps the "not executed" panel.
+- **Link corrections** (`research-atlas/links.ts`, wrapped around the stock
+  `CrawlLinks` transformer in `quartz.ts`). A wikilink to a note named after its
+  folder (`[[Visualizations]]` for `Visualizations/Visualizations.md`, emitted at
+  `visualizations/index`) resolves to that note; the stock shortest-path
+  matcher only compared file names with `index`. A link to a PDF keeps its
+  `#page=N` anchor, which the wikilink step had slugged to `#pageN`.
+- **Lesson pages.** The `**Path:**` blockquote directly under a lesson's H1
+  (Path, Prerequisites, Navigation) is removed at render time, since the lesson
+  navigation above the article shows the same information. Other notes and other
+  quotes are untouched.
+- **Redirects.** `research-atlas/redirects.json` maps an old slug to a new slug
+  (`{"research/learning/learning-hub": "research/learning/learning-path"}`).
+  Each entry becomes a redirect stub in the same shape as the alias redirects.
+  An old slug a page still occupies, or a new slug the build does not emit, is
+  skipped with a warning in the build log.
 
 One core file differs from upstream Quartz: `quartz/components/Head.tsx` only
 preconnects to cdnjs.cloudflare.com when `theme.cdnCaching` is on (it is off
 here, and nothing on this site loads from cdnjs). Keep that line when running
 `npx quartz upgrade`.
 
-`npm test` includes `research-atlas/test/dql.test.ts`, which reads the live
-vault: a new query shape the site cannot render fails there before it reaches
-the site.
+`npm test` passes (245 tests). `research-atlas/test/dql.test.ts`,
+`views.test.ts` and `navigation.test.ts` read the live vault: a new query shape
+the site cannot render, a keyed view with no renderer, or a navigation target
+that was refiled fails there before it reaches the site.

@@ -52,6 +52,7 @@ The charts are computed from note properties and links each time the page render
 ### Library shape: topics and filed sources per domain
 
 ```dataviewjs
+// atlas-view: library-shape
 const order = ["Neurobiology","Neurochemistry","Neuroanatomy and Systems Neuroscience","Genetics and Neurodevelopment","Neuroendocrinology and Neuroimmunology","Psychology","Computational Neuroscience and Brain Theories","Pharmacology","Neurology","Clinical Psychiatry and Psychopathology","Bipolar Disorders","ADHD","Autism","CPTSD","Research Methods and Measurement"];
 const pages = dv.pages('"Research/Domains"');
 const n = (d, f) => pages.where(p => p.file.path.split("/")[2] === d && f(p)).length;
@@ -65,6 +66,7 @@ window.renderChart({type: "bar", data: {labels: order, datasets: [
 ### Evidence checking by domain: how the sources each domain's topics cite were checked
 
 ```dataviewjs
+// atlas-view: evidence-checking
 const order = ["Neurobiology","Neurochemistry","Neuroanatomy and Systems Neuroscience","Genetics and Neurodevelopment","Neuroendocrinology and Neuroimmunology","Psychology","Computational Neuroscience and Brain Theories","Pharmacology","Neurology","Clinical Psychiatry and Psychopathology","Bipolar Disorders","ADHD","Autism","CPTSD","Research Methods and Measurement"];
 const kinds = {"Full text": "#4CC38A", "Abstract or article page": "#F5B93B", "Educational page": "#7FA7D9", "Official page or document": "#F2F2F7"};
 const cls = v => v === "full_text_checked" ? "Full text" : (v === "abstract_checked" || v === "article_page_checked") ? "Abstract or article page" : v === "educational_checked" ? "Educational page" : "Official page or document";
@@ -80,6 +82,7 @@ window.renderChart({type: "bar", data: {labels: order, datasets: Object.entries(
 ### Evidence age: sources by publication year
 
 ```dataviewjs
+// atlas-view: evidence-age
 const src = dv.pages('"Research/Domains"').where(p => p.note_type === "source" && Number(p.year) > 1900);
 const years = src.map(p => Number(p.year)).array();
 const lo = Math.floor(Math.min(...years) / 5) * 5, hi = Math.floor(Math.max(...years) / 5) * 5;
@@ -94,6 +97,7 @@ window.renderChart({type: "bar", data: {labels: bins.map(b => b + "-" + String(b
 ### Concept kinds: what sort of knowledge each domain holds
 
 ```dataviewjs
+// atlas-view: concept-kinds
 const order = ["Neurobiology","Neurochemistry","Neuroanatomy and Systems Neuroscience","Genetics and Neurodevelopment","Neuroendocrinology and Neuroimmunology","Psychology","Computational Neuroscience and Brain Theories","Pharmacology","Neurology","Clinical Psychiatry and Psychopathology","Bipolar Disorders","ADHD","Autism","CPTSD","Research Methods and Measurement"];
 const kinds = {structure: "#4F9BF0", process: "#43C6D6", mechanism: "#4CC38A", theory: "#B07CF0", method: "#E9D44D", condition: "#F0506E", framework: "#F59E3B"};
 const topics = dv.pages('"Research/Domains"').where(p => p.note_type === "topic");
@@ -105,6 +109,7 @@ window.renderChart({type: "bar", data: {labels: order, datasets: Object.entries(
 ### Evidence reach: the sources cited by the most topics
 
 ```dataviewjs
+// atlas-view: evidence-reach
 const top = dv.pages('"Research/Domains"').where(p => p.note_type === "source")
   .map(p => ({name: p.file.name, n: dv.array(p.file.inlinks).where(l => (dv.page(l.path) || {}).note_type === "topic").length}))
   .sort(x => x.n, "desc").limit(15);
@@ -117,6 +122,7 @@ window.renderChart({type: "bar", data: {labels: top.map(x => x.name).array(), da
 Each line joins two domains; its number counts topic-to-topic links across them. The strongest pairs are shown.
 
 ```dataviewjs
+// atlas-view: domain-connections
 const order = ["Neurobiology","Neurochemistry","Neuroanatomy and Systems Neuroscience","Genetics and Neurodevelopment","Neuroendocrinology and Neuroimmunology","Psychology","Computational Neuroscience and Brain Theories","Pharmacology","Neurology","Clinical Psychiatry and Psychopathology","Bipolar Disorders","ADHD","Autism","CPTSD","Research Methods and Measurement"];
 const fam = d => ["Psychology"].includes(d) ? "psy" : ["Pharmacology", "Neurology", "Clinical Psychiatry and Psychopathology"].includes(d) ? "clin" : ["Bipolar Disorders", "ADHD", "Autism", "CPTSD"].includes(d) ? "cond" : d === "Research Methods and Measurement" ? "meth" : "found";
 const short = {"Neuroanatomy and Systems Neuroscience": "Neuroanatomy", "Genetics and Neurodevelopment": "Genetics and development", "Neuroendocrinology and Neuroimmunology": "Neuroendocrine and immune", "Computational Neuroscience and Brain Theories": "Computational", "Clinical Psychiatry and Psychopathology": "Clinical psychiatry", "Research Methods and Measurement": "Research methods"};
