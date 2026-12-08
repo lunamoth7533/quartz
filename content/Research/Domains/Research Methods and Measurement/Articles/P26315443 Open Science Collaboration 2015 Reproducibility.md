@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Open Science Collaboration 2015 Estimating the reproducibility of psychological science"
+title: "Estimating the reproducibility of psychological science."
 authors: "Open Science Collaboration."
 year: 2015
-journal: ""
+journal: "Science (New York, N.Y.)"
 publisher: ""
 condition: []
 domain: [research-methods, psychology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods, research/domain/psychology]
 ---
-# Estimating the reproducibility of psychological science
+# Estimating the reproducibility of psychological science.
 
 **Authors.** Open Science Collaboration. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/26315443/)
 
-**Published.** 2015.
+**Published.** 2015 in Science (New York, N.Y.) (volume 349, issue 6251, article aac4716).
 
 **Identifiers.** DOI [10.1126/science.aac4716](https://doi.org/10.1126/science.aac4716) · PMID [26315443](https://pubmed.ncbi.nlm.nih.gov/26315443/)
 
@@ -36,7 +36,7 @@ tags: [research/source, research/domain/research-methods, research/domain/psycho
 
 ## Reported findings (checked abstract)
 
-The project replicated 100 experimental and correlational studies from three psychology journals, using high-powered designs and original materials where available.
+The project replicated 100 experimental and correlational studies drawn from three psychology journals; the replications used high-powered designs and, where available, the original materials.
 ^p26315443-design
 
 Replication effect sizes averaged about half the original magnitudes, and 36 percent of replications reached significance compared with 97 percent of originals.

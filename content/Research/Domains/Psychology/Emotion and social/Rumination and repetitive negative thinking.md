@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: process
 domain: [psychology]
 secondary_domain: [clinical-psychiatry, bipolar-disorders, cptsd]
-condition: [bipolar-i, cptsd]
+condition: [bipolar-i, bipolar-ii, cptsd]
 source_count: 5
 reviewed: 2026-09-27
 up: "[[Psychology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/psychology, research/condition/bipolar-i, research/condition/cptsd]
+tags: [research/topic, research/reference, research/domain/psychology, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/cptsd]
 ---
 # Rumination and repetitive negative thinking
 

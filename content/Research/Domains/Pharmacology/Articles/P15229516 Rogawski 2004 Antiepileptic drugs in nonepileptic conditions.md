@@ -6,7 +6,7 @@ authors: "Rogawski MA, Löscher W"
 year: 2004
 journal: "Nature medicine"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [pharmacology]
 study_type: "Narrative mechanistic review"
 population: "Experimental and clinical literature on antiepileptic drugs used for pain, migraine, mood disorders and other nonepileptic conditions."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/source, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # The neurobiology of antiepileptic drugs for the treatment of nonepileptic conditions.

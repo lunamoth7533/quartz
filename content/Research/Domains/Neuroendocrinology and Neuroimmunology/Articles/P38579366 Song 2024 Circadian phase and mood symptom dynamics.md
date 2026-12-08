@@ -6,7 +6,7 @@ authors: "Song YM, Jeong J, de Los Reyes AA, Lim D, Cho CH, Yeom JW, Lee T, Lee 
 year: 2024
 journal: "EBioMedicine"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neuroendocrinology-neuroimmunology, bipolar-disorders]
 study_type: "Prospective observational cohort (wearable and ecological momentary assessment data)"
 population: "139 young adults with mood disorders in South Korea (45 major depressive disorder, 35 bipolar I, 59 bipolar II), contributing more than 40,000 days of data."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/neuroendocrinology-neuroimmunology, research/domain/bipolar-disorders, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/neuroendocrinology-neuroimmunology, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Causal dynamics of sleep, circadian rhythm, and mood symptoms in patients with major depression and bipolar disorder: insights from longitudinal wearable device data.

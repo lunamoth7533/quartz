@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: framework
 domain: [computational-brain-theories]
 secondary_domain: [clinical-psychiatry, research-methods]
-condition: [bipolar-i, adhd, autism, cptsd]
+condition: [bipolar-i, bipolar-ii, adhd, autism, cptsd]
 source_count: 9
 reviewed: 2026-09-27
 up: "[[Computational Neuroscience and Brain Theories Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/computational, research/condition/bipolar-i, research/condition/adhd, research/condition/autism, research/condition/cptsd]
+tags: [research/topic, research/reference, research/domain/computational, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/adhd, research/condition/autism, research/condition/cptsd]
 ---
 # Computational psychiatry
 

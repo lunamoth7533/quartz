@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/philosophy-science-mind, research/domain/clinical]
+tags: [research/source, research/recent, research/domain/philosophy-science-mind, research/domain/clinical-psychiatry]
 ---
 
 # Epistemic injustice in the therapeutic relationship in psychiatry.

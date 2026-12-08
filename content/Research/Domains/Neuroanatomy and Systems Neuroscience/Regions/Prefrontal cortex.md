@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: structure
 domain: [neuroanatomy-systems, psychology]
 secondary_domain: [genetics-neurodevelopment]
-condition: [adhd, bipolar-i, cptsd]
+condition: [adhd, bipolar-i, bipolar-ii, cptsd]
 source_count: 13
 reviewed: 2026-09-27
 up: "[[Neuroanatomy and Systems Neuroscience Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/neuroanatomy, research/domain/psychology, research/condition/adhd, research/condition/bipolar-i, research/condition/cptsd]
+tags: [research/topic, research/reference, research/domain/neuroanatomy, research/domain/psychology, research/condition/adhd, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/cptsd]
 ---
 # Prefrontal cortex
 

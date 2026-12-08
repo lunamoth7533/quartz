@@ -6,7 +6,7 @@ authors: "Ulrichsen A, Mühlbauer E, Hartnagel LM, Severus E, Cleare A, Jauhar S
 year: 2025
 journal: "Bipolar disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neuroendocrinology-neuroimmunology]
 study_type: "Prospective intensive longitudinal cohort (BipoSense)"
 population: "29 patients with bipolar disorder (59% bipolar I), in remission at entry, logging hourly sleep-wake status daily in an app for one year with fortnightly clinical assessments."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Can Sleep Parameters Predict Upcoming Mood Episodes in Bipolar Disorder?

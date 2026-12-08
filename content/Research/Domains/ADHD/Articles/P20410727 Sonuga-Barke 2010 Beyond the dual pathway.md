@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Sonuga-Barke 2010 Beyond the dual pathway model"
+title: "Beyond the dual pathway model: evidence for the dissociation of timing, inhibitory, and delay-related impairments in attention-deficit/hyperactivity disorder."
 authors: "Sonuga-Barke E, Bitsakou P, Thompson M."
 year: 2010
-journal: ""
+journal: "Journal of the American Academy of Child and Adolescent Psychiatry"
 publisher: ""
 condition: [adhd]
 domain: [adhd, psychology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/adhd, research/domain/psychology, research/condition/adhd]
 ---
-# Beyond the dual pathway model: evidence for the dissociation of timing, inhibitory, and delay-related impairments in attention-deficit/hyperactivity disorder
+# Beyond the dual pathway model: evidence for the dissociation of timing, inhibitory, and delay-related impairments in attention-deficit/hyperactivity disorder.
 
 **Authors.** Sonuga-Barke E, Bitsakou P, Thompson M. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/20410727/)
 
-**Published.** 2010.
+**Published.** 2010 in Journal of the American Academy of Child and Adolescent Psychiatry (volume 49, issue 4, pages 345-55).
 
 **Identifiers.** DOI [10.1016/j.jaac.2009.12.018](https://doi.org/10.1016/j.jaac.2009.12.018) · PMID [20410727](https://pubmed.ncbi.nlm.nih.gov/20410727/)
 

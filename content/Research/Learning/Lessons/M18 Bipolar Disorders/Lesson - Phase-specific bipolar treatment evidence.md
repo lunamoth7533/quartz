@@ -5,7 +5,7 @@ module: "m18"
 module_title: "Bipolar Disorders"
 lesson_order: 2
 domain: [pharmacology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 prerequisites: ["Bipolar I episodes and course"]
 sources: ["P38695002", "F16"]
 source_count: 2

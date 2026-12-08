@@ -37,7 +37,7 @@ tags: [research/source, research/recent, research/domain/cptsd, research/domain/
 
 ## Reported findings (checked abstract)
 
-In this wartime sample, 90% reported lifetime trauma and 9.2% screened positive for ICD-11 complex PTSD.
+In this wartime sample, 90% reported lifetime trauma; 9.2% met the screening threshold for ICD-11 complex PTSD.
 ^p38991292-sample
 
 Newly developed measures of memory and identity disturbance showed satisfactory psychometric properties.

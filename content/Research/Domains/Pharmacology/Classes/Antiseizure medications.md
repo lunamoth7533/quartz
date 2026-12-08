@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: framework
 domain: [pharmacology]
 secondary_domain: [neurology, bipolar-disorders]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 source_count: 14
 reviewed: 2026-11-30
 up: "[[Pharmacology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/topic, research/reference, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 # Antiseizure medications
 

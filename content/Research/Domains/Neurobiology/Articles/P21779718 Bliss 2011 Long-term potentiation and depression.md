@@ -10,10 +10,10 @@ condition: []
 domain: [neurobiology]
 study_type: "Narrative review of basic and translational plasticity research"
 population: "Animal slice and in vivo preparations plus human neurostimulation and clinical studies."
-doi: "10.1590/S1807-59322011001300002"
+doi: "10.1590/s1807-59322011001300002"
 pmid: "21779718"
 pmcid: "PMC3118435"
-source_url: "https://doi.org/10.1590/S1807-59322011001300002"
+source_url: "https://doi.org/10.1590/s1807-59322011001300002"
 first_online: "2011-01-01"
 access_level: open-access-online
 verification: full_text_checked
@@ -31,7 +31,7 @@ tags: [research/source, research/domain/neurobiology]
 
 **Published.** 2011 in Clinics (Sao Paulo, Brazil).
 
-**Identifiers.** DOI [10.1590/S1807-59322011001300002](https://doi.org/10.1590/S1807-59322011001300002) · PMID [21779718](https://pubmed.ncbi.nlm.nih.gov/21779718/) · PMCID [PMC3118435](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3118435/)
+**Identifiers.** DOI [10.1590/s1807-59322011001300002](https://doi.org/10.1590/s1807-59322011001300002) · PMID [21779718](https://pubmed.ncbi.nlm.nih.gov/21779718/) · PMCID [PMC3118435](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3118435/)
 
 **Verification.** Full text read through the Europe PMC full-text service on 2026-09-24 (CC BY-NC). The blocks below are original paraphrases of the sections named in each heading; no abstract or article text is reproduced.
 

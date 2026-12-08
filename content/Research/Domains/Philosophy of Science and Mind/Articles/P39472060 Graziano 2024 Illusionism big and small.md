@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/philosophy-science-mind, research/domain/computational]
+tags: [research/source, research/recent, research/domain/philosophy-science-mind, research/domain/computational-brain-theories]
 ---
 
 # Illusionism Big and Small: Some Options for Explaining Consciousness.

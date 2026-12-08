@@ -1,12 +1,12 @@
 ---
 note_type: source
 source_kind: paper
-title: "Munkholm 2013 Cytokines in bipolar disorder"
+title: "Cytokines in bipolar disorder: a systematic review and meta-analysis."
 authors: "Munkholm K, Vinberg M, Vedel Kessing L."
 year: 2013
-journal: ""
+journal: "Journal of affective disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neuroendocrinology-neuroimmunology]
 study_type: "Systematic review and meta-analysis"
 population: "A systematic review and meta-analysis."
@@ -22,13 +22,13 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
-# Cytokines in bipolar disorder: a systematic review and meta-analysis
+# Cytokines in bipolar disorder: a systematic review and meta-analysis.
 
 **Authors.** Munkholm K, Vinberg M, Vedel Kessing L. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/22749156/)
 
-**Published.** 2013.
+**Published.** 2013 in Journal of affective disorders (volume 144, issue 1-2, pages 16-27). First online 2012-06-30.
 
 **Identifiers.** DOI [10.1016/j.jad.2012.06.010](https://doi.org/10.1016/j.jad.2012.06.010) · PMID [22749156](https://pubmed.ncbi.nlm.nih.gov/22749156/)
 

@@ -6,7 +6,7 @@ authors: "Mildiner Moraga S, Bos FM, Doornbos B, Bruggeman R, van der Krieke L, 
 year: 2024
 journal: "Journal of psychopathology and clinical science"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, research-methods]
 study_type: "Intensive longitudinal ecological momentary assessment study"
 population: "20 patients with bipolar disorder completing five self-report prompts a day for four months (about 9,820 assessments), with weekly symptom questionnaires."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/research-methods, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/research-methods, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Evidence for mood instability in patients with bipolar disorder: Applying multilevel hidden Markov modeling to intensive longitudinal ecological momentary assessment data.

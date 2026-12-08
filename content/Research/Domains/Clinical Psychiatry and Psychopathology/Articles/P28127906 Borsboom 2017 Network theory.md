@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Borsboom 2017 A network theory of mental disorders"
+title: "A network theory of mental disorders."
 authors: "Borsboom D."
 year: 2017
-journal: ""
+journal: "World psychiatry : official journal of the World Psychiatric Association (WPA)"
 publisher: ""
 condition: []
 domain: [clinical-psychiatry, research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/clinical-psychiatry, research/domain/research-methods]
 ---
-# A network theory of mental disorders
+# A network theory of mental disorders.
 
 **Authors.** Borsboom D. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/28127906/)
 
-**Published.** 2017.
+**Published.** 2017 in World psychiatry : official journal of the World Psychiatric Association (WPA) (volume 16, issue 1, pages 5-13).
 
 **Identifiers.** DOI [10.1002/wps.20375](https://doi.org/10.1002/wps.20375) · PMID [28127906](https://pubmed.ncbi.nlm.nih.gov/28127906/) · PMCID [PMC5269502](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5269502/)
 

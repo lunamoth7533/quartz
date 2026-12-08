@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/philosophy-science-mind, research/domain/autism, research/condition/autism]
+tags: [research/source, research/recent, research/domain/philosophy-science-mind, research/domain/autism, research/domain/clinical-psychiatry, research/condition/autism]
 ---
 
 # Mental Health Experts as Objects of Epistemic Injustice-The Case of Autism Spectrum Condition.

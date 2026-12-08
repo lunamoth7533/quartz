@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: mechanism
 domain: [neurobiology]
 secondary_domain: [research-methods, neurology]
-condition: [adhd, bipolar-i]
+condition: [adhd, bipolar-i, bipolar-ii]
 source_count: 9
 reviewed: 2026-09-27
 up: "[[Neurobiology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/neurobiology, research/condition/adhd, research/condition/bipolar-i]
+tags: [research/topic, research/reference, research/domain/neurobiology, research/condition/adhd, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 # Neural oscillations
 

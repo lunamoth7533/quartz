@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/psychology, research/domain/neuroanatomy]
+tags: [research/source, research/domain/psychology, research/domain/neuroanatomy-systems]
 ---
 
 # The dual stream model of speech and language processing.

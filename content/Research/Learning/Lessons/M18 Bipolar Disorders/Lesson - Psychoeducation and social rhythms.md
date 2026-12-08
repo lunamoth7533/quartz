@@ -5,7 +5,7 @@ module: "m18"
 module_title: "Bipolar Disorders"
 lesson_order: 8
 domain: [psychology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 prerequisites: ["Bipolar psychotherapy evidence", "Sleep architecture and circadian regulation"]
 sources: ["P33052390", "F14"]
 source_count: 2

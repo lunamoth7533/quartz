@@ -5,7 +5,7 @@ module: "m18"
 module_title: "Bipolar Disorders"
 lesson_order: 4
 domain: [neurochemistry]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 prerequisites: ["Lithium mechanisms and uncertainty", "Dopamine signalling"]
 sources: ["P28289283"]
 source_count: 1

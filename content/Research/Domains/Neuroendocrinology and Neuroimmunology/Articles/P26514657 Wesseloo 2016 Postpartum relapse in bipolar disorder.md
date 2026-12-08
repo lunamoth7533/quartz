@@ -6,7 +6,7 @@ authors: "Wesseloo R, Kamperman AM, Munk-Olsen T, Pop VJ, Kushner SA, Bergink V"
 year: 2016
 journal: "The American journal of psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neuroendocrinology-neuroimmunology]
 study_type: "Systematic review and meta-analysis"
 population: "37 articles describing 5,700 deliveries in 4,023 women with bipolar disorder, a history of postpartum psychosis, or both."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Risk of Postpartum Relapse in Bipolar Disorder and Postpartum Psychosis: A Systematic Review and Meta-Analysis.

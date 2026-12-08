@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/mathematical-foundations]
+tags: [research/source, research/domain/mathematical-foundations, research/domain/research-methods]
 ---
 
 # Central limit theorem: the cornerstone of modern statistics.

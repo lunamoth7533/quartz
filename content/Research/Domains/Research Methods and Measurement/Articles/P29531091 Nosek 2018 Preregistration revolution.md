@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Nosek 2018 The preregistration revolution"
+title: "The preregistration revolution."
 authors: "Nosek BA, Ebersole CR, DeHaven AC, Mellor DT."
 year: 2018
-journal: ""
+journal: "Proceedings of the National Academy of Sciences of the United States of America"
 publisher: ""
 condition: []
 domain: [research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods]
 ---
-# The preregistration revolution
+# The preregistration revolution.
 
 **Authors.** Nosek BA, Ebersole CR, DeHaven AC, et al. (4 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/29531091/)
 
-**Published.** 2018.
+**Published.** 2018 in Proceedings of the National Academy of Sciences of the United States of America (volume 115, issue 11, pages 2600-2606).
 
 **Identifiers.** DOI [10.1073/pnas.1708274114](https://doi.org/10.1073/pnas.1708274114) · PMID [29531091](https://pubmed.ncbi.nlm.nih.gov/29531091/) · PMCID [PMC5856500](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5856500/)
 

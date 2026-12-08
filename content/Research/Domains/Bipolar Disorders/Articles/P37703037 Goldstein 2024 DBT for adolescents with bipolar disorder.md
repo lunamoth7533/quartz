@@ -6,7 +6,7 @@ authors: "Goldstein TR, Merranko J, Rode N, Sylvester R, Hotkowski N, Fersch-Pod
 year: 2024
 journal: "JAMA psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, psychology]
 study_type: "Randomized clinical trial"
 population: "100 adolescents aged 12-18 with bipolar spectrum disorder at a specialty outpatient clinic, randomised to a year of dialectical behavior therapy or standard-of-care psychotherapy."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/psychology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/psychology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Dialectical Behavior Therapy for Adolescents With Bipolar Disorder: A Randomized Clinical Trial.

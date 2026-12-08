@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/philosophy-science-mind, research/domain/computational]
+tags: [research/source, research/domain/philosophy-science-mind, research/domain/computational-brain-theories]
 ---
 
 # Phenomenal Consciousness and Emergence: Eliminating the Explanatory Gap.

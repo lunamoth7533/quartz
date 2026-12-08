@@ -6,7 +6,7 @@ authors: "National Institute of Mental Health (NIMH)"
 year:
 journal: ""
 publisher: "National Institute of Mental Health (NIMH)"
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [psychology, pharmacology]
 study_type: "Educational / official reference page"
 population: "General public or student audience"
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/educational, research/domain/psychology, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/source, research/educational, research/domain/psychology, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Bipolar Disorder

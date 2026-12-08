@@ -6,7 +6,7 @@ authors: "McKnight RF, Adida M, Budge K, Stockton S, Goodwin GM, Geddes JR"
 year: 2012
 journal: "Lancet (London, England)"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neuroendocrinology-neuroimmunology]
 study_type: "Systematic review and meta-analysis of randomized and observational studies"
 population: "385 studies of people with mood disorders treated with lithium."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Lithium toxicity profile: a systematic review and meta-analysis.

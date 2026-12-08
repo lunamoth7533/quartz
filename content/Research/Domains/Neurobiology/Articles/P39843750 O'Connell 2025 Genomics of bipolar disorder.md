@@ -6,7 +6,7 @@ authors: "O'Connell KS, Koromina M, van der Veen T, Boltz T, David FS, Yang JMK,
 year: 2025
 journal: "Nature"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neurobiology, neurochemistry]
 study_type: "Multi-ancestry genome-wide association study with meta-analysis"
 population: "158,036 cases with bipolar disorder and 2.8 million controls across European, East Asian, African American and Latino ancestries, combining clinical, community and self-reported samples."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/condition/bipolar-i, research/domain/neurobiology, research/domain/neurochemistry]
+tags: [research/source, research/recent, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/neurobiology, research/domain/neurochemistry]
 ---
 
 # Genomics yields biological and phenotypic insights into bipolar disorder.

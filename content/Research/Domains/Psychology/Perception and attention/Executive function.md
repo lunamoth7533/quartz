@@ -1,6 +1,7 @@
 ---
 note_type: topic
 title: "Executive function"
+aliases: ["Attention and executive function"]
 domain: [psychology]
 condition: []
 source_count: 9

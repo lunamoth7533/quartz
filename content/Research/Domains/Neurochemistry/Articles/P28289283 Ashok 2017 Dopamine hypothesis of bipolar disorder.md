@@ -6,7 +6,7 @@ authors: "Ashok AH, Marques TR, Jauhar S, Nour MM, Goodwin GM, Young AH, Howes O
 year: 2017
 journal: "Molecular psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neurochemistry, neurobiology]
 study_type: "Mechanistic review (post-mortem, pharmacological, functional MRI and molecular imaging)"
 population: "Studies of dopamine function in bipolar disorder; review rather than a single cohort."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/condition/bipolar-i, research/domain/neurochemistry, research/domain/neurobiology]
+tags: [research/source, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/neurochemistry, research/domain/neurobiology]
 ---
 
 # The dopamine hypothesis of bipolar affective disorder: the state of the art and implications for treatment.

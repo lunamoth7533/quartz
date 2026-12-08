@@ -6,7 +6,7 @@ authors: "Hroudová J, Kališová L, Kitzlerová E, Zvěřová M, Lambertová A,
 year: 2025
 journal: "Journal of affective disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neurobiology]
 study_type: "Case-control study with repeated measurement in episode and remission"
 population: "52 patients with bipolar disorder measured in a manic or depressive episode and in remission, and 66 age-matched healthy controls."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neurobiology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neurobiology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Mitochondrial respiration in patients with bipolar disorder: Can mitochondrial respiratory control ratios serve as state and/or trait markers?

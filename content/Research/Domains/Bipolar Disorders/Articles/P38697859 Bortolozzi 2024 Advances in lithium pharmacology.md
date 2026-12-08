@@ -6,7 +6,7 @@ authors: "Bortolozzi A, Fico G, Berk M, Solmi M, Fornaro M, Quevedo J, Zarate CA
 year: 2024
 journal: "Pharmacological reviews"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, pharmacology]
 study_type: "Narrative review"
 population: "Cellular, animal and translational human studies of lithium's mechanisms, toxicology and potential uses beyond bipolar disorder."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # New Advances in the Pharmacology and Toxicology of Lithium: A Neurobiologically Oriented Overview.

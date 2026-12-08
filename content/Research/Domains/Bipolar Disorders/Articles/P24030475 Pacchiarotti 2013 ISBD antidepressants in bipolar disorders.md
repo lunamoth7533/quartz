@@ -37,13 +37,13 @@ tags: [research/source, research/domain/bipolar-disorders, research/condition/bi
 
 ## Reported findings (checked full text)
 
-Antidepressants are widely used in bipolar disorder on thin, inconsistent evidence: trials did not support monotherapy, and the largest adjunctive trial found no benefit from adding paroxetine or bupropion to mood stabilisers. Long-term prevention was poorly studied, and evidence for adding them to mood stabilisers was insufficient.
+Antidepressants are widely used in bipolar disorder on thin, inconsistent evidence: trials did not support monotherapy, and the largest adjunctive trial found no benefit from adding paroxetine or bupropion to mood stabilisers. Long-term prevention was poorly studied, and evidence for adding them to mood stabilisers insufficient.
 ^p24030475-evidence
 
 Switching into hypomania, mania or mixed states was a major concern. Tricyclics, tetracyclics and SNRIs (venlafaxine especially) seemed riskiest; SSRIs, bupropion and most modern antidepressants somewhat less, on evidence graded C.
 ^p24030475-switch
 
-Mood elevation looked more frequent and severe in bipolar I than II; for bipolar I the panel held that antidepressants belong alongside a mood stabiliser.
+Mood elevation looked more frequent and severe in bipolar I than II; for bipolar I the panel placed antidepressants alongside a mood stabiliser.
 ^p24030475-bipolar-i
 
 ## Scope as reported

@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/evolutionary-biology, research/domain/genetics]
+tags: [research/source, research/recent, research/domain/evolutionary-biology, research/domain/genetics-neurodevelopment]
 ---
 
 # Recent natural selection conferred protection against schizophrenia by non-antagonistic pleiotropy.

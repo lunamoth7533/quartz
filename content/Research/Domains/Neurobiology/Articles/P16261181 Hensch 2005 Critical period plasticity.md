@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Hensch 2005 Critical period plasticity in local cortical circuits"
+title: "Critical period plasticity in local cortical circuits."
 authors: "Hensch TK."
 year: 2005
-journal: ""
+journal: "Nature reviews. Neuroscience"
 publisher: ""
 condition: []
 domain: [neurobiology, genetics-neurodevelopment]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neurobiology, research/domain/genetics-neurodevelopment]
 ---
-# Critical period plasticity in local cortical circuits
+# Critical period plasticity in local cortical circuits.
 
 **Authors.** Hensch TK. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/16261181/)
 
-**Published.** 2005.
+**Published.** 2005 in Nature reviews. Neuroscience (volume 6, issue 11, pages 877-88).
 
 **Identifiers.** DOI [10.1038/nrn1787](https://doi.org/10.1038/nrn1787) · PMID [16261181](https://pubmed.ncbi.nlm.nih.gov/16261181/)
 

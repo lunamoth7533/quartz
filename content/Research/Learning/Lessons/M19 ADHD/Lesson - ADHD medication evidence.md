@@ -27,7 +27,7 @@ tags: [research/lesson, research/module/m19]
 
 This is the vault's densest cluster of trial evidence: three syntheses, dozens of drugs, hundreds of trials. It
 is also where readers most often take a group ranking and treat it as a personal recommendation. The lesson is
-about the structure of the evidence, not about what any person should take.
+about the structure of the evidence, not about any one person's treatment.
 
 ## The core model
 

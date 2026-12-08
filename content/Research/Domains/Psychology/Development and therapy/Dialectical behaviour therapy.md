@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: framework
 domain: [psychology]
 secondary_domain: [clinical-psychiatry, cptsd, bipolar-disorders]
-condition: [cptsd, bipolar-i]
+condition: [cptsd, bipolar-i, bipolar-ii]
 source_count: 5
 reviewed: 2026-09-27
 up: "[[Psychology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/psychology, research/condition/cptsd, research/condition/bipolar-i]
+tags: [research/topic, research/reference, research/domain/psychology, research/condition/cptsd, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 # Dialectical behaviour therapy
 

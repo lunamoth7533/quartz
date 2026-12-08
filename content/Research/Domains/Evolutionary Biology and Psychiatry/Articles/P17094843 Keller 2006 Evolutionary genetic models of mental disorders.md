@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/evolutionary-biology, research/domain/genetics]
+tags: [research/source, research/domain/evolutionary-biology, research/domain/genetics-neurodevelopment]
 ---
 
 # Resolving the paradox of common, harmful, heritable mental disorders: which evolutionary genetic models work best?

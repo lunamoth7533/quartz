@@ -4,7 +4,7 @@ title: "Module 18 - Bipolar Disorders"
 module: "m18"
 module_order: 18
 domain: [psychology, neurobiology, neurochemistry, pharmacology, neurology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 lesson_count: 25
 source_count: 73
 canvas: "Learning Map - Bipolar Disorders.canvas"

@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: framework
 domain: [neuroendocrinology-neuroimmunology, clinical-psychiatry]
 secondary_domain: [bipolar-disorders, adhd, autism, cptsd]
-condition: [bipolar-i, adhd, autism, cptsd]
+condition: [bipolar-i, bipolar-ii, adhd, autism, cptsd]
 source_count: 18
 reviewed: 2026-11-30
 up: "[[Neuroendocrinology and Neuroimmunology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/neuroendocrine, research/condition/bipolar-i, research/condition/adhd, research/condition/autism, research/condition/cptsd]
+tags: [research/topic, research/reference, research/domain/neuroendocrine, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/adhd, research/condition/autism, research/condition/cptsd]
 ---
 # Sleep and circadian disruption across conditions
 

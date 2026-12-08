@@ -6,7 +6,7 @@ authors: "Tong SY, Dye MCH, Yue AHT, Li Y, Ma DCF."
 year: 2026
 journal: "Alpha psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [psychology, bipolar-disorders]
 study_type: "Systematic review with narrative synthesis"
 population: "Seven studies of relatives' expressed emotion and relapse in people with bipolar disorder, identified from 2,963 records."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/psychology, research/domain/bipolar-disorders, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/psychology, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Association Between Expressed Emotion and Relapse of Bipolar Disorder: A Systematic Review.

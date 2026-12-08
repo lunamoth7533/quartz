@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: framework
 domain: [psychology]
 secondary_domain: [cptsd, bipolar-disorders, adhd]
-condition: [cptsd, bipolar-i, adhd, autism]
+condition: [cptsd, bipolar-i, bipolar-ii, adhd, autism]
 source_count: 6
 reviewed: 2026-09-27
 up: "[[Psychology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/psychology, research/condition/cptsd, research/condition/bipolar-i, research/condition/adhd, research/condition/autism]
+tags: [research/topic, research/reference, research/domain/psychology, research/condition/cptsd, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/adhd, research/condition/autism]
 ---
 # Mindfulness-based interventions
 

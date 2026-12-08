@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Craig 2003 Interoception: the sense of the physiological condition of the body"
+title: "Interoception: the sense of the physiological condition of the body."
 authors: "Craig AD."
 year: 2003
-journal: ""
+journal: "Current opinion in neurobiology"
 publisher: ""
 condition: []
 domain: [neuroanatomy-systems, psychology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroanatomy-systems, research/domain/psychology]
 ---
-# Interoception: the sense of the physiological condition of the body
+# Interoception: the sense of the physiological condition of the body.
 
 **Authors.** Craig AD. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/12965300/)
 
-**Published.** 2003.
+**Published.** 2003 in Current opinion in neurobiology (volume 13, issue 4, pages 500-5).
 
 **Identifiers.** DOI [10.1016/s0959-4388(03)00090-4](https://doi.org/10.1016/s0959-4388(03)00090-4) · PMID [12965300](https://pubmed.ncbi.nlm.nih.gov/12965300/)
 

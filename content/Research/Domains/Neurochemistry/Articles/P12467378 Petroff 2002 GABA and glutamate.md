@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Petroff 2002 GABA and glutamate in the human brain"
+title: "GABA and glutamate in the human brain."
 authors: "Petroff OA."
 year: 2002
-journal: ""
+journal: "The Neuroscientist : a review journal bringing neurobiology, neurology and psychiatry"
 publisher: ""
 condition: []
 domain: [neurochemistry]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neurochemistry]
 ---
-# GABA and glutamate in the human brain
+# GABA and glutamate in the human brain.
 
 **Authors.** Petroff OA. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/12467378/)
 
-**Published.** 2002.
+**Published.** 2002 in The Neuroscientist : a review journal bringing neurobiology, neurology and psychiatry (volume 8, issue 6, pages 562-73).
 
 **Identifiers.** DOI [10.1177/1073858402238515](https://doi.org/10.1177/1073858402238515) · PMID [12467378](https://pubmed.ncbi.nlm.nih.gov/12467378/)
 

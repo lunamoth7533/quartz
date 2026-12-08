@@ -6,7 +6,7 @@ authors: "McAllister-Williams H, Goudie N, Azim L, Bartle V, Berger M, Butcher C
 year: 2025
 journal: "Health technology assessment (Winchester, England)"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, pharmacology]
 study_type: "Randomised double-blind placebo-controlled trial (closed early)"
 population: "39 adults with treatment-resistant bipolar depression in UK secondary care (290 planned), randomised to pramipexole or placebo added to mood stabilisers."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Pramipexole in addition to mood stabilisers for treatment-resistant bipolar depression: the PAX-BD randomised double-blind placebo-controlled trial.

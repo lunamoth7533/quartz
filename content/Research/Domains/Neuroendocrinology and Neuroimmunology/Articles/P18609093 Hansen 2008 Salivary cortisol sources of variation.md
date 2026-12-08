@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Hansen 2008 Sources of biological and methodological variation in salivary cortisol"
+title: "Sources of biological and methodological variation in salivary cortisol and their impact on measurement among healthy adults: a review."
 authors: "Hansen AM, Garde AH, Persson R."
 year: 2008
-journal: ""
+journal: "Scandinavian journal of clinical and laboratory investigation"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology, research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/domain/research-methods]
 ---
-# Sources of biological and methodological variation in salivary cortisol and their impact on measurement among healthy adults: a review
+# Sources of biological and methodological variation in salivary cortisol and their impact on measurement among healthy adults: a review.
 
 **Authors.** Hansen AM, Garde AH, Persson R. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18609093/)
 
-**Published.** 2008.
+**Published.** 2008 in Scandinavian journal of clinical and laboratory investigation (volume 68, issue 6, pages 448-58).
 
 **Identifiers.** DOI [10.1080/00365510701819127](https://doi.org/10.1080/00365510701819127) · PMID [18609093](https://pubmed.ncbi.nlm.nih.gov/18609093/)
 

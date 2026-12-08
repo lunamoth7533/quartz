@@ -37,7 +37,7 @@ tags: [research/source, research/recent, research/domain/autism, research/domain
 
 ## Reported findings (checked abstract)
 
-Neither rater neurotype nor storyteller neurotype had a significant main effect on empathic accuracy; a trend-level interaction (p = .059, d = 0.13) hinted that autistic raters tracked autistic storytellers' valence relatively better.
+Neither rater neurotype nor storyteller neurotype had a significant main effect on empathic accuracy. An interaction at trend level (d = 0.13, p = .059) hinted that autistic raters tracked autistic storytellers' valence relatively better.
 ^p42271534-accuracy
 
 Non-autistic raters reported more empathy and empathic interest toward both kinds of storyteller.

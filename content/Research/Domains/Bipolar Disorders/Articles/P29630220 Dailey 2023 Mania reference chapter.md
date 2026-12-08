@@ -1,7 +1,7 @@
 ---
 note_type: source
 source_kind: educational
-title: "Mania."
+title: "Mania (Archived)."
 authors: "Dailey MW, Saadabadi A"
 year: 2023
 journal: "StatPearls"
@@ -25,7 +25,7 @@ cssclasses: [research-source]
 tags: [research/source, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i]
 ---
 
-# Mania.
+# Mania (Archived).
 
 **Authors.** Dailey MW, Saadabadi A · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/29630220/)
 

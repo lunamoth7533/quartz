@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/mathematical-foundations]
+tags: [research/source, research/recent, research/domain/mathematical-foundations, research/domain/research-methods]
 ---
 
 # Publication bias impacts on effect size, statistical power, and magnitude (Type M) and sign (Type S) errors in ecology and evolutionary biology.

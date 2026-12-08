@@ -6,7 +6,7 @@ authors: "Mullins N, Ingason A, Porter H, Euesden J, Gillett A, Ólafsson S et a
 year: 2017
 journal: "Nature communications"
 publisher: ""
-condition: [adhd, autism, bipolar-i]
+condition: [adhd, autism, bipolar-i, bipolar-ii]
 domain: [evolutionary-biology, genetics-neurodevelopment]
 study_type: "Population genomic association study"
 population: "150,656 Icelanders, excluding people diagnosed with the five conditions studied."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/evolutionary-biology, research/domain/genetics, research/condition/adhd, research/condition/autism, research/condition/bipolar-i]
+tags: [research/source, research/domain/evolutionary-biology, research/domain/genetics-neurodevelopment, research/condition/adhd, research/condition/autism, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Reproductive fitness and genetic risk of psychiatric disorders in the general population.

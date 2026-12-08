@@ -6,7 +6,7 @@ authors: "Tozzi L, Dauvermann MR, Corley E, Fernandes A, Kang MJY, Im Y, et al."
 year: 2026
 journal: "JAMA psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neurology]
 study_type: "Multisite cross-sectional case-control study with high-dimensional mediation analysis"
 population: "1031 people with bipolar disorder and 2221 healthy controls from 19 ENIGMA Bipolar Disorder Working Group cohorts."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neurology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neurology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Brain Morphology Mediators of the Association of Childhood Trauma With Bipolar Disorder: An International ENIGMA Bipolar Disorder Working Group Study.

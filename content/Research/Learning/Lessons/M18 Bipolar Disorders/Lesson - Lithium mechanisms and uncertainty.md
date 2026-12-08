@@ -5,7 +5,7 @@ module: "m18"
 module_title: "Bipolar Disorders"
 lesson_order: 3
 domain: [pharmacology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 prerequisites: ["Phase-specific bipolar treatment evidence"]
 sources: ["P25687772", "F18", "F27"]
 source_count: 3

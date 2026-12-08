@@ -1,12 +1,12 @@
 ---
 note_type: source
 source_kind: paper
-title: "Grandin 2006 The social zeitgeber theory"
+title: "The social zeitgeber theory, circadian rhythms, and mood disorders: review and evaluation."
 authors: "Grandin LD, Alloy LB, Abramson LY."
 year: 2006
-journal: ""
+journal: "Clinical psychology review"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neuroendocrinology-neuroimmunology]
 study_type: "Narrative review"
 population: "A narrative review in Clinical Psychology Review."
@@ -22,13 +22,13 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
-# The social zeitgeber theory, circadian rhythms, and mood disorders: review and evaluation
+# The social zeitgeber theory, circadian rhythms, and mood disorders: review and evaluation.
 
 **Authors.** Grandin LD, Alloy LB, Abramson LY. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/16904251/)
 
-**Published.** 2006.
+**Published.** 2006 in Clinical psychology review (volume 26, issue 6, pages 679-94).
 
 **Identifiers.** DOI [10.1016/j.cpr.2006.07.001](https://doi.org/10.1016/j.cpr.2006.07.001) · PMID [16904251](https://pubmed.ncbi.nlm.nih.gov/16904251/)
 

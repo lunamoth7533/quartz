@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/philosophy-science-mind, research/domain/clinical]
+tags: [research/source, research/domain/philosophy-science-mind, research/domain/clinical-psychiatry]
 ---
 
 # The definition of mental disorder: evolving but dysfunctional?

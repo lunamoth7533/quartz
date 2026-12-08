@@ -1,6 +1,7 @@
 ---
 note_type: topic
 title: "Sleep architecture and circadian regulation"
+aliases: ["Circadian rhythms and sleep"]
 domain: [neurochemistry]
 condition: []
 source_count: 7

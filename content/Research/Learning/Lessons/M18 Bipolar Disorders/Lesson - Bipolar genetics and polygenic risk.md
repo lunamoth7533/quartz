@@ -5,7 +5,7 @@ module: "m18"
 module_title: "Bipolar Disorders"
 lesson_order: 5
 domain: [neurobiology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 prerequisites: ["Dopamine hypothesis in bipolar disorder", "Polygenic scores - methods, prediction and limits"]
 sources: ["P39843750", "P28686856"]
 source_count: 2

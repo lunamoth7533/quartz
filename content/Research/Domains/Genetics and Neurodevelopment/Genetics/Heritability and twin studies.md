@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: method
 domain: [genetics-neurodevelopment]
 secondary_domain: [research-methods]
-condition: [bipolar-i, adhd, autism, cptsd]
+condition: [bipolar-i, bipolar-ii, adhd, autism, cptsd]
 source_count: 8
 reviewed: 2026-09-27
 up: "[[Genetics and Neurodevelopment Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/genetics, research/domain/methods, research/condition/bipolar-i, research/condition/adhd, research/condition/autism, research/condition/cptsd]
+tags: [research/topic, research/reference, research/domain/genetics, research/domain/methods, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/adhd, research/condition/autism, research/condition/cptsd]
 ---
 # Heritability and twin studies
 

@@ -6,7 +6,7 @@ authors: "Seshadri A, Sundaresh V, Prokop LJ, Singh B"
 year: 2022
 journal: "Brain sciences"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neuroendocrinology-neuroimmunology]
 study_type: "Systematic review (no meta-analysis possible)"
 population: "Eight studies (randomized, open-label and observational) of levothyroxine or triiodothyronine added in bipolar disorder."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Thyroid Hormone Augmentation for Bipolar Disorder: A Systematic Review.

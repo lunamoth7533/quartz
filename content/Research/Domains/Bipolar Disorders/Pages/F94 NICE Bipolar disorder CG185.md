@@ -6,7 +6,7 @@ authors: "National Institute for Health and Care Excellence (NICE), UK"
 year: 
 journal: ""
 publisher: "National Institute for Health and Care Excellence (NICE), UK"
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, pharmacology]
 study_type: "National clinical guideline"
 population: "Adults and young people in UK services"
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/educational, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/source, research/educational, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 # Bipolar disorder: assessment and management (CG185)
 

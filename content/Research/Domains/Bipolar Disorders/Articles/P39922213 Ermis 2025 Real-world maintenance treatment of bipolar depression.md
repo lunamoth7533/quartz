@@ -6,7 +6,7 @@ authors: "Ermis C, Taipale H, Tanskanen A, Vieta E, Correll CU, Mittendorfer-Rut
 year: 2025
 journal: "The lancet. Psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, pharmacology]
 study_type: "Nationwide register-based cohort study with within-individual design"
 population: "105,495 people with bipolar disorder identified in Swedish national registers, 2006-2021."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Real-world effectiveness of pharmacological maintenance treatment of bipolar depression: a within-subject analysis in a Swedish nationwide cohort.

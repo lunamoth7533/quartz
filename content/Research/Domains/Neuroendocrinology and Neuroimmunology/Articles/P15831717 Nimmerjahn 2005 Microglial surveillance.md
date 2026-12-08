@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Nimmerjahn 2005 Resting microglial cells are highly dynamic surveillants"
+title: "Resting microglial cells are highly dynamic surveillants of brain parenchyma in vivo."
 authors: "Nimmerjahn A, Kirchhoff F, Helmchen F."
 year: 2005
-journal: ""
+journal: "Science (New York, N.Y.)"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology, neurobiology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/domain/neurobiology]
 ---
-# Resting microglial cells are highly dynamic surveillants of brain parenchyma in vivo
+# Resting microglial cells are highly dynamic surveillants of brain parenchyma in vivo.
 
 **Authors.** Nimmerjahn A, Kirchhoff F, Helmchen F. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/15831717/)
 
-**Published.** 2005.
+**Published.** 2005 in Science (New York, N.Y.) (volume 308, issue 5726, pages 1314-8).
 
 **Identifiers.** DOI [10.1126/science.1110647](https://doi.org/10.1126/science.1110647) · PMID [15831717](https://pubmed.ncbi.nlm.nih.gov/15831717/)
 

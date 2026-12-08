@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Marder 2012 Neuromodulation of neuronal circuits"
+title: "Neuromodulation of neuronal circuits: back to the future."
 authors: "Marder E."
 year: 2012
-journal: ""
+journal: "Neuron"
 publisher: ""
 condition: []
 domain: [neurochemistry, computational-brain-theories]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neurochemistry, research/domain/computational-brain-theories]
 ---
-# Neuromodulation of neuronal circuits: back to the future
+# Neuromodulation of neuronal circuits: back to the future.
 
 **Authors.** Marder E. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/23040802/)
 
-**Published.** 2012.
+**Published.** 2012 in Neuron (volume 76, issue 1, pages 1-11).
 
 **Identifiers.** DOI [10.1016/j.neuron.2012.09.010](https://doi.org/10.1016/j.neuron.2012.09.010) · PMID [23040802](https://pubmed.ncbi.nlm.nih.gov/23040802/) · PMCID [PMC3482119](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3482119/)
 

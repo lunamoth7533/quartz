@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/evolutionary-biology, research/domain/genetics]
+tags: [research/source, research/domain/evolutionary-biology, research/domain/genetics-neurodevelopment]
 ---
 
 # Common schizophrenia alleles are enriched in mutation-intolerant genes and in regions under strong background selection.

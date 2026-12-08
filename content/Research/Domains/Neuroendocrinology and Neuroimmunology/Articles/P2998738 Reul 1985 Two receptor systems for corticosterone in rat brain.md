@@ -4,7 +4,7 @@ source_kind: paper
 title: "Two receptor systems for corticosterone in rat brain: microdistribution and differential occupation."
 authors: "Reul JM, de Kloet ER."
 year: 1985
-journal: ""
+journal: "Endocrinology"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology, neurobiology]
@@ -28,7 +28,7 @@ tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, rese
 
 **Authors.** Reul JM, de Kloet ER. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/2998738/)
 
-**Published.** 1985.
+**Published.** 1985 in Endocrinology (volume 117, issue 6, pages 2505-11).
 
 **Identifiers.** DOI [10.1210/endo-117-6-2505](https://doi.org/10.1210/endo-117-6-2505) · PMID [2998738](https://pubmed.ncbi.nlm.nih.gov/2998738/)
 

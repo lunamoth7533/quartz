@@ -6,7 +6,7 @@ authors: "Hibar DP, Westlye LT, Doan NT, Jahanshad N, Cheung JW, Ching CRK, Vers
 year: 2018
 journal: "Molecular psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neurology, neurobiology]
 study_type: "Multisite observational MRI analysis"
 population: "6503 individuals, including 1837 unrelated adults with bipolar disorder and 2582 unrelated healthy controls."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/condition/bipolar-i, research/domain/neurology, research/domain/neurobiology]
+tags: [research/source, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/neurology, research/domain/neurobiology]
 ---
 
 # Cortical abnormalities in bipolar disorder: an MRI analysis of 6503 individuals from the ENIGMA Bipolar Disorder Working Group.

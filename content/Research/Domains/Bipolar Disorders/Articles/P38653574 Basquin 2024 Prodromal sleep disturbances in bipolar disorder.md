@@ -6,7 +6,7 @@ authors: "Basquin L, Maruani J, Leseur J, Mauries S, Bazin B, Pineau G, Henry C,
 year: 2024
 journal: "Bipolar disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, clinical-psychiatry]
 study_type: "Cross-sectional clinical study of retrospectively reported prodromes"
 population: "41 patients with bipolar disorder hospitalised or seeking treatment for a hypomanic, manic or depressive episode."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Study of the different sleep disturbances during the prodromal phase of depression and mania in bipolar disorders.

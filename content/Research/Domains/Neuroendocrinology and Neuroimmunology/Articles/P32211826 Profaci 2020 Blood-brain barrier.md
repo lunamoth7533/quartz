@@ -28,7 +28,7 @@ tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, rese
 
 **Authors.** Profaci CP, Munji RN, Pulido RS, et al. (4 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/32211826/)
 
-**Published.** 2020.
+**Published.** 2020 in The Journal of experimental medicine (volume 217, issue 4).
 
 **Identifiers.** DOI [10.1084/jem.20190062](https://doi.org/10.1084/jem.20190062) · PMID [32211826](https://pubmed.ncbi.nlm.nih.gov/32211826/) · PMCID [PMC7144528](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7144528/)
 
@@ -36,10 +36,10 @@ tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, rese
 
 ## Reported findings (checked full text)
 
-The barrier is not a wall but a set of properties of brain endothelial cells (tight junctions, low transcytosis, selective transporters), shaped by pericytes, astrocytes and the basement membrane, and it restricts what enters the central nervous system.
+The barrier is not a wall but a set of properties of brain endothelial cells (tight junctions, low transcytosis, selective transporters), shaped by pericytes, astrocytes and the basement membrane, restricting entry to the central nervous system.
 ^p32211826-components
 
-The review is organised around unanswered questions: what crosses the healthy barrier, how dynamically it responds to stimuli, how regionally heterogeneous it is, and how it is maintained, disrupted and repaired in disease.
+The review is organised around unanswered questions: what crosses the healthy barrier, how dynamically it responds to stimuli, its regional heterogeneity, and how it is maintained, disrupted and repaired in disease.
 ^p32211826-open
 
 It cautions that integrity is not simply open or closed: regulated transport, nonspecific leakage and active leukocyte entry are distinct, and altering one property such as a transporter can change the brain environment.

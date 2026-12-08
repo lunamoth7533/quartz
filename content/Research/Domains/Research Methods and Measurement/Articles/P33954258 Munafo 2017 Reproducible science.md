@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Munafo 2017 A manifesto for reproducible science"
+title: "A manifesto for reproducible science."
 authors: "Munafò MR, Nosek BA, Bishop DVM, Button KS, Chambers CD, du Sert NP, Simonsohn U, Wagenmakers EJ, Ware JJ, Ioannidis JPA."
 year: 2017
-journal: ""
+journal: "Nature human behaviour"
 publisher: ""
 condition: []
 domain: [research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods]
 ---
-# A manifesto for reproducible science
+# A manifesto for reproducible science.
 
 **Authors.** Munafò MR, Nosek BA, Bishop DVM, et al. (10 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/33954258/)
 
-**Published.** 2017.
+**Published.** 2017 in Nature human behaviour (volume 1, issue 1, article 0021).
 
 **Identifiers.** DOI [10.1038/s41562-016-0021](https://doi.org/10.1038/s41562-016-0021) · PMID [33954258](https://pubmed.ncbi.nlm.nih.gov/33954258/) · PMCID [PMC7610724](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7610724/)
 

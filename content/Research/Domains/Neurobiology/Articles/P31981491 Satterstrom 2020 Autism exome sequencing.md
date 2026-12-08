@@ -37,13 +37,13 @@ tags: [research/source, research/condition/autism, research/domain/neurobiology]
 
 ## Reported findings (checked full text)
 
-The analysis implicated 102 risk genes (false discovery rate 0.1 or less; 60 not found earlier, 30 of them truly novel), 58 with gene-regulation roles and 24 with neuronal-communication roles; most risk genes are expressed early in brain development, with regulation genes leaning towards prenatal expression.
+The analysis implicated 102 risk genes (false discovery rate ≤ 0.1; 60 not found earlier, 30 of them truly novel), 58 with gene-regulation roles and 24 with neuronal-communication roles; most risk genes are expressed early in brain development, with regulation genes leaning towards prenatal expression.
 ^p31981491-genes
 
-Disruptive de novo variants were more frequent in 53 genes among people ascertained for autism and in 49 among people ascertained for severe developmental delay; carriers in the latter group walked later and had lower average IQ.
+Disruptive de novo variants were more frequent in 53 genes among people ascertained for autism and in 49 among people ascertained for severe developmental delay; carriers in the latter walked later and had lower average IQ.
 ^p31981491-subgroups
 
-Risk-gene expression was enriched in maturing excitatory and inhibitory neurons, which the authors link to several routes towards an excitation-inhibition imbalance.
+Risk-gene expression was enriched in maturing excitatory and inhibitory neurons, which the authors link to several routes to excitation-inhibition imbalance.
 ^p31981491-model
 
 ## Scope as reported

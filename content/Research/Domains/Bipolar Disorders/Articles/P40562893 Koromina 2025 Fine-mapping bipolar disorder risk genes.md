@@ -6,7 +6,7 @@ authors: "Koromina M, Ravi A, Panagiotaropoulou G, Schilder BM, Humphrey J, Brau
 year: 2025
 journal: "Nature neuroscience"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, genetics-neurodevelopment]
 study_type: "Statistical and functional fine-mapping of genome-wide association loci"
 population: "The 64 bipolar disorder risk loci from the largest genome-wide association study then published, integrated with brain epigenomic, brain quantitative trait locus and rare-variant exome data."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/genetics-neurodevelopment, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/genetics-neurodevelopment, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Fine-mapping genomic loci refines bipolar disorder risk genes.

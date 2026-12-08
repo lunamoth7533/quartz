@@ -10,10 +10,10 @@ condition: [adhd]
 domain: [pharmacology, psychology]
 study_type: "Systematic review and component network meta-analysis"
 population: "113 randomized trials with 14,887 adults (ages 18 and over) with a formal ADHD diagnosis."
-doi: "10.1016/s2215-0366(24)00360-2"
+doi: "10.1016/S2215-0366(24)00360-2"
 pmid: "39701638"
 pmcid: ""
-source_url: "https://doi.org/10.1016/s2215-0366(24)00360-2"
+source_url: "https://doi.org/10.1016/S2215-0366(24)00360-2"
 first_online: "2025-01-01"
 access_level: abstract-only
 verification: abstract_checked
@@ -31,13 +31,13 @@ tags: [research/source, research/recent, research/condition/adhd, research/domai
 
 **Published.** 2025 in The lancet. Psychiatry.
 
-**Identifiers.** DOI [10.1016/s2215-0366(24)00360-2](https://doi.org/10.1016/s2215-0366(24)00360-2) · PMID [39701638](https://pubmed.ncbi.nlm.nih.gov/39701638/)
+**Identifiers.** DOI [10.1016/S2215-0366(24)00360-2](https://doi.org/10.1016/S2215-0366(24)00360-2) · PMID [39701638](https://pubmed.ncbi.nlm.nih.gov/39701638/)
 
 **Verification.** Abstract-level check via the Europe PMC core API on 2026-09-24 (metadata matched by PMID). Full text was not read; read status is queued.
 
 ## Reported findings (checked abstract)
 
-Stimulants and atomoxetine had higher efficacy than placebo for reducing core ADHD symptoms at 12 weeks on both self-reported and clinician-reported scales.
+Stimulants and atomoxetine had higher efficacy than placebo for reducing core ADHD symptoms at 12 weeks, on clinician-reported and on self-reported scales alike.
 ^p39701638-stimulants
 
 Cognitive behavioural therapy, cognitive remediation, mindfulness, psychoeducation and transcranial direct current stimulation were better than placebo only on clinician-reported measures.

@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Korb 2021 Axon guidance receptor regulation and signaling"
+title: "New insights into the molecular mechanisms of axon guidance receptor regulation and signaling."
 authors: "Zang Y, Chaudhari K, Bashaw GJ."
 year: 2021
-journal: ""
+journal: "Current topics in developmental biology"
 publisher: ""
 condition: []
 domain: [genetics-neurodevelopment]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/genetics-neurodevelopment]
 ---
-# New insights into the molecular mechanisms of axon guidance receptor regulation and signaling
+# New insights into the molecular mechanisms of axon guidance receptor regulation and signaling.
 
 **Authors.** Zang Y, Chaudhari K, Bashaw GJ. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/33706917/)
 
-**Published.** 2021.
+**Published.** 2021 in Current topics in developmental biology (volume 142, pages 147-196).
 
 **Identifiers.** DOI [10.1016/bs.ctdb.2020.11.008](https://doi.org/10.1016/bs.ctdb.2020.11.008) · PMID [33706917](https://pubmed.ncbi.nlm.nih.gov/33706917/) · PMCID [PMC8456978](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8456978/)
 

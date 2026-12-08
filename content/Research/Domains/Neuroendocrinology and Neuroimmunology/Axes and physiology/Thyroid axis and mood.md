@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: process
 domain: [neuroendocrinology-neuroimmunology]
 secondary_domain: [bipolar-disorders, pharmacology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 source_count: 5
 reviewed: 2026-09-27
 up: "[[Neuroendocrinology and Neuroimmunology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/neuroendocrine, research/condition/bipolar-i]
+tags: [research/topic, research/reference, research/domain/neuroendocrine, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 # Thyroid axis and mood
 

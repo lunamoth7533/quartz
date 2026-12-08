@@ -6,7 +6,7 @@ authors: "Power RA, Kyaga S, Uher R, MacCabe JH, Långström N, Landen M et al."
 year: 2013
 journal: "JAMA psychiatry"
 publisher: ""
-condition: [autism, bipolar-i]
+condition: [autism, bipolar-i, bipolar-ii]
 domain: [evolutionary-biology, clinical-psychiatry]
 study_type: "Population register study"
 population: "2.3 million people born 1950-1970 in Sweden, linked through the Multi-Generation Register and the Hospital Discharge Register."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/evolutionary-biology, research/domain/clinical-psychiatry, research/condition/autism, research/condition/bipolar-i]
+tags: [research/source, research/domain/evolutionary-biology, research/domain/clinical-psychiatry, research/condition/autism, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Fecundity of patients with schizophrenia, autism, bipolar disorder, depression, anorexia nervosa, or substance abuse vs their unaffected siblings.

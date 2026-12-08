@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: framework
 domain: [clinical-psychiatry, psychology]
 secondary_domain: [adhd, bipolar-disorders, autism, cptsd]
-condition: [adhd, bipolar-i, autism, cptsd]
+condition: [adhd, bipolar-i, bipolar-ii, autism, cptsd]
 source_count: 9
 reviewed: 2026-09-27
 up: "[[Clinical Psychiatry and Psychopathology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/clinical, research/condition/adhd, research/condition/bipolar-i, research/condition/autism, research/condition/cptsd]
+tags: [research/topic, research/reference, research/domain/clinical, research/condition/adhd, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/autism, research/condition/cptsd]
 ---
 # Emotion dysregulation across conditions
 

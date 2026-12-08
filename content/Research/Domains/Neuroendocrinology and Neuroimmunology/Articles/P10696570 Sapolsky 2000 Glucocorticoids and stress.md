@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Sapolsky 2000 How do glucocorticoids influence stress responses?"
+title: "How do glucocorticoids influence stress responses? Integrating permissive, suppressive, stimulatory, and preparative actions."
 authors: "Sapolsky RM, Romero LM, Munck AU."
 year: 2000
-journal: ""
+journal: "Endocrine reviews"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroendocrinology-neuroimmunology]
 ---
-# How do glucocorticoids influence stress responses? Integrating permissive, suppressive, stimulatory, and preparative actions
+# How do glucocorticoids influence stress responses? Integrating permissive, suppressive, stimulatory, and preparative actions.
 
 **Authors.** Sapolsky RM, Romero LM, Munck AU. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/10696570/)
 
-**Published.** 2000.
+**Published.** 2000 in Endocrine reviews (volume 21, issue 1, pages 55-89).
 
 **Identifiers.** DOI [10.1210/edrv.21.1.0389](https://doi.org/10.1210/edrv.21.1.0389) · PMID [10696570](https://pubmed.ncbi.nlm.nih.gov/10696570/)
 

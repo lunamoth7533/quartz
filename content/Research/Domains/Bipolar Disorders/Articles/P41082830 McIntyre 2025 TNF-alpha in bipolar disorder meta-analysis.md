@@ -6,7 +6,7 @@ authors: "McIntyre A, Mozafar D, Liang M, Kapczinski F, Wollenhaupt-Aguiar B."
 year: 2025
 journal: "Journal of psychiatric research"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neuroendocrinology-neuroimmunology]
 study_type: "Systematic review and meta-analysis"
 population: "97 studies measuring TNF-alpha or its soluble receptors, as protein or gene expression, in peripheral blood or post-mortem brain tissue of people with bipolar disorder and healthy controls."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Tumor Necrosis Factor-alpha and its association with bipolar disorder: a systematic review and meta-analysis.

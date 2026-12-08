@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Friston 2010 The free-energy principle: a unified brain theory?"
+title: "The free-energy principle: a unified brain theory?"
 authors: "Friston K."
 year: 2010
-journal: ""
+journal: "Nature reviews. Neuroscience"
 publisher: ""
 condition: []
 domain: [computational-brain-theories]
@@ -28,7 +28,7 @@ tags: [research/source, research/domain/computational-brain-theories]
 
 **Authors.** Friston K. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/20068583/)
 
-**Published.** 2010.
+**Published.** 2010 in Nature reviews. Neuroscience (volume 11, issue 2, pages 127-38).
 
 **Identifiers.** DOI [10.1038/nrn2787](https://doi.org/10.1038/nrn2787) · PMID [20068583](https://pubmed.ncbi.nlm.nih.gov/20068583/)
 

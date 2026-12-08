@@ -6,7 +6,7 @@ authors: "Alda M."
 year: 2015
 journal: "Molecular psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [pharmacology, neurochemistry]
 study_type: "Mechanistic and pharmacogenetic review"
 population: "Basic and clinical pharmacology literature; in vitro, animal and human studies."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/condition/bipolar-i, research/domain/pharmacology, research/domain/neurochemistry]
+tags: [research/source, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/pharmacology, research/domain/neurochemistry]
 ---
 
 # Lithium in the treatment of bipolar disorder: pharmacology and pharmacogenetics.

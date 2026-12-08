@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Nestler 2010 Animal models of neuropsychiatric disorders"
+title: "Animal models of neuropsychiatric disorders."
 authors: "Nestler EJ, Hyman SE."
 year: 2010
-journal: ""
+journal: "Nature neuroscience"
 publisher: ""
 condition: []
 domain: [research-methods, genetics-neurodevelopment]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods, research/domain/genetics-neurodevelopment]
 ---
-# Animal models of neuropsychiatric disorders
+# Animal models of neuropsychiatric disorders.
 
 **Authors.** Nestler EJ, Hyman SE. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/20877280/)
 
-**Published.** 2010.
+**Published.** 2010 in Nature neuroscience (volume 13, issue 10, pages 1161-9).
 
 **Identifiers.** DOI [10.1038/nn.2647](https://doi.org/10.1038/nn.2647) · PMID [20877280](https://pubmed.ncbi.nlm.nih.gov/20877280/) · PMCID [PMC3750731](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3750731/)
 

@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Churchland 2012 Neural population dynamics during reaching"
+title: "Neural population dynamics during reaching."
 authors: "Churchland MM, Cunningham JP, Kaufman MT, Foster JD, Nuyujukian P, Ryu SI, Shenoy KV."
 year: 2012
-journal: ""
+journal: "Nature"
 publisher: ""
 condition: []
 domain: [computational-brain-theories, neuroanatomy-systems]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/computational-brain-theories, research/domain/neuroanatomy-systems]
 ---
-# Neural population dynamics during reaching
+# Neural population dynamics during reaching.
 
 **Authors.** Churchland MM, Cunningham JP, Kaufman MT, et al. (7 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/22722855/)
 
-**Published.** 2012.
+**Published.** 2012 in Nature (volume 487, issue 7405, pages 51-6).
 
 **Identifiers.** DOI [10.1038/nature11129](https://doi.org/10.1038/nature11129) · PMID [22722855](https://pubmed.ncbi.nlm.nih.gov/22722855/) · PMCID [PMC3393826](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3393826/)
 

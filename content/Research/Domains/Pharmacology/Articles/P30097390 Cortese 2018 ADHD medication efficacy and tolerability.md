@@ -40,7 +40,7 @@ tags: [research/source, research/condition/adhd, research/domain/pharmacology]
 At about 12 weeks, on clinicians' ratings all drugs beat placebo in children and adolescents; on teachers' ratings only methylphenidate and modafinil did; in adults amphetamines, methylphenidate, bupropion and atomoxetine did, modafinil did not. Amphetamines out-performed several comparators on clinician ratings.
 ^p30097390-efficacy
 
-Amphetamines were less well tolerated than placebo (side-effect dropout) in both age groups, guanfacine only in children, and atomoxetine, methylphenidate and modafinil only in adults; active drugs did not differ from one another on tolerability.
+Amphetamines were less well tolerated than placebo (side-effect dropout) in both age groups, guanfacine only in children, and atomoxetine, methylphenidate and modafinil only in adults; active drugs did not differ on tolerability.
 ^p30097390-tolerability
 
 Data at 26 and 52 weeks were too sparse to analyse; the authors say findings inform short-term choice only and call for urgent research on long-term effects.

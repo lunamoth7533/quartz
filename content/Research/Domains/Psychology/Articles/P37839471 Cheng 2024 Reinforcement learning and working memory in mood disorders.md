@@ -6,7 +6,7 @@ authors: "Cheng Z, Moser AD, Jones M, Kaiser RH."
 year: 2024
 journal: "Journal of affective disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [psychology, computational-brain-theories]
 study_type: "Cross-sectional computational modelling study"
 population: "220 adolescents and young adults, including 127 with lifetime unipolar disorders, 28 with lifetime bipolar disorders and 62 with no history of psychopathology."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/psychology, research/domain/computational-brain-theories, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/psychology, research/domain/computational-brain-theories, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Reinforcement learning and working memory in mood disorders: A computational analysis in a developmental transdiagnostic sample.

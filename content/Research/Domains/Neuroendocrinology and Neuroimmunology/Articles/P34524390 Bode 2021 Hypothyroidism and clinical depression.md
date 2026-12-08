@@ -43,7 +43,7 @@ Across 25 population-based studies, hypothyroidism was associated with clinical 
 The association was stronger for overt hypothyroidism (OR 1.77) than for subclinical hypothyroidism (OR 1.13), and sensitivity analyses gave more conservative estimates.
 ^p34524390-overt
 
-In a post hoc analysis the association held in women (OR 1.48) but not in men (OR 0.71).
+A post hoc analysis found the association in women (OR 1.48) but not in men (OR 0.71).
 ^p34524390-sex
 
 The authors judge the link considerably weaker than had been assumed.

@@ -2,11 +2,11 @@
 note_type: topic
 title: "Interpreting group brain differences"
 domain: [neurology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 source_count: 6
 up: "[[Neurology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/domain/neurology, research/condition/bipolar-i]
+tags: [research/topic, research/domain/neurology, research/condition/bipolar-i, research/condition/bipolar-ii]
 content_layer: reference
 concept_kind: method
 description: "What group-average imaging findings establish, how medication and course confound them, and why they do not become individual tests."

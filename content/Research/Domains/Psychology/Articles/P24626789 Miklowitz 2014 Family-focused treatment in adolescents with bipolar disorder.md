@@ -6,7 +6,7 @@ authors: "Miklowitz DJ, Schneck CD, George EL, Taylor DO, Sugar CA, Birmaher B, 
 year: 2014
 journal: "The American journal of psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [psychology, bipolar-disorders]
 study_type: "Randomised controlled trial, 2 years"
 population: "145 adolescents (mean age 15.6) with bipolar I or II disorder and a mood episode in the previous 3 months, randomised with family members."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/psychology, research/domain/bipolar-disorders, research/condition/bipolar-i]
+tags: [research/source, research/domain/psychology, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Pharmacotherapy and family-focused treatment for adolescents with bipolar I and II disorders: a 2-year randomized trial.

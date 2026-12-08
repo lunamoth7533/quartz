@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Davies 2018 Reading Mendelian randomisation studies: a guide, glossary, and checklist for clinicians"
+title: "Reading Mendelian randomisation studies: a guide, glossary, and checklist for clinicians."
 authors: "Davies NM, Holmes MV, Davey Smith G."
 year: 2018
-journal: ""
+journal: "BMJ (Clinical research ed.)"
 publisher: ""
 condition: []
 domain: [research-methods, genetics-neurodevelopment]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods, research/domain/genetics-neurodevelopment]
 ---
-# Reading Mendelian randomisation studies: a guide, glossary, and checklist for clinicians
+# Reading Mendelian randomisation studies: a guide, glossary, and checklist for clinicians.
 
 **Authors.** Davies NM, Holmes MV, Davey Smith G. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30002074/)
 
-**Published.** 2018.
+**Published.** 2018 in BMJ (Clinical research ed.) (volume 362, article k601).
 
 **Identifiers.** DOI [10.1136/bmj.k601](https://doi.org/10.1136/bmj.k601) · PMID [30002074](https://pubmed.ncbi.nlm.nih.gov/30002074/) · PMCID [PMC6041728](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6041728/)
 

@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/philosophy-science-mind, research/domain/clinical]
+tags: [research/source, research/domain/philosophy-science-mind, research/domain/clinical-psychiatry]
 ---
 
 # The concept of mental disorder. On the boundary between biological facts and social values.

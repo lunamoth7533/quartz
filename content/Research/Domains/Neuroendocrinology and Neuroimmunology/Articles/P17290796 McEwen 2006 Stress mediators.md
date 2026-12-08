@@ -1,19 +1,19 @@
 ---
 note_type: source
 source_kind: paper
-title: "McEwen 2006 Protective and damaging effects of stress mediators"
+title: "Protective and damaging effects of stress mediators: central role of the brain."
 authors: "McEwen BS."
 year: 2006
-journal: ""
+journal: "Dialogues in clinical neuroscience"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology]
 study_type: "Conceptual review"
 population: "A conceptual review in Dialogues in Clinical Neuroscience."
-doi: "10.31887/dcns.2006.8.4/bmcewen"
+doi: "10.31887/DCNS.2006.8.4/bmcewen"
 pmid: "17290796"
 pmcid: "PMC3181832"
-source_url: "https://doi.org/10.31887/dcns.2006.8.4/bmcewen"
+source_url: "https://doi.org/10.31887/DCNS.2006.8.4/bmcewen"
 first_online: "2006-01-01"
 access_level: open-access-online
 verification: full_text_checked
@@ -24,13 +24,13 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroendocrinology-neuroimmunology]
 ---
-# Protective and damaging effects of stress mediators: central role of the brain
+# Protective and damaging effects of stress mediators: central role of the brain.
 
 **Authors.** McEwen BS. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/17290796/)
 
-**Published.** 2006.
+**Published.** 2006 in Dialogues in clinical neuroscience (volume 8, issue 4, pages 367-81).
 
-**Identifiers.** DOI [10.31887/dcns.2006.8.4/bmcewen](https://doi.org/10.31887/dcns.2006.8.4/bmcewen) · PMID [17290796](https://pubmed.ncbi.nlm.nih.gov/17290796/) · PMCID [PMC3181832](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3181832/)
+**Identifiers.** DOI [10.31887/DCNS.2006.8.4/bmcewen](https://doi.org/10.31887/DCNS.2006.8.4/bmcewen) · PMID [17290796](https://pubmed.ncbi.nlm.nih.gov/17290796/) · PMCID [PMC3181832](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3181832/)
 
 **Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 

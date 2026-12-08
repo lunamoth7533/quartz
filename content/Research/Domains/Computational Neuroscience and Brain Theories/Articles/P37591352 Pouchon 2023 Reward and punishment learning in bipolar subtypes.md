@@ -6,7 +6,7 @@ authors: "Pouchon A, Vinckier F, Dondé C, Gueguen MC, Polosan M, Bastin J."
 year: 2023
 journal: "Journal of affective disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [computational-brain-theories, psychology]
 study_type: "Case-control computational modelling study"
 population: "45 people with bipolar I and 34 with bipolar II in syndromic remission, and 30 matched healthy controls."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/computational-brain-theories, research/domain/psychology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/computational-brain-theories, research/domain/psychology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Reward and punishment learning deficits among bipolar disorder subtypes.

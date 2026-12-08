@@ -3,10 +3,10 @@ note_type: source
 source_kind: paper
 title: "Neural Signatures of Bipolar Disorder and Psychotropic Medication Effects: A Multimodal Positron Emission Tomography-Magnetic Resonance Imaging Study."
 authors: "Asch RH, Fan S, Cool R, Boster S, DellaGioia N, Naganawa M, Nabulsi N, Lacadie C, Pietrzak RH, Esterlis I"
-year: 2025
+year: 2026
 journal: "Biological psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neurobiology, neuroanatomy-systems]
 study_type: "Cross-sectional multimodal PET-MRI case-control study"
 population: "19 adults with bipolar disorder (13 with type I, 6 with type II) and 26 healthy comparison participants."
@@ -22,14 +22,14 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/condition/bipolar-i, research/domain/neurobiology, research/domain/neuroanatomy-systems]
+tags: [research/source, research/recent, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/neurobiology, research/domain/neuroanatomy-systems]
 ---
 
 # Neural Signatures of Bipolar Disorder and Psychotropic Medication Effects: A Multimodal Positron Emission Tomography-Magnetic Resonance Imaging Study.
 
 **Authors.** Asch RH, Fan S, et al. (10 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/41325959/)
 
-**Published.** 2025 in Biological psychiatry.
+**Published.** 2026 in Biological psychiatry (volume 100, issue 10, pages 994-1002). First online 2025-11-29.
 
 **Identifiers.** DOI [10.1016/j.biopsych.2025.11.018](https://doi.org/10.1016/j.biopsych.2025.11.018) · PMID [41325959](https://pubmed.ncbi.nlm.nih.gov/41325959/) · PMCID [PMC12981349](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12981349/)
 

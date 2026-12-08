@@ -45,7 +45,7 @@ The authors conclude that, at this stage, controversy outweighs agreement on the
 
 ## Scope as reported
 
-A written account of a debate held at the 2022 meeting of the Association for the Scientific Study of Consciousness; it reports positions and discussion rather than new data.
+A written account of a debate held in 2022 at the Association for the Scientific Study of Consciousness conference; it reports positions and discussion rather than new data.
 ^p39929381-limit
 
 ## Library appraisal

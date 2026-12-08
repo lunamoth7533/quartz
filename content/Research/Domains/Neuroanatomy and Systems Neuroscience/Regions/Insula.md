@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: structure
 domain: [neuroanatomy-systems, psychology]
 secondary_domain: [neuroendocrinology-neuroimmunology, computational-brain-theories]
-condition: [cptsd, adhd, autism, bipolar-i]
+condition: [cptsd, adhd, autism, bipolar-i, bipolar-ii]
 source_count: 10
 reviewed: 2026-09-27
 up: "[[Neuroanatomy and Systems Neuroscience Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/neuroanatomy, research/domain/psychology, research/condition/cptsd, research/condition/adhd, research/condition/autism, research/condition/bipolar-i]
+tags: [research/topic, research/reference, research/domain/neuroanatomy, research/domain/psychology, research/condition/cptsd, research/condition/adhd, research/condition/autism, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 # Insula
 

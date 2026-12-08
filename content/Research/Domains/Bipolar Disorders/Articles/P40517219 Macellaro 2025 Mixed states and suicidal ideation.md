@@ -6,7 +6,7 @@ authors: "Macellaro M, Cafaro R, Kelly CM, Ostacher MJ, Dell'Osso B, Lyu J, et a
 year: 2025
 journal: "International journal of bipolar disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, clinical-psychiatry]
 study_type: "Secondary analysis of a naturalistic multisite cohort"
 population: "903 participants with bipolar disorder in the Stanley Foundation Bipolar Network (1995-2002) with clinician-rated depressive and manic symptoms."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # The influence of depressive and manic symptoms on suicidal ideation in mixed mood states.

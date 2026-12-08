@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Ioannidis 2005 Why most published research findings are false"
+title: "Why most published research findings are false."
 authors: "Ioannidis JP."
 year: 2005
-journal: ""
+journal: "PLoS medicine"
 publisher: ""
 condition: []
 domain: [research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods]
 ---
-# Why most published research findings are false
+# Why most published research findings are false.
 
 **Authors.** Ioannidis JP. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/16060722/)
 
-**Published.** 2005.
+**Published.** 2005 in PLoS medicine (volume 2, issue 8, article e124).
 
 **Identifiers.** DOI [10.1371/journal.pmed.0020124](https://doi.org/10.1371/journal.pmed.0020124) · PMID [16060722](https://pubmed.ncbi.nlm.nih.gov/16060722/) · PMCID [PMC1182327](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1182327/)
 

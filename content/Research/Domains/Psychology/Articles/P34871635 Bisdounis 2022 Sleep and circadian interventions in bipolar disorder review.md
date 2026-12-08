@@ -6,7 +6,7 @@ authors: "Bisdounis L, Saunders KEA, Farley HJ, Lee CK, McGowan NM, Espie CA, et
 year: 2022
 journal: "Neuroscience and biobehavioral reviews"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [psychology, bipolar-disorders]
 study_type: "Systematic review of randomised controlled trials with meta-analysis where possible"
 population: "19 randomised trials of interventions targeting sleep and circadian rhythms in bipolar disorder, of which five delivered interpersonal and social rhythm therapy."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/psychology, research/domain/bipolar-disorders, research/condition/bipolar-i]
+tags: [research/source, research/domain/psychology, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Psychological and behavioural interventions in bipolar disorder that target sleep and circadian rhythms: A systematic review of randomised controlled trials.

@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Poldrack 2017 Scanning the horizon: reproducible neuroimaging"
+title: "Scanning the horizon: towards transparent and reproducible neuroimaging research."
 authors: "Poldrack RA, Baker CI, Durnez J, Gorgolewski KJ, Matthews PM, Munafò MR, Nichols TE, Poline JB, Vul E, Yarkoni T."
 year: 2017
-journal: ""
+journal: "Nature reviews. Neuroscience"
 publisher: ""
 condition: []
 domain: [research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods]
 ---
-# Scanning the horizon: towards transparent and reproducible neuroimaging research
+# Scanning the horizon: towards transparent and reproducible neuroimaging research.
 
 **Authors.** Poldrack RA, Baker CI, Durnez J, et al. (10 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/28053326/)
 
-**Published.** 2017.
+**Published.** 2017 in Nature reviews. Neuroscience (volume 18, issue 2, pages 115-126).
 
 **Identifiers.** DOI [10.1038/nrn.2016.167](https://doi.org/10.1038/nrn.2016.167) · PMID [28053326](https://pubmed.ncbi.nlm.nih.gov/28053326/) · PMCID [PMC6910649](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6910649/)
 

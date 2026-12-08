@@ -6,7 +6,7 @@ authors: "Stepan ME, Franzen PL, Teresi GI, Rode N, Goldstein TR."
 year: 2024
 journal: "Journal of affective disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neuroendocrinology-neuroimmunology]
 study_type: "Longitudinal cohort within a two-year treatment study (lagged analyses)"
 population: "Adolescents with bipolar disorder followed for two years with repeated sleep-quality ratings and weekly clinician-rated mood; the abstract does not give the sample size."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Sleep quality predicts future mood symptoms in adolescents with bipolar disorder.

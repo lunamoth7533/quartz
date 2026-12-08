@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: process
 domain: [neuroendocrinology-neuroimmunology]
 secondary_domain: [bipolar-disorders, adhd]
-condition: [bipolar-i, adhd]
+condition: [bipolar-i, bipolar-ii, adhd]
 source_count: 4
 reviewed: 2026-09-27
 up: "[[Neuroendocrinology and Neuroimmunology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/neuroendocrine, research/condition/bipolar-i, research/condition/adhd]
+tags: [research/topic, research/reference, research/domain/neuroendocrine, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/adhd]
 ---
 # Sex hormones and mood across the lifespan
 

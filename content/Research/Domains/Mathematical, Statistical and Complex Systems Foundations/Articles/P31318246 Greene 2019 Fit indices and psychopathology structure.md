@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/mathematical-foundations]
+tags: [research/source, research/domain/mathematical-foundations, research/domain/clinical-psychiatry, research/domain/research-methods]
 ---
 
 # Are fit indices used to test psychopathology structure biased? A simulation study.

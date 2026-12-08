@@ -4,7 +4,7 @@ source_kind: paper
 title: "Network meta-analysis: an introduction for clinicians"
 authors: "Rouse B, Chaimani A, Li T."
 year: 2017
-journal: ""
+journal: "Internal and emergency medicine"
 publisher: ""
 condition: []
 domain: [research-methods, pharmacology]
@@ -28,7 +28,7 @@ tags: [research/source, research/domain/research-methods, research/domain/pharma
 
 **Authors.** Rouse B, Chaimani A, Li T. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27913917/)
 
-**Published.** 2017.
+**Published.** 2017 in Internal and emergency medicine (volume 12, issue 1, pages 103-111). First online 2016-12-02.
 
 **Identifiers.** DOI [10.1007/s11739-016-1583-7](https://doi.org/10.1007/s11739-016-1583-7) · PMID [27913917](https://pubmed.ncbi.nlm.nih.gov/27913917/) · PMCID [PMC5247317](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5247317/)
 

@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/mathematical-foundations]
+tags: [research/source, research/recent, research/domain/mathematical-foundations, research/domain/research-methods, research/domain/psychology]
 ---
 
 # How to think clearly about the central limit theorem.

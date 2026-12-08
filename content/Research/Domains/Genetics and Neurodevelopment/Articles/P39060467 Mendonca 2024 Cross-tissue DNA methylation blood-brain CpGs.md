@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Chen 2024 Exploring cross-tissue DNA methylation patterns: blood-brain CpGs"
+title: "Exploring cross-tissue DNA methylation patterns: blood-brain CpGs as potential neurodegenerative disease biomarkers."
 authors: "Mendonça V, Soares-Lima SC, Moreira MAM."
 year: 2024
-journal: ""
+journal: "Communications biology"
 publisher: ""
 condition: []
 domain: [genetics-neurodevelopment, neurology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/recent, research/domain/genetics-neurodevelopment, research/domain/neurology]
 ---
-# Exploring cross-tissue DNA methylation patterns: blood-brain CpGs as potential neurodegenerative disease biomarkers
+# Exploring cross-tissue DNA methylation patterns: blood-brain CpGs as potential neurodegenerative disease biomarkers.
 
 **Authors.** Mendonça V, Soares-Lima SC, Moreira MAM. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/39060467/)
 
-**Published.** 2024.
+**Published.** 2024 in Communications biology (volume 7, issue 1, article 904).
 
 **Identifiers.** DOI [10.1038/s42003-024-06591-x](https://doi.org/10.1038/s42003-024-06591-x) · PMID [39060467](https://pubmed.ncbi.nlm.nih.gov/39060467/) · PMCID [PMC11282059](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11282059/)
 

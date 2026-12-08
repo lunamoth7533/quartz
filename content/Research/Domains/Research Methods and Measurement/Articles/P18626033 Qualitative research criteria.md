@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Evaluative criteria for qualitative research in health care"
+title: "Evaluative criteria for qualitative research in health care: controversies and recommendations."
 authors: "Cohen DJ, Crabtree BF."
 year: 2008
-journal: ""
+journal: "Annals of family medicine"
 publisher: ""
 condition: []
 domain: [research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods]
 ---
-# Evaluative criteria for qualitative research in health care: controversies and recommendations
+# Evaluative criteria for qualitative research in health care: controversies and recommendations.
 
 **Authors.** Cohen DJ, Crabtree BF. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18626033/)
 
-**Published.** 2008.
+**Published.** 2008 in Annals of family medicine (volume 6, issue 4, pages 331-9).
 
 **Identifiers.** DOI [10.1370/afm.818](https://doi.org/10.1370/afm.818) · PMID [18626033](https://pubmed.ncbi.nlm.nih.gov/18626033/) · PMCID [PMC2478498](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2478498/)
 

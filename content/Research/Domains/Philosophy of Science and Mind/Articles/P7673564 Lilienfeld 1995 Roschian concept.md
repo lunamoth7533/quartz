@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/philosophy-science-mind, research/domain/clinical]
+tags: [research/source, research/domain/philosophy-science-mind, research/domain/clinical-psychiatry]
 ---
 
 # Mental disorder as a Roschian concept: a critique of Wakefield's "harmful dysfunction" analysis.

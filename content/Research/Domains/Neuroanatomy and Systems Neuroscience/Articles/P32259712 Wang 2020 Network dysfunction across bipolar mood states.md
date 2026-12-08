@@ -6,7 +6,7 @@ authors: "Wang Y, Gao Y, Tang S, Lu L, Zhang L, Bu X, et al."
 year: 2020
 journal: "EBioMedicine"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neuroanatomy-systems, bipolar-disorders]
 study_type: "Meta-analysis of seed-based resting-state functional connectivity studies"
 population: "39 seed-based voxel-wise datasets from 30 publications: 1,047 people with bipolar disorder, in acute episodes or in remission, and 1,081 controls."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/condition/bipolar-i, research/domain/neuroanatomy-systems, research/domain/bipolar-disorders]
+tags: [research/source, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/neuroanatomy-systems, research/domain/bipolar-disorders]
 ---
 
 # Large-scale network dysfunction in the acute state compared to the remitted state of bipolar disorder: A meta-analysis of resting-state functional connectivity.

@@ -5,7 +5,7 @@ module: "m18"
 module_title: "Bipolar Disorders"
 lesson_order: 7
 domain: [psychology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 prerequisites: ["Bipolar MRI findings and their limits"]
 sources: ["P33052390"]
 source_count: 1

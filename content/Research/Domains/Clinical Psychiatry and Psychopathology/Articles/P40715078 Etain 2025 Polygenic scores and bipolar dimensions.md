@@ -6,7 +6,7 @@ authors: "Etain B, Lajnef M, Godin O, Marie-Claire C, Bellivier F, Courtois E, e
 year: 2025
 journal: "Translational psychiatry"
 publisher: ""
-condition: [bipolar-i, adhd]
+condition: [bipolar-i, bipolar-ii, adhd]
 domain: [clinical-psychiatry, bipolar-disorders]
 study_type: "Cross-sectional genetic association study with mediation models"
 population: "852 individuals with bipolar disorder with polygenic scores for bipolar disorder, schizophrenia, major depression and ADHD."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/clinical-psychiatry, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/adhd]
+tags: [research/source, research/recent, research/domain/clinical-psychiatry, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/adhd]
 ---
 
 # Polygenic risk scores for severe psychiatric disorders in bipolar disorders: associations with the clinical and dimensional expression, interactions with childhood maltreatment and mediation models.

@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Wilson 2019 Ten simple rules for the computational modeling of behavioral data"
+title: "Ten simple rules for the computational modeling of behavioral data."
 authors: "Wilson RC, Collins AG."
 year: 2019
-journal: ""
+journal: "eLife"
 publisher: ""
 condition: []
 domain: [computational-brain-theories, research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/computational-brain-theories, research/domain/research-methods]
 ---
-# Ten simple rules for the computational modeling of behavioral data
+# Ten simple rules for the computational modeling of behavioral data.
 
 **Authors.** Wilson RC, Collins AG. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/31769410/)
 
-**Published.** 2019.
+**Published.** 2019 in eLife (volume 8).
 
 **Identifiers.** DOI [10.7554/eLife.49547](https://doi.org/10.7554/eLife.49547) · PMID [31769410](https://pubmed.ncbi.nlm.nih.gov/31769410/) · PMCID [PMC6879303](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6879303/)
 

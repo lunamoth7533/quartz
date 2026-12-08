@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/mathematical-foundations]
+tags: [research/source, research/domain/mathematical-foundations, research/domain/clinical-psychiatry, research/domain/research-methods]
 ---
 
 # No probifactor model fit index bias, but a propensity toward selecting the best model.

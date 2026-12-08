@@ -6,12 +6,12 @@ content_layer: reference
 concept_kind: framework
 domain: [neuroanatomy-systems, computational-brain-theories]
 secondary_domain: [research-methods, clinical-psychiatry]
-condition: [adhd, bipolar-i, autism, cptsd]
+condition: [adhd, bipolar-i, bipolar-ii, autism, cptsd]
 source_count: 15
 reviewed: 2026-09-27
 up: "[[Neuroanatomy and Systems Neuroscience Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/reference, research/domain/neuroanatomy, research/domain/computational, research/condition/adhd, research/condition/bipolar-i, research/condition/autism, research/condition/cptsd]
+tags: [research/topic, research/reference, research/domain/neuroanatomy, research/domain/computational, research/condition/adhd, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/autism, research/condition/cptsd]
 ---
 # Default mode, salience and executive networks
 

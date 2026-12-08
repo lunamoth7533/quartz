@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Haas 2008 Histamine in the nervous system"
+title: "Histamine in the nervous system."
 authors: "Haas HL, Sergeeva OA, Selbach O."
 year: 2008
-journal: ""
+journal: "Physiological reviews"
 publisher: ""
 condition: []
 domain: [neurochemistry]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neurochemistry]
 ---
-# Histamine in the nervous system
+# Histamine in the nervous system.
 
 **Authors.** Haas HL, Sergeeva OA, Selbach O. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18626069/)
 
-**Published.** 2008.
+**Published.** 2008 in Physiological reviews (volume 88, issue 3, pages 1183-241).
 
 **Identifiers.** DOI [10.1152/physrev.00043.2007](https://doi.org/10.1152/physrev.00043.2007) · PMID [18626069](https://pubmed.ncbi.nlm.nih.gov/18626069/)
 
@@ -36,7 +36,7 @@ tags: [research/source, research/domain/neurochemistry]
 
 ## Reported findings (checked abstract)
 
-Brain histaminergic neurons sit exclusively in the tuberomamillary nucleus of the posterior hypothalamus and project throughout the central nervous system.
+Brain histaminergic neurons are found only in the posterior hypothalamus, in the tuberomamillary nucleus, and project throughout the central nervous system.
 ^p18626069-source
 
 They are active during waking and contribute to wakefulness and attention, linking a single transmitter to sleep-wake regulation.

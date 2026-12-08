@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Milad 2012 Fear extinction as a model for translational neuroscience"
+title: "Fear extinction as a model for translational neuroscience: ten years of progress."
 authors: "Milad MR, Quirk GJ."
 year: 2012
-journal: ""
+journal: "Annual review of psychology"
 publisher: ""
 condition: [cptsd]
 domain: [cptsd, psychology, neurobiology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/cptsd, research/domain/psychology, research/domain/neurobiology, research/condition/cptsd]
 ---
-# Fear extinction as a model for translational neuroscience: ten years of progress
+# Fear extinction as a model for translational neuroscience: ten years of progress.
 
 **Authors.** Milad MR, Quirk GJ. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/22129456/)
 
-**Published.** 2012.
+**Published.** 2012 in Annual review of psychology (volume 63, pages 129-51).
 
 **Identifiers.** DOI [10.1146/annurev.psych.121208.131631](https://doi.org/10.1146/annurev.psych.121208.131631) · PMID [22129456](https://pubmed.ncbi.nlm.nih.gov/22129456/) · PMCID [PMC4942586](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4942586/)
 

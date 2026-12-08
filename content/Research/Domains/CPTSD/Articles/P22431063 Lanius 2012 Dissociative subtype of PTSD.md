@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Lanius 2012 The dissociative subtype of PTSD"
+title: "The dissociative subtype of posttraumatic stress disorder: rationale, clinical and neurobiological evidence, and implications."
 authors: "Lanius RA, Brand B, Vermetten E, Frewen PA, Spiegel D."
 year: 2012
-journal: ""
+journal: "Depression and anxiety"
 publisher: ""
 condition: [cptsd]
 domain: [cptsd, clinical-psychiatry]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/cptsd, research/domain/clinical-psychiatry, research/condition/cptsd]
 ---
-# The dissociative subtype of posttraumatic stress disorder: rationale, clinical and neurobiological evidence, and implications
+# The dissociative subtype of posttraumatic stress disorder: rationale, clinical and neurobiological evidence, and implications.
 
 **Authors.** Lanius RA, Brand B, Vermetten E, et al. (5 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/22431063/)
 
-**Published.** 2012.
+**Published.** 2012 in Depression and anxiety (volume 29, issue 8, pages 701-8).
 
 **Identifiers.** DOI [10.1002/da.21889](https://doi.org/10.1002/da.21889) · PMID [22431063](https://pubmed.ncbi.nlm.nih.gov/22431063/)
 

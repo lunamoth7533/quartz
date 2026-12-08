@@ -6,7 +6,7 @@ authors: "Miklowitz DJ, Chung B."
 year: 2016
 journal: "Family process"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [psychology, bipolar-disorders]
 study_type: "Narrative review by the therapy's developers"
 population: "Eight randomised trials of family-focused therapy in adults and adolescents with bipolar disorder, plus family-process research."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/psychology, research/domain/bipolar-disorders, research/condition/bipolar-i]
+tags: [research/source, research/domain/psychology, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Family-Focused Therapy for Bipolar Disorder: Reflections on 30 Years of Research.

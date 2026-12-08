@@ -155,7 +155,7 @@ Open [[Library.base]] for the operational views:
 - **Condition coverage** and **Domain coverage** - grouped summaries.
 - **Source kind summary** - papers versus educational or official sources.
 - **Access and verification** - access level grouped with verification labels.
-- Condition views for **Bipolar I**, **ADHD**, **Autism** and **CPTSD**.
+- Condition views for **Bipolar I**, **Bipolar II**, **ADHD**, **Autism** and **CPTSD**.
 
 ## Reading rules
 
@@ -280,6 +280,15 @@ SORT Domain ASC
 TABLE WITHOUT ID file.link AS Source, year AS Year, domain AS Domain, study_type AS Design, access_level AS Access, verification AS Verified
 FROM #research/source AND -"Research/Templates"
 WHERE contains(condition, "bipolar-i")
+SORT year DESC, file.name ASC
+```
+
+### Bipolar II sources
+
+```dataview
+TABLE WITHOUT ID file.link AS Source, year AS Year, domain AS Domain, study_type AS Design, access_level AS Access, verification AS Verified
+FROM #research/source AND -"Research/Templates"
+WHERE contains(condition, "bipolar-ii")
 SORT year DESC, file.name ASC
 ```
 

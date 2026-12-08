@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Stiles 2010 The basics of brain development"
+title: "The basics of brain development."
 authors: "Stiles J, Jernigan TL."
 year: 2010
-journal: ""
+journal: "Neuropsychology review"
 publisher: ""
 condition: []
 domain: [genetics-neurodevelopment]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/genetics-neurodevelopment]
 ---
-# The basics of brain development
+# The basics of brain development.
 
 **Authors.** Stiles J, Jernigan TL. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/21042938/)
 
-**Published.** 2010.
+**Published.** 2010 in Neuropsychology review (volume 20, issue 4, pages 327-48).
 
 **Identifiers.** DOI [10.1007/s11065-010-9148-4](https://doi.org/10.1007/s11065-010-9148-4) · PMID [21042938](https://pubmed.ncbi.nlm.nih.gov/21042938/) · PMCID [PMC2989000](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2989000/)
 
