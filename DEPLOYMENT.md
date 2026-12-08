@@ -9,8 +9,10 @@ Every push to `v5` runs [`.github/workflows/deploy.yml`](.github/workflows/deplo
 
 1. `npm ci` installs pinned dependencies.
 2. `npx quartz plugin install` resolves the configured Quartz plugins.
-3. `npx quartz build` renders the site into `public/`.
-4. The `public/` artifact is deployed via `actions/deploy-pages`.
+3. `npx tsc --noEmit` and `npm test` run; a failure stops the deploy before
+   anything is published.
+4. `npx quartz build` renders the site into `public/`.
+5. The `public/` artifact is deployed via `actions/deploy-pages`.
 
 The production base URL is `lunamoth7533.github.io/quartz`
 (`baseUrl` in `quartz.config.yaml`), which drives social URLs, the
@@ -20,9 +22,9 @@ deployment.
 Pull requests into `v5` and pushes to `v5` also run
 [`.github/workflows/checks.yml`](.github/workflows/checks.yml): `npm run check`,
 `npm test` and the redirect audit (against the base branch on a pull request,
-against the commit before the push on `v5`). It reports and does not gate: the
-deploy above runs whether or not the checks pass, so a failed run on `v5` means
-the published site needs a look.
+against the commit before the push on `v5`). It reports and does not gate;
+the deploy runs the type check and tests itself, but not formatting or the
+redirect audit, so a failed run on `v5` means the published site needs a look.
 
 ## Manual publishing
 
@@ -196,6 +198,13 @@ Site layer (`research-atlas/`):
   It lists every address that was published then and is now neither a page nor
   redirected, and exits 1 if there is one. Add an entry per page that moved and
   one per folder that was renamed; a page removed on purpose needs none.
+- **Published addresses.** `research-atlas/published-slugs.json` records every
+  address the live sitemap has listed (tag listings left out), and
+  `test/redirects.test.ts` fails when one of them is neither a page nor
+  redirected. Unlike the audit, it keeps guarding an address after `v5` has
+  moved on and needs no git history. After a deploy,
+  `node research-atlas/published-slugs.mjs` adds the new addresses; it only ever
+  adds. A page removed on purpose is taken out of the file by hand.
 
 Differences from upstream Quartz to keep when running `npx quartz upgrade`:
 
@@ -214,7 +223,7 @@ Differences from upstream Quartz to keep when running `npx quartz upgrade`:
   `.gitignore` leaves out the vault tooling that `quartz sync` copies in beside
   the notes.
 
-`npm test` passes (277 tests). `research-atlas/test/dql.test.ts`,
+`npm test` passes (279 tests). `research-atlas/test/dql.test.ts`,
 `views.test.ts`, `navigation.test.ts`, `flowchart.test.ts` and
 `redirects.test.ts` read the live vault: a new query shape the site cannot
 render, a keyed view with no renderer, a navigation target that was refiled, a
