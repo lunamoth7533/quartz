@@ -20,6 +20,7 @@ import type { FullSlug } from "../quartz/util/path"
 import { isInFolder, isTemplatePath } from "./notes"
 import { resolveAuthoredHref } from "./notes"
 import { buildDashboardIndex } from "./dashboards"
+import { withFolderNoteEmbeds } from "./canvas-embeds"
 
 type Frontmatter = Record<string, unknown>
 
@@ -746,7 +747,8 @@ export const AtlasCanvasBodyComponent: QuartzComponentConstructor = () => {
       Fragment,
       null,
       h(AtlasNav as never, { ...props, displayClass: "atlas-nav-overlay" }),
-      h(Content as never, props),
+      // Folder notes embedded in a card need their links re-based (canvas-embeds.ts).
+      h(Content as never, { ...props, allFiles: withFolderNoteEmbeds(props.allFiles) }),
     )
   return inheritComponentResources(AtlasCanvasBody, Content)
 }

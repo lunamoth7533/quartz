@@ -153,6 +153,13 @@ Site layer (`research-atlas/`):
   styling, other shapes or arrows, other diagram types) is left as a code block,
   and `test/flowchart.test.ts` fails when a note in `content/` holds a diagram
   the site cannot draw.
+- **Canvas embeds** (`research-atlas/canvas-embeds.ts`). A canvas card that
+  shows a folder note (`Visualizations/Visualizations.md`) had every link in it
+  resolve one level above the site root, which works on a preview served at `/`
+  and returns 404 under `/quartz/`. The canvas body now receives such notes
+  with their links re-based. A link check has to resolve addresses under the
+  `/quartz/` prefix to see this class of fault; a note that embeds a folder note
+  with `![[...]]` would meet the same stock behaviour, and no note does today.
 - **Lesson pages.** The `**Path:**` blockquote directly under a lesson's H1
   (Path, Prerequisites, Navigation) is removed at render time, since the lesson
   navigation above the article shows the same information. Other notes and other
@@ -195,7 +202,7 @@ Differences from upstream Quartz to keep when running `npx quartz upgrade`:
   `.gitignore` leaves out the vault tooling that `quartz sync` copies in beside
   the notes.
 
-`npm test` passes (265 tests). `research-atlas/test/dql.test.ts`,
+`npm test` passes (267 tests). `research-atlas/test/dql.test.ts`,
 `views.test.ts`, `navigation.test.ts`, `flowchart.test.ts` and
 `redirects.test.ts` read the live vault: a new query shape the site cannot
 render, a keyed view with no renderer, a navigation target that was refiled, a
