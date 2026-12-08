@@ -13,6 +13,7 @@ import {
   AtlasUtilityFolderPages,
   AtlasUtilityPages,
 } from "./research-atlas"
+import { AtlasBlockIds } from "./research-atlas/blocks"
 import { AtlasBrandAssets } from "./research-atlas/brand"
 import { AtlasGraph } from "./research-atlas/graph"
 import { AtlasInsightsComponent } from "./research-atlas/insights"
@@ -70,6 +71,13 @@ config.plugins.transformers = (config.plugins.transformers ?? []).map((transform
 // corrected just before the stock link resolver runs (see research-atlas/links.ts).
 config.plugins.transformers = config.plugins.transformers.map((transformer) =>
   transformer.name === "LinkProcessing" ? AtlasLinkResolution(transformer) : transformer,
+)
+
+// A block id on its own line under a paragraph (`^p123-finding`) names that
+// paragraph. With hard line breaks on, the stock step gave it to the block
+// before; this places it first (see research-atlas/blocks.ts).
+config.plugins.transformers = config.plugins.transformers.map((transformer) =>
+  transformer.name === "ObsidianFlavoredMarkdown" ? AtlasBlockIds(transformer) : transformer,
 )
 
 // The Atlas graph takes every registry slot of the stock graph, so the YAML

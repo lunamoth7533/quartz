@@ -1113,6 +1113,12 @@ article .atlas-list {
     font-size: 1.03rem;
   }
 
+  /* The stock single column is `auto`, which grows to the widest table or code
+     block on the page and makes the whole page scroll sideways on a phone. */
+  .page > #quartz-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .page > #quartz-body .sidebar.left {
     border-right: none;
     border-bottom: 1px solid var(--atlas-rule);

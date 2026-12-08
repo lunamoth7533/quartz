@@ -129,6 +129,14 @@ Site layer (`research-atlas/`):
   `visualizations/index`) resolves to that note; the stock shortest-path
   matcher only compared file names with `index`. A link to a PDF keeps its
   `#page=N` anchor, which the wikilink step had slugged to `#pageN`.
+- **Block anchors** (`research-atlas/blocks.ts`, wrapped around the stock
+  `ObsidianFlavoredMarkdown` transformer in `quartz.ts`). The vault writes a
+  block id on its own line under a paragraph. With `hard-line-breaks` on, the
+  stock step took that line for a separate paragraph and gave the id to the
+  block before it, so every citation link opened the previous finding or the
+  section heading, and the heading lost the id the table of contents links to.
+  The id is now placed on its own paragraph before the stock step runs.
+  `test/blocks.test.ts` runs the real transformers on a sample note.
 - **Flowcharts** (`research-atlas/flowchart.ts`). A `mermaid` code block that
   holds a simple flowchart is drawn at build time as an inline SVG, with every
   link listed as text underneath; nothing runs in the browser. The supported
@@ -180,7 +188,7 @@ Differences from upstream Quartz to keep when running `npx quartz upgrade`:
   `.gitignore` leaves out the vault tooling that `quartz sync` copies in beside
   the notes.
 
-`npm test` passes (261 tests). `research-atlas/test/dql.test.ts`,
+`npm test` passes (265 tests). `research-atlas/test/dql.test.ts`,
 `views.test.ts`, `navigation.test.ts`, `flowchart.test.ts` and
 `redirects.test.ts` read the live vault: a new query shape the site cannot
 render, a keyed view with no renderer, a navigation target that was refiled, a

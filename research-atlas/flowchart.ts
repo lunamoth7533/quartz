@@ -503,8 +503,9 @@ export function renderFlowchart(source: string): string | null {
     )
     .join("")
 
-  // Shrinks with the column down to three quarters of its drawn size, then scrolls sideways.
-  const minWidth = Math.round(Math.min(layout.width, Math.max(320, layout.width * 0.75)))
+  // Shrinks with the column until its 13px labels would fall below about 8px
+  // (62% of the drawn size), then scrolls sideways instead of shrinking further.
+  const minWidth = Math.round(Math.min(layout.width, Math.max(320, layout.width * 0.62)))
   const summary = `Flowchart with ${chart.nodes.length} boxes and ${chart.edges.length} links. The links are listed under "Diagram as text".`
   return (
     `<figure class="atlas-flow">` +
