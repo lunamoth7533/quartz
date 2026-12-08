@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Categorical versus dimensional classification
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 2 of 16
+> **Prerequisites:** [[Lesson - Symptoms syndromes and diagnoses|Symptoms syndromes and diagnoses]]
+> **Navigation:** ← [[Lesson - Symptoms syndromes and diagnoses|Symptoms syndromes and diagnoses]] · **Categorical versus dimensional classification** · [[Lesson - Mood disorders|Mood disorders]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Categorical versus dimensional classification]]
 
 ## Why this matters

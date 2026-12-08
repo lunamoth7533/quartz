@@ -51,8 +51,25 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Neurons and glia]]
+- [[Action potentials]]
+- [[Blood-brain barrier]]
+- [[Circuit development and homeostasis]]
+- [[Demyelination and multiple sclerosis]]
+- [[Glial cell types]]
+- [[Interoception and autonomic pathways]]
+- [[Ion gradients and membrane potential]]
+- [[Membrane transport and ion channels]]
+- [[Myelin and saltatory conduction]]
+- [[Nervous system divisions]]
 - [[Nervous tissue and myelin]]
+- [[Neuroimmune interactions and microglia]]
+- [[Neuronal cell biology and energetics]]
+- [[Neurons and glia]]
+- [[Peripheral neuropathy and neuromuscular disease]]
+- [[Sensory and motor systems]]
+- [[Spinal cord]]
+- [[Synaptic pruning and myelination]]
+- [[White matter and tracts]]
 
 ## Working notes
 

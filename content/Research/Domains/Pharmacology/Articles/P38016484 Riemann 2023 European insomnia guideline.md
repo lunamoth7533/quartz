@@ -60,8 +60,8 @@ Grades describe typical adults with insomnia disorder; the abstract does not add
 
 ## Used by
 
-- [[Hypnotics and sleep medicines]]
 - [[Benzodiazepines and Z-drugs]]
+- [[Hypnotics and sleep medicines]]
 
 ## Working notes
 

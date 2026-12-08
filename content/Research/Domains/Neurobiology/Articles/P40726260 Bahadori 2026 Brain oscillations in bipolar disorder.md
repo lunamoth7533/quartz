@@ -6,7 +6,7 @@ authors: "Bahadori AR, Naghavi E, Allami P, Dahaghin S, Davari A, Ansari S, Ranj
 year: 2026
 journal: "Clinical EEG and neuroscience"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neurobiology, bipolar-disorders]
 study_type: "Systematic review"
 population: "20 quantitative EEG studies including 475 people with bipolar disorder, searched to 30 October 2024."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/condition/bipolar-i, research/domain/neurobiology, research/domain/bipolar-disorders]
+tags: [research/source, research/recent, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/neurobiology, research/domain/bipolar-disorders]
 ---
 
 # Brain Oscillations in Bipolar Disorder: Insights from Quantitative EEG Studies.

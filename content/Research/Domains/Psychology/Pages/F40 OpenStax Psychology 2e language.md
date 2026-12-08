@@ -47,3 +47,7 @@ The relationship between language and thought is presented as a long-running que
 
 An introductory textbook section on language structure, development and the language-thought question.
 ^f40-limit
+
+## Used by
+
+- [[Language]]

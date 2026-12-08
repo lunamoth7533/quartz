@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Cloitre 2018 The International Trauma Questionnaire"
+title: "The International Trauma Questionnaire: development of a self-report measure of ICD-11 PTSD and complex PTSD."
 authors: "Cloitre M, Shevlin M, Brewin CR, Bisson JI, Roberts NP, Maercker A, Karatzias T, Hyland P."
 year: 2018
-journal: ""
+journal: "Acta psychiatrica Scandinavica"
 publisher: ""
 condition: [cptsd]
 domain: [cptsd, research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/cptsd, research/domain/research-methods, research/condition/cptsd]
 ---
-# The International Trauma Questionnaire: development of a self-report measure of ICD-11 PTSD and complex PTSD
+# The International Trauma Questionnaire: development of a self-report measure of ICD-11 PTSD and complex PTSD.
 
 **Authors.** Cloitre M, Shevlin M, Brewin CR, et al. (8 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30178492/)
 
-**Published.** 2018.
+**Published.** 2018 in Acta psychiatrica Scandinavica (volume 138, issue 6, pages 536-546).
 
 **Identifiers.** DOI [10.1111/acps.12956](https://doi.org/10.1111/acps.12956) · PMID [30178492](https://pubmed.ncbi.nlm.nih.gov/30178492/)
 
@@ -49,3 +49,14 @@ The authors report diagnostic rates against earlier validation work, which frame
 
 A psychometric development study. Access in this build was abstract-level; instrument performance in a new population must be established rather than assumed.
 ^p30178492-limit
+
+## Used by
+
+- [[CPTSD and disturbances in self-organization]]
+- [[CPTSD versus borderline personality disorder differential]]
+- [[Dissociative constructs]]
+- [[Emotion dysregulation across conditions]]
+- [[ICD-11 versus DSM-5 classification]]
+- [[Measurement invariance]]
+- [[Psychological interventions for complex trauma]]
+- [[PTSD biology and CPTSD evidence limits]]

@@ -47,3 +47,7 @@ Service-use figures are cited to show that most people with a diagnosable condit
 
 An introductory textbook section on the history and organisation of mental health treatment, with U.S. service-use figures.
 ^f48-limit
+
+## Used by
+
+- [[Psychology Map]]

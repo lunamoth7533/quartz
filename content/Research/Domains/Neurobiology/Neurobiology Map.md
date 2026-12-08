@@ -22,7 +22,7 @@ Start here if you want the physical substrate: cells, membranes, spikes, connect
 ## Concept register
 
 - **Structures:** [[Neurons and glia]], [[Glial cell types]], [[Nervous tissue and myelin]], [[Membrane transport and ion channels]], [[Myelin and saltatory conduction]], [[Chemical and electrical synapses]]
-- **Processes and mechanisms:** [[Ion gradients and membrane potential]], [[Action potentials]], [[The synaptic vesicle cycle]], [[Synapses and plasticity]], [[Short-term synaptic plasticity]], [[Long-term potentiation and depression]], [[Dendritic integration]], [[Neuronal cell biology and energetics]], [[Neurotrophic support and cell death]], [[Circuit development and homeostasis]], [[Neural oscillations]], [[Adult neurogenesis]]
+- **Processes and mechanisms:** [[Ion gradients and membrane potential]], [[Action potentials]], [[The synaptic vesicle cycle]], [[Synapses and plasticity]], [[Short-term synaptic plasticity]], [[Long-term potentiation and depression]], [[Dendritic integration]], [[Neuronal cell biology and energetics]], [[Neurotrophic support and cell death]], [[Circuit development and homeostasis]], [[Neural oscillations]], [[Adult neurogenesis]], [[Neurovascular coupling and cerebral metabolism]], [[Epigenetic chromatin remodelling in neurons]]
 - **Frameworks and contested ideas:** [[Excitation and inhibition balance]], [[Levels of analysis]]
 
 ## Overview
@@ -117,7 +117,7 @@ Open question: Where does the 'one region, one function' story break first?
 
 ### Genetic material
 
-Topics: [[Genes, environment and polygenic risk]], [[Association versus individual prediction]]
+Topics: [[Polygenic scores - methods, prediction and limits]], [[Association versus individual prediction]]
 
 Open question: What does a polygenic score actually estimate?
 
@@ -132,7 +132,7 @@ Which claim in this map would you most want to see demonstrated in living humans
 
 ## Learning layer
 
-- [[Module 02 - Neurobiology]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 06 - Neurobiology]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - Neurobiology.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

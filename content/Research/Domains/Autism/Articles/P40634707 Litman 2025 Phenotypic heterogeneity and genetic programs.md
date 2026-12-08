@@ -60,8 +60,8 @@ Mixture-model classes are statistical groupings whose number and boundaries depe
 
 ## Used by
 
-- [[Autism heterogeneity and support needs]]
 - [[Autism genetics and rare variants]]
+- [[Autism heterogeneity and support needs]]
 
 ## Working notes
 

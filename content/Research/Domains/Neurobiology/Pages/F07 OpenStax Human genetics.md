@@ -48,7 +48,11 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Genes, environment and polygenic risk]]
+- [[DNA RNA and gene expression]]
+- [[Gene-environment interplay and epigenetics]]
+- [[Heritability and twin studies]]
+- [[Inheritance and variation]]
+- [[Polygenic scores - methods, prediction and limits]]
 
 ## Working notes
 

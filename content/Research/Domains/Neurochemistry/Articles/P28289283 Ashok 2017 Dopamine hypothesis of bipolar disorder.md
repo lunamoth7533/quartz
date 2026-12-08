@@ -6,7 +6,7 @@ authors: "Ashok AH, Marques TR, Jauhar S, Nour MM, Goodwin GM, Young AH, Howes O
 year: 2017
 journal: "Molecular psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neurochemistry, neurobiology]
 study_type: "Mechanistic review (post-mortem, pharmacological, functional MRI and molecular imaging)"
 population: "Studies of dopamine function in bipolar disorder; review rather than a single cohort."
@@ -15,14 +15,14 @@ pmid: "28289283"
 pmcid: "PMC5401767"
 source_url: "https://doi.org/10.1038/mp.2017.16"
 first_online: "2017-03-14"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-24
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/condition/bipolar-i, research/domain/neurochemistry, research/domain/neurobiology]
+tags: [research/source, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/neurochemistry, research/domain/neurobiology]
 ---
 
 # The dopamine hypothesis of bipolar affective disorder: the state of the art and implications for treatment.
@@ -33,36 +33,38 @@ tags: [research/source, research/condition/bipolar-i, research/domain/neurochemi
 
 **Identifiers.** DOI [10.1038/mp.2017.16](https://doi.org/10.1038/mp.2017.16) · PMID [28289283](https://pubmed.ncbi.nlm.nih.gov/28289283/) · PMCID [PMC5401767](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5401767/)
 
-**Verification.** Abstract-level check via the Europe PMC core API on 2026-09-24 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-Converging pharmacological and imaging findings support a model in which elevated striatal D2/3 receptor availability and a hyperactive reward network accompany mania, while bipolar depression shows increased dopamine transporter levels and inconsistent changes elsewhere.
+Imaging and pharmacology tentatively point to higher striatal D2/3 receptor availability in psychotic mania (not found in non-psychotic mania), a hyper-responsive reward circuit in mania, and higher dopamine transporter levels in bipolar depression, where studies conflict.
 ^p28289283-state
 
-Dopamine agonists and antidopaminergic drugs have both improved bipolar depressive symptoms in pharmacological studies, which the authors suggest may reflect other receptors.
+Both dopamine agonists such as pramipexole and D2/3-blocking drugs have helped bipolar depression; the authors suggest actions at other receptors may explain the blockers.
 ^p28289283-pharmacology
 
-The receptor and transporter homeostasis model is presented as speculation, with treatment implications if confirmed.
+The transporter-and-receptor homeostasis model is conjectural, with treatment implications if confirmed and no longitudinal test across mood phases yet.
 ^p28289283-speculative
 
 ## Scope as reported
 
-Mechanistic review; the authors report reliance on pharmacological evidence, which can affect other monoamines, and scarce imaging evidence on dopaminergic function.
+Narrative mechanistic review synthesising animal, post-mortem, PET and fMRI reward studies and drug trials; no systematic search or pooled analysis is described. The authors report that the strongest evidence is pharmacological and indirect (agents such as amphetamine and reserpine also act on other monoamines), molecular imaging is scarce (early D2/3 work used a ligand that also binds serotonin 2 receptors), and many studies mixed illness phases, enrolled patients with psychotic symptoms, or involved medicated patients. No study addressed mixed states or dopamine release in mania or bipolar depression. Post-mortem data are few and confounded by medication.
 ^p28289283-limit
 
 ## Library appraisal
 These paragraphs are this library's own methodological appraisal, not statements from the paper.
 
-A hypothesis that organizes research questions is not a chemical test for the disorder, and the direction of dopamine findings differs between mania and depression.
+A hypothesis that organizes research questions is not a chemical test for the disorder, and the direction of dopamine findings differs between mania and depression. The raised D2/3 availability comes from psychotic-mania samples, so it may track psychosis rather than mania itself.
 ^p28289283-caution-framework
 
 ## Used by
 
-- [[Dopamine signalling]]
 - [[Chemical imbalance framing]]
 - [[Dopamine hypothesis in bipolar disorder]]
+- [[Dopamine signalling]]
+- [[Mania]]
+- [[Argument - Is chemical imbalance a useful explanation]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

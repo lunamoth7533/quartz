@@ -60,8 +60,8 @@ Low recorded prevalence alongside high screening scores could reflect under-reco
 
 ## Used by
 
-- [[Trauma and PTSD in autistic and ADHD people]]
 - [[Co-occurring conditions in autism]]
+- [[Trauma and PTSD in autistic and ADHD people]]
 
 ## Working notes
 

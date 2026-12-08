@@ -47,3 +47,8 @@ Approval decisions weigh the submitted evidence against the standard the agency 
 
 An official process description. It explains review mechanics rather than the scientific strength of any particular evidence base.
 ^f90-limit
+
+## Used by
+
+- [[Drug classes and mechanisms overview]]
+- [[Translational validity]]

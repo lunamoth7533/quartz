@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Dantzer 2008 From inflammation to sickness and depression"
+title: "From inflammation to sickness and depression: when the immune system subjugates the brain."
 authors: "Dantzer R, O'Connor JC, Freund GG, Johnson RW, Kelley KW."
 year: 2008
-journal: ""
+journal: "Nature reviews. Neuroscience"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology, clinical-psychiatry]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/domain/clinical-psychiatry]
 ---
-# From inflammation to sickness and depression: when the immune system subjugates the brain
+# From inflammation to sickness and depression: when the immune system subjugates the brain.
 
 **Authors.** Dantzer R, O'Connor JC, Freund GG, et al. (5 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18073775/)
 
-**Published.** 2008.
+**Published.** 2008 in Nature reviews. Neuroscience (volume 9, issue 1, pages 46-56).
 
 **Identifiers.** DOI [10.1038/nrn2297](https://doi.org/10.1038/nrn2297) · PMID [18073775](https://pubmed.ncbi.nlm.nih.gov/18073775/) · PMCID [PMC2919277](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2919277/)
 
@@ -49,3 +49,12 @@ Proposed routes include cytokine signalling, altered tryptophan metabolism and v
 
 A mechanistic review proposing a pathway from inflammation to mood. The causal claim is a model the review advances, not an established mechanism for depression generally.
 ^p18073775-limit
+
+## Used by
+
+- [[Cytokines and inflammation in psychiatric conditions]]
+- [[Inflammation and immune hypotheses in bipolar disorder]]
+- [[Microbiome-gut-brain axis]]
+- [[Neuroimmune interactions and microglia]]
+- [[Trauma and stress responses]]
+- [[Argument - Does neuroinflammation drive mood episodes or follow stress and sleep loss]]

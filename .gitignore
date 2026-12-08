@@ -17,6 +17,8 @@ quartz/cli/tui/dist/
 # hooks, MCP config, caches. Not site content, and this repository is public.
 content/.claude/
 content/.claudian/
+content/.codex/
 content/.mcp.json
 content/.ruff_cache/
 content/CLAUDE.md
+content/AGENTS.md

@@ -47,3 +47,11 @@ Thermoregulation is used to demonstrate integration of autonomic, endocrine and 
 
 A textbook chapter on central autonomic organisation, based on anatomical tracing and physiological experiments in animals.
 ^f63-limit
+
+## Used by
+
+- [[Autonomic measurement and heart rate variability]]
+- [[Autonomic regulation]]
+- [[Cerebellum and brainstem]]
+- [[Interoception and autonomic pathways]]
+- [[Psychophysiology methods]]

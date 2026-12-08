@@ -46,6 +46,10 @@ Conditioning and extinction mechanisms are well established in animals and healt
 This note pairs with [[Fear learning and extinction]] in the CPTSD domain and with [[Therapy models overview]].
 
 - [[Benzodiazepines and Z-drugs]] - drugs that reduce anxiety against placebo but are tolerated worse than several alternatives, and that neither treat nor prevent PTSD in the evidence gathered there.
+- [[Smoke-detector principle and defence activation]] - a signal-detection argument for why anxiety thresholds are expected to be low, and what that does not settle about disorder.
+- [[Temperament and the development of self-regulation]] - childhood behavioural inhibition as a prospective risk factor for anxiety disorders.
+- [[Respiratory physiology, carbon dioxide sensitivity and autonomic coupling]] - tested in: CO2 challenge as a panic provocation model.
+- [[Cultural idioms of distress and cross-cultural psychiatry]] - cross-national prevalence and presentation of generalised anxiety disorder.
 
 **Cross-domain connection (curation).** The neurobiology domain's amygdala and fear-extinction circuitry is the mechanism layer, and the methods domain's conditioning paradigms are its measurement layer; anxiety constructs are where all three meet in clinical work. [[Amygdala]] [[Learning and conditioning]]
 

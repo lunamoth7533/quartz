@@ -47,3 +47,14 @@ The harm-and-dysfunction framing is presented alongside the observation that unu
 
 An introductory textbook section on what counts as a psychological disorder.
 ^f47-limit
+
+## Used by
+
+- [[Categorical versus dimensional classification]]
+- [[Differential reasoning in neurology]]
+- [[ICD-11 versus DSM-5 classification]]
+- [[OCD and related constructs]]
+- [[Personality constructs and traits]]
+- [[Personality models]]
+- [[Social cognition]]
+- [[Symptoms syndromes and diagnoses]]

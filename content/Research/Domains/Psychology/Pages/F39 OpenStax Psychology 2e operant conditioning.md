@@ -47,3 +47,10 @@ Shaping builds complex behaviour by reinforcing successive approximations, and p
 
 An introductory textbook section on operant conditioning, its schedules and its applications.
 ^f39-limit
+
+## Used by
+
+- [[Learning and conditioning]]
+- [[Memory processes]]
+- [[Motivation and reward]]
+- [[Procedural memory and habit]]

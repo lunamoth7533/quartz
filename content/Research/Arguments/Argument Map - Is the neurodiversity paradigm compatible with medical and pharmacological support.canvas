@@ -1,0 +1,200 @@
+{
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1716,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 138,
+      "color": "2",
+      "text": "### Question\n\nCan treating autism and ADHD as natural variation coexist with diagnosis, clinical treatment and medicines?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 138,
+      "color": "2",
+      "text": "### Overreach guard\n\nAttitude and priority surveys show what people want, not which model of support produces better lives."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/Autism/Articles/P39291753 Dwyer 2025 Community views of neurodiversity and intervention.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/Autism/Articles/P41715147 Binte Mohd Ikhsan 2026 Priorities for change across Europe.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/ADHD/Articles/P40665716 Reeves 2025 Adult experiences of ADHD medication.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-3",
+      "type": "file",
+      "file": "Research/Domains/Autism/Articles/P39585908 Leblond 2024 Genetic bridge between medicine and neurodiversity.md",
+      "x": 0,
+      "y": 1070,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/Psychology/Articles/P42411151 Nosova 2026 Autistic adults views on early interventions.md",
+      "x": 2350,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/Autism/Articles/P42003394 Jordan 2026 Goals and outcomes of support.md",
+      "x": 2350,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/Autism/Articles/P34730840 Pellicano 2022 Neurodiversity in autism science.md",
+      "x": 2350,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Is the neurodiversity paradigm compatible with medical and pharmacological support.md",
+      "x": 1165,
+      "y": 535,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1370,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nLong-term trials of support built on co-designed, neurodiversity-affirming goals; surveys that reach people with high support needs directly; ADHD medication studies measuring outcomes adults name."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Supporters still accept individual help",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Mental healthcare ranks top ten",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Stimulants valued, access hard",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-3",
+      "fromNode": "for-3",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Genetics bridges both perspectives",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Trait reduction rejected",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Professional and autistic goals diverge",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Alternative to medical paradigm",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
+}

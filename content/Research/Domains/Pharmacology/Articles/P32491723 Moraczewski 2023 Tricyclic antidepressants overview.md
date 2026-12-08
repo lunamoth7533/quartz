@@ -60,8 +60,8 @@ The overdose point is a population-level safety property of the class that shape
 
 ## Used by
 
-- [[Tricyclic antidepressants]]
 - [[Selective serotonin reuptake inhibitors]]
+- [[Tricyclic antidepressants]]
 
 ## Working notes
 

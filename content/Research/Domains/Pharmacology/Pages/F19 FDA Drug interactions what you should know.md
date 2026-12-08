@@ -48,12 +48,13 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Therapeutic index, monitoring and interactions]]
+- [[Atypical antidepressants]]
+- [[Monoamine oxidase inhibitors]]
+- [[Seizures and epilepsy]]
 - [[Selective serotonin reuptake inhibitors]]
 - [[Serotonin-noradrenaline reuptake inhibitors]]
+- [[Therapeutic index, monitoring and interactions]]
 - [[Tricyclic antidepressants]]
-- [[Monoamine oxidase inhibitors]]
-- [[Atypical antidepressants]]
 
 ## Working notes
 

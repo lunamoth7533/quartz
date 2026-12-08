@@ -47,3 +47,7 @@ Stimulation and recording studies are used to map body representations and to sh
 
 A textbook chapter summarising cortical motor organisation from stimulation, recording and lesion work, largely in animals and patients.
 ^f55-limit
+
+## Used by
+
+- [[Neuroanatomy and Systems Neuroscience Map]]

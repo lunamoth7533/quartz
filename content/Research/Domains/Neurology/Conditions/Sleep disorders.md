@@ -41,17 +41,17 @@ Diagnostic categories and the physiology of sleep are well established; treatmen
 
 ## Recent research
 
-- **2024 · State of the Science review (Sleep).** A Sleep Research Society review reports that consumer-grade wearables now estimate sleep better than traditional actigraphy when judged against polysomnography, but misclassify night-time wake, track poorly outside the main sleep period and perform uncertainly in some groups, which updates the actigraphy-based assessment described above. [[P38149978 de Zambotti 2024 Wearables in sleep research#^p38149978-performance|de Zambotti 2024]] [[P38149978 de Zambotti 2024 Wearables in sleep research#^p38149978-limits|de Zambotti 2024]] A tracker's output for one person remains an estimate. [[P38149978 de Zambotti 2024 Wearables in sleep research#^p38149978-caution-device|Appraisal: de Zambotti 2024]]
-- **2024 · Systematic review and component network meta-analysis (JAMA Psychiatry).** Across 241 trials in 31,452 adults with chronic insomnia, cognitive restructuring, third-wave components, sleep restriction and stimulus control were associated with remission while sleep hygiene education was not essential, consistent with the account above of insomnia as hyperarousal and maladaptive sleep-related behaviour. [[P38231522 Furukawa 2024 Components of CBT for insomnia#^p38231522-components|Furukawa 2024]] Component estimates are indirect averages across trials, and the authors note possible undetected interactions, so they are not guidance for any individual. [[P38231522 Furukawa 2024 Components of CBT for insomnia#^p38231522-limit|Furukawa 2024]] [[P38231522 Furukawa 2024 Components of CBT for insomnia#^p38231522-caution-components|Appraisal: Furukawa 2024]]
+- **2024 · State of the Science review (Sleep).** A Sleep Research Society review reports that consumer-grade wearables now estimate sleep better than traditional actigraphy when judged against polysomnography, but misclassify night-time wake, track poorly outside the main sleep period and perform uncertainly in some groups, which updates the actigraphy-based assessment described above. [[P38149978 de Zambotti 2024 Wearables in sleep research#^p38149978-performance|de Zambotti 2024]] [[P38149978 de Zambotti 2024 Wearables in sleep research#^p38149978-limits|de Zambotti 2024]] *(abstract-checked)* A tracker's output for one person remains an estimate. [[P38149978 de Zambotti 2024 Wearables in sleep research#^p38149978-caution-device|Appraisal: de Zambotti 2024]]
+- **2024 · Systematic review and component network meta-analysis (JAMA Psychiatry).** Across 241 trials in 31,452 adults with chronic insomnia, cognitive restructuring, third-wave components, sleep restriction and stimulus control were associated with remission while sleep hygiene education was not essential, consistent with the account above of insomnia as hyperarousal and maladaptive sleep-related behaviour. [[P38231522 Furukawa 2024 Components of CBT for insomnia#^p38231522-components|Furukawa 2024]] *(abstract-checked)* Component estimates are indirect averages across trials, and the authors note possible undetected interactions, so they are not guidance for any individual. [[P38231522 Furukawa 2024 Components of CBT for insomnia#^p38231522-limit|Furukawa 2024]] [[P38231522 Furukawa 2024 Components of CBT for insomnia#^p38231522-caution-components|Appraisal: Furukawa 2024]] *(abstract-checked)*
 
 ## Connections
 
-This article links [[Circadian clock biology]] and [[Circadian rhythms and sleep]] to clinical material, including the sleep questions that appear in mood and ADHD assessment.
+This article links [[Circadian clock biology]] and [[Sleep architecture and circadian regulation]] to clinical material, including the sleep questions that appear in mood and ADHD assessment.
 
 - [[Atypical antidepressants]] - mirtazapine, whose receptor profile is linked to sedation, trazodone, which blocks histamine receptors, and agomelatine, a melatonergic agonist, all meet sleep questions here.
 - [[Hypnotics and sleep medicines]] - the medicines matched to these categories: sedating and orexin-blocking drugs for insomnia and melatonin for timing disorders, with trial evidence and harms group by group.
 
-**Cross-domain connection (curation).** Sleep sits at the intersection of this domain and two others: the neurochemistry domain's circadian-clock and adenosine material supplies the timing and pressure mechanisms, and the psychiatric domains meet it because sleep disturbance is both symptom and maintaining factor across conditions. [[Circadian rhythms and sleep]] [[Adenosine signalling]]
+**Cross-domain connection (curation).** Sleep sits at the intersection of this domain and two others: the neurochemistry domain's circadian-clock and adenosine material supplies the timing and pressure mechanisms, and the psychiatric domains meet it because sleep disturbance is both symptom and maintaining factor across conditions. [[Sleep architecture and circadian regulation]] [[Adenosine signalling]]
 
 ## Uncertainties
 
@@ -60,4 +60,4 @@ This article links [[Circadian clock biology]] and [[Circadian rhythms and sleep
 ## Detailed lesson
 
 - [[Lesson - Sleep disorders]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

@@ -59,9 +59,13 @@ Complex trauma exposure in these trials is not the same category as a formal ICD
 
 ## Used by
 
-- [[Bias and confounding]]
-- [[Psychological interventions for complex trauma]]
 - [[Adverse childhood experiences]]
+- [[Bias and confounding]]
+- [[Functional outcomes and measurement]]
+- [[Meta-analysis and review limits]]
+- [[Phase-based trauma therapy evidence]]
+- [[Psychological interventions for complex trauma]]
+- [[Recovery function and social context]]
 
 ## Working notes
 

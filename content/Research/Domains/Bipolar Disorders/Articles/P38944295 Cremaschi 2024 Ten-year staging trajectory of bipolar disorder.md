@@ -6,7 +6,7 @@ authors: "Cremaschi L, Macellaro M, Girone N, Bosi M, Cesana BM, Ambrogi F, Dell
 year: 2024
 journal: "Journal of affective disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, clinical-psychiatry]
 study_type: "Retrospective cohort study with multistate modelling"
 population: "100 patients with bipolar disorder staged at four time points over ten years with the Kupka and Hillegers staging model."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # The progression trajectory of Bipolar Disorder: results from the application of a staging model over a ten-year observation.
@@ -58,6 +58,9 @@ Transitions in one retrospectively staged clinic sample describe that sample's c
 ## Used by
 
 - [[Bipolar I episodes and course]]
+- [[Bipolar II disorder]]
+- [[Cognitive functioning and the neuroprogression debate]]
+- [[Mania]]
 
 ## Working notes
 

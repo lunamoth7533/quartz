@@ -60,9 +60,9 @@ The patient group covered anxiety, depression and eating disorders, not bipolar 
 
 ## Used by
 
-- [[Interoception and autonomic pathways]]
-- [[Insula]]
 - [[Eating disorders]]
+- [[Insula]]
+- [[Interoception and autonomic pathways]]
 
 ## Working notes
 

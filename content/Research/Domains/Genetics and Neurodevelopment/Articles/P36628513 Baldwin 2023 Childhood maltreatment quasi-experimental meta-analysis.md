@@ -60,8 +60,9 @@ Each quasi-experimental design removes some confounding under its own assumption
 
 ## Used by
 
-- [[Gene-environment interplay and epigenetics]]
 - [[Adverse childhood experiences]]
+- [[Gene-environment interplay and epigenetics]]
+- [[Heritability and twin studies]]
 
 ## Working notes
 

@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Stalder 2012 Analysis of cortisol in hair"
+title: "Analysis of cortisol in hair--state of the art and future directions."
 authors: "Stalder T, Kirschbaum C."
 year: 2012
-journal: ""
+journal: "Brain, behavior, and immunity"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology, research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/domain/research-methods]
 ---
-# Analysis of cortisol in hair--state of the art and future directions
+# Analysis of cortisol in hair--state of the art and future directions.
 
 **Authors.** Stalder T, Kirschbaum C. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/22366690/)
 
-**Published.** 2012.
+**Published.** 2012 in Brain, behavior, and immunity (volume 26, issue 7, pages 1019-29).
 
 **Identifiers.** DOI [10.1016/j.bbi.2012.02.002](https://doi.org/10.1016/j.bbi.2012.02.002) · PMID [22366690](https://pubmed.ncbi.nlm.nih.gov/22366690/)
 
@@ -36,7 +36,7 @@ tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, rese
 
 ## Reported findings (checked abstract)
 
-Cortisol incorporated into growing hair is assumed to provide a retrospective reflection of integrated cortisol secretion over periods of several months, addressing limitations the authors attribute to blood, saliva and urine strategies for long-term assessment.
+Because cortisol is incorporated into hair as it grows, hair cortisol is assumed to reflect integrated secretion retrospectively across several months, addressing limitations the authors attribute to blood, saliva and urine strategies for long-term assessment.
 ^p22366690-window
 
 The review reports accumulating supportive evidence for hair cortisol concentrations as an index of long-term systemic cortisol levels, for reliability across repeated assessments, and for relative robustness to a range of potential confounding influences.
@@ -46,3 +46,7 @@ The review reports accumulating supportive evidence for hair cortisol concentrat
 
 A methodological review of hair cortisol analysis. Its summary statements are about a measurement development and its accumulating validation evidence; the assumption language ('assumed to provide') and the review's scope are part of the finding.
 ^p22366690-limit
+
+## Used by
+
+- [[HPA axis]]

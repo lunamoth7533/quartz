@@ -57,8 +57,9 @@ Higher prediction accuracy for research phenotypes is a gain in study efficiency
 
 ## Used by
 
-- [[Neuroimaging methods]]
 - [[Default mode, salience and executive networks]]
+- [[Neuroimaging methods]]
+- [[Argument - Can neuroimaging biomarkers predict individual psychiatric treatment response]]
 
 ## Working notes
 

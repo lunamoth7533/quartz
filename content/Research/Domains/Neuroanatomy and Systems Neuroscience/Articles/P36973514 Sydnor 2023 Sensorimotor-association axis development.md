@@ -60,6 +60,7 @@ Age trajectories modelled across many young people describe how the group change
 
 ## Used by
 
+- [[Adolescent prefrontal-limbic remodelling]]
 - [[Association cortex and networks]]
 - [[Prefrontal cortex]]
 

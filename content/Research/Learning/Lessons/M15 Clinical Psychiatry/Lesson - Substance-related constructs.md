@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Substance-related constructs
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 11 of 16
+> **Prerequisites:** none
+> **Navigation:** ← [[Lesson - Eating disorders|Eating disorders]] · **Substance-related constructs** · [[Lesson - Network and developmental formulations|Network and developmental formulations]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Substance-related constructs]]
 
 ## Why this matters

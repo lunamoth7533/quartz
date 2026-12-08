@@ -58,6 +58,7 @@ A five-week placebo-controlled trial in acutely ill inpatients shows short-term 
 ## Used by
 
 - [[Antipsychotic mechanisms]]
+- [[Muscarinic antipsychotics]]
 
 ## Working notes
 

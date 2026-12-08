@@ -94,9 +94,7 @@ export const AtlasUtilityFolderPages: QuartzPageTypePlugin = () => {
     priority: (base.priority ?? 0) + 1,
     match: (args) => String(args?.slug ?? "") === UTILITY_FOLDER_INDEX_SLUG,
     generate: ({ content }) => {
-      const holdsUtilityPages = content.some(([, file]) =>
-        isUtilityPage(file.data?.relativePath),
-      )
+      const holdsUtilityPages = content.some(([, file]) => isUtilityPage(file.data?.relativePath))
       if (!holdsUtilityPages) return []
       return [
         {

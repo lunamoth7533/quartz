@@ -58,6 +58,7 @@ Pooled correlations of this size describe group-level risk gradients and leave w
 ## Used by
 
 - [[ADHD across the lifespan]]
+- [[Temperament and the development of self-regulation]]
 
 ## Working notes
 

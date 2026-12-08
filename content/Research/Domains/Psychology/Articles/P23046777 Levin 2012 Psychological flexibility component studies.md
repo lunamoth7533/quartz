@@ -37,7 +37,7 @@ tags: [research/source, research/domain/psychology]
 
 ## Reported findings (checked abstract)
 
-The psychological flexibility model behind acceptance and commitment therapy names six components: acceptance, defusion, self as context, committed action, values and present-moment contact. This meta-analysis tested components one at a time in laboratory settings.
+The psychological flexibility model behind acceptance and commitment therapy names six components: acceptance, defusion, present-moment contact, self as context, values and committed action. This meta-analysis tested components one at a time in laboratory settings.
 ^p23046777-components
 
 Acceptance, defusion, present-moment, values and mixed mindfulness components each produced significant positive effects against inactive comparisons, as did values combined with mindfulness.

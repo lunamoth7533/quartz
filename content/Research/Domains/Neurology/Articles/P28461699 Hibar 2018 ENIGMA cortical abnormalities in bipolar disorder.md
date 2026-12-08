@@ -6,7 +6,7 @@ authors: "Hibar DP, Westlye LT, Doan NT, Jahanshad N, Cheung JW, Ching CRK, Vers
 year: 2018
 journal: "Molecular psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neurology, neurobiology]
 study_type: "Multisite observational MRI analysis"
 population: "6503 individuals, including 1837 unrelated adults with bipolar disorder and 2582 unrelated healthy controls."
@@ -15,14 +15,14 @@ pmid: "28461699"
 pmcid: "PMC5668195"
 source_url: "https://doi.org/10.1038/mp.2017.73"
 first_online: "2017-05-02"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-24
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/condition/bipolar-i, research/domain/neurology, research/domain/neurobiology]
+tags: [research/source, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/neurology, research/domain/neurobiology]
 ---
 
 # Cortical abnormalities in bipolar disorder: an MRI analysis of 6503 individuals from the ENIGMA Bipolar Disorder Working Group.
@@ -33,38 +33,50 @@ tags: [research/source, research/condition/bipolar-i, research/domain/neurology,
 
 **Identifiers.** DOI [10.1038/mp.2017.73](https://doi.org/10.1038/mp.2017.73) · PMID [28461699](https://pubmed.ncbi.nlm.nih.gov/28461699/) · PMCID [PMC5668195](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5668195/)
 
-**Verification.** Abstract-level check via the Europe PMC core API on 2026-09-24 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-Cortical grey matter was thinner bilaterally in frontal, temporal and parietal regions; the largest effects were in left pars opercularis, fusiform gyrus and rostral middle frontal cortex.
+Adults with bipolar disorder had thinner cortex bilaterally in frontal, temporal and parietal regions, largest in left pars opercularis, fusiform and rostral middle frontal (Cohen's d about -0.3); surface area differed little.
 ^p28461699-thickness
 
-Commonly prescribed drugs, including lithium, antiepileptics and antipsychotics, were associated with cortical measures even after accounting for multiple medications.
+Current medications, modelled jointly, tracked cortical measures: lithium with thicker cortex, antiepileptics with thinner, antipsychotics with surface-area differences, antidepressants with none.
 ^p28461699-medication
 
-Longer illness duration was associated with reduced cortical thickness; reduced surface area was associated with a history of psychosis, and mood state showed no association.
+Longer illness duration went with thinner cortex; psychosis history with smaller frontal-pole surface area; depressed versus euthymic state showed no difference.
 ^p28461699-course
+
+Bipolar I and II adults did not differ in thickness or surface area.
+^p28461699-subtype
 
 ## Scope as reported
 
-Observational cortical MRI analysis that the authors describe as an extensive analysis of potential confounding variables in bipolar neuroimaging.
+Cross-sectional pooled MRI analysis from 28 cohorts: 2447 patients and 4056 controls, with adult comparisons of 1837 patients and 2582 controls (age 25 or older) and a separate younger group. Harmonised FreeSurfer processing; site modelled as a random effect. The authors describe the work as an extensive analysis of potential confounding variables. They list as limitations heterogeneous sites, small effect sizes, medication known only as a snapshot at scanning, no longitudinal data, unmeasured factors such as alcohol and smoking, few type II patients (345) and too few manic or mixed scans to compare.
 ^p28461699-limit
 
 ## Library appraisal
 These paragraphs are this library's own methodological appraisal, not statements from the paper.
 
-Group-level averages describe a sample, not a person: they cannot establish causation or diagnose an individual.
+Group-level averages describe a sample, not a person: they cannot establish causation or diagnose an individual. Cross-sectional medication and illness-duration associations cannot separate drug or course effects from who receives which treatment.
 ^p28461699-caution-groups
 
 ## Used by
 
+- [[Amygdala]]
 - [[Association versus individual prediction]]
-- [[MRI versus EEG]]
-- [[Interpreting group brain differences]]
 - [[Bipolar MRI findings and their limits]]
+- [[Cellular energy and mitochondrial hypotheses]]
+- [[Cerebral cortex and lobes]]
+- [[Inflammation and immune hypotheses in bipolar disorder]]
+- [[Interpreting group brain differences]]
+- [[MRI versus EEG]]
+- [[Network and connectome models]]
+- [[Neurodegeneration and cognitive syndromes]]
+- [[Neuroimaging methods]]
 - [[Prefrontal cortex]]
+- [[Psychosis in bipolar disorder]]
+- [[Structural versus functional measures]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

@@ -50,3 +50,16 @@ Secretion of prolactin from the anterior pituitary is inhibited by prolactin-inh
 
 An introductory textbook section. It presents the classical axis model, which simplifies pulsatile release and tissue-specific receptor effects.
 ^f34-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[Drug classes and mechanisms overview]]
+- [[First-generation antipsychotics]]
+- [[HPA axis]]
+- [[Oxytocin and vasopressin]]
+- [[Pharmacodynamics and receptors]]
+- [[Psychosis constructs]]
+- [[Sex hormones and mood across the lifespan]]
+- [[Thalamus and hypothalamus]]
+- [[Thyroid axis and mood]]

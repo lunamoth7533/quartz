@@ -60,8 +60,9 @@ Two trials and 223 patients cannot rule out a clinically relevant difference in 
 
 ## Used by
 
-- [[Bipolar II treatment evidence]]
 - [[Antidepressants in bipolar disorder]]
+- [[Bipolar II treatment evidence]]
+- [[Argument - Do antidepressants cause affective switching or rapid cycling in bipolar II]]
 
 ## Working notes
 

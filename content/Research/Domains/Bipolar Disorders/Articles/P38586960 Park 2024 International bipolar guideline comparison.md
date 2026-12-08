@@ -6,7 +6,7 @@ authors: "Park JH, Fernando K, Park YH, Park EO."
 year: 2024
 journal: "BJPsych open"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, pharmacology]
 study_type: "Comparative review of clinical practice guidelines"
 population: "Bipolar disorder treatment guidelines updated after 2014 from the UK, Canada, Australia and New Zealand, South Korea and the International College of Neuropsychopharmacology."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Global perspectives on bipolar disorder treatment: in-depth comparative analysis of international guidelines for medication selection.
@@ -57,8 +57,9 @@ Divergent rankings for the same phase show that a guideline's order partly refle
 
 ## Used by
 
-- [[Phase-specific bipolar treatment evidence]]
 - [[Antidepressants in bipolar disorder]]
+- [[Bipolar II treatment evidence]]
+- [[Phase-specific bipolar treatment evidence]]
 
 ## Working notes
 

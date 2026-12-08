@@ -51,12 +51,18 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Emotion regulation]]
-- [[Trauma and stress responses]]
+- [[Co-occurrence and differential reasoning]]
 - [[CPTSD and disturbances in self-organization]]
+- [[CPTSD versus borderline personality disorder differential]]
+- [[Developmental trauma versus single-incident trauma]]
+- [[Emotion dysregulation across conditions]]
+- [[Emotion regulation]]
 - [[ICD-11 versus DSM-5 classification]]
-- [[Self-concept and identity]]
 - [[Post-traumatic stress disorder]]
+- [[PTSD biology and CPTSD evidence limits]]
+- [[Self-concept and identity]]
+- [[Trauma and stress responses]]
+- [[Argument - Does trauma therapy need a stabilization phase]]
 
 ## Working notes
 

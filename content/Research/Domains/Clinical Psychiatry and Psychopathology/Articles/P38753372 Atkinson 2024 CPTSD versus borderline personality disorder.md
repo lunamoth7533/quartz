@@ -60,9 +60,11 @@ Distinct profiles at group level support keeping the categories separate for des
 
 ## Used by
 
-- [[Co-occurrence and differential reasoning]]
-- [[Self-concept and identity]]
 - [[Borderline personality disorder]]
+- [[Co-occurrence and differential reasoning]]
+- [[CPTSD versus borderline personality disorder differential]]
+- [[Self-concept and identity]]
+- [[Argument - How distinct is ICD-11 CPTSD from borderline personality disorder]]
 
 ## Working notes
 

@@ -41,6 +41,8 @@ Pruning is established in animal preparations; human evidence comes from imaging
 
 ## Connections
 
+- [[Adolescent prefrontal-limbic remodelling]] - where adolescent cortical thinning and white-matter change are tested against pruning and myelination explanations.
+
 This is the refinement stage following [[Axon guidance and synaptogenesis]], and it sets the context for [[Sensitive periods]] and for developmental hypotheses about autism and ADHD.
 
 **Cross-domain connection (curation).** Neuroimmunology enters through the pruning executor - microglia are the same cells the inflammation literature studies - and neurology enters through demyelination, the adult loss of the sheath this process builds; pruning and myelination are therefore the developmental chapters of stories continued elsewhere in the library. [[Demyelination and multiple sclerosis]] [[Neuroimmune interactions and microglia]]
@@ -52,4 +54,4 @@ This is the refinement stage following [[Axon guidance and synaptogenesis]], and
 ## Detailed lesson
 
 - [[Lesson - Synaptic pruning and myelination]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 12 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]]
+- Module: [[Module 05 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]]

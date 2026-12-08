@@ -65,10 +65,13 @@ Heart rate variability is not a direct readout of stress, calm or one autonomic 
 
 ## Used by
 
+- [[Autonomic measurement and heart rate variability]]
 - [[Autonomic regulation]]
-- [[Lesson - ADHD and prefrontal catecholamines]]
-- [[Lesson - Autonomic regulation]]
-- [[Module 03 - Neurochemistry]]
+- [[Emotion regulation]]
+- [[Fear learning and extinction]]
+- [[Interoception and autonomic pathways]]
+- [[Psychophysiology methods]]
+- [[Vagal tone, polyvagal claims and autonomic evidence]]
 
 ## Working notes
 

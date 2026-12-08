@@ -10,6 +10,8 @@ configuration:
   ignorePatterns:
     - private
     - CLAUDE.md
+    - AGENTS.md
+    - README.md
     - templates
     - .obsidian
     - .claudian
@@ -230,7 +232,7 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
-    enabled: true
+    enabled: false
     options:
       provider: giscus
       options: {}

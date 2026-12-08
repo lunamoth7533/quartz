@@ -6,7 +6,7 @@ authors: "De Prisco M, Oliva V, Fico G, Radua J, Grande I, Roberto N, et al."
 year: 2023
 journal: "Psychological medicine"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [clinical-psychiatry, bipolar-disorders]
 study_type: "Systematic review and meta-analysis"
 population: "29 studies comparing bipolar disorder with other conditions, including major depression (20 studies, 2,451 participants), borderline personality disorder (6 studies, 1,001) and ADHD (3 studies, 232)."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/clinical-psychiatry, research/domain/bipolar-disorders, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/clinical-psychiatry, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Emotion dysregulation in bipolar disorder compared to other mental illnesses: a systematic review and meta-analysis.
@@ -60,6 +60,7 @@ Emotion regulation reported by people with bipolar disorder depends on current m
 
 ## Used by
 
+- [[Bipolar II disorder]]
 - [[Emotion dysregulation across conditions]]
 - [[Rumination and repetitive negative thinking]]
 

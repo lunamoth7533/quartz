@@ -61,11 +61,11 @@ A handbook defines a standard of practice; it is not itself evidence about any t
 ## Used by
 
 - [[Effect sizes and uncertainty]]
-- [[Lesson - Bias and confounding]]
-- [[Lesson - Effect sizes and uncertainty]]
-- [[Lesson - Meta-analysis and review limits]]
-- [[Lesson - Reviews, guidelines and preprints]]
 - [[Meta-analysis and review limits]]
+- [[P-values and statistical significance]]
+- [[Replication and publication bias]]
+- [[Reviews, guidelines and preprints]]
+- [[Short-term versus long-term outcomes]]
 
 ## Working notes
 

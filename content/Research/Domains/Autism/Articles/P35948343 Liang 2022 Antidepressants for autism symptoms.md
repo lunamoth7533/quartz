@@ -60,8 +60,8 @@ Drug-type and age contrasts come from few trials compared across studies rather 
 
 ## Used by
 
-- [[Tricyclic antidepressants]]
 - [[Selective serotonin reuptake inhibitors]]
+- [[Tricyclic antidepressants]]
 
 ## Working notes
 

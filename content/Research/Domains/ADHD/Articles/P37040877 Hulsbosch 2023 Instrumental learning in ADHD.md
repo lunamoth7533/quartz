@@ -43,7 +43,7 @@ Children with ADHD needed more trials than typically developing children to reac
 After partial reinforcement they made fewer target responses during extinction, a weaker partial reinforcement extinction effect, while making more responses overall during extinction in both conditions.
 ^p37040877-extinction
 
-The authors read the results as slower reinforcement learning and lower behavioural persistence, bearing on predictions of the dynamic developmental theory and the dopamine transfer deficit hypothesis.
+The authors read the results as slower reinforcement learning and lower behavioural persistence, bearing on predictions of the dopamine transfer deficit hypothesis and of the dynamic developmental theory.
 ^p37040877-interpretation
 
 ## Scope as reported

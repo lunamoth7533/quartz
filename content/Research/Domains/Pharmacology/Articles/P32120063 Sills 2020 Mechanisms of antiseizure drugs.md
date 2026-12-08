@@ -57,8 +57,8 @@ Placing a drug in one family names its best-characterised action; some drugs act
 
 ## Used by
 
-- [[Antiseizure medications]]
 - [[Anticonvulsant mood stabilisers]]
+- [[Antiseizure medications]]
 - [[Benzodiazepines and Z-drugs]]
 
 ## Working notes

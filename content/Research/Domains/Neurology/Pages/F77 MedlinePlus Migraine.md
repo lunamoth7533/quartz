@@ -47,3 +47,8 @@ Assessment may include imaging to exclude other causes in specific presentations
 
 A consumer health overview. Frequency estimates and treatment choices are described in general terms.
 ^f77-limit
+
+## Used by
+
+- [[Headache and pain]]
+- [[History and localisation]]

@@ -43,6 +43,8 @@ Internal validity buys external questions, not answers. A well-randomised trial 
 
 ## Connections
 
+- [[Single-case designs, noise and regression to the mean]] - applied side: crossover, washout and randomised order in one person.
+
 This note is the counterpart to [[Observational designs]] and is applied in [[Trial endpoints, benefit and harms]].
 
 **Cross-domain connection (curation).** The psychotherapy and medication evidence articles in every condition domain are this design family's applications, and their comparator and rater caveats are the design's boundary conditions carried forward. [[ADHD medication evidence]] [[Bipolar psychotherapy evidence]]
@@ -54,4 +56,4 @@ This note is the counterpart to [[Observational designs]] and is applied in [[Tr
 ## Detailed lesson
 
 - [[Lesson - Experimental designs]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 01 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]
+- Module: [[Module 03 - Research Methods and Evidence Literacy|Research Methods and Evidence Literacy]]

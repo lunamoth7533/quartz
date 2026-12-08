@@ -47,3 +47,7 @@ Ribosomes, tRNAs and the reading frame together determine which protein is produ
 
 An introductory biology textbook section covering the standard code and its machinery.
 ^f71-limit
+
+## Used by
+
+- [[DNA RNA and gene expression]]

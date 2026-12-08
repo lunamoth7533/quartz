@@ -57,10 +57,25 @@ The three modalities measure different quantities — magnetic tissue properties
 
 ## Used by
 
-- [[Lesson - MRI versus EEG]]
-- [[Module 06 - Neurology]]
+- [[Anatomical axes and planes]]
+- [[Association cortex and networks]]
+- [[Association versus individual prediction]]
+- [[Bipolar MRI findings and their limits]]
+- [[Brain regions and networks]]
+- [[Cerebral cortex and lobes]]
 - [[Default mode, salience and executive networks]]
+- [[EEG and other diagnostics]]
+- [[Interpreting group brain differences]]
+- [[Ion gradients and membrane potential]]
+- [[MRI versus EEG]]
+- [[Network and connectome models]]
 - [[Neural oscillations]]
+- [[Neuroanatomical methods]]
+- [[Neuroimaging methods]]
+- [[Neuronal cell biology and energetics]]
+- [[Seizures and epilepsy]]
+- [[Structural versus functional measures]]
+- [[White matter and tracts]]
 
 ## Working notes
 

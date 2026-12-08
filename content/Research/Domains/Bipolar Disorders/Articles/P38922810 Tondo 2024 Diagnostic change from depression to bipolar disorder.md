@@ -6,7 +6,7 @@ authors: "Tondo L, Miola A, Pinna M, Contu M, Baldessarini RJ."
 year: 2024
 journal: "Acta psychiatrica Scandinavica"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, clinical-psychiatry]
 study_type: "Clinical cohort comparison"
 population: "3212 patients initially diagnosed with major depressive disorder who received antidepressants, compared with stable major depression and with spontaneous bipolar disorder."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/clinical-psychiatry, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Antidepressant-associated diagnostic change from major depressive to bipolar disorder.
@@ -57,9 +57,12 @@ Switching during antidepressant treatment is observed, not assigned, so the stud
 
 ## Used by
 
-- [[Bipolar depression and mixed features]]
-- [[Selective serotonin reuptake inhibitors]]
 - [[Antidepressants in bipolar disorder]]
+- [[Bipolar depression and mixed features]]
+- [[Bipolar II disorder]]
+- [[Cyclothymia and the bipolar spectrum]]
+- [[Hypomania]]
+- [[Selective serotonin reuptake inhibitors]]
 
 ## Working notes
 

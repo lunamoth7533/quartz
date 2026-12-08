@@ -35,7 +35,7 @@ All remain queued; verification labels describe what was checked, not whether th
 - **Domain coverage** - source records grouped by domain.
 - **Source kind summary** - papers versus educational or official records.
 - **Access and verification** - access level grouped with verification labels.
-- **Bipolar I**, **ADHD**, **Autism**, **CPTSD** - focused condition views.
+- **Bipolar I**, **Bipolar II**, **ADHD**, **Autism**, **CPTSD** - focused condition views.
 
 Columns to read first: `verification` (what was actually checked), `access_level` (abstract, public page or downloaded PDF) and `reading_status` (queued until read). `doi`, `pmid` and `source_url` are the citation handles.
 

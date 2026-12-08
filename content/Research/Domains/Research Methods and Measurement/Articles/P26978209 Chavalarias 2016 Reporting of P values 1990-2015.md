@@ -37,7 +37,7 @@ tags: [research/source, research/domain/research-methods]
 
 ## Reported findings (checked abstract)
 
-The share of MEDLINE abstracts reporting P values rose from 7.3% in 1990 to 15.6% in 2014, and in 2014 reached 54.8% of randomised controlled trial abstracts.
+The share of MEDLINE abstracts reporting P values rose from 7.3% (1990) to 15.6% (2014), and in 2014 reached 54.8% of randomised controlled trial abstracts.
 ^p26978209-trend
 
 Reported values clustered at .05 and at .001 or below, and 96% of abstracts and articles that gave P values included at least one of .05 or less.

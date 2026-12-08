@@ -62,12 +62,19 @@ Mechanistic plausibility does not reduce ADHD to one transmitter deficit, and th
 
 ## Used by
 
-- [[Brain regions and networks]]
-- [[Noradrenaline signalling]]
-- [[Attention and executive function]]
 - [[ADHD and prefrontal catecholamines]]
-- [[Prefrontal cortex]]
 - [[Adrenergic blockers in psychiatry]]
+- [[Association cortex and networks]]
+- [[Attention]]
+- [[Brain regions and networks]]
+- [[Executive function]]
+- [[Monoamine reuptake and degradation]]
+- [[Neuromodulation and circuit state]]
+- [[Noradrenaline signalling]]
+- [[Prefrontal cortex]]
+- [[Reinforcement learning accounts of ADHD]]
+- [[Stimulant and non-stimulant mechanisms]]
+- [[Working memory]]
 
 ## Working notes
 

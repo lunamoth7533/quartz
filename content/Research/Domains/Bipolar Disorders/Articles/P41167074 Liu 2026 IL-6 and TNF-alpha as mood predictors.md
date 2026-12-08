@@ -6,7 +6,7 @@ authors: "Liu S, Morgan-Fleming GM, Denenny DM, Frey SJ, Irwin MR, Miklowitz DJ,
 year: 2026
 journal: "Journal of psychiatric research"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neuroendocrinology-neuroimmunology]
 study_type: "Prospective cohort study (six months)"
 population: "55 young adults aged 18-25 with a lifetime diagnosis of major depressive or bipolar disorder, not in acute mania, with blood draws at baseline and endpoint and semi-weekly mood ratings."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Interleukin-6 and tumor necrosis factor alpha as predictive biomarkers for depression and mania in young adults with depressive and bipolar disorder.

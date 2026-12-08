@@ -60,8 +60,9 @@ Where identity disturbance is a diagnostic criterion, finding it in people diagn
 
 ## Used by
 
-- [[Self-concept and identity]]
 - [[Borderline personality disorder]]
+- [[CPTSD versus borderline personality disorder differential]]
+- [[Self-concept and identity]]
 
 ## Working notes
 

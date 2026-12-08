@@ -6,7 +6,7 @@ authors: "Tonon AC, Nexha A, Mendonça da Silva M, Gomes FA, Hidalgo MP, Frey BN
 year: 2024
 journal: "Psychiatry and clinical neurosciences"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neuroendocrinology-neuroimmunology, bipolar-disorders]
 study_type: "Narrative review"
 population: "A review of sleep and circadian rhythm disturbance, and of its assessment, in bipolar disorder."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/neuroendocrinology-neuroimmunology, research/domain/bipolar-disorders, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/neuroendocrinology-neuroimmunology, research/domain/bipolar-disorders, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Sleep and circadian disruption in bipolar disorders: From psychopathology to digital phenotyping in clinical practice.
@@ -57,8 +57,9 @@ Disturbance present in all mood states fits a trait vulnerability, an episode fe
 
 ## Used by
 
-- [[Sleep and circadian disruption across conditions]]
+- [[Mania]]
 - [[Neural oscillations]]
+- [[Sleep and circadian disruption across conditions]]
 
 ## Working notes
 

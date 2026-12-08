@@ -6,7 +6,7 @@ authors: "Ludwig VM, Reinhard I, Mühlbauer E, Hill H, Severus WE, Bauer M, Ritt
 year: 2024
 journal: "Psychological medicine"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, research-methods]
 study_type: "Prospective intensive longitudinal e-diary study"
 population: "29 patients with bipolar disorder rating current mood daily for 12 months, with 26 fortnightly expert interviews; 29 depressive and 20 hypomanic or manic episodes observed."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/research-methods, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/research-methods, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Limited evidence of autocorrelation signaling upcoming affective episodes: a 12-month e-diary study in patients with bipolar disorder.
@@ -57,7 +57,10 @@ Forty-nine episodes in 29 people is a small base for testing a transition metric
 
 ## Used by
 
+- [[Dynamical systems - attractors, bifurcations and hysteresis]]
+- [[Hypomania]]
 - [[Mood monitoring and early warning signs in bipolar disorder]]
+- [[Time series, autocorrelation and intensive longitudinal data]]
 
 ## Working notes
 

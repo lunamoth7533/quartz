@@ -61,6 +61,7 @@ One trial supports DBT-PTSD for women with abuse-related PTSD and borderline fea
 ## Used by
 
 - [[Dialectical behaviour therapy]]
+- [[Argument - Does trauma therapy need a stabilization phase]]
 
 ## Working notes
 

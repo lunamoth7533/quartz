@@ -43,7 +43,7 @@ The proposed symptom structures - three factors for PTSD, six for complex PTSD -
 Estimates from DSM-based items suggest lower ICD-11 PTSD prevalence in adults than older systems, with a caveat about re-experiencing items; child and adolescent community estimates looked similar to DSM-IV and DSM-5.
 ^p29029837-prevalence
 
-ICD-11 PTSD detects some impaired people missed by DSM-IV or DSM-5, and complex PTSD identifies a group with more multiple and sustained traumas and greater functional impairment.
+Some impaired people missed by DSM-IV or DSM-5 are detected by ICD-11 PTSD, and complex PTSD identifies a group with more multiple and sustained traumas and greater functional impairment.
 ^p29029837-impairment
 
 ## Scope as reported
@@ -59,8 +59,13 @@ Where the boundary between PTSD and complex PTSD should fall remains sensitive t
 
 ## Used by
 
+- [[CPTSD and disturbances in self-organization]]
+- [[Dissociative constructs]]
+- [[Functional outcomes and measurement]]
 - [[ICD-11 versus DSM-5 classification]]
 - [[Post-traumatic stress disorder]]
+- [[Psychological interventions for complex trauma]]
+- [[PTSD biology and CPTSD evidence limits]]
 
 ## Working notes
 

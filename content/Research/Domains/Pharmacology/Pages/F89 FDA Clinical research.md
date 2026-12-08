@@ -47,3 +47,7 @@ It states that only a minority of investigational drugs proceed through all phas
 
 An official process description aimed at patients and the public. It describes how studies are staged, not what any product achieves.
 ^f89-limit
+
+## Used by
+
+- [[Experimental designs]]

@@ -57,8 +57,9 @@ A narrative synthesis of mostly cross-sectional studies can show that emotion dy
 
 ## Used by
 
-- [[Emotion regulation]]
 - [[Emotion dysregulation across conditions]]
+- [[Emotion regulation]]
+- [[Emotional impulsivity and rejection sensitivity in ADHD]]
 
 ## Working notes
 

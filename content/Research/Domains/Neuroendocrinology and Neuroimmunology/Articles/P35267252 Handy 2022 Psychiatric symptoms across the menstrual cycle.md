@@ -6,7 +6,7 @@ authors: "Handy AB, Greenfield SF, Yonkers KA, Payne LA"
 year: 2022
 journal: "Harvard review of psychiatry"
 publisher: ""
-condition: [bipolar-i, cptsd]
+condition: [bipolar-i, bipolar-ii, cptsd]
 domain: [neuroendocrinology-neuroimmunology]
 study_type: "Comprehensive narrative review"
 population: "Studies of symptom change across the menstrual cycle in adult women with a range of psychiatric conditions."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/cptsd]
+tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii, research/condition/cptsd]
 ---
 
 # Psychiatric Symptoms Across the Menstrual Cycle in Adult Women: A Comprehensive Review.

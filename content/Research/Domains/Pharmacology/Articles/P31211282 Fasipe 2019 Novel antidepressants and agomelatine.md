@@ -15,9 +15,9 @@ pmid: "31211282"
 pmcid: "PMC6562183"
 source_url: "https://doi.org/10.1016/j.ibror.2019.01.001"
 first_online: "2019-01-09"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-27
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,22 +33,22 @@ tags: [research/source, research/domain/pharmacology]
 
 **Identifiers.** DOI [10.1016/j.ibror.2019.01.001](https://doi.org/10.1016/j.ibror.2019.01.001) · PMID [31211282](https://pubmed.ncbi.nlm.nih.gov/31211282/) · PMCID [PMC6562183](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6562183/)
 
-**Verification.** Abstract-level check via PubMed on 2026-09-27 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-The review describes agomelatine as an agonist at melatonergic MT1 and MT2 receptors and an antagonist at serotonin 5-HT2B and 5-HT2C receptors, and argues that it fits none of the existing antidepressant classes.
+The review describes agomelatine as an agonist at melatonergic MT1 and MT2 receptors and an antagonist at serotonin 5-HT2B and 5-HT2C receptors, and calls it a paradox because it fits none of the existing antidepressant classes.
 ^p31211282-agomelatine
 
-It classes vortioxetine as combining serotonin reuptake inhibition with serotonin-receptor antagonism, and vilazodone as combining reuptake inhibition with partial agonism at 5-HT1A autoreceptors.
+It places vortioxetine among serotonin-receptor antagonists with only weak serotonin reuptake inhibition, and vilazodone as a reuptake inhibitor with partial agonism at 5-HT1A autoreceptors.
 ^p31211282-vortioxetine
 
-Its list of emerging drugs includes selective MAO inhibitors such as selegiline, newer SNRIs such as levomilnacipran, noradrenaline reuptake inhibitors such as reboxetine, viloxazine and atomoxetine, and NMDA blockers such as ketamine, which it proposes admitting as an antidepressant class.
+Its emerging-drug list includes selective MAO inhibitors such as selegiline, newer SNRIs such as levomilnacipran, noradrenaline reuptake inhibitors such as reboxetine, viloxazine and atomoxetine, and NMDA blockers such as ketamine, which it treats as a separate antidepressant class.
 ^p31211282-classes
 
 ## Scope as reported
 
-A single-author narrative review without a systematic search; it discusses classification and mechanism rather than pooled efficacy.
+Single-author narrative review without a systematic search or stated selection method; it discusses classification, receptor pharmacology and regulatory history rather than pooled efficacy, and its class labels are the author's own scheme. Grants and financial support: none; conflicts of interest: none declared.
 ^p31211282-limit
 
 ## Library appraisal
@@ -61,11 +61,11 @@ Class acronyms for these drugs vary between sources and this review's labels are
 ## Used by
 
 - [[Atypical antidepressants]]
-- [[Serotonin-noradrenaline reuptake inhibitors]]
-- [[Monoamine oxidase inhibitors]]
-- [[Ketamine and rapid-acting antidepressants]]
 - [[Hypnotics and sleep medicines]]
+- [[Ketamine and rapid-acting antidepressants]]
+- [[Monoamine oxidase inhibitors]]
+- [[Serotonin-noradrenaline reuptake inhibitors]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

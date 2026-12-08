@@ -86,11 +86,16 @@ A recommendation to adapt an environment is a design principle, not a trial resu
 ## Used by
 
 - [[Adult autism assessment and differential considerations]]
+- [[Autism heterogeneity and support needs]]
+- [[Autism support and services]]
 - [[Autistic sensory and communication access]]
-- [[Lesson - Adult autism assessment and differential considerations]]
-- [[Lesson - Autistic sensory and communication access]]
-- [[Module 09 - Autism]]
+- [[Co-occurrence and differential reasoning]]
 - [[Co-occurring conditions in autism]]
+- [[Differential reasoning in neurology]]
+- [[Intervention outcomes and autistic perspectives]]
+- [[Masking and camouflaging]]
+- [[Screening and diagnostic accuracy]]
+- [[Trauma and PTSD in autistic and ADHD people]]
 
 ## Working notes
 

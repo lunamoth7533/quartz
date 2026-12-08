@@ -50,9 +50,19 @@ export function resolveAuthoredSlug(
   }
   // Like an Obsidian link, fall back to the file name when it is unique, so the
   // site's own targets survive the vault being refiled. Ambiguity stays unresolved.
-  const name = wanted.split("/").pop()
-  const byName = pages.filter((page) => page.slug?.split("/").pop() === name)
+  // Names compare case-insensitively (Obsidian does), and a note named after its
+  // folder (`Visualizations/Visualizations.md`, emitted as `visualizations/index`)
+  // answers to its file name.
+  const name = fileNameOf(wanted)
+  const byName = pages.filter((page) => page.slug && fileNameOf(page.slug) === name)
   return byName.length === 1 ? (byName[0].slug as FullSlug) : null
+}
+
+/** The vault file name behind a slug, lower-cased: `a/b/index` is the folder note `b`. */
+function fileNameOf(slug: string): string {
+  const segments = slug.toLowerCase().split("/")
+  const last = segments.pop() ?? ""
+  return last === "index" && segments.length > 0 ? segments.pop()! : last
 }
 
 export interface AuthoredHref {

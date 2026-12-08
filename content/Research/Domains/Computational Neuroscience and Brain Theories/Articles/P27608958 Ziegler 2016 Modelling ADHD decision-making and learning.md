@@ -60,8 +60,8 @@ A lower drift rate is predicted by several competing theories, so finding it doe
 
 ## Used by
 
-- [[Drift diffusion models]]
 - [[Computational psychiatry]]
+- [[Drift diffusion models]]
 
 ## Working notes
 

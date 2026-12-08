@@ -13,10 +13,15 @@ import {
   AtlasUtilityFolderPages,
   AtlasUtilityPages,
 } from "./research-atlas"
+import { AtlasBlockIds } from "./research-atlas/blocks"
 import { AtlasBrandAssets } from "./research-atlas/brand"
+import { AtlasCanvasFolderPages } from "./research-atlas/canvas-folders"
 import { AtlasGraph } from "./research-atlas/graph"
 import { AtlasInsightsComponent } from "./research-atlas/insights"
 import { AtlasSelfHostedFonts } from "./research-atlas/hosting"
+import { AtlasFlowcharts } from "./research-atlas/flowchart"
+import { AtlasLinkResolution } from "./research-atlas/links"
+import { AtlasRedirects } from "./research-atlas/redirects"
 
 // The canvas frame ships with the canvas page type; register it here because the
 // site's own canvas page type (which adds the persistent nav) replaces the YAML
@@ -36,6 +41,8 @@ config.plugins.transformers = [
   // Inline `base` fences and `![[file.base]]` transclusions.
   BasesTransformer(undefined),
   AtlasDashboards(undefined),
+  // Simple ```mermaid flowcharts, drawn as inline SVG at build time.
+  AtlasFlowcharts(undefined),
   // Publish the vault's utility pages, keep them out of every listing surface.
   AtlasUtilityPages(undefined),
 ]
@@ -46,14 +53,34 @@ config.plugins.pageTypes = [
   AtlasBasesPages(undefined),
   AtlasCanvasPages(undefined),
   AtlasUtilityFolderPages(undefined),
+  // Folder pages for folders that hold canvases but no note (Learning/Maps).
+  AtlasCanvasFolderPages(undefined),
 ]
-config.plugins.emitters = [...(config.plugins.emitters ?? []), AtlasBrandAssets(undefined)]
+config.plugins.emitters = [
+  ...(config.plugins.emitters ?? []),
+  AtlasBrandAssets(undefined),
+  // Redirect stubs for renamed notes (research-atlas/redirects.json).
+  AtlasRedirects(undefined),
+]
 
 // The fonts plugin hardcodes an apex-domain stylesheet link; wrap its
 // transformer so the self-hosted fonts resolve under the project prefix on
 // every page (head, nested notes, and the 404 page).
 config.plugins.transformers = (config.plugins.transformers ?? []).map((transformer) =>
   transformer.name === "Fonts" ? AtlasSelfHostedFonts(transformer) : transformer,
+)
+
+// Wikilinks to a note named after its folder, and PDF `#page=N` anchors, are
+// corrected just before the stock link resolver runs (see research-atlas/links.ts).
+config.plugins.transformers = config.plugins.transformers.map((transformer) =>
+  transformer.name === "LinkProcessing" ? AtlasLinkResolution(transformer) : transformer,
+)
+
+// A block id on its own line under a paragraph (`^p123-finding`) names that
+// paragraph. With hard line breaks on, the stock step gave it to the block
+// before; this places it first (see research-atlas/blocks.ts).
+config.plugins.transformers = config.plugins.transformers.map((transformer) =>
+  transformer.name === "ObsidianFlavoredMarkdown" ? AtlasBlockIds(transformer) : transformer,
 )
 
 // The Atlas graph takes every registry slot of the stock graph, so the YAML

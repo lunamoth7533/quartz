@@ -47,3 +47,11 @@ Methods for analysing and fitting models are part of the text, which makes expli
 
 An open advanced textbook. It presents mathematical methods rather than empirical claims about specific disorders.
 ^f92-limit
+
+## Used by
+
+- [[Action potentials]]
+- [[Dendritic integration]]
+- [[Dynamical systems models]]
+- [[Levels of analysis]]
+- [[Short-term synaptic plasticity]]

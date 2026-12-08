@@ -17,7 +17,10 @@ import {
   AtlasBasesBodyComponent,
   AtlasCanvasBodyComponent,
   AtlasContentBodyComponent,
+  HOME_NOTICE,
+  HOME_TAGLINE,
 } from "./components"
+import { unlistUtilityCanvases } from "./canvas-folders"
 import { createDashboardTransform } from "./dashboards"
 
 /** Defaults declared by the installed `@quartz-community/canvas-page` manifest. */
@@ -65,6 +68,8 @@ export const AtlasCanvasPages: QuartzPageTypePlugin = () => {
     name: "AtlasCanvasPages",
     priority: (base.priority ?? 0) + 1,
     body: AtlasCanvasBodyComponent,
+    // Template canvases are published unlisted, like the template notes (canvas-folders.ts).
+    generate: (args) => unlistUtilityCanvases(base.generate?.(args) ?? [], args.ctx.allFiles),
   }
 }
 
@@ -87,6 +92,14 @@ export const AtlasHomePages: QuartzPageTypePlugin = () => {
     generate: ({ content }) =>
       content.some(([, file]) => file.data?.slug === "index")
         ? []
-        : [{ slug: "index" as FullSlug, title: "Research Atlas", data: {} }],
+        : [
+            {
+              slug: "index" as FullSlug,
+              title: "Research Atlas",
+              // The page body is generated, so give the content index (search,
+              // sitemap, feeds) the same words the reader sees first.
+              data: { text: `${HOME_TAGLINE} ${HOME_NOTICE}`, description: HOME_TAGLINE },
+            },
+          ],
   }
 }

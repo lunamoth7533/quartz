@@ -48,7 +48,7 @@ Women with undiagnosed ADHD are described as more vulnerable to premenstrual dys
 
 ## Scope as reported
 
-An expert narrative review by the Eunethydis Special Interest Group on Female ADHD, synthesising published studies and women's self-reported experiences; it calls for longitudinal, sex-specific studies that record hormonal status.
+An expert narrative review from Eunethydis's Special Interest Group on Female ADHD, synthesising published studies and women's self-reported experiences; it calls for longitudinal, sex-specific studies that record hormonal status.
 ^p40692967-limit
 
 ## Library appraisal

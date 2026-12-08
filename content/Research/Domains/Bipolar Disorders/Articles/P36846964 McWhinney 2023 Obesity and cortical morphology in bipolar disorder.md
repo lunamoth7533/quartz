@@ -6,7 +6,7 @@ authors: "McWhinney SR, Abé C, Alda M, Benedetti F, Bøen E, Del Mar Bonnin C, 
 year: 2023
 journal: "Psychological medicine"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neurology]
 study_type: "Multisite mega-analysis (ENIGMA Bipolar Disorder Working Group)"
 population: "1231 people with bipolar disorder and 1601 controls from 13 countries with body mass index and MRI-derived cortical thickness and surface area."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neurology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neurology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Mega-analysis of association between obesity and cortical morphology in bipolar disorders: ENIGMA study in 2832 participants.

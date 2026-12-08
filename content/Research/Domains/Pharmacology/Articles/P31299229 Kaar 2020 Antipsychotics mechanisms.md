@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Kaar 2020 Antipsychotics: mechanisms of clinical response and side-effects"
+title: "Antipsychotics: Mechanisms underlying clinical response and side-effects and novel treatment approaches based on pathophysiology."
 authors: "Kaar SJ, Natesan S, McCutcheon R, Howes OD."
 year: 2020
-journal: ""
+journal: "Neuropharmacology"
 publisher: ""
 condition: []
 domain: [pharmacology, clinical-psychiatry]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/pharmacology, research/domain/clinical-psychiatry]
 ---
-# Antipsychotics: Mechanisms underlying clinical response and side-effects and novel treatment approaches based on pathophysiology
+# Antipsychotics: Mechanisms underlying clinical response and side-effects and novel treatment approaches based on pathophysiology.
 
 **Authors.** Kaar SJ, Natesan S, McCutcheon R, et al. (4 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/31299229/)
 
-**Published.** 2020.
+**Published.** 2020 in Neuropharmacology (volume 172, article 107704). First online 2019-07-09.
 
 **Identifiers.** DOI [10.1016/j.neuropharm.2019.107704](https://doi.org/10.1016/j.neuropharm.2019.107704) · PMID [31299229](https://pubmed.ncbi.nlm.nih.gov/31299229/)
 
@@ -49,3 +49,20 @@ The authors note that antipsychotics are ineffective for some patients and that 
 
 A pharmacology review. Access in this build was abstract-level; the mechanism claims follow the published abstract.
 ^p31299229-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[Basal ganglia]]
+- [[Dopamine signalling]]
+- [[Drug classes and mechanisms overview]]
+- [[First-generation antipsychotics]]
+- [[Histamine signalling]]
+- [[Movement disorders]]
+- [[Muscarinic antipsychotics]]
+- [[Pharmacodynamics and receptors]]
+- [[Psychosis constructs]]
+- [[Receptor families and second messengers]]
+- [[Second-generation antipsychotics]]
+- [[Target binding and dose-response]]
+- [[Trial endpoints, benefit and harms]]

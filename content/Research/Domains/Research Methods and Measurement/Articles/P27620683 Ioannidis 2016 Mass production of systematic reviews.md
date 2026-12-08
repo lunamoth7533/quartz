@@ -65,9 +65,8 @@ A systematic review is a method, not a seal of quality. Because reviews inherit 
 
 ## Used by
 
-- [[Lesson - Meta-analysis and review limits]]
+- [[Antidepressant mechanisms]]
 - [[Meta-analysis and review limits]]
-- [[Module 01 - Research Methods and Evidence Literacy]]
 
 ## Working notes
 

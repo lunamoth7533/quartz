@@ -61,6 +61,7 @@ Rapid cycling is a count of episodes over a chosen window, so its associations m
 ## Used by
 
 - [[Rapid cycling]]
+- [[Argument - Do antidepressants cause affective switching or rapid cycling in bipolar II]]
 
 ## Working notes
 

@@ -52,8 +52,8 @@ Service availability varies by region and country, guideline recommendations are
 
 ## Recent research
 
-- **2026 · Survey study (Autism).** In 154 responses from autistic adults aged 18 to 35, noise, crowding and unpredictability were tied to losing words, scripting and withdrawal, quiet familiar spaces eased self-expression, and talking with non-autistic partners took more effort and masking than talking with autistic partners. [[P42547992 Miller 2026 Environment and mixed-neurotype communication#^p42547992-environment|Miller 2026]] [[P42547992 Miller 2026 Environment and mixed-neurotype communication#^p42547992-partner|Miller 2026]] These are recalled experiences, not measured communication. [[P42547992 Miller 2026 Environment and mixed-neurotype communication#^p42547992-caution-recall|Appraisal: Miller 2026]]
-- **2024 · Qualitative study (Autism).** An autistic-led analysis of written survey accounts traced a path from early barriers, communication mismatch, doubt, helplessness and fear to healthcare avoidance and adverse health outcomes, and framed the encounter problem as a triple empathy problem. [[P37846479 Shaw 2024 Healthcare barriers and triple empathy#^p37846479-themes|Shaw 2024]] [[P37846479 Shaw 2024 Healthcare barriers and triple empathy#^p37846479-model|Shaw 2024]] Such data show which barriers people report, not how often they occur. [[P37846479 Shaw 2024 Healthcare barriers and triple empathy#^p37846479-caution-frequency|Appraisal: Shaw 2024]]
+- **2026 · Survey study (Autism).** In 154 responses from autistic adults aged 18 to 35, noise, crowding and unpredictability were tied to losing words, scripting and withdrawal, quiet familiar spaces eased self-expression, and talking with non-autistic partners took more effort and masking than talking with autistic partners. [[P42547992 Miller 2026 Environment and mixed-neurotype communication#^p42547992-environment|Miller 2026]] [[P42547992 Miller 2026 Environment and mixed-neurotype communication#^p42547992-partner|Miller 2026]] *(abstract-checked)* These are recalled experiences, not measured communication. [[P42547992 Miller 2026 Environment and mixed-neurotype communication#^p42547992-caution-recall|Appraisal: Miller 2026]]
+- **2024 · Qualitative study (Autism).** An autistic-led analysis of written survey accounts traced a path from early barriers, communication mismatch, doubt, helplessness and fear to healthcare avoidance and adverse health outcomes, and framed the encounter problem as a triple empathy problem. [[P37846479 Shaw 2024 Healthcare barriers and triple empathy#^p37846479-themes|Shaw 2024]] [[P37846479 Shaw 2024 Healthcare barriers and triple empathy#^p37846479-model|Shaw 2024]] *(abstract-checked)* Such data show which barriers people report, not how often they occur. [[P37846479 Shaw 2024 Healthcare barriers and triple empathy#^p37846479-caution-frequency|Appraisal: Shaw 2024]]
 
 ## Connections
 
@@ -63,6 +63,9 @@ Service availability varies by region and country, guideline recommendations are
 - [[Autism heterogeneity and support needs]] - sensory and communication differences are part of heterogeneity, which is why adaptation is matched to the person rather than applied as one standard.
 - [[Predictive processing accounts of autism]] - a candidate mechanism for the sensory differences these adaptations respond to; its support is mixed, whereas access recommendations rest on service-design principles.
 - [[Double empathy]] - the relational framing behind communication mismatch: difficulty located between partners, which makes the service side of an encounter part of access.
+- [[Interoception and sensory gating in autism]] - the research on habituation and sensory overresponsivity behind everyday sensory access needs.
+- [[Autistic communication, pragmatics and AAC]] - the evidence on communication methods, pragmatics and AAC that access recommendations draw on.
+- [[Workplace, educational and built-environment design]] - workplace accommodations and environmental features that address these access needs.
 
 ## Study question
 
@@ -71,4 +74,4 @@ How would you tell the difference between a support that changes a measured outc
 ## Detailed lesson
 
 - [[Lesson - Autistic sensory and communication access]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 09 - Autism|Autism]]
+- Module: [[Module 20 - Autism|Autism]]

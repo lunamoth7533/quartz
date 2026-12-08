@@ -6,7 +6,7 @@ authors: "Ohtani H, Ichikawa R, Mori K, Kato T, Nishioka M."
 year: 2025
 journal: "Molecular psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neurobiology]
 study_type: "Post-mortem brain DNA sequencing case-control study"
 population: "163 post-mortem brain DNA samples from 54 people with bipolar disorder, 54 controls and 55 people with schizophrenia."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neurobiology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neurobiology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Single-molecule DNA analysis implicates brain mitochondria pathology in bipolar disorder.

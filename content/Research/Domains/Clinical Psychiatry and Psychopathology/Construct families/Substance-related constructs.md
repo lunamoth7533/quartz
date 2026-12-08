@@ -46,6 +46,7 @@ Reward and adaptation mechanisms are supported by animal and human studies; trea
 This note is the clinical counterpart of [[Motivation and reward]] and [[Procedural memory and habit]].
 
 - [[ADHD and substance use]] - a worked case of risk and treatment questions: childhood ADHD predicts later substance use disorders, and registry designs test whether ADHD medication changes that risk.
+- [[Caffeine, alcohol and nicotine as everyday exposures]] - everyday exposures to which the use, misuse and dependence vocabulary also applies.
 
 **Cross-domain connection (curation).** The reinforcement-learning and habit articles supply the formal and circuit-level accounts of the shift from goal-directed to compulsive use, and the pharmacology domain's tolerance article supplies the receptor-level half - substance-related constructs sit at their intersection. [[Model-based and model-free control]] [[Receptor adaptation tolerance and dependence]]
 

@@ -1,0 +1,71 @@
+name: Checks
+
+# Type check, formatting, tests and a redirect audit for this site. The upstream
+# "Build and Test" workflow (ci.yaml) only runs on jackyzha0/quartz.
+#
+# This reports on pull requests and pushes. The deploy (deploy.yml) runs the
+# type check and the tests itself and stops before publishing if either fails;
+# formatting and the redirect audit run only here, so a failed run on v5 means
+# the published site needs a look: most often a renamed note without a
+# redirect.
+
+on:
+  pull_request:
+    branches:
+      - v5
+  push:
+    branches:
+      - v5
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Cache dependencies
+        uses: actions/cache@v5
+        with:
+          path: ~/.npm
+          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
+      - name: Cache Quartz plugins
+        uses: actions/cache@v5
+        with:
+          path: .quartz/plugins
+          key: ${{ runner.os }}-plugins-${{ hashFiles('quartz.lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-plugins-
+      - name: Install Dependencies
+        run: npm ci
+      - name: Install Quartz plugins
+        run: npx quartz plugin install
+      - name: Type check and formatting
+        run: npm run check
+      - name: Tests
+        if: ${{ !cancelled() }}
+        run: npm test
+      # Pages that were published before this change and are now neither a page
+      # nor redirected. On a pull request the comparison is with the base branch;
+      # on a push, with the commit the branch pointed at before.
+      - name: Redirect audit
+        if: ${{ !cancelled() && github.event_name != 'workflow_dispatch' }}
+        env:
+          BEFORE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if git fetch --quiet --depth=1 origin "$BEFORE"; then
+            npx tsx research-atlas/redirect-audit.ts FETCH_HEAD
+          else
+            echo "::notice::The commit before this change ($BEFORE) could not be fetched, so the redirect audit was skipped."
+          fi

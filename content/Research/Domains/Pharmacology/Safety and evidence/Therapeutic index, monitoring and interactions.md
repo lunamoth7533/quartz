@@ -55,6 +55,7 @@ Monitoring manages concentration rather than the whole clinical picture; individ
 - [[Measurement validity and reliability]] - monitoring treated as measurement: a blood level or renal marker is a surrogate whose validity, reliability and timing need checking like any instrument's.
 - [[Tricyclic antidepressants]] - a drug class ranked second-line for its narrow overdose margin and anticholinergic burden rather than for weaker efficacy.
 - [[Pharmacogenomics]] - genotype as a further source of exposure variation beside kinetic interactions; a predicted metaboliser status can differ from actual enzyme activity when other drugs are taken.
+- [[Drug-drug interactions and metabolic pathways]] - mechanism behind: the enzyme, renal and receptor routes through which interaction classes act.
 
 ## Study question
 
@@ -63,4 +64,4 @@ Which two properties make a medicine a candidate for routine monitoring?
 ## Detailed lesson
 
 - [[Lesson - Therapeutic index, monitoring and interactions]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 05 - Pharmacology|Pharmacology]]
+- Module: [[Module 16 - Pharmacology|Pharmacology]]

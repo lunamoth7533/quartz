@@ -6,7 +6,7 @@ authors: "Ventriglio A, Ricci F, Giallanella D, Gaggiano C, Torales J, Castaldel
 year: 2025
 journal: "The International journal of social psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, psychology]
 study_type: "Review of clinical practice guidelines"
 population: "Bipolar disorder guidelines from NICE, SIGN, RANZCP, APA, CANMAT, ISBD, BAP, the Bangladesh Association of Psychiatrists and WFSBP."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/psychology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/psychology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Psychosocial interventions in bipolar disorders: A guidelines' review.

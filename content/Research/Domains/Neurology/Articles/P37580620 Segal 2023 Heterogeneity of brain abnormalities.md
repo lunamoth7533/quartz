@@ -6,7 +6,7 @@ authors: "Segal A, Parkes L, Aquino K, Kia SM, Wolfers T, Franke B, et al."
 year: 2023
 journal: "Nature neuroscience"
 publisher: ""
-condition: [adhd, autism, bipolar-i]
+condition: [adhd, autism, bipolar-i, bipolar-ii]
 domain: [neurology, research-methods]
 study_type: "Case-control MRI study with normative modelling"
 population: "1294 people diagnosed with ADHD, autism, bipolar disorder, depression, obsessive-compulsive disorder or schizophrenia, and 1465 matched controls."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/neurology, research/domain/research-methods, research/condition/adhd, research/condition/autism, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/neurology, research/domain/research-methods, research/condition/adhd, research/condition/autism, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Regional, circuit and network heterogeneity of brain abnormalities in psychiatric disorders.
@@ -60,9 +60,9 @@ If regional deviations rarely coincide across people with one diagnosis, a group
 
 ## Used by
 
-- [[Interpreting group brain differences]]
-- [[Insula]]
 - [[Default mode, salience and executive networks]]
+- [[Insula]]
+- [[Interpreting group brain differences]]
 
 ## Working notes
 

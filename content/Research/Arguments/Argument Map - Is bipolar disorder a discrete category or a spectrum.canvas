@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1480,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nAre bipolar I, bipolar II, cyclothymia and subthreshold hypomania distinct categories, or regions of one continuous dimension of mood elevation?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 162,
+      "color": "2",
+      "text": "### Overreach guard\n\nContinuous symptom structure does not make categories useless, and genetic differences between types do not make them separate diseases."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P28072414 Charney 2017 Genetic heterogeneity between bipolar subtypes.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P37437249 Hernandorena 2023 Bipolar II versus bipolar I.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P20507671 Prisciandaro 2011 Continuous latent structure of mania.md",
+      "x": 2350,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P25881582 Prisciandaro 2015 Continuous latent structure of mania and depression in STEP-BD.md",
+      "x": 2350,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P21383262 Merikangas 2011 Bipolar spectrum in World Mental Health surveys.md",
+      "x": 2350,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Is bipolar disorder a discrete category or a spectrum.md",
+      "x": 1165,
+      "y": 405,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1110,
+      "width": 460,
+      "height": 210,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nTaxometric analyses spanning unipolar to bipolar I samples, long cohorts tracking movement between types, well-phenotyped bipolar II genetics, and tests of whether type boundaries predict course better than severity scores."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Subtypes differ in heritability",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Distinct course, stable diagnosis",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Mania continuous in community",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "No break at episode threshold",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Graded severity across subtypes",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
+}

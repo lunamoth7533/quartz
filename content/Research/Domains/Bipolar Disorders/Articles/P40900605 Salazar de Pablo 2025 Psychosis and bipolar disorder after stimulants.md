@@ -6,7 +6,7 @@ authors: "Salazar de Pablo G, Aymerich C, Chart-Pascual JP, Solmi M, Torres-Cort
 year: 2025
 journal: "JAMA psychiatry"
 publisher: ""
-condition: [adhd, bipolar-i]
+condition: [adhd, bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, adhd]
 study_type: "Systematic review and meta-analysis"
 population: "16 studies of 391,043 people with ADHD prescribed stimulants (mean age 12.6 years; 74% male)."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/adhd, research/condition/adhd, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/adhd, research/condition/adhd, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Occurrence of Psychosis and Bipolar Disorder in Individuals With Attention-Deficit/Hyperactivity Disorder Treated With Stimulants: A Systematic Review and Meta-Analysis.
@@ -61,6 +61,7 @@ Without an unexposed ADHD comparison group, these proportions cannot be separate
 ## Used by
 
 - [[Mania]]
+- [[Argument - Should stimulants be used in co-occurring bipolar disorder and ADHD]]
 
 ## Working notes
 

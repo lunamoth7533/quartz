@@ -37,7 +37,7 @@ tags: [research/source, research/recent, research/domain/neurochemistry, researc
 
 ## Reported findings (checked abstract)
 
-Aggregated common variation in a glutamate gene-set was associated with every autism symptom severity score on the ADOS-2 and ADI-R within the autistic group.
+Aggregated common variation in a glutamate gene-set was associated with every autism symptom severity score on the ADOS-2 and ADI-R among autistic participants.
 ^p36681677-symptoms
 
 In adolescents and adults, cortical regions with higher expression of glutamate and of GABA genes showed larger autistic-neurotypical differences in cortical thickness, in opposite directions for the two gene-sets, and expression profiles also tracked thickness in sensory subgroups.

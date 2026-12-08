@@ -47,3 +47,7 @@ The chapter also covers biological timing, including circadian expression patter
 
 A textbook chapter on hypothalamic organisation. Functional assignments come from animal lesion, stimulation and tracing studies.
 ^f58-limit
+
+## Used by
+
+- [[Thalamus and hypothalamus]]

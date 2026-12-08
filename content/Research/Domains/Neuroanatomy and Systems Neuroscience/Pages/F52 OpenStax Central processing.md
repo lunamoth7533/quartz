@@ -47,3 +47,16 @@ The section also covers brain-stem and spinal processing, where reflexive and au
 
 An introductory textbook section. Pathway diagrams are simplified: parallel channels, feedback and convergence are not represented.
 ^f52-limit
+
+## Used by
+
+- [[Association cortex and networks]]
+- [[Brain regions and networks]]
+- [[Cerebellum and brainstem]]
+- [[Cerebral cortex and lobes]]
+- [[Differential reasoning in neurology]]
+- [[History and localisation]]
+- [[Sensory and motor systems]]
+- [[Spinal cord]]
+- [[Thalamus and hypothalamus]]
+- [[White matter and tracts]]

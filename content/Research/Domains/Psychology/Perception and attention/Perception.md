@@ -31,11 +31,11 @@ Sensation is detection of a stimulus by a sensory receptor; perception is the or
 
 **Somatosensory detail.** Somatosensory processing divides into a discriminative-touch and proprioceptive channel and a separate pain and temperature pathway, which is why they can dissociate clinically, and which shows that the principle generalises across modalities. [[F103 Neuroscience Online somatosensory systems#^f103-division|Somatosensory systems]]
 
-**The inferential version of the story.** Predictive-coding algorithms all fit a generative model to sensory data, sharing the idea that perception involves inference about hidden causes; they differ substantially in their generative models and optimisation methods, so evidence for one is not evidence for another. [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-common|Predictive coding algorithms]] [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-difference|Predictive coding algorithms]]
+**The inferential version of the story.** Predictive-coding algorithms all fit a generative model to sensory data, sharing the idea that perception involves inference about hidden causes; they differ substantially in their generative models and optimisation methods, so evidence for one is not evidence for another. [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-common|Predictive coding algorithms]] [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-difference|Predictive coding algorithms]] *(abstract-checked)*
 
 ## Evidence and status
 
-Psychophysics is among the most quantitatively precise areas of psychology; the mapping from perceptual performance to neural mechanism still requires models. [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-common|Predictive coding algorithms]] Precision still needs reading with effect sizes: with large samples a significant difference can accompany a trivial one, and effect-size conventions are heuristics that ignore measurement accuracy and population diversity, so a perceptual threshold difference should be translated into the outcome's own units before it is interpreted. [[P23997866 Sullivan 2012 Using effect size#^p23997866-significance|Using effect size]] [[P23997866 Sullivan 2012 Using effect size#^p23997866-magnitude|Using effect size]]
+Psychophysics is among the most quantitatively precise areas of psychology; the mapping from perceptual performance to neural mechanism still requires models. [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-common|Predictive coding algorithms]] *(abstract-checked)* Precision still needs reading with effect sizes: with large samples a significant difference can accompany a trivial one, and effect-size conventions are heuristics that ignore measurement accuracy and population diversity, so a perceptual threshold difference should be translated into the outcome's own units before it is interpreted. [[P23997866 Sullivan 2012 Using effect size#^p23997866-significance|Using effect size]] [[P23997866 Sullivan 2012 Using effect size#^p23997866-magnitude|Using effect size]]
 
 ## Connections
 
@@ -50,4 +50,4 @@ Perception is the input side of [[Attention]], and it is where the computational
 ## Detailed lesson
 
 - [[Lesson - Perception]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 04 - Psychology|Psychology]]
+- Module: [[Module 11 - Psychology|Psychology]]

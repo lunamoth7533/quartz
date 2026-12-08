@@ -47,3 +47,9 @@ It summarises research directions including genetics, brain circuits, and treatm
 
 An official public education page. It describes categories and research areas, not diagnostic criteria or individual treatment.
 ^f80-limit
+
+## Used by
+
+- [[Bipolar depression and mixed features]]
+- [[Bipolar II disorder]]
+- [[Mood disorders]]

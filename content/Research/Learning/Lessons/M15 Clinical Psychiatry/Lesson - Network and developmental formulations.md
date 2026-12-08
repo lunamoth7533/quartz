@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Network and developmental formulations
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 12 of 16
+> **Prerequisites:** [[Lesson - Categorical versus dimensional classification|Categorical versus dimensional classification]]
+> **Navigation:** ← [[Lesson - Substance-related constructs|Substance-related constructs]] · **Network and developmental formulations** · [[Lesson - Suicide and self-harm|Suicide and self-harm]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Network and developmental formulations]]
 
 ## Why this matters
@@ -40,8 +44,7 @@ only which diagnosis applies. That is a way of framing a study, not yet a settle
 
 The developmental formulation describes how risk and protective factors accumulate over time. Brain development
 proceeds through processes - forming new cells, moving them into place, growing connections and pruning and
-insulating them - that overlap in time across brain regions rather than completing in a fixed sequence, so how
-structure relates to function keeps shifting with age.
+insulating them - that overlap in time across brain regions rather than completing in a fixed sequence.
 [[P21042938 Stiles 2010 Basics of brain development#^p21042938-processes|The basics of brain development]]
 [[P21042938 Stiles 2010 Basics of brain development#^p21042938-overlap|The basics of brain development]] Early
 experience interacts with genetically guided development, so variation in outcome is the expected result rather
@@ -100,11 +103,11 @@ to a claim about one person, and timing findings from one brain system do not tr
 1. Overlap between two symptom networks rather than two separate co-occurring entities.
 2. That the links between symptoms are causal; confounding and a phenomenon called positivity were rarely
    discussed.
-3. Because structure-function relations shift with age as processes overlap, so a finding tied to one age or
+3. Because processes overlap in time and differ across systems, so a finding tied to one age or
    system does not automatically hold for another.
 
 ## Next steps
 
-- Continue to [[Lesson - Emotion dysregulation across conditions]], a dimension read the same way this lesson
+- See also [[Lesson - Emotion dysregulation across conditions]], a dimension read the same way this lesson
   reads a network: across categories rather than owned by one.
 - Revisit [[Categorical versus dimensional classification]] for the wider argument both formulations sit inside.

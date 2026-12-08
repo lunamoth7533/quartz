@@ -47,3 +47,12 @@ Credible signals require very large samples and replication, because most single
 
 An official explanatory page. It describes the method's logic and limitations but reports no specific study results.
 ^f67-limit
+
+## Used by
+
+- [[Autism genetics and rare variants]]
+- [[Bipolar genetics and polygenic risk]]
+- [[Common and rare variants]]
+- [[Genome-wide association studies]]
+- [[Inheritance and variation]]
+- [[Polygenic scores - methods, prediction and limits]]

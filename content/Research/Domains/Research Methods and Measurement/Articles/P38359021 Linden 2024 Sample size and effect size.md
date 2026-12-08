@@ -58,6 +58,7 @@ A sample-size and effect-size correlation is an indirect indicator: its absence 
 ## Used by
 
 - [[Meta-analysis and review limits]]
+- [[P-values and statistical significance]]
 
 ## Working notes
 

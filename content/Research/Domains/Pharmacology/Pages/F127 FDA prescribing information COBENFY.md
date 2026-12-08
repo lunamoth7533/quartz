@@ -47,3 +47,9 @@ Section 12.2 reports that xanomeline binds M1 to M5 with comparable affinity and
 
 Approved labelling. The mechanism statement is hedged by the sponsor and the agency; it is a regulatory statement of what efficacy is thought to follow from, not a demonstrated causal pathway. This note carries no dosing guidance.
 ^f127-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[Drug classes and mechanisms overview]]
+- [[Muscarinic antipsychotics]]

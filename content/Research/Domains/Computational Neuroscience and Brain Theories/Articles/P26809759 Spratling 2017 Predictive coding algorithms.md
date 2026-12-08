@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Spratling 2017 A review of predictive coding algorithms"
+title: "A review of predictive coding algorithms."
 authors: "Spratling MW."
 year: 2017
-journal: ""
+journal: "Brain and cognition"
 publisher: ""
 condition: []
 domain: [computational-brain-theories]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/computational-brain-theories]
 ---
-# A review of predictive coding algorithms
+# A review of predictive coding algorithms.
 
 **Authors.** Spratling MW. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/26809759/)
 
-**Published.** 2017.
+**Published.** 2017 in Brain and cognition (volume 112, pages 92-97). First online 2016-01-19.
 
 **Identifiers.** DOI [10.1016/j.bandc.2015.11.003](https://doi.org/10.1016/j.bandc.2015.11.003) · PMID [26809759](https://pubmed.ncbi.nlm.nih.gov/26809759/)
 
@@ -49,3 +49,18 @@ Because the algorithms differ substantially, evidence for one is not automatical
 
 A review in Brain and Cognition. Access in this build was abstract-level.
 ^p26809759-limit
+
+## Used by
+
+- [[Active inference and free energy]]
+- [[Attention]]
+- [[Bayesian inference and predictive processing]]
+- [[Global workspace and integrated information]]
+- [[Levels of analysis]]
+- [[Model comparison and identifiability]]
+- [[Perception]]
+- [[Predictive processing accounts of autism]]
+- [[Social cognition]]
+- [[Social cognition accounts]]
+- [[Theories of consciousness compared]]
+- [[Argument - Is predictive processing falsifiable as a unifying brain theory]]

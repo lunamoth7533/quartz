@@ -21,9 +21,9 @@ Autism is heterogeneous in features, development and support needs. This map kee
 
 ## Concept register
 
-- **Description:** [[Autism heterogeneity and support needs]], [[Social cognition accounts]], [[Double empathy]], [[Masking and camouflaging]], [[Autistic burnout]], [[Predictive processing accounts of autism]], [[Autism in girls and women]], [[Neurodiversity paradigm]], [[Monotropism]]
-- **Biology:** [[Autism genetics and rare variants]], [[Common and rare variants]], [[Excitation and inhibition balance]]
-- **Assessment and support:** [[Adult autism assessment and differential considerations]], [[Autistic sensory and communication access]], [[Intervention outcomes and autistic perspectives]], [[Autism support and services]], [[Co-occurring conditions in autism]]
+- **Description:** [[Autism heterogeneity and support needs]], [[Social cognition accounts]], [[Double empathy]], [[Masking and camouflaging]], [[Autistic burnout]], [[Predictive processing accounts of autism]], [[Autism in girls and women]], [[Neurodiversity paradigm]], [[Monotropism]], [[Executive functioning and autistic inertia]], [[Autism across midlife and ageing]]
+- **Biology:** [[Autism genetics and rare variants]], [[Common and rare variants]], [[Excitation and inhibition balance]], [[Interoception and sensory gating in autism]]
+- **Assessment and support:** [[Adult autism assessment and differential considerations]], [[Autistic sensory and communication access]], [[Intervention outcomes and autistic perspectives]], [[Autism support and services]], [[Co-occurring conditions in autism]], [[Autistic communication, pragmatics and AAC]], [[Somatic co-occurrences in autism]]
 
 ## Overview
 
@@ -51,8 +51,8 @@ the picture; the E/I account is explicitly a research framework, and predictive-
 applications have mixed experimental support. [[Social cognition accounts]] [[Double empathy]]
 [[Excitation and inhibition balance]] [[Bayesian inference and predictive processing]] [[Predictive processing accounts of autism]]
 
-**Masking and access are evidence, not commentary.** Camouflaging research documents the effort
-that goes into managing self-presentation and the exhaustion participants link to it; sensory and
+**Masking and access are evidence, not commentary.** Camouflaging research documents how autistic adults
+manage self-presentation and the exhaustion participants link to it; sensory and
 communication access shapes both participation and what measurements capture; and intervention
 outcomes look different when autistic perspectives are included in the choice of outcomes.
 [[Masking and camouflaging]] [[Autistic sensory and communication access]] [[Intervention outcomes and autistic perspectives]] [[P28527095 Hull 2017 Social camouflaging#^p28527095-consequence|Social camouflaging]]
@@ -70,7 +70,7 @@ Autism is a developmental condition that varies widely between people in sensory
 
 Genetic architecture involves common variants of small effect and rare variants of larger effect, including de novo mutations, with genes implicated in synaptic and regulatory functions. A risk variant is not a diagnosis, a prognosis or a mechanism, and most cases are not explained by one variant. [[P31981491 Satterstrom 2020 Autism exome sequencing#^p31981491-model|Autism exome sequencing]] [[P31981491 Satterstrom 2020 Autism exome sequencing#^p31981491-genes|Autism exome sequencing]] [[P31981491 Satterstrom 2020 Autism exome sequencing#^p31981491-caution-risk|Appraisal: Autism exome sequencing]]
 
-Cognitive accounts are partial. Mentalising tasks show group differences but correlate weakly with everyday outcomes, which is why social-cognition accounts now sit alongside relational framings. [[F20 NIMH Autism spectrum disorder#^f20-development|Autism spectrum disorder]] [[P31949163 Lord 2020 Autism spectrum disorder primer#^p31949163-construct|Autism spectrum disorder primer]] The double-empathy account reframes misunderstanding as bidirectional, and camouflaging research documents the effort and cost autistic adults describe in managing self-presentation. [[P28527095 Hull 2017 Social camouflaging#^p28527095-strategies|Social camouflaging]] [[P28527095 Hull 2017 Social camouflaging#^p28527095-consequence|Social camouflaging]] The excitation-inhibition ratio remains a hypothesis under test rather than an established cause. [[P14606691 Rubenstein 2003 Excitation-inhibition model#^p14606691-proposal|Excitation-inhibition model]] [[P14606691 Rubenstein 2003 Excitation-inhibition model#^p14606691-status|Excitation-inhibition model]]
+Cognitive accounts are partial. Mentalising tasks show group differences but correlate weakly with everyday outcomes, which is why social-cognition accounts now sit alongside relational framings. [[F20 NIMH Autism spectrum disorder#^f20-development|Autism spectrum disorder]] [[P31949163 Lord 2020 Autism spectrum disorder primer#^p31949163-construct|Autism spectrum disorder primer]] The double-empathy account reframes misunderstanding as bidirectional, and camouflaging research documents the exhaustion and other costs autistic adults describe in managing self-presentation. [[P28527095 Hull 2017 Social camouflaging#^p28527095-strategies|Social camouflaging]] [[P28527095 Hull 2017 Social camouflaging#^p28527095-consequence|Social camouflaging]] The excitation-inhibition ratio remains a hypothesis under test rather than an established cause. [[P14606691 Rubenstein 2003 Excitation-inhibition model#^p14606691-proposal|Excitation-inhibition model]] [[P14606691 Rubenstein 2003 Excitation-inhibition model#^p14606691-status|Excitation-inhibition model]]
 
 Assessment is multi-source and multi-domain, with screening scores leading to assessment rather than diagnosis, and differential assessment covering other neurodevelopmental, mental, physical, communication and sensory conditions. [[F24 NICE CG142 autism in adults diagnosis and management#^f24-screening|Autism in adults: diagnosis and management]] [[F24 NICE CG142 autism in adults diagnosis and management#^f24-differential|Autism in adults: diagnosis and management]] Support is individualised, and autistic adults' accounts of early interventions emphasise long-term wellbeing and autonomy over normalisation. [[F20 NIMH Autism spectrum disorder#^f20-supports|Autism spectrum disorder]] [[P42411151 Nosova 2026 Autistic adults views on early interventions#^p42411151-outcomes|Autistic adults' views on early interventions]]
 
@@ -88,7 +88,7 @@ This domain has a large proportion of qualitative and participatory evidence alo
 
 ### Neurobiology
 
-Topics: [[Autism genetics and rare variants]], [[Excitation and inhibition balance]], [[Genes, environment and polygenic risk]]
+Topics: [[Autism genetics and rare variants]], [[Excitation and inhibition balance]], [[Polygenic scores - methods, prediction and limits]]
 
 Open question: Which pathway findings replicate across cohorts, and how do they relate to support needs?
 
@@ -128,7 +128,7 @@ If autistic adults chose the outcome measures, which current research priorities
 
 ## Learning layer
 
-- [[Module 09 - Autism]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 20 - Autism]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - Autism.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

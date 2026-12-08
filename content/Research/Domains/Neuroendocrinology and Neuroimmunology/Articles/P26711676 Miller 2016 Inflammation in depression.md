@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Miller 2016 The role of inflammation in depression"
+title: "The role of inflammation in depression: from evolutionary imperative to modern treatment target."
 authors: "Miller AH, Raison CL."
 year: 2016
-journal: ""
+journal: "Nature reviews. Immunology"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology, clinical-psychiatry, pharmacology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroendocrinology-neuroimmunology, research/domain/clinical-psychiatry, research/domain/pharmacology]
 ---
-# The role of inflammation in depression: from evolutionary imperative to modern treatment target
+# The role of inflammation in depression: from evolutionary imperative to modern treatment target.
 
 **Authors.** Miller AH, Raison CL. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/26711676/)
 
-**Published.** 2016.
+**Published.** 2016 in Nature reviews. Immunology (volume 16, issue 1, pages 22-34).
 
 **Identifiers.** DOI [10.1038/nri.2015.5](https://doi.org/10.1038/nri.2015.5) · PMID [26711676](https://pubmed.ncbi.nlm.nih.gov/26711676/) · PMCID [PMC5542678](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5542678/)
 
@@ -49,3 +49,8 @@ It discusses anti-inflammatory strategies as experimental treatment directions t
 
 A review written for immunology readers. Treatment implications are presented as research directions.
 ^p26711676-limit
+
+## Used by
+
+- [[Cytokines and inflammation in psychiatric conditions]]
+- [[Inflammation and immune hypotheses in bipolar disorder]]

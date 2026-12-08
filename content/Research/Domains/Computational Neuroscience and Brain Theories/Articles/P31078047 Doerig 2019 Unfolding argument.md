@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Doerig 2019 The unfolding argument"
+title: "The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness."
 authors: "Doerig A, Schurger A, Hess K, Herzog MH."
 year: 2019
-journal: ""
+journal: "Consciousness and cognition"
 publisher: ""
 condition: []
 domain: [computational-brain-theories]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/computational-brain-theories]
 ---
-# The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness
+# The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness.
 
 **Authors.** Doerig A, Schurger A, Hess K, et al. (4 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/31078047/)
 
-**Published.** 2019.
+**Published.** 2019 in Consciousness and cognition (volume 72, pages 49-59).
 
 **Identifiers.** DOI [10.1016/j.concog.2019.04.002](https://doi.org/10.1016/j.concog.2019.04.002) · PMID [31078047](https://pubmed.ncbi.nlm.nih.gov/31078047/)
 
@@ -49,3 +49,9 @@ It is a critique in an ongoing debate rather than a finding that settles which t
 
 A theoretical critique published in Consciousness and Cognition. Access in this build was abstract-level.
 ^p31078047-limit
+
+## Used by
+
+- [[Active inference and free energy]]
+- [[Global workspace and integrated information]]
+- [[Theories of consciousness compared]]

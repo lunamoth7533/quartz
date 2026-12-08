@@ -47,3 +47,8 @@ Social status, control and chronic strain are described as conditions that shape
 
 An introductory psychology textbook section. It summarises correlational and experimental literature at a teaching level and carries no clinical guidance.
 ^f65-limit
+
+## Used by
+
+- [[Allostasis and chronic stress]]
+- [[Gene-environment interplay and epigenetics]]

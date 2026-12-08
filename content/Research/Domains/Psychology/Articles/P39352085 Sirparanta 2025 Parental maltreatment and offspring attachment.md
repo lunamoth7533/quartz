@@ -56,6 +56,7 @@ Small pooled associations describe populations of parent-child dyads, not a give
 
 ## Used by
 
+- [[Attachment systems and caregiver co-regulation]]
 - [[Developmental perspectives and attachment]]
 
 ## Working notes

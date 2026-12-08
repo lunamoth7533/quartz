@@ -14,7 +14,7 @@ doi: "10.3389/fpsyt.2026.1756393"
 pmid: "41993846"
 pmcid: "PMC13079679"
 source_url: "https://doi.org/10.3389/fpsyt.2026.1756393"
-first_online: "2026-01-01"
+first_online: "2026-04-01"
 access_level: open-access-online
 verification: full_text_checked
 verified_on: 2026-09-24
@@ -62,8 +62,15 @@ A measurement gap is not evidence that no support works; it constrains what curr
 
 ## Used by
 
+- [[Autism heterogeneity and support needs]]
+- [[Autism support and services]]
 - [[Autistic sensory and communication access]]
-- [[Lesson - Autistic sensory and communication access]]
+- [[Double empathy]]
+- [[Functional outcomes and measurement]]
+- [[Intervention outcomes and autistic perspectives]]
+- [[Masking and camouflaging]]
+- [[Social cognition]]
+- [[Social cognition accounts]]
 
 ## Working notes
 

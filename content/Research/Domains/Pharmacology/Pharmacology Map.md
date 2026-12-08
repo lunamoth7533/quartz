@@ -21,10 +21,10 @@ Pharmacology has two directions: what the body does to a drug and what the drug 
 
 ## Concept register
 
-- **Exposure:** [[Pharmacokinetics and ADME]], [[Half-life and steady state]], [[Pharmacogenomics]]
+- **Exposure:** [[Pharmacokinetics and ADME]], [[Half-life and steady state]], [[Pharmacogenomics]], [[Drug-drug interactions and metabolic pathways]]
 - **Action:** [[Pharmacodynamics and receptors]], [[Target binding and dose-response]], [[Receptor adaptation tolerance and dependence|Receptor adaptation, tolerance and dependence]], [[Monoamine reuptake and degradation]]
 - **Classes:** [[Drug classes and mechanisms overview]], [[Antidepressant mechanisms]], [[Antipsychotic mechanisms]], [[Stimulant and non-stimulant mechanisms]], [[Selective serotonin reuptake inhibitors]], [[Serotonin-noradrenaline reuptake inhibitors]], [[Tricyclic antidepressants]], [[Monoamine oxidase inhibitors]], [[Atypical antidepressants]], [[Ketamine and rapid-acting antidepressants]], [[Psychedelics and MDMA-assisted therapy]], [[First-generation antipsychotics]], [[Second-generation antipsychotics]], [[Muscarinic antipsychotics]], [[Anticonvulsant mood stabilisers]], [[Antiseizure medications]], [[Benzodiazepines and Z-drugs]], [[Hypnotics and sleep medicines]], [[Adrenergic blockers in psychiatry]]
-- **Safety and evidence:** [[Therapeutic index, monitoring and interactions]], [[Efficacy versus tolerability]], [[Trial endpoints, benefit and harms]]
+- **Safety and evidence:** [[Therapeutic index, monitoring and interactions]], [[Efficacy versus tolerability]], [[Trial endpoints, benefit and harms]], [[Deprescribing, discontinuation syndromes and hyperbolic tapering]], [[Placebo and expectancy effects in psychopharmacology]]
 
 ## Overview
 
@@ -132,7 +132,7 @@ Given a drug's half-life, therapeutic window and interaction profile, what would
 
 ## Learning layer
 
-- [[Module 05 - Pharmacology]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 16 - Pharmacology]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - Pharmacology.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

@@ -5,15 +5,16 @@ module: "m15"
 module_order: 15
 domain: [clinical-psychiatry]
 condition: []
-lesson_count: 14
-source_count: 43
+lesson_count: 16
+source_count: 57
 cssclasses: [research-module]
 tags: [research/module, research/module/m15]
+canvas: "Learning Map - Clinical Psychiatry and Psychopathology.canvas"
 ---
 
 # Module 15 - Clinical Psychiatry and Psychopathology
 
-**Lessons.** 14 · **Entry point.** [[Learning Path]]
+**Lessons.** 16 · **Entry point.** [[Learning Path]]
 
 ## What this module is for
 
@@ -21,7 +22,7 @@ The vocabulary and construct families of clinical psychiatry: how a symptom beco
 diagnosis, the categorical-versus-dimensional argument that runs underneath every category in this domain, the
 major construct families (mood, anxiety, OCD, psychosis, dissociative, personality and borderline personality
 disorder, eating, substance-related), the network and developmental formulations that read a presentation
-without a single hidden cause, emotion dysregulation as a dimension that cuts across diagnoses, and suicide and
+without a single hidden cause, dimensions that cut across diagnoses, and suicide and
 self-harm read at the level evidence actually supports: group risk, not individual prediction.
 
 ## Learning objectives
@@ -36,8 +37,8 @@ self-harm read at the level evidence actually supports: group risk, not individu
    disorders, and the separated constructs of substance use.
 4. Read a network or developmental formulation for what mechanism and level it actually claims, and what it
    leaves open.
-5. Recognise emotion dysregulation as a dimension reported across ADHD, bipolar disorder, autism and complex
-   PTSD rather than a feature owned by one diagnosis.
+5. Recognise when a feature is better described as a dimension that crosses diagnoses than as a property of
+   one; the worked case, emotion dysregulation, is taught in [[Module 22 - Transdiagnostic Synthesis and Cross-Condition Mechanisms|the capstone module]].
 6. Separate three different questions in any suicide or self-harm claim: raised group risk, individual
    prediction, and intervention effect.
 
@@ -45,18 +46,20 @@ self-harm read at the level evidence actually supports: group risk, not individu
 
 1. [[Lesson - Symptoms syndromes and diagnoses]] · 5 sources
 2. [[Lesson - Categorical versus dimensional classification]] · after [[Lesson - Symptoms syndromes and diagnoses]] · 4 sources
-3. [[Lesson - Mood disorders]] · after [[Lesson - Categorical versus dimensional classification]] · 4 sources
-4. [[Lesson - Anxiety and fear constructs]] · after [[Lesson - Mood disorders]] · 3 sources
+3. [[Lesson - Mood disorders]] · after [[Lesson - Symptoms syndromes and diagnoses]], [[Lesson - Categorical versus dimensional classification]] · 4 sources
+4. [[Lesson - Anxiety and fear constructs]] · after [[Lesson - Symptoms syndromes and diagnoses]] · 3 sources
 5. [[Lesson - OCD and related constructs]] · after [[Lesson - Anxiety and fear constructs]] · 2 sources
-6. [[Lesson - Psychosis constructs]] · after [[Lesson - OCD and related constructs]] · 3 sources
-7. [[Lesson - Dissociative constructs]] · after [[Lesson - Psychosis constructs]] · 3 sources
-8. [[Lesson - Personality constructs and traits]] · after [[Lesson - Dissociative constructs]] · 4 sources
+6. [[Lesson - Psychosis constructs]] · after [[Lesson - Symptoms syndromes and diagnoses]] · 3 sources
+7. [[Lesson - Dissociative constructs]] · after [[Lesson - Symptoms syndromes and diagnoses]] · 3 sources
+8. [[Lesson - Personality constructs and traits]] · after [[Lesson - Categorical versus dimensional classification]] · 4 sources
 9. [[Lesson - Borderline personality disorder]] · after [[Lesson - Personality constructs and traits]] · 4 sources
-10. [[Lesson - Eating disorders]] · after [[Lesson - Borderline personality disorder]] · 3 sources
-11. [[Lesson - Substance-related constructs]] · after [[Lesson - Eating disorders]] · 3 sources
-12. [[Lesson - Network and developmental formulations]] · after [[Lesson - Substance-related constructs]] · 3 sources
-13. [[Lesson - Emotion dysregulation across conditions]] · after [[Lesson - Network and developmental formulations]] · 5 sources
-14. [[Lesson - Suicide and self-harm]] · after [[Lesson - Emotion dysregulation across conditions]] · 5 sources
+10. [[Lesson - Eating disorders]] · after [[Lesson - Mood disorders]] · 3 sources
+11. [[Lesson - Substance-related constructs]] · 3 sources
+12. [[Lesson - Network and developmental formulations]] · after [[Lesson - Categorical versus dimensional classification]] · 3 sources
+13. [[Lesson - Suicide and self-harm]] · after [[Lesson - Borderline personality disorder]] · 5 sources
+14. [[Lesson - HiTOP and RDoC dimensional frameworks]] · after [[Lesson - Categorical versus dimensional classification]] · 9 sources
+15. [[Lesson - Placebo, nocebo and common factors in clinical care]] · after [[Lesson - Bias and confounding]] · 6 sources
+16. [[Lesson - Cultural formulation and social determinants of psychiatric presentation]] · after [[Lesson - Symptoms syndromes and diagnoses]] · 6 sources
 
 ## Worked-example trail
 
@@ -72,8 +75,10 @@ self-harm read at the level evidence actually supports: group risk, not individu
 - [[Lesson - Eating disorders]] - hypothetical worked example: an autism-cutoff figure from an acutely unwell sample is checked against the starvation confound.
 - [[Lesson - Substance-related constructs]] - hypothetical worked example: a "hijacked reward system" headline is rewritten to separate mechanism plausibility from individual prediction.
 - [[Lesson - Network and developmental formulations]] - hypothetical worked example: a central symptom in a five-symptom presentation is proposed as an intervention target, then checked against the causal assumption it rests on.
-- [[Lesson - Emotion dysregulation across conditions]] - hypothetical worked example: a between-group questionnaire difference is checked for assessment state, instrument and spread before being read as a trait difference.
 - [[Lesson - Suicide and self-harm]] - hypothetical worked example: a "tripled risk" headline is unpacked into absolute risk, outcome type and whether factors were combined.
+- [[Lesson - HiTOP and RDoC dimensional frameworks]] - hypothetical worked example: three correlated scores described as categories, as a HiTOP spectrum and through RDoC.
+- [[Lesson - Placebo, nocebo and common factors in clinical care]] - hypothetical worked example: a placebo-arm improvement and an adverse report read with natural course and expectancy in mind.
+- [[Lesson - Cultural formulation and social determinants of psychiatric presentation]] - hypothetical worked example: a presentation of bodily complaints reinterpreted through cultural-formulation questions.
 
 ## Core and advanced branches
 

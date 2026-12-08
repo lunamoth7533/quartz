@@ -22,7 +22,7 @@ Neurochemistry here means signalling systems and the stress and sleep regulation
 ## Concept register
 
 - **Structures:** [[Transmitter synthesis, release and clearance]], [[The synaptic vesicle cycle]], [[Receptor families and second messengers]]
-- **Mechanisms:** [[Acetylcholine signalling]], [[Dopamine signalling]], [[Noradrenaline signalling]], [[Serotonin signalling]], [[Glutamate and GABA]], [[Histamine signalling]], [[Adenosine signalling]], [[Neuropeptides and opioids]], [[Endocannabinoid signalling]], [[Monoamine reuptake and degradation]], [[Neuromodulation and circuit state]], [[Oxytocin and vasopressin]]
+- **Mechanisms:** [[Acetylcholine signalling]], [[Dopamine signalling]], [[Noradrenaline signalling]], [[Serotonin signalling]], [[Glutamate and GABA]], [[Histamine signalling]], [[Adenosine signalling]], [[Neuropeptides and opioids]], [[Endocannabinoid signalling]], [[Monoamine reuptake and degradation]], [[Neuromodulation and circuit state]], [[Oxytocin and vasopressin]], [[Receptor trafficking, desensitisation and biased agonism]]
 - **Contested framing:** [[Chemical imbalance framing]], [[Synaptic signalling model]]
 
 ## Overview
@@ -111,7 +111,7 @@ Open question: What would make excitation-inhibition a measurable claim rather t
 
 ### Regulation systems
 
-Topics: [[Stress response and the HPA axis]], [[Circadian rhythms and sleep]]
+Topics: [[HPA axis]], [[Sleep architecture and circadian regulation]]
 
 Open question: Which regulatory system has the clearest measurable daily rhythm?
 
@@ -132,7 +132,7 @@ Rewrite one commonly repeated neurochemical claim so that it becomes falsifiable
 
 ## Learning layer
 
-- [[Module 03 - Neurochemistry]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 07 - Neurochemistry]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - Neurochemistry.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

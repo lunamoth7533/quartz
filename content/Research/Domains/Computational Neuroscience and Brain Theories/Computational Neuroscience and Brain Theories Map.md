@@ -16,15 +16,15 @@ tags: [research/map, research/reference, research/domain/computational-brain-the
 
 This domain covers formal descriptions of what neural systems compute and how: codes, dynamics, learning rules, inference frameworks, and the theories of consciousness that compete at a different level.
 
-> **Reference entry point:** [[Home]] lists all fifteen domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 12 - Computational Neuroscience and Brain Theories|the Computational Neuroscience and Brain Theories module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Evidence boundaries|Evidence boundaries]]
 
 ## Concept register
 
 - **Foundations:** [[Levels of analysis]], [[Neural coding and population codes]], [[Dynamical systems models]], [[Model comparison and identifiability]], [[Computational psychiatry]]
-- **Learning and inference:** [[Reinforcement learning]], [[Reward prediction error]], [[Model-based and model-free control]], [[Bayesian inference and predictive processing]], [[Active inference and free energy]], [[Drift diffusion models]]
-- **Networks and theories:** [[Network and connectome models]], [[Global workspace and integrated information]], [[Theories of consciousness compared]]
+- **Learning and inference:** [[Reinforcement learning]], [[Reward prediction error]], [[Model-based and model-free control]], [[Bayesian inference and predictive processing]], [[Active inference and free energy]], [[Drift diffusion models]], [[Precision-weighting and aberrant salience models]], [[Hierarchical Bayesian belief updating]]
+- **Networks and theories:** [[Network and connectome models]], [[Global workspace and integrated information]], [[Theories of consciousness compared]], [[Attractor networks and dynamical models of mood bistability]]
 
 ## Overview
 

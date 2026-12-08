@@ -62,4 +62,4 @@ Which modality would you combine with a structural scan to study timing, and wha
 ## Detailed lesson
 
 - [[Lesson - MRI versus EEG]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

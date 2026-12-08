@@ -61,6 +61,7 @@ Comparing people with themselves removes stable confounders such as genes and up
 ## Used by
 
 - [[ADHD and substance use]]
+- [[Argument - Does ADHD medication change long-term outcomes]]
 
 ## Working notes
 

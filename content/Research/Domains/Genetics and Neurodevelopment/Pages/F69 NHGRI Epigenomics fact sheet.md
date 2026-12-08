@@ -47,3 +47,8 @@ Epigenomic changes are studied in disease, but the page presents that work as on
 
 An official explanatory page. It defines epigenomic marks and research programmes without quantifying exposure effects.
 ^f69-limit
+
+## Used by
+
+- [[DNA RNA and gene expression]]
+- [[Gene-environment interplay and epigenetics]]

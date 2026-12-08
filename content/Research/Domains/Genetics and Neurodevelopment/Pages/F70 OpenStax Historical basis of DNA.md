@@ -47,3 +47,7 @@ It presents these experiments as historical cases of inference from indirect evi
 
 An introductory biology textbook section. It covers classic experiments at a teaching level.
 ^f70-limit
+
+## Used by
+
+- [[DNA RNA and gene expression]]

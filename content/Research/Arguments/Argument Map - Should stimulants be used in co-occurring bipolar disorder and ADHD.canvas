@@ -1,0 +1,182 @@
+{
+  "nodes": [
+    {
+      "id": "frame",
+      "type": "group",
+      "x": -80,
+      "y": -80,
+      "width": 2950,
+      "height": 1462,
+      "color": "6",
+      "label": "Argument synthesis"
+    },
+    {
+      "id": "legend",
+      "type": "text",
+      "text": "### Legend\n\nGreen: support for the framing.\nOrange: tension or counter-evidence.\nPurple: deciding evidence and hypotheses.\nEdges label the relationship, not proof.",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 174,
+      "color": "5"
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "x": 1165,
+      "y": 0,
+      "width": 460,
+      "height": 162,
+      "color": "2",
+      "text": "### Question\n\nHow does stimulant-associated mania risk, with and without a mood stabiliser, weigh against ADHD impairment that persists once mood is stabilised?"
+    },
+    {
+      "id": "guard",
+      "type": "text",
+      "x": 2350,
+      "y": 0,
+      "width": 440,
+      "height": 186,
+      "color": "2",
+      "text": "### Overreach guard\n\nRegistry contrasts depend on when prescribing happens, no trial randomised adults with both conditions, and the evidence carries no recommendation for any person."
+    },
+    {
+      "id": "for-0",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P27690517 Viktorin 2017 Mania after methylphenidate in bipolar disorder.md",
+      "x": 0,
+      "y": 290,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-1",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P40900605 Salazar de Pablo 2025 Psychosis and bipolar disorder after stimulants.md",
+      "x": 0,
+      "y": 550,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "for-2",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P38156605 O'Connor 2024 Stimulants in paediatric bipolar disorder systematic review.md",
+      "x": 0,
+      "y": 810,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-0",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P36584246 Jefsen 2023 Mania after methylphenidate mirror-image study.md",
+      "x": 2350,
+      "y": 296,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-1",
+      "type": "file",
+      "file": "Research/Domains/Bipolar Disorders/Articles/P15625202 Scheffer 2005 Mixed amphetamine salts after mood stabilisation in paediatric bipolar disorder.md",
+      "x": 2350,
+      "y": 556,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "against-2",
+      "type": "file",
+      "file": "Research/Domains/ADHD/Articles/P33515607 Schiweck 2021 Comorbidity of ADHD and adult bipolar disorder.md",
+      "x": 2350,
+      "y": 816,
+      "width": 440,
+      "height": 200
+    },
+    {
+      "id": "argument",
+      "type": "file",
+      "file": "Research/Arguments/Argument - Should stimulants be used in co-occurring bipolar disorder and ADHD.md",
+      "x": 1165,
+      "y": 408,
+      "width": 460,
+      "height": 220
+    },
+    {
+      "id": "deciding",
+      "type": "text",
+      "x": 1165,
+      "y": 1116,
+      "width": 460,
+      "height": 186,
+      "color": "6",
+      "text": "### Evidence that would decide\n\nPlacebo-controlled stimulant trials in adults with both conditions on mood stabilisers, followed a year or more; within-person registry analyses matched for time since last episode; functional ADHD outcomes."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-for-0",
+      "fromNode": "for-0",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Monotherapy mania excess",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-1",
+      "fromNode": "for-1",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Bipolar onset after stimulants",
+      "color": "4"
+    },
+    {
+      "id": "edge-for-2",
+      "fromNode": "for-2",
+      "fromSide": "right",
+      "toNode": "argument",
+      "toSide": "left",
+      "label": "Paediatric treatment-emergent mania",
+      "color": "4"
+    },
+    {
+      "id": "edge-against-0",
+      "fromNode": "against-0",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Mania fell after starting",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-1",
+      "fromNode": "against-1",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "ADHD responds once stabilised",
+      "color": "2"
+    },
+    {
+      "id": "edge-against-2",
+      "fromNode": "against-2",
+      "fromSide": "left",
+      "toNode": "argument",
+      "toSide": "right",
+      "label": "Comorbidity in one in six",
+      "color": "2"
+    },
+    {
+      "id": "edge-deciding",
+      "fromNode": "deciding",
+      "fromSide": "top",
+      "toNode": "argument",
+      "toSide": "bottom",
+      "label": "would settle",
+      "color": "6"
+    }
+  ]
+}

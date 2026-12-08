@@ -39,6 +39,8 @@ The basic mapping is well replicated in animals and supported by human imaging a
 
 ## Connections
 
+- [[Precision-weighting and aberrant salience models]] - extends the prediction-error signal by scaling it with precision and applies it to psychosis and dopamine.
+
 This is the physiological anchor for [[Reinforcement learning]] and is used in the ADHD domain's account of reinforcement sensitivity.
 
 **Cross-domain connection (curation).** This note is the computational domain's direct export to conditions: reinforcement-learning parameters measured in ADHD, depression and psychosis research all descend from it, and their interpretability is bounded by the modelling-cautions article rather than by the strength of the dopamine correspondence. [[Dopamine hypothesis in bipolar disorder]] [[Model comparison and identifiability]]
@@ -50,4 +52,4 @@ This is the physiological anchor for [[Reinforcement learning]] and is used in t
 ## Detailed lesson
 
 - [[Lesson - Reward prediction error]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 14 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]
+- Module: [[Module 12 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]

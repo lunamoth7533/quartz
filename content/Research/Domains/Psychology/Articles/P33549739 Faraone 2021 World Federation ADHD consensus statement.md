@@ -15,9 +15,9 @@ pmid: "33549739"
 pmcid: "PMC8328933"
 source_url: "https://doi.org/10.1016/j.neubiorev.2021.01.022"
 first_online: "2021-02-04"
-access_level: abstract-only
-verification: abstract_checked
-verified_on: 2026-09-24
+access_level: open-access-online
+verification: full_text_checked
+verified_on: 2026-11-30
 reading_status: queued
 queue_tier: core
 pdf: ""
@@ -33,14 +33,14 @@ tags: [research/source, research/condition/adhd, research/domain/psychology, res
 
 **Identifiers.** DOI [10.1016/j.neubiorev.2021.01.022](https://doi.org/10.1016/j.neubiorev.2021.01.022) · PMID [33549739](https://pubmed.ncbi.nlm.nih.gov/33549739/) · PMCID [PMC8328933](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328933/)
 
-**Verification.** Abstract-level check via the Europe PMC core API on 2026-09-24 (metadata matched by PMID). Full text was not read; read status is queued.
+**Verification.** Full text retrieved from PubMed Central on 2026-11-30 and checked at the level of the full text (metadata matched by PMID); read status is queued.
 
-## Reported findings (checked abstract)
+## Reported findings (checked full text)
 
-The statement curates 208 empirically supported assertions about ADHD, endorsed by 80 authors from 27 countries and read by 366 endorsing readers.
+The statement curates 208 empirically supported assertions about ADHD, approved by 80 authors from 27 countries; endorsing readers number 366 in the abstract but 403 in the article body.
 ^p33549739-scope
 
-Included evidence came from studies with more than 2000 participants or from meta-analyses of five or more studies with at least 2000 participants; meta-analyses without a publication-bias assessment were excluded except for prevalence, and treatment studies with waiting-list or treatment-as-usual controls were excluded.
+Evidence came from registry studies above 2000 participants or from meta-analyses with five or more studies or 2000 or more participants; meta-analyses lacking a publication-bias assessment (prevalence excepted) and treatment comparisons against waiting-list or usual-care controls were excluded.
 ^p33549739-methods
 
 The authors conclude that many ADHD findings are supported by meta-analysis, allowing firm statements about the nature, course, outcome, causes and treatment of the disorder.
@@ -48,21 +48,22 @@ The authors conclude that many ADHD findings are supported by meta-analysis, all
 
 ## Scope as reported
 
-Consensus synthesis of an existing literature rather than a new experiment.
+Consensus synthesis of an existing literature rather than a new experiment. Statements came from expert scrutiny by a steering committee of professional ADHD societies, using PubMed searches for large registry studies and meta-analyses; signatories were invited after the document was complete. The authors state that well-established findings lacking a meta-analysis or very large study are not reported, and that most research is on Caucasian and East Asian samples and on males. Funding and conflicts are not stated in the retrieved body text.
 ^p33549739-limit
 
 ## Library appraisal
 These paragraphs are this library's own methodological appraisal, not statements from the paper.
 
-Consensus reflects judgment about a literature that keeps changing. For treatment questions, check newer primary studies and guidelines as well.
+Consensus reflects judgment about a literature that keeps changing, and the two endorser counts (366 in the abstract, 403 in the body) show that headline figures can differ within one paper. Inclusion required meta-analyses or very large registries, so topics lacking them are absent rather than refuted. For treatment questions, check newer primary studies and guidelines as well.
 ^p33549739-caution-consensus
 
 ## Used by
 
-- [[Reviews, guidelines and preprints]]
 - [[ADHD across the lifespan]]
 - [[ADHD diagnosis and measurement]]
+- [[Heterogeneity and presentations in ADHD]]
+- [[Reviews, guidelines and preprints]]
 
 ## Working notes
 
-- Reading status: `queued` (queued, not read). Access: `abstract-only`. Queue tier: `core`.
+- Reading status: `queued` (queued, not read). Access: `open-access-online`. Queue tier: `core`.

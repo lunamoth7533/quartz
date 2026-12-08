@@ -47,3 +47,8 @@ Illusions are used to show that perception is constructive: the same sensory inp
 
 An introductory textbook section on sensation and perception. It teaches established psychophysics at a general level.
 ^f37-limit
+
+## Used by
+
+- [[Attention]]
+- [[Perception]]

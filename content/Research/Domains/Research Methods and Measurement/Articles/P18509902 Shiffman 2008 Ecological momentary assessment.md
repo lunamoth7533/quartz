@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Shiffman 2008 Ecological momentary assessment"
+title: "Ecological momentary assessment."
 authors: "Shiffman S, Stone AA, Hufford MR."
 year: 2008
-journal: ""
+journal: "Annual review of clinical psychology"
 publisher: ""
 condition: []
 domain: [research-methods, psychology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods, research/domain/psychology]
 ---
-# Ecological Momentary Assessment
+# Ecological momentary assessment.
 
 **Authors.** Shiffman S, Stone AA, Hufford MR. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18509902/)
 
-**Published.** 2008.
+**Published.** 2008 in Annual review of clinical psychology (volume 4, pages 1-32).
 
 **Identifiers.** DOI [10.1146/annurev.clinpsy.3.022806.091415](https://doi.org/10.1146/annurev.clinpsy.3.022806.091415) · PMID [18509902](https://pubmed.ncbi.nlm.nih.gov/18509902/)
 
@@ -49,3 +49,13 @@ The paper discusses practical and methodological costs, including participant bu
 
 A methods review in the Annual Review of Clinical Psychology. Access in this build was abstract-level.
 ^p18509902-limit
+
+## Used by
+
+- [[Bipolar I episodes and course]]
+- [[Developmental perspectives and attachment]]
+- [[Emotion regulation]]
+- [[Longitudinal and within-person inference]]
+- [[Mood monitoring and early warning signs in bipolar disorder]]
+- [[Self-monitoring and measurement reactivity]]
+- [[Time series, autocorrelation and intensive longitudinal data]]

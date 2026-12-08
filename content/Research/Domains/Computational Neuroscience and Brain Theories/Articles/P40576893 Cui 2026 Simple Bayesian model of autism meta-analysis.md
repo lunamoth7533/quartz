@@ -57,8 +57,9 @@ A pooled effect with large unexplained heterogeneity does not show which paramet
 ## Used by
 
 - [[Bayesian inference and predictive processing]]
-- [[Predictive processing accounts of autism]]
 - [[Computational psychiatry]]
+- [[Predictive processing accounts of autism]]
+- [[Argument - Is predictive processing falsifiable as a unifying brain theory]]
 
 ## Working notes
 

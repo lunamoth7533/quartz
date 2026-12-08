@@ -47,3 +47,16 @@ The chapter links basal ganglia dysfunction to movement disorders, showing how p
 
 A textbook chapter presenting the classical pathway model, which has been refined since by anatomical and physiological work.
 ^f56-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[Basal ganglia]]
+- [[First-generation antipsychotics]]
+- [[Movement disorders]]
+- [[Neuroanatomical methods]]
+- [[Procedural memory and habit]]
+- [[Sensory and motor systems]]
+- [[Substance-related constructs]]
+- [[Thalamocortical loops and basal ganglia-cortical circuits]]
+- [[Tic disorders and Tourette syndrome]]

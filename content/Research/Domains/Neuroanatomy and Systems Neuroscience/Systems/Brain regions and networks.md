@@ -22,7 +22,7 @@ reviewed: 2026-09-27
 
 - Cortex, thalamus, hypothalamus, basal nuclei, brainstem, cerebellum and spinal cord each sit inside loops spanning several regions. [[F05 OpenStax The central nervous system#^f05-parts|The Central Nervous System]]
 - Naming a structure identifies a hub of processing; functions are carried by the network the structure participates in. [[F05 OpenStax The central nervous system#^f05-networks|The Central Nervous System]]
-- Prefrontal networks regulate attention, distraction screening, impulse inhibition and planning. [[P19621976 Arnsten 2009 Prefrontal catecholamines and ADHD#^p19621976-networks|Prefrontal catecholamine mechanisms]]
+- Prefrontal networks regulate attention, distraction screening, impulse inhibition and planning. [[P19621976 Arnsten 2009 Prefrontal catecholamines and ADHD#^p19621976-networks|Prefrontal catecholamine mechanisms]] *(abstract-checked)*
 
 ## How it works
 
@@ -40,7 +40,7 @@ reviewed: 2026-09-27
 
 **Interpretive caution.** Reading a structure-function claim from a lesion requires knowing which fibres pass through the region, and reading one from imaging requires knowing what the signal measures. [[F28 OpenStax Brain imaging Psychology 2e#^f28-caution-modality|Appraisal: Brain imaging]] [[P28053326 Poldrack 2017 Neuroimaging reproducibility#^p28053326-flexibility|Neuroimaging reproducibility]]
 
-**A worked example: prefrontal networks and attention.** Prefrontal regions participate in networks that regulate attention, screen distraction, inhibit impulses and plan; the evidence for those functions comes from lesion, recording and imaging work converging on the prefrontal contributions rather than from one method. Reading the claim well means keeping its parts separate: the region named (prefrontal cortex), the network it participates in (with parietal and subcortical partners), the function measured (a specific task contrast), and the population studied. Collapsing them produces the shorthand 'the prefrontal cortex does attention', which survives neither a lesion study nor a network analysis. [[P19621976 Arnsten 2009 Prefrontal catecholamines and ADHD#^p19621976-networks|Prefrontal catecholamine mechanisms]]
+**A worked example: prefrontal networks and attention.** Prefrontal regions participate in networks that regulate attention, screen distraction, inhibit impulses and plan; the evidence for those functions comes from lesion, recording and imaging work converging on the prefrontal contributions rather than from one method. Reading the claim well means keeping its parts separate: the region named (prefrontal cortex), the network it participates in (with parietal and subcortical partners), the function measured (a specific task contrast), and the population studied. Collapsing them produces the shorthand 'the prefrontal cortex does attention', which survives neither a lesion study nor a network analysis. [[P19621976 Arnsten 2009 Prefrontal catecholamines and ADHD#^p19621976-networks|Prefrontal catecholamine mechanisms]] *(abstract-checked)*
 
 **Reading rule.** Three questions separate a usable network claim from a decorative one: which measure, which analysis choices, and which population. Without those, a network name is a label rather than a finding. [[P28053326 Poldrack 2017 Neuroimaging reproducibility#^p28053326-limit|Neuroimaging reproducibility]]
 
@@ -53,11 +53,12 @@ reviewed: 2026-09-27
 ## Connections
 
 - [[Neurons and glia]] - the cellular level beneath regional and network labels; claims about a region are claims about populations of these cells and their connections.
-- [[Attention and executive function]] - the functions in the prefrontal worked example; that note separates the control processes, and the gap between tasks and everyday life, that this one only names.
+- [[Executive function]] - the functions in the prefrontal worked example; that note separates the control processes, and the gap between tasks and everyday life, that this one only names.
 - [[Structural versus functional measures]] - the distinction behind the two descriptive layers here: anatomical connection and functional coupling are different measurements that do not reduce to each other.
 - [[Association cortex and networks]] - the integrative regions where network language is used most, with the same warning that a named network is a statistical summary.
 - [[Network and connectome models]] - the formal side of network description: nodes, edges and topology, and the assumptions a network analysis carries into any regional claim.
 - [[Default mode, salience and executive networks]] - the named networks that network descriptions most often invoke, with how resting-state studies define them and why condition findings stay group-level.
+- [[Network and graph theory - small worlds, hubs and percolation]] - quantitative description of hubs and modules in brain networks.
 
 ## Study question
 
@@ -66,4 +67,4 @@ Pick a function you care about and describe which network, not which single regi
 ## Detailed lesson
 
 - [[Lesson - Brain regions and networks]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 02 - Neurobiology|Neurobiology]]
+- Module: [[Module 06 - Neurobiology|Neurobiology]]

@@ -47,3 +47,8 @@ The chapter describes feedback regulation of pituitary hormones, including dopam
 
 A textbook chapter on hypothalamic control of pituitary hormones, covering several axes in summary form.
 ^f119-limit
+
+## Used by
+
+- [[Oxytocin and vasopressin]]
+- [[Thalamus and hypothalamus]]

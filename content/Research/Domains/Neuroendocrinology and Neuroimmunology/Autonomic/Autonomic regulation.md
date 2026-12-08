@@ -38,11 +38,11 @@ reviewed: 2026-09-27
 
 **Integration is the point.** Thermoregulation demonstrates how autonomic, endocrine and behavioural responses to a single physiological challenge are coordinated: vasomotor and sudomotor adjustments, hormonal changes and the decision to seek warmth are different systems answering the same question. That is the clearest evidence that 'autonomic' describes an output channel rather than an independent controller. [[F63 Neuroscience Online central autonomic control#^f63-integration|Central Autonomic Control]]
 
-**Brain-body coupling.** Interoceptive afferents carry information about internal state to cortex, which is the afferent side of the same loop. [[P12965300 Craig 2003 Interoception#^p12965300-system|Interoception]]
+**Brain-body coupling.** Interoceptive afferents carry information about internal state to cortex, which is the afferent side of the same loop. [[P12965300 Craig 2003 Interoception#^p12965300-system|Interoception]] *(abstract-checked)*
 
 **Measurement limits.** Peripheral recordings such as heart rate variability are indirect: they index the net effect of several inputs - respiratory, baroreflex, hormonal - on one organ over a window, not the activity of any particular nerve, and cannot be read as a single 'vagal tone' number without assumptions. [[P29034226 Shaffer 2017 Heart rate variability metrics#^p29034226-metrics|Heart rate variability metrics]] Interpretations that name a specific branch from a variability metric alone go beyond what the measure supports, which is why the methods article below the domain treats these indices as estimates with defined confounds. [[F63 Neuroscience Online central autonomic control#^f63-limit|Central Autonomic Control]] [[Autonomic measurement and heart rate variability]]
 
-**Cross-domain connection (curation).** Autonomic output is one of the body-to-brain routes the neuroendocrine-neuroimmune domain uses, which is why the stress-mediator and gut-brain-axis articles draw on the same physiology rather than describing a parallel system. [[Stress response and the HPA axis]] [[Microbiome-gut-brain axis]]
+**Cross-domain connection (curation).** Autonomic output is one of the body-to-brain routes the neuroendocrine-neuroimmune domain uses, which is why the stress-mediator and gut-brain-axis articles draw on the same physiology rather than describing a parallel system. [[HPA axis]] [[Microbiome-gut-brain axis]]
 
 ## Limitation or common misconception
 
@@ -51,11 +51,13 @@ Autonomic measures are confounded by breathing, movement, medication and context
 ## Connections
 
 - [[Nervous system divisions]] - the anatomical map that places autonomic fibres in the peripheral system beside somatic and enteric divisions; this note follows the autonomic branch's control and measurement.
-- [[Stress response and the HPA axis]] - the slower hormonal partner of the fast sympathetic response; the two arms run on different timescales and have to be measured separately.
+- [[HPA axis]] - the slower hormonal partner of the fast sympathetic response; the two arms run on different timescales and have to be measured separately.
 - [[Trauma and stress responses]] - the trauma domain treats autonomic, HPA and inflammatory signalling as its physiological substrate, so the measurement limits described here carry over.
 - [[Neurological examination]] - the clinical battery organised around the nervous system's functional divisions; this note supplies the autonomic division's physiology and its indirect measures.
 - [[Autonomic measurement and heart rate variability]] - the measurement companion, setting out how variability indices estimate the activity described here and which confounds limit them.
 - [[Interoception and autonomic pathways]] - the afferent side of the same loop: interoceptive signals ascend to cortex while the central autonomic network sets outflow.
+- [[Vagal tone, polyvagal claims and autonomic evidence]] - tests the 'vagal tone' reading of heart rate variability and the polyvagal stage account that build on this physiology.
+- [[Respiratory physiology, carbon dioxide sensitivity and autonomic coupling]] - part of: breathing couples to heart rhythm and chemoreflexes.
 
 ## Study question
 
@@ -64,4 +66,4 @@ Why can two healthy people have very different resting heart-rate variability wi
 ## Detailed lesson
 
 - [[Lesson - Autonomic regulation]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 03 - Neurochemistry|Neurochemistry]]
+- Module: [[Module 07 - Neurochemistry|Neurochemistry]]

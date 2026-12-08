@@ -60,6 +60,7 @@ Interaction warnings describe a class hazard whose size depends on the drug, foo
 
 ## Used by
 
+- [[Drug-drug interactions and metabolic pathways]]
 - [[Monoamine oxidase inhibitors]]
 - [[Selective serotonin reuptake inhibitors]]
 - [[Serotonin-noradrenaline reuptake inhibitors]]

@@ -64,6 +64,7 @@ The closing suggestion that these drugs be first-line options rests on tolerabil
 ## Used by
 
 - [[Second-generation antipsychotics]]
+- [[Target binding and dose-response]]
 
 ## Working notes
 

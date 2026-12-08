@@ -45,7 +45,7 @@ General psychological distress partly mediated the links between alexithymia and
 
 ## Scope as reported
 
-Self-report measures in a military cohort: the Toronto Alexithymia Scale, the Kessler 10 and a PTSD checklist; the design responds to what the authors describe as over-reliance on cross-sectional research.
+Self-report measures in a military cohort: a PTSD checklist, the Kessler 10 and the Toronto Alexithymia Scale; the design responds to what the authors describe as over-reliance on cross-sectional research.
 ^p37987839-limit
 
 ## Library appraisal

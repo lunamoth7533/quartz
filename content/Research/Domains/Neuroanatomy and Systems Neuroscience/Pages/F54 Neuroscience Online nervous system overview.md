@@ -47,3 +47,13 @@ The central and peripheral systems are described as acting together to integrate
 
 An open textbook chapter. It teaches structural organisation using sections and does not cover functional imaging or clinical syndromes.
 ^f54-limit
+
+## Used by
+
+- [[Anatomical axes and planes]]
+- [[Brain regions and networks]]
+- [[Cortical layers and columns]]
+- [[Nervous system divisions]]
+- [[Neuroanatomical methods]]
+- [[Neurological examination]]
+- [[White matter and tracts]]

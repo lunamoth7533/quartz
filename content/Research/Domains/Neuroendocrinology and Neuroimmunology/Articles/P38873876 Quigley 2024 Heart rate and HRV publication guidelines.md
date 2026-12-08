@@ -58,6 +58,7 @@ Reporting standards make studies comparable but do not by themselves validate a 
 ## Used by
 
 - [[Autonomic measurement and heart rate variability]]
+- [[Vagal tone, polyvagal claims and autonomic evidence]]
 
 ## Working notes
 

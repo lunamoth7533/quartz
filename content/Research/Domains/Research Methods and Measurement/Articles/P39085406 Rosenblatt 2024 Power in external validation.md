@@ -12,7 +12,7 @@ study_type: "Resampling simulation study across neuroimaging cohorts"
 population: "Functional and structural connectivity data from several research cohorts (including HBN, ABCD, HCP and PNC) with phenotypes such as age, body mass index, cognition and symptom scores."
 doi: "10.1038/s41562-024-01931-7"
 pmid: "39085406"
-pmcid: ""
+pmcid: "PMC13711221"
 source_url: "https://doi.org/10.1038/s41562-024-01931-7"
 first_online: ""
 access_level: abstract-only
@@ -31,7 +31,7 @@ tags: [research/source, research/recent, research/domain/research-methods, resea
 
 **Published.** 2024 in Nature human behaviour (volume 8, issue 10, pages 2018-2033; PubMed date 2024-07-31).
 
-**Identifiers.** DOI [10.1038/s41562-024-01931-7](https://doi.org/10.1038/s41562-024-01931-7) · PMID [39085406](https://pubmed.ncbi.nlm.nih.gov/39085406/)
+**Identifiers.** DOI [10.1038/s41562-024-01931-7](https://doi.org/10.1038/s41562-024-01931-7) · PMID [39085406](https://pubmed.ncbi.nlm.nih.gov/39085406/) · PMCID [PMC13711221](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13711221/)
 
 **Verification.** Abstract-level check via PubMed on 2026-09-27 (metadata matched by PMID). Full text was not read; read status is queued.
 

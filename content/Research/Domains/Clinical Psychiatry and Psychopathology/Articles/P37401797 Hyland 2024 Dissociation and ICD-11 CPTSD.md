@@ -60,6 +60,7 @@ Latent classes are model-based summaries of self-report profiles, not diagnoses,
 ## Used by
 
 - [[Dissociative constructs]]
+- [[Structural dissociation and parts-based models]]
 
 ## Working notes
 

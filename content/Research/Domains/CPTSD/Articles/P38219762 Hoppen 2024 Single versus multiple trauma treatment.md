@@ -60,8 +60,11 @@ Multiple-event exposure is a trial-level exposure category, not an ICD-11 comple
 
 ## Used by
 
-- [[Psychological interventions for complex trauma]]
+- [[Developmental trauma versus single-incident trauma]]
 - [[Post-traumatic stress disorder]]
+- [[Psychological interventions for complex trauma]]
+- [[Somatic and body-oriented trauma therapies]]
+- [[Trauma and PTSD in autistic and ADHD people]]
 
 ## Working notes
 

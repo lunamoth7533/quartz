@@ -1,27 +1,32 @@
 ---
 note_type: topic
 title: "Gene-environment interplay and epigenetics"
-description: "Interaction, correlation and epigenetic marks: how environmental and genetic influences combine, and what the evidence does and does not show."
+description: "Gene-environment correlation and interaction, environment as a measured exposure, and epigenetic mechanisms: how genetic and environmental influences combine, and the limits of the evidence."
 content_layer: reference
 concept_kind: framework
 domain: [genetics-neurodevelopment]
 secondary_domain: []
 condition: []
-source_count: 9
-reviewed: 2026-09-27
+source_count: 13
+reviewed: 2026-11-30
 up: "[[Genetics and Neurodevelopment Map]]"
 cssclasses: [research-topic]
 tags: [research/topic, research/reference, research/domain/genetics]
 ---
 # Gene-environment interplay and epigenetics
 
+> [!info] Scope boundary
+> This note covers gene-environment correlation and interaction, environment as a measured exposure, and epigenetic mechanisms and the limits of their evidence. For how polygenic scores are built, what they predict and how they transfer across ancestries see [[Polygenic scores - methods, prediction and limits]]; for partitioning variation by relatedness see [[Heritability and twin studies]].
+
 ## Definition
 
-Gene-environment interplay covers several distinct phenomena: interaction (the effect of an environment depends on genotype), correlation (genotype and environment are associated) and epigenetics (marks that change how DNA is used without changing sequence).
+Gene-environment interplay covers several distinct phenomena: interaction (the effect of an environment depends on genotype), correlation (genotype and environment are associated) and epigenetics (marks that change how DNA is used without changing sequence). [[F07 OpenStax Human genetics#^f07-expression|Human genetics]] [[F69 NHGRI Epigenomics fact sheet#^f69-definition|Epigenomics fact sheet]]
 
 ## How it works
 
-**Interaction is a statistical statement about effects.** Gene-environment interaction means the effect of an exposure differs across genotypes, or the reverse: a variant may only matter under particular conditions, which is why main-effect association results can miss important relationships. [[F07 OpenStax Human genetics#^f07-expression|Human genetics]] Because it is a claim about an effect estimate, reading it means reading the estimate, its confidence interval and the design behind it: how many people sat in each genotype-by-exposure cell, how the exposure was measured, whether the interaction was pre-specified, and how many were tested in the sample. The cells of an interaction are smaller than the margins, so a sample that establishes a main effect can be far too small to establish a difference in that effect - and the interval is what says whether the study could have detected one of the size at issue. Neither a wide interval nor a tight interval around zero licenses a story about why the number came out as it did. [[P28686856 Visscher 2017 10 years of GWAS discovery#^p28686856-design|10 years of GWAS discovery]] [[Bias and confounding]]
+**Environment is not a residual.** Early experience interacts with genetically guided development, so variation in outcome is expected rather than exceptional. [[P21042938 Stiles 2010 Basics of brain development#^p21042938-experience|The basics of brain development]] Environmental exposures include the social and material conditions in which a person lives: social status, control and chronic strain shape stress exposure and health outcomes, and stigma constrains access to resources such as employment, housing and healthcare. [[F65 OpenStax Stress and illness#^f65-social|Stress and illness]] [[P23488505 Hatzenbuehler 2013 Stigma as fundamental cause#^p23488505-argument|Stigma as a fundamental cause of health inequalities]] These are exposures with distributions rather than noise around a genetic signal: a study that measures them can estimate their contribution, and one that treats environment as an error term cannot.
+
+**Interaction is a statistical statement about effects.** Gene-environment interaction means the effect of an exposure differs across genotypes, or the reverse: a variant may only matter under particular conditions, which is why main-effect association results can miss important relationships. [[F07 OpenStax Human genetics#^f07-expression|Human genetics]] Because it is a claim about an effect estimate, reading it means reading the estimate, its confidence interval and the design behind it: how many people sat in each genotype-by-exposure cell, how the exposure was measured, whether the interaction was pre-specified, and how many were tested in the sample. The cells of an interaction are smaller than the margins, so a sample that establishes a main effect can be far too small to establish a difference in that effect - and the interval is what says whether the study could have detected one of the size at issue. Neither a wide interval nor a tight interval around zero licenses a story about why the number came out as it did. [[P28686856 Visscher 2017 10 years of GWAS discovery#^p28686856-design|10 years of GWAS discovery]] [[Bias and confounding]] A measured exposure, adequate variation in it, and a design that separates the exposure's association with genotype from its effect are therefore the entry requirements for any gene-by-environment statement. Flexible analyses of interaction are prone to false positives: the probability that a claimed finding is true falls with small studies, small effects and many tested hypotheses, and the proposed remedies include preregistration, larger samples and reporting guidelines. [[P16060722 Ioannidis 2005 Why most findings are false#^p16060722-conditions|Why most published research findings are false]] [[P33954258 Munafo 2017 Reproducible science#^p33954258-practices|A manifesto for reproducible science]]
 
 **Correlation (rGE) is about the inheritance of environments.** Genotype and environment are associated through three distinguishable routes: passive correlation (parents provide both genes and rearing environment), evocative correlation (heritable traits elicit different responses from others) and active correlation (individuals select and shape environments partly on heritable tendencies). Heritability estimates describe how much of the variation in a population is associated with genetic differences, not how heritable an individual's trait is, and the same logic explains why environments are partly 'heritable' in this technical sense. The consequence for design is that an environment-outcome association can reflect genetic influence on the environment rather than a causal effect of the environment, so the design has to say which route it can rule out. [[P39232197 Zhou 2024 Gene-environment correlation family environment academic development#^p39232197-finding|Gene-environment correlation: family environment in academic development]]
 
@@ -30,6 +35,8 @@ Gene-environment interplay covers several distinct phenomena: interaction (the e
 **Epigenetic marks.** DNA methylation and chromatin features change how cells use DNA and are part of normal differentiation - the mechanism by which one genome produces many cell types. They also respond to experience, and that responsiveness is why they are studied as a route from environment to stable phenotype. Mapping projects describe the marks and their tissue-specificity, and disease applications are presented as ongoing rather than established; the NHGRI material defines the marks and their methods and does not quantify exposure effects. [[F69 NHGRI Epigenomics fact sheet#^f69-definition|Epigenomics fact sheet]] [[F69 NHGRI Epigenomics fact sheet#^f69-methods|Epigenomics fact sheet]] [[F69 NHGRI Epigenomics fact sheet#^f69-disease|Epigenomics fact sheet]] [[F69 NHGRI Epigenomics fact sheet#^f69-limit|Epigenomics fact sheet]]
 
 **Cross-tissue inference is a measured question.** Because methylation patterns differ between tissues by design, a peripheral measurement is not a stand-in for the brain: a blood measure stands in for the brain only where that has been shown, so cross-tissue validity has to be demonstrated for the specific mark or site, tissue pair and purpose rather than assumed. A peripheral mark without such cross-tissue evidence for the tissue pair and question at issue is a peripheral measurement. [[P39060467 Mendonca 2024 Cross-tissue DNA methylation blood-brain CpGs#^p39060467-limit|Cross-tissue DNA methylation patterns]]
+
+**Reading rule.** Before accepting "genes and environment interact", ask which phenomenon is meant (interaction, correlation or an epigenetic mark), whether the exposure was measured, which correlation route the design can rule out, and, for a mark, in which tissue it was measured and whether that tissue has been validated for the purpose. [[P30002074 Davies 2018 Reading Mendelian randomisation studies#^p30002074-limit|Reading Mendelian randomisation studies]] [[P39060467 Mendonca 2024 Cross-tissue DNA methylation blood-brain CpGs#^p39060467-limit|Cross-tissue DNA methylation patterns]]
 
 ## Evidence and status
 
@@ -41,22 +48,30 @@ Gene-environment interplay covers several distinct phenomena: interaction (the e
 
 **What this note does not claim.** It does not claim demonstrated human transgenerational inheritance of trauma-related marks; the studies that would support it are rare, small and contested in design. It does not claim that a peripheral mark indexes a brain state. And it does not claim that heritability estimates settle the nature-nurture question: they decompose variation within a population at a time, not the development of an individual. [[F07 OpenStax Human genetics#^f07-heritability|Human genetics]] [[P28686856 Visscher 2017 10 years of GWAS discovery#^p28686856-limit|10 years of GWAS discovery]]
 
-## Recent research
-
-- **2024 · Epigenome-wide meta-analysis (Genome Medicine).** Across 23 military and civilian cohorts (5,077 trauma-exposed participants), blood methylation at 11 CpG sites was associated with PTSD, and many of the sites had methylation levels correlated between blood and brain. [[P39696436 Katrinli 2024 PTSD epigenome-wide meta-analysis#^p39696436-limit|Katrinli 2024]] [[P39696436 Katrinli 2024 PTSD epigenome-wide meta-analysis#^p39696436-cpgs|Katrinli 2024]] [[P39696436 Katrinli 2024 PTSD epigenome-wide meta-analysis#^p39696436-brain|Katrinli 2024]] This is the site-by-site cross-tissue evidence the note asks for, but in a cross-sectional design the marks may reflect susceptibility, trauma, the disorder or its sequelae, and PTSD is not the same construct as complex PTSD. [[P39696436 Katrinli 2024 PTSD epigenome-wide meta-analysis#^p39696436-caution-direction|Appraisal: Katrinli 2024]]
-- **2023 · Systematic review and meta-analysis of quasi-experimental studies (American Journal of Psychiatry).** Across 34 studies (54,646 participants) using twin, sibling, adoption and related designs, the link between childhood maltreatment and mental health problems shrank from d = 0.56 to d = 0.31 after adjustment for confounding but did not disappear. [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-limit|Baldwin 2023]] [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-attenuation|Baldwin 2023]] [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-designs|Baldwin 2023]] It shows the design logic above at work - part of the raw association reflects wider genetic and environmental risk - while each design still rests on its own assumptions. [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-interpretation|Baldwin 2023]] [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-caution-designs|Appraisal: Baldwin 2023]]
-
-## Connections
-
-This note qualifies [[Inheritance and variation]] and connects to [[Sensitive periods]] and to the stress material in [[Allostasis and chronic stress]].
-
-- [[Adverse childhood experiences]] - a counted-adversity framework whose raw associations with later health partly reflect shared genetic and environmental risk, as quasi-experimental designs show.
-
 ## Uncertainties
 
 - Cross-tissue inference needs validation for the specific mark and purpose; where it has not been validated, a blood-based measure is a peripheral signal rather than a brain measurement. Reverse causation and confounding remain difficult to exclude in observational designs.
 
+## Recent research
+
+- **2024 · Epigenome-wide meta-analysis (Genome Medicine).** Across 23 military and civilian cohorts (5,077 trauma-exposed participants), blood methylation at 11 CpG sites was associated with PTSD, and many of the sites had methylation levels correlated between blood and brain. [[P39696436 Katrinli 2024 PTSD epigenome-wide meta-analysis#^p39696436-limit|Katrinli 2024]] [[P39696436 Katrinli 2024 PTSD epigenome-wide meta-analysis#^p39696436-cpgs|Katrinli 2024]] [[P39696436 Katrinli 2024 PTSD epigenome-wide meta-analysis#^p39696436-brain|Katrinli 2024]] *(abstract-checked)* This is the site-by-site cross-tissue evidence the note asks for, but in a cross-sectional design the marks may reflect susceptibility, trauma, the disorder or its sequelae, and PTSD is not the same construct as complex PTSD. [[P39696436 Katrinli 2024 PTSD epigenome-wide meta-analysis#^p39696436-caution-direction|Appraisal: Katrinli 2024]]
+- **2023 · Systematic review and meta-analysis of quasi-experimental studies (American Journal of Psychiatry).** Across 34 studies (54,646 participants) using twin, sibling, adoption and related designs, the link between childhood maltreatment and mental health problems shrank from d = 0.56 to d = 0.31 after adjustment for confounding but did not disappear. [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-limit|Baldwin 2023]] [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-attenuation|Baldwin 2023]] [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-designs|Baldwin 2023]] *(abstract-checked)* It shows the design logic above at work - part of the raw association reflects wider genetic and environmental risk - while each design still rests on its own assumptions. [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-interpretation|Baldwin 2023]] [[P36628513 Baldwin 2023 Childhood maltreatment quasi-experimental meta-analysis#^p36628513-caution-designs|Appraisal: Baldwin 2023]] *(abstract-checked)*
+
+## Connections
+
+- [[Inheritance and variation]] - the baseline this note qualifies: a genotype is read differently in different conditions, so inheritance claims need the environmental side stated.
+- [[Polygenic scores - methods, prediction and limits]] - the method behind the scores used in correlation designs: how they are built, and why a score is a population statistic.
+- [[Heritability and twin studies]] - the relatedness designs whose partition of variation gene-environment correlation can bias.
+- [[Sensitive periods]] - where experience-driven change is studied directly in developing circuits, the developmental mechanism behind environmental effects.
+- [[Allostasis and chronic stress]] - the stress physiology through which social and material exposures are thought to act.
+- [[Adverse childhood experiences]] - a counted-adversity framework whose raw associations with later health partly reflect shared genetic and environmental risk, as quasi-experimental designs show.
+- [[Epigenetic chromatin remodelling in neurons]] - mechanism behind: the molecular detail of methylation, histone and chromatin regulation in neurons.
+- [[Tinbergen's four questions]] - places development (ontogeny) as one of four complementary questions about any trait.
+- [[Prenatal and early-life biological programming]] - tested in sibling designs that separate prenatal exposure from shared family genes and environment.
+
+**Cross-domain connection (curation).** Genetics supplies the designs, stress physiology and public-health research supply the exposures, and trauma research supplies the questions: whether adversity effects survive genetic confounding and whether marks in blood report anything about the brain. [[Allostasis and chronic stress]] [[Adverse childhood experiences]] [[Bias and confounding]]
+
 ## Detailed lesson
 
 - [[Lesson - Gene-environment interplay and epigenetics]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 12 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]]
+- Module: [[Module 05 - Genetics and Neurodevelopment|Genetics and Neurodevelopment]]

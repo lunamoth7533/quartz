@@ -6,7 +6,7 @@ authors: "Miklowitz DJ, Efthimiou O, Furukawa TA, Scott J, McLaren R, Geddes JR,
 year: 2021
 journal: "JAMA psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [psychology]
 study_type: "Systematic review and component network meta-analysis"
 population: "39 randomized trials with 3863 outpatients with bipolar disorder (mean age 36.5)."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/condition/bipolar-i, research/domain/psychology]
+tags: [research/source, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/psychology]
 ---
 
 # Adjunctive Psychotherapy for Bipolar Disorder: A Systematic Review and Component Network Meta-analysis.
@@ -62,9 +62,12 @@ Component analyses estimate average contributions across heterogeneous protocols
 
 ## Used by
 
-- [[CBT and its evidence base]]
-- [[Psychoeducation and social rhythms]]
 - [[Bipolar psychotherapy evidence]]
+- [[CBT and its evidence base]]
+- [[Circadian and social rhythm hypotheses]]
+- [[Interpersonal and social rhythm therapy and family-focused therapy]]
+- [[Psychoeducation and social rhythms]]
+- [[Therapy models overview]]
 
 ## Working notes
 

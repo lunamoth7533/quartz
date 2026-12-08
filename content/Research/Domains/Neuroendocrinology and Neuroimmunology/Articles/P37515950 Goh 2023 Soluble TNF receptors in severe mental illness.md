@@ -6,7 +6,7 @@ authors: "Goh XX, Tang PY, Tee SF."
 year: 2023
 journal: "Journal of psychiatric research"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [neuroendocrinology-neuroimmunology, clinical-psychiatry]
 study_type: "Meta-analysis"
 population: "Case-control studies of plasma or serum soluble TNF receptors in schizophrenia, bipolar disorder and major depressive disorder."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/neuroendocrinology-neuroimmunology, research/domain/clinical-psychiatry, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/neuroendocrinology-neuroimmunology, research/domain/clinical-psychiatry, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Meta-analysis of soluble tumour necrosis factor receptors in severe mental illnesses.

@@ -50,7 +50,9 @@ An official public education page. It describes the construct and treatment appr
 
 ## Used by
 
-- [[Personality models]]
-- [[Personality constructs and traits]]
+- [[Bipolar II disorder]]
+- [[Borderline personality disorder]]
 - [[Dialectical behaviour therapy]]
+- [[Personality constructs and traits]]
+- [[Personality models]]
 - [[Self-concept and identity]]

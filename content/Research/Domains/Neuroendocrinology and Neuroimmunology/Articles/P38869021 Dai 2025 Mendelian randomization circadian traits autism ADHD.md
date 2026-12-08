@@ -57,6 +57,7 @@ Mendelian randomization assumes instruments act only through the exposure; with 
 ## Used by
 
 - [[Sleep and circadian disruption across conditions]]
+- [[Sleep delay and circadian phase shift in ADHD]]
 
 ## Working notes
 

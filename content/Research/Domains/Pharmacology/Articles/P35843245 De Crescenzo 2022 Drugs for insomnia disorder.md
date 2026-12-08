@@ -66,8 +66,8 @@ The melatonin result concerns adults with insomnia disorder; it does not address
 
 ## Used by
 
-- [[Hypnotics and sleep medicines]]
 - [[Benzodiazepines and Z-drugs]]
+- [[Hypnotics and sleep medicines]]
 
 ## Working notes
 

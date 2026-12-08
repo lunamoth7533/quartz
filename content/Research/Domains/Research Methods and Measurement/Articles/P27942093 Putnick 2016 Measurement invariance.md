@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Putnick 2016 Measurement invariance conventions and reporting"
+title: "Measurement Invariance Conventions and Reporting: The State of the Art and Future Directions for Psychological Research."
 authors: "Putnick DL, Bornstein MH."
 year: 2016
-journal: ""
+journal: "Developmental review : DR"
 publisher: ""
 condition: []
 domain: [research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/research-methods]
 ---
-# Measurement Invariance Conventions and Reporting: The State of the Art and Future Directions for Psychological Research
+# Measurement Invariance Conventions and Reporting: The State of the Art and Future Directions for Psychological Research.
 
 **Authors.** Putnick DL, Bornstein MH. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27942093/)
 
-**Published.** 2016.
+**Published.** 2016 in Developmental review : DR (volume 41, pages 71-90).
 
 **Identifiers.** DOI [10.1016/j.dr.2016.06.004](https://doi.org/10.1016/j.dr.2016.06.004) · PMID [27942093](https://pubmed.ncbi.nlm.nih.gov/27942093/) · PMCID [PMC5145197](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5145197/)
 
@@ -49,3 +49,24 @@ It argues that invariance should be tested and reported routinely, because parti
 
 A methodological review in Developmental Review aimed at psychological researchers.
 ^p27942093-limit
+
+## Used by
+
+- [[Alexithymia]]
+- [[Association versus individual prediction]]
+- [[Autism in girls and women]]
+- [[Categorical versus dimensional classification]]
+- [[Co-occurrence and differential reasoning]]
+- [[Dissociative constructs]]
+- [[Double empathy]]
+- [[Longitudinal and within-person inference]]
+- [[Masking and camouflaging]]
+- [[Measurement invariance]]
+- [[Measurement validity and reliability]]
+- [[OCD and related constructs]]
+- [[Personality constructs and traits]]
+- [[Personality models]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Rater and measurement effects in ADHD]]
+- [[Social cognition]]
+- [[Social cognition accounts]]

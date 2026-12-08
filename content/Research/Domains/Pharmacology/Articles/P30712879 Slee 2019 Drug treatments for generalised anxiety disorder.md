@@ -60,8 +60,8 @@ Pregabalin is an antiseizure drug, so its showing here is a psychiatric use of t
 
 ## Used by
 
-- [[Benzodiazepines and Z-drugs]]
 - [[Antiseizure medications]]
+- [[Benzodiazepines and Z-drugs]]
 
 ## Working notes
 

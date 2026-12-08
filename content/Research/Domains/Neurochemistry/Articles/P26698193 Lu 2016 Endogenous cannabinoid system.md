@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Lu 2016 An introduction to the endogenous cannabinoid system"
+title: "An Introduction to the Endogenous Cannabinoid System."
 authors: "Lu HC, Mackie K."
 year: 2016
-journal: ""
+journal: "Biological psychiatry"
 publisher: ""
 condition: []
 domain: [neurochemistry]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neurochemistry]
 ---
-# An Introduction to the Endogenous Cannabinoid System
+# An Introduction to the Endogenous Cannabinoid System.
 
 **Authors.** Lu HC, Mackie K. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/26698193/)
 
-**Published.** 2016.
+**Published.** 2016 in Biological psychiatry (volume 79, issue 7, pages 516-25). First online 2015-10-30.
 
 **Identifiers.** DOI [10.1016/j.biopsych.2015.07.028](https://doi.org/10.1016/j.biopsych.2015.07.028) · PMID [26698193](https://pubmed.ncbi.nlm.nih.gov/26698193/) · PMCID [PMC4789136](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4789136/)
 
@@ -49,3 +49,9 @@ The review covers the system's role across the brain and body, including its inv
 
 An introductory review of endocannabinoid biology written for a psychiatry audience.
 ^p26698193-limit
+
+## Used by
+
+- [[Endocannabinoid signalling]]
+- [[Neuromodulation and circuit state]]
+- [[Synaptic signalling model]]

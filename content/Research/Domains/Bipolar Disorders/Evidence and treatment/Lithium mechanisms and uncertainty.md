@@ -46,8 +46,8 @@ Mechanistic uncertainty does not equal clinical uncertainty about the main effec
 
 ## Recent research
 
-- **2025 · Nationwide register cohort with within-individual design (The Lancet Psychiatry).** In within-person comparisons across 105,495 Swedish patients, lithium was the only single medicine associated with fewer depression-related hospitalisations during maintenance - real-world support for the clinical effect whose mechanism this note calls unresolved. [[P39922213 Ermis 2025 Real-world maintenance treatment of bipolar depression#^p39922213-lithium|Ermis 2025]] Register data show an association under routine care, not a mechanism or a randomised effect. [[P39922213 Ermis 2025 Real-world maintenance treatment of bipolar depression#^p39922213-caution-register|Appraisal: Ermis 2025]]
-- **2024 · Narrative review (Pharmacological Reviews).** A broad review restates that the mood-stabilising mechanism is unresolved while reporting stronger support for GSK3 inhibition, homeostatic synaptic plasticity and microRNA regulation as candidates - confirming this note's split between known actions and an unsettled recurrence mechanism. [[P38697859 Bortolozzi 2024 Advances in lithium pharmacology#^p38697859-elusive|Bortolozzi 2024]] [[P38697859 Bortolozzi 2024 Advances in lithium pharmacology#^p38697859-candidates|Bortolozzi 2024]] [[P38697859 Bortolozzi 2024 Advances in lithium pharmacology#^p38697859-caution-models|Appraisal: Bortolozzi 2024]]
+- **2025 · Nationwide register cohort with within-individual design (The Lancet Psychiatry).** In within-person comparisons across 105,495 Swedish patients, lithium was the only single medicine associated with fewer depression-related hospitalisations during maintenance - real-world support for the clinical effect whose mechanism this note calls unresolved. [[P39922213 Ermis 2025 Real-world maintenance treatment of bipolar depression#^p39922213-lithium|Ermis 2025]] *(abstract-checked)* Register data show an association under routine care, not a mechanism or a randomised effect. [[P39922213 Ermis 2025 Real-world maintenance treatment of bipolar depression#^p39922213-caution-register|Appraisal: Ermis 2025]]
+- **2024 · Narrative review (Pharmacological Reviews).** A broad review restates that the mood-stabilising mechanism is unresolved while reporting stronger support for GSK3 inhibition, homeostatic synaptic plasticity and microRNA regulation as candidates - confirming this note's split between known actions and an unsettled recurrence mechanism. [[P38697859 Bortolozzi 2024 Advances in lithium pharmacology#^p38697859-elusive|Bortolozzi 2024]] [[P38697859 Bortolozzi 2024 Advances in lithium pharmacology#^p38697859-candidates|Bortolozzi 2024]] [[P38697859 Bortolozzi 2024 Advances in lithium pharmacology#^p38697859-caution-models|Appraisal: Bortolozzi 2024]] *(abstract-checked)*
 
 ## Connections
 
@@ -57,6 +57,9 @@ Mechanistic uncertainty does not equal clinical uncertainty about the main effec
 - [[Cellular energy and mitochondrial hypotheses]] - cites lithium's cellular signalling actions as one reason the cellular-energy question stays open, without treating the drug's effect as proof of that pathway.
 - [[Receptor families and second messengers]] - the intracellular signalling cascades within which lithium acts at several steps, unlike drugs defined by a single receptor target.
 - [[Thyroid axis and mood]] - lithium's best-quantified endocrine effect: more hypothyroidism and a raised TSH on average, read through the axis's feedback loop.
+- [[Perinatal and reproductive considerations in bipolar disorder]] - population evidence on lithium exposure in pregnancy and on postpartum relapse.
+- [[Metabolic and cardiovascular health in bipolar disorder]] - register evidence on lithium and vascular outcomes.
+- [[Drug-drug interactions and metabolic pathways]] - mechanism behind: renal-acting drugs such as NSAIDs and diuretics change lithium clearance.
 
 ## Study question
 
@@ -65,4 +68,4 @@ Why is 'we do not know how it works' compatible with a strong evidence base for 
 ## Detailed lesson
 
 - [[Lesson - Lithium mechanisms and uncertainty]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 07 - Bipolar Disorders|Bipolar disorders]]
+- Module: [[Module 18 - Bipolar Disorders|Bipolar disorders]]

@@ -47,3 +47,9 @@ The page notes that onset is often in late adolescence or early adulthood, that 
 
 An official public education page covering symptom domains and course in general terms.
 ^f83-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[Psychosis constructs]]
+- [[Psychosis in bipolar disorder]]

@@ -64,6 +64,7 @@ A medium group difference leaves the two groups' score distributions largely ove
 ## Used by
 
 - [[Cognitive models of ADHD]]
+- [[Time perception, delay aversion and temporal discounting]]
 
 ## Working notes
 

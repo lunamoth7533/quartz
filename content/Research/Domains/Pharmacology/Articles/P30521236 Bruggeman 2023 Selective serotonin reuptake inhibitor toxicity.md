@@ -63,11 +63,12 @@ A toxicity chapter lists possible harms without their frequency in ordinary use,
 
 ## Used by
 
+- [[Atypical antidepressants]]
+- [[Drug-drug interactions and metabolic pathways]]
+- [[Monoamine oxidase inhibitors]]
 - [[Selective serotonin reuptake inhibitors]]
 - [[Serotonin-noradrenaline reuptake inhibitors]]
 - [[Tricyclic antidepressants]]
-- [[Monoamine oxidase inhibitors]]
-- [[Atypical antidepressants]]
 
 ## Working notes
 

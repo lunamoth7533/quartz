@@ -58,6 +58,7 @@ Mood is not a serotonin level; the transmitter is one component of a distributed
 - [[Antidepressant mechanisms]] - the downstream consumer that reads trial evidence against the receptor diversity and timescale mismatch set out in this note.
 - [[Selective serotonin reuptake inhibitors]] - the drug class built on this system's transporter; its side effects are the receptor diversity described here showing up outside the brain.
 - [[Psychedelics and MDMA-assisted therapy]] - treatments proposed to start from serotonin-receptor activation rather than transporter block, tested in depression and PTSD.
+- [[Argument - Is chemical imbalance a useful explanation|Is chemical imbalance a useful explanation?]] - where the umbrella review and its critique dispute what serotonin markers show about depression.
 
 ## Study question
 
@@ -66,4 +67,4 @@ What does the multiple-roles fact predict about the side-effect profile of drugs
 ## Detailed lesson
 
 - [[Lesson - Serotonin signalling]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 03 - Neurochemistry|Neurochemistry]]
+- Module: [[Module 07 - Neurochemistry|Neurochemistry]]

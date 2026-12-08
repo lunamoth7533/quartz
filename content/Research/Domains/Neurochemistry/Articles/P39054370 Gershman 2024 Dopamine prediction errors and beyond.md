@@ -58,6 +58,7 @@ A theoretical synthesis of animal recordings shows which computational readings 
 ## Used by
 
 - [[Dopamine signalling]]
+- [[Precision-weighting and aberrant salience models]]
 
 ## Working notes
 

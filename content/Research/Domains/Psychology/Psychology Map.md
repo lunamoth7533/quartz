@@ -21,10 +21,10 @@ The psychology layer covers attention, learning, memory, emotion regulation and 
 
 ## Concept register
 
-- **Perception and attention:** [[Perception]], [[Attention]], [[Attention and executive function]], [[Working memory]]
+- **Perception and attention:** [[Perception]], [[Attention]], [[Executive function]], [[Working memory]], [[Metacognition, cognitive flexibility and set-shifting]]
 - **Learning and memory:** [[Learning and conditioning]], [[Memory processes]], [[Episodic memory]], [[Procedural memory and habit]], [[Decision-making]], [[Motivation and reward]]
 - **Emotion and social:** [[Emotion regulation]], [[Social cognition]], [[Language]], [[Personality models]], [[Alexithymia]], [[Rumination and repetitive negative thinking]], [[Self-concept and identity]], [[Shame and guilt]]
-- **Development and therapy:** [[Developmental perspectives and attachment]], [[Therapy models overview]], [[CBT and its evidence base]], [[Dialectical behaviour therapy]], [[EMDR]], [[Acceptance and commitment therapy]], [[Mindfulness-based interventions]]
+- **Development and therapy:** [[Developmental perspectives and attachment]], [[Therapy models overview]], [[CBT and its evidence base]], [[Dialectical behaviour therapy]], [[EMDR]], [[Acceptance and commitment therapy]], [[Mindfulness-based interventions]], [[Interpersonal and social rhythm therapy and family-focused therapy]], [[Schema therapy and internal family systems]]
 
 ## Overview
 
@@ -37,7 +37,7 @@ those brings its own error structure.
 **Attention and executive control are constructs built from tasks.** Selective attention, working
 memory and inhibitory control show up as correlated but dissociable factors, which is why a single
 task score cannot be read as a general capacity. Laboratory measures correlate weakly with everyday
-function, and the weak correlation is a finding rather than a nuisance. [[Attention]] [[Working memory]] [[Attention and executive function]]
+function, and the weak correlation is a finding rather than a nuisance. [[Attention]] [[Working memory]] [[Executive function]]
 
 **Learning and memory are plural.** Conditioning, habituation and habit formation obey different
 rules from episodic recall; procedural and episodic systems depend on partly different circuits;
@@ -69,7 +69,7 @@ to a psychological treatment is impossible, expectancy and allegiance effects ar
 disagree systematically in both directions, and laboratory tasks are proxies for constructs rather
 than the constructs themselves. [[Measurement validity and reliability]] [[Rater and measurement effects in ADHD]] [[P29566425 Lopez 2018 Cognitive behavioural interventions for ADHD#^p29566425-certainty|CBT for ADHD (Cochrane review)]]
 
-**Where to start.** [[Attention and executive function]] and [[Memory processes]] for the cognitive core, [[Emotion regulation]] for affect, and [[CBT and its evidence base]] for how psychological treatments are tested. The full article list for this domain is in the concept register below; [[Reference Index]] carries A-Z, concept-kind, domain, condition and evidence routes over the whole reference layer.
+**Where to start.** [[Executive function]] and [[Memory processes]] for the cognitive core, [[Emotion regulation]] for affect, and [[CBT and its evidence base]] for how psychological treatments are tested. The full article list for this domain is in the concept register below; [[Reference Index]] carries A-Z, concept-kind, domain, condition and evidence routes over the whole reference layer.
 
 ## Key evidence
 
@@ -101,7 +101,7 @@ Psychology's replication record is mixed: some findings are robust across large 
 
 ### Cognition
 
-Topics: [[Attention and executive function]], [[Memory processes]]
+Topics: [[Executive function]], [[Memory processes]]
 
 Open question: Which cognitive construct is most vulnerable to loose measurement?
 
@@ -113,7 +113,7 @@ Open question: Why does extinction not erase an association?
 
 ### Regulation
 
-Topics: [[Emotion regulation]], [[Stress response and the HPA axis]], [[Trauma and stress responses]]
+Topics: [[Emotion regulation]], [[HPA axis]], [[Trauma and stress responses]]
 
 Open question: Which regulation strategy has the best evidence in which context?
 
@@ -134,7 +134,7 @@ Which psychological measure would you keep if you had to drop the rest, and what
 
 ## Learning layer
 
-- [[Module 04 - Psychology]] - module guide, lesson sequence, prerequisites and assessment.
+- [[Module 11 - Psychology]] - module guide, lesson sequence, prerequisites and assessment.
 - [[Learning Map - Psychology.canvas]] - populated canvas with lessons, sources, uncertainty and open questions.
 
 ## In this folder

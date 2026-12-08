@@ -6,7 +6,7 @@ authors: "Rosenberg G"
 year: 2007
 journal: "Cellular and molecular life sciences : CMLS"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [pharmacology]
 study_type: "Narrative mechanistic review"
 population: "Cellular, animal and clinical pharmacology literature on valproate in epilepsy, bipolar disorder and migraine."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/domain/pharmacology, research/condition/bipolar-i]
+tags: [research/source, research/domain/pharmacology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # The mechanisms of action of valproate in neuropsychiatric disorders: can we see the forest for the trees?

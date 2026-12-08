@@ -57,8 +57,9 @@ A difference that appears with actigraphy but not polysomnography, and that shif
 
 ## Used by
 
-- [[Sleep and circadian disruption across conditions]]
 - [[Neural oscillations]]
+- [[Sleep and circadian disruption across conditions]]
+- [[Sleep delay and circadian phase shift in ADHD]]
 
 ## Working notes
 

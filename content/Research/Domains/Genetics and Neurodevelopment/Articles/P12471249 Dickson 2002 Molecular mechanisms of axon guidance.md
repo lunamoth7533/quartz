@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Dickson 2002 Molecular mechanisms of axon guidance"
+title: "Molecular mechanisms of axon guidance."
 authors: "Dickson BJ."
 year: 2002
-journal: ""
+journal: "Science (New York, N.Y.)"
 publisher: ""
 condition: []
 domain: [genetics-neurodevelopment, neurobiology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/genetics-neurodevelopment, research/domain/neurobiology]
 ---
-# Molecular mechanisms of axon guidance
+# Molecular mechanisms of axon guidance.
 
 **Authors.** Dickson BJ. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/12471249/)
 
-**Published.** 2002.
+**Published.** 2002 in Science (New York, N.Y.) (volume 298, issue 5600, pages 1959-64).
 
 **Identifiers.** DOI [10.1126/science.1072165](https://doi.org/10.1126/science.1072165) · PMID [12471249](https://pubmed.ncbi.nlm.nih.gov/12471249/)
 
@@ -49,3 +49,7 @@ Regulatory mechanisms ensure the right axon responds to the right cue at the rig
 
 A review article from 2002. Its statements reflect the state of the field then; families named are still current but details have advanced.
 ^p12471249-limit
+
+## Used by
+
+- [[Axon guidance and synaptogenesis]]

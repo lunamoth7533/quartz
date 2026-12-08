@@ -47,3 +47,15 @@ There is no single specific test for MS. Diagnosis can combine history, physical
 
 A consumer health overview describing typical courses and diagnostic logic without reporting specific trial outcomes.
 ^f75-limit
+
+## Used by
+
+- [[Demyelination and multiple sclerosis]]
+- [[Differential reasoning in neurology]]
+- [[EEG and other diagnostics]]
+- [[Glial cell types]]
+- [[History and localisation]]
+- [[Myelin and saltatory conduction]]
+- [[Nervous tissue and myelin]]
+- [[Synaptic pruning and myelination]]
+- [[White matter and tracts]]

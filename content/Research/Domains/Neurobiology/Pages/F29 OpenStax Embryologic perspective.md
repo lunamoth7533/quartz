@@ -47,3 +47,7 @@ Spinal cord development is described separately from brain vesicles, with the ad
 
 An introductory textbook section. It presents established embryology at a level suitable for teaching, without the qualifications of a developmental-biology review.
 ^f29-limit
+
+## Used by
+
+- [[Neurogenesis and migration]]

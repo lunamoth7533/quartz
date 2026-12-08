@@ -47,3 +47,14 @@ Ascending and descending tracts occupy characteristic positions, which is why th
 
 A textbook chapter on spinal cord anatomy and its clinical correlations.
 ^f59-limit
+
+## Used by
+
+- [[Cerebellum and brainstem]]
+- [[Cerebrovascular disease]]
+- [[Differential reasoning in neurology]]
+- [[History and localisation]]
+- [[Neurological examination]]
+- [[Sensory and motor systems]]
+- [[Spinal cord]]
+- [[White matter and tracts]]

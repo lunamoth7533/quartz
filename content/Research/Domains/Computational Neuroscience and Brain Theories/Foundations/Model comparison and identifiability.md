@@ -29,7 +29,7 @@ Model comparison is the practice of evaluating competing formal explanations aga
 
 **Degeneracy is the biological twin of unidentifiability.** The same problem appears in physical form: circuits with different underlying parameters can produce similar outputs, which the neuromodulation literature treats as a fundamental problem for relating structure to function. Statistically, different parameter sets fit one dataset; biologically, different circuits produce one behaviour. Both facts break the inference from observed output to claimed mechanism, and both push the field toward interventions and perturbations that break the symmetry - manipulate and see what changes - rather than toward more passive fitting. [[P23040802 Marder 2012 Neuromodulation#^p23040802-degeneracy|Neuromodulation of neuronal circuits]] [[P31769410 Wilson 2019 Computational modelling rules#^p31769410-identifiability|Computational modelling rules]]
 
-**Plural algorithms and broad frameworks.** Distinct predictive-coding algorithms differ substantially while sharing the inference idea, so evidence for one is not evidence for another. [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-plural|Predictive coding algorithms]] [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-difference|Predictive coding algorithms]] Framework breadth compounds the problem: a framework that accommodates many theories can be difficult to falsify in specific cases, which is why a broad principle should be paired with a specific model that makes risky predictions. [[P20068583 Friston 2010 Free-energy principle#^p20068583-status|The free-energy principle]] [[P20068583 Friston 2010 Free-energy principle#^p20068583-limit|The free-energy principle]]
+**Plural algorithms and broad frameworks.** Distinct predictive-coding algorithms differ substantially while sharing the inference idea, so evidence for one is not evidence for another. [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-plural|Predictive coding algorithms]] [[P26809759 Spratling 2017 Predictive coding algorithms#^p26809759-difference|Predictive coding algorithms]] *(abstract-checked)* Framework breadth compounds the problem: a framework that accommodates many theories can be difficult to falsify in specific cases, which is why a broad principle should be paired with a specific model that makes risky predictions. [[P20068583 Friston 2010 Free-energy principle#^p20068583-status|The free-energy principle]] [[P20068583 Friston 2010 Free-energy principle#^p20068583-limit|The free-energy principle]] *(abstract-checked)*
 
 **Reading rule.** Report the candidate set, the comparison metric, the recovery checks and the uncertainty. Without the candidate set, a winning model has no interpretation; without recovery checks, its parameters have none either. [[P31769410 Wilson 2019 Computational modelling rules#^p31769410-validation|Computational modelling rules]]
 
@@ -42,6 +42,8 @@ The methodology is well developed in computational neuroscience and increasingly
 This is the epistemic companion to every theory note in this domain, and it links to [[Replication and publication bias]] in the methods domain.
 
 - [[Computational psychiatry]] - the clinical application where identifiability becomes a measurement question: fitted parameters must be distinguishable and reliable before they can describe patients.
+- [[Hierarchical Bayesian belief updating]] - worked case where learning-rate differences and strategy mixtures give the same behaviour.
+- [[Levels of explanation and mechanistic explanation]] - separates a mechanism from rival accounts that fit the same data.
 
 **Cross-domain connection (curation).** The clinical-translation articles in every condition domain inherit this discipline: fitted computational parameters used as "biomarkers" stand or fall on the same recovery and identifiability checks, applied to clinical samples. [[ADHD medication evidence]] [[Measurement validity and reliability]]
 
@@ -52,4 +54,4 @@ This is the epistemic companion to every theory note in this domain, and it link
 ## Detailed lesson
 
 - [[Lesson - Model comparison and identifiability]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 14 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]
+- Module: [[Module 12 - Computational Neuroscience and Brain Theories|Computational Neuroscience and Brain Theories]]

@@ -44,3 +44,9 @@ Approval rested on two randomised, double-blind trials: efficacy was evaluated i
 
 A snapshot of who participated in the pivotal trials and how they were designed. It reports no mechanism, no comparative effectiveness and no long-term outcome, and it states that it does not cover later approvals or additional uses.
 ^f126-limit
+
+## Used by
+
+- [[Antipsychotic mechanisms]]
+- [[First-generation antipsychotics]]
+- [[Muscarinic antipsychotics]]

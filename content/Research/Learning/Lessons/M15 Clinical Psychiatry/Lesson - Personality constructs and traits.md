@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Personality constructs and traits
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 8 of 16
+> **Prerequisites:** [[Lesson - Categorical versus dimensional classification|Categorical versus dimensional classification]]
+> **Navigation:** ← [[Lesson - Dissociative constructs|Dissociative constructs]] · **Personality constructs and traits** · [[Lesson - Borderline personality disorder|Borderline personality disorder]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Personality constructs and traits]]
 
 ## Why this matters

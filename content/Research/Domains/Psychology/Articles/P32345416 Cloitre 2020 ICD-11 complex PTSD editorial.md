@@ -54,6 +54,8 @@ The three self-organization domains come from the ICD-11 criteria and the VA ove
 ## Used by
 
 - [[CPTSD and disturbances in self-organization]]
+- [[Dissociative constructs]]
+- [[PTSD biology and CPTSD evidence limits]]
 
 ## Working notes
 

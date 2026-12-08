@@ -16,7 +16,7 @@ tags: [research/map, research/reference, research/domain/neuroanatomy-systems]
 
 This domain covers the physical organisation of the nervous system and the systems built on it: directions and planes, methods, regional anatomy, and the sensory, motor and association systems that cut across regions.
 
-> **Reference entry point:** [[Home]] lists all fifteen domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register.
+> **Reference entry point:** [[Home]] lists all the domain maps; [[Reference Index]] lists every concept article, the native views and the relationship register. **Learning route:** [[Module 08 - Neuroanatomy and Systems Neuroscience|the Neuroanatomy and Systems Neuroscience module]] teaches this domain's concepts in order.
 
 **Contents.** [[#Concept register|Concept register]], [[#Overview|Overview]], [[#Key evidence|Key evidence]], [[#Where this domain connects|Cross-domain links]], [[#Background reading|Background reading]], [[#Evidence boundaries|Evidence boundaries]]
 
@@ -24,7 +24,7 @@ This domain covers the physical organisation of the nervous system and the syste
 
 - **Foundations:** [[Anatomical axes and planes]], [[Neuroanatomical methods]]
 - **Regions:** [[Cerebral cortex and lobes]], [[Cortical layers and columns]], [[Thalamus and hypothalamus]], [[Hippocampal system]], [[Amygdala]], [[Basal ganglia]], [[Cerebellum and brainstem]], [[Spinal cord]], [[White matter and tracts]], [[Prefrontal cortex]], [[Insula]]
-- **Systems:** [[Sensory and motor systems]], [[Association cortex and networks]], [[Interoception and autonomic pathways]], [[Brain regions and networks]], [[Nervous system divisions]], [[Default mode, salience and executive networks]]
+- **Systems:** [[Sensory and motor systems]], [[Association cortex and networks]], [[Interoception and autonomic pathways]], [[Brain regions and networks]], [[Nervous system divisions]], [[Default mode, salience and executive networks]], [[Thalamocortical loops and basal ganglia-cortical circuits]]
 
 ## Overview
 

@@ -6,7 +6,7 @@ authors: "Anmella G, Corponi F, Li BM, Mas A, Sanabra M, Pacchiarotti I, et al."
 year: 2023
 journal: "JMIR mHealth and uHealth"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, research-methods]
 study_type: "Prospective exploratory observational study (model development)"
 population: "12 patients with bipolar or major depressive disorder in manic, depressed, mixed or euthymic states and 7 healthy controls; 35 sessions (1512 hours) recorded with a research-grade wearable."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/research-methods, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/research-methods, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Exploring Digital Biomarkers of Illness Activity in Mood Episodes: Hypotheses Generating and Model Development Study.
@@ -57,6 +57,7 @@ With 12 patients, accuracy figures are unstable, and poor transfer to unseen pat
 
 ## Used by
 
+- [[Digital phenotyping, actigraphy and passive sensing]]
 - [[Mood monitoring and early warning signs in bipolar disorder]]
 
 ## Working notes

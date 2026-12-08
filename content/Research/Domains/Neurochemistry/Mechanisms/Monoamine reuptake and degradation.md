@@ -35,7 +35,7 @@ Monoamine signalling is terminated mainly by reuptake into the presynaptic termi
 
 **Why transporter occupancy is not a clinical dial.** Imaging can estimate what fraction of transporters a drug occupies, and two drugs with similar occupancy can differ in effect; the chain from occupancy through network-level change to symptom change has links that are measured separately and imperfectly. This is the clearest pharmacology-level illustration of why a mechanism claim needs the outcome level named. [[F12 NIGMS What happens to medicine in your body#^f12-adme|What happens to medicine in your body]]
 
-**Where the system shows up elsewhere.** The same transporters are the target of stimulant medications used in ADHD, where the mechanism is increased synaptic availability in prefrontal circuits. Naming the transporter and the brain region is what separates a mechanism claim from a category claim, and it is the level at which the treatment literature operates. [[P19621976 Arnsten 2009 Prefrontal catecholamines and ADHD#^p19621976-mechanisms|Prefrontal catecholamine mechanisms]] [[Stimulant and non-stimulant mechanisms]]
+**Where the system shows up elsewhere.** The same transporters are the target of stimulant medications used in ADHD, where the mechanism is increased synaptic availability in prefrontal circuits. Naming the transporter and the brain region is what separates a mechanism claim from a category claim, and it is the level at which the treatment literature operates. [[P19621976 Arnsten 2009 Prefrontal catecholamines and ADHD#^p19621976-mechanisms|Prefrontal catecholamine mechanisms]] *(abstract-checked)* [[Stimulant and non-stimulant mechanisms]]
 
 ## Evidence and status
 
@@ -59,4 +59,4 @@ This is the clearance step from [[Transmitter synthesis, release and clearance]]
 ## Detailed lesson
 
 - [[Lesson - Monoamine reuptake and degradation]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 03 - Neurochemistry|Neurochemistry]]
+- Module: [[Module 07 - Neurochemistry|Neurochemistry]]

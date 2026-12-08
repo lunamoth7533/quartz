@@ -10,10 +10,10 @@ condition: [adhd]
 domain: [psychology]
 study_type: "Cochrane systematic review"
 population: "14 randomized trials with 700 adults with ADHD; 13 trials from the northern hemisphere and one from Australia."
-doi: "10.1002/14651858.cd010840.pub2"
+doi: "10.1002/14651858.CD010840.pub2"
 pmid: "29566425"
 pmcid: "PMC6494390"
-source_url: "https://doi.org/10.1002/14651858.cd010840.pub2"
+source_url: "https://doi.org/10.1002/14651858.CD010840.pub2"
 first_online: "2018-03-23"
 access_level: open-access-online
 verification: full_text_checked
@@ -31,7 +31,7 @@ tags: [research/source, research/condition/adhd, research/domain/psychology]
 
 **Published.** 2018 in The Cochrane database of systematic reviews.
 
-**Identifiers.** DOI [10.1002/14651858.cd010840.pub2](https://doi.org/10.1002/14651858.cd010840.pub2) · PMID [29566425](https://pubmed.ncbi.nlm.nih.gov/29566425/) · PMCID [PMC6494390](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6494390/)
+**Identifiers.** DOI [10.1002/14651858.CD010840.pub2](https://doi.org/10.1002/14651858.CD010840.pub2) · PMID [29566425](https://pubmed.ncbi.nlm.nih.gov/29566425/) · PMCID [PMC6494390](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6494390/)
 
 **Verification.** Abstract checked 2026-09-24; full text retrieved and checked 2026-09-25 (`receipts/source-checks/P29566425.txt`).
 
@@ -59,10 +59,16 @@ Outcome depends on the rater: clinician-reported and self-reported results diffe
 
 ## Used by
 
-- [[Reading a study and matching populations]]
-- [[CBT and its evidence base]]
 - [[ADHD diagnosis and measurement]]
+- [[CBT and its evidence base]]
 - [[CBT for adult ADHD]]
+- [[Evidence types and causal inference]]
+- [[Heterogeneity and presentations in ADHD]]
+- [[Measurement validity and reliability]]
+- [[Rater and measurement effects in ADHD]]
+- [[Reading a study and matching populations]]
+- [[Therapy models overview]]
+- [[Trial endpoints, benefit and harms]]
 
 ## Working notes
 

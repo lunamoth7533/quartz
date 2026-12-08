@@ -1,8 +1,7 @@
 /**
  * Research Atlas dashboard queries.
  *
- * The vault's two dashboard pages (`Research/Visualizations.md` and
- * `Research/Learning Dashboard.md`) are authored in Obsidian Dataview Query
+ * The vault's dashboard tables are authored in Obsidian Dataview Query
  * Language. Dataview itself needs an exporter and is not rendered by the
  * Obsidian-flavoured-Markdown plugin, so the site renders those panels from the
  * real note metadata instead.
@@ -11,7 +10,10 @@
  * clause and expression forms those dashboards use, and nothing else. Anything
  * outside the subset raises `UnsupportedQueryError`, and the renderer then shows
  * an explicit "not supported" panel. There is no `eval`, no `Function`, no
- * dataviewjs and no general DQL engine here.
+ * dataviewjs and no general DQL engine here. The one higher-order form,
+ * `filter(list, (x) => predicate)`, is parsed into the same typed expression
+ * tree: its body is an ordinary expression of this subset with `x` bound to
+ * each list item.
  */
 
 export class UnsupportedQueryError extends Error {
@@ -23,6 +25,14 @@ export class UnsupportedQueryError extends Error {
 
 export type QueryValue = unknown
 
+/** A link value, as Dataview exposes it in `file.outlinks` / `file.inlinks`. */
+export interface QueryLink {
+  slug: string
+  title: string
+  /** Vault-relative path of the linked note (`Research/.../Note.md`). */
+  path: string
+}
+
 export interface QueryFile {
   name: string
   title: string
@@ -33,6 +43,10 @@ export interface QueryFile {
   ext: string
   slug: string
   tags: string[]
+  /** Notes this note links to (resolved pages only, one entry per target). */
+  outlinks: QueryLink[]
+  /** Notes that link to this note. */
+  inlinks: QueryLink[]
 }
 
 export interface QueryRow {
@@ -77,6 +91,7 @@ export type QueryStep =
   | { kind: "flatten"; expr: Expr; alias: string }
   | { kind: "group"; expr: Expr; alias: string | null }
   | { kind: "sort"; terms: { expr: Expr; desc: boolean }[] }
+  | { kind: "limit"; count: number }
 
 /** Skips null/undefined and empty-string list elements, like Dataview's FLATTEN. */
 function isFlattenable(value: unknown): boolean {
@@ -97,6 +112,7 @@ type Expr =
   | { kind: "and"; left: Expr; right: Expr }
   | { kind: "or"; left: Expr; right: Expr }
   | { kind: "compare"; op: string; left: Expr; right: Expr }
+  | { kind: "lambda"; param: string; body: Expr }
 
 type Token =
   | { type: "ident"; value: string }
@@ -150,7 +166,7 @@ function tokenize(input: string): Token[] {
       continue
     }
     const two = input.slice(i, i + 2)
-    if (two === "!=" || two === "<=" || two === ">=" || two === "==") {
+    if (two === "!=" || two === "<=" || two === ">=" || two === "==" || two === "=>") {
       tokens.push({ type: "punct", value: two })
       i += 2
       continue
@@ -237,6 +253,46 @@ class ExpressionParser {
     return this.parsePrimary()
   }
 
+  /** A call argument: an expression, or a lambda (`(x) => body` / `x => body`). */
+  private parseArgument(): Expr {
+    const params = this.lambdaParams()
+    if (!params) return this.parseOr()
+    if (params.length !== 1) {
+      throw new UnsupportedQueryError(`a lambda takes exactly one parameter: ${this.source}`)
+    }
+    return { kind: "lambda", param: params[0]!, body: this.parseOr() }
+  }
+
+  /** Consumes `(a, ...) =>` or `a =>` and returns the parameter names, else consumes nothing. */
+  private lambdaParams(): string[] | null {
+    const at = (offset: number) => this.tokens[this.pos + offset]
+    const isPunct = (token: Token | undefined, value: string) =>
+      token?.type === "punct" && token.value === value
+    const isName = (token: Token | undefined) =>
+      token?.type === "ident" && /^[A-Za-z_]\w*$/.test(token.value)
+    if (isName(at(0)) && isPunct(at(1), "=>")) {
+      const name = (at(0) as Token & { value: string }).value
+      this.pos += 2
+      return [name]
+    }
+    if (!isPunct(at(0), "(")) return null
+    const names: string[] = []
+    let offset = 1
+    while (isName(at(offset))) {
+      names.push(String(at(offset)!.value))
+      if (isPunct(at(offset + 1), ",")) offset += 2
+      else {
+        offset += 1
+        break
+      }
+    }
+    if (names.length === 0 || !isPunct(at(offset), ")") || !isPunct(at(offset + 1), "=>")) {
+      return null
+    }
+    this.pos += offset + 2
+    return names
+  }
+
   private parsePrimary(): Expr {
     const tok = this.peek()
     if (!tok) throw new UnsupportedQueryError(`unexpected end of expression: ${this.source}`)
@@ -273,10 +329,10 @@ class ExpressionParser {
         this.pos++
         const args: Expr[] = []
         if (!(this.peek()?.type === "punct" && (this.peek() as Token).value === ")")) {
-          args.push(this.parseOr())
+          args.push(this.parseArgument())
           while (this.peek()?.type === "punct" && (this.peek() as Token).value === ",") {
             this.pos++
-            args.push(this.parseOr())
+            args.push(this.parseArgument())
           }
         }
         const closing = this.peek()
@@ -284,6 +340,18 @@ class ExpressionParser {
           throw new UnsupportedQueryError(`missing ) after ${tok.value}( in ${this.source}`)
         }
         this.pos++
+        const lambdas = args.filter((arg) => arg.kind === "lambda").length
+        if (lowered === "filter") {
+          if (args.length !== 2 || args[1]!.kind !== "lambda" || lambdas !== 1) {
+            throw new UnsupportedQueryError(
+              `filter() takes a list and a lambda such as (x) => predicate: ${this.source}`,
+            )
+          }
+        } else if (lambdas > 0) {
+          throw new UnsupportedQueryError(
+            `a lambda is only supported as the predicate of filter(): ${this.source}`,
+          )
+        }
         return { kind: "call", name: lowered, args }
       }
       return { kind: "ident", name: tok.value }
@@ -302,7 +370,7 @@ export function parseExpression(source: string): Expr {
 // Clause splitting
 // ---------------------------------------------------------------------------
 
-const CLAUSE_KEYWORDS = ["from", "where", "flatten", "group", "sort"]
+const CLAUSE_KEYWORDS = ["from", "where", "flatten", "group", "sort", "limit"]
 
 interface RawClause {
   keyword: string
@@ -365,7 +433,8 @@ function splitClauses(source: string): RawClause[] {
     i++
   }
   push()
-  return clauses.filter((c) => c.body.length > 0 || c.keyword === "where")
+  // An empty WHERE or LIMIT is kept so that it fails loudly rather than vanishing.
+  return clauses.filter((c) => c.body.length > 0 || c.keyword === "where" || c.keyword === "limit")
 }
 
 function splitTopLevel(source: string, separator: string): string[] {
@@ -455,7 +524,7 @@ export function parseQuery(source: string): DashboardQuery {
       case "from": {
         if (query.steps.length > 0) {
           throw new UnsupportedQueryError(
-            "FROM must come before WHERE/FLATTEN/GROUP BY/SORT, as in the authored queries",
+            "FROM must come before WHERE/FLATTEN/GROUP BY/SORT/LIMIT, as in the authored queries",
           )
         }
         query.source = parseSource(clause.body)
@@ -498,6 +567,13 @@ export function parseQuery(source: string): DashboardQuery {
         }
         query.sort.push(...terms)
         query.steps.push({ kind: "sort", terms })
+        break
+      }
+      case "limit": {
+        if (!/^\d+$/.test(clause.body)) {
+          throw new UnsupportedQueryError(`LIMIT takes a whole number: ${clause.body}`)
+        }
+        query.steps.push({ kind: "limit", count: Number(clause.body) })
         break
       }
       default:
@@ -640,7 +716,18 @@ export function evaluateExpression(expr: Expr, row: Record<string, unknown>): un
           throw new UnsupportedQueryError(`unsupported operator ${expr.op}`)
       }
     }
+    case "lambda":
+      throw new UnsupportedQueryError("a lambda is only supported as the predicate of filter()")
     case "call": {
+      if (expr.name === "filter") {
+        const [listExpr, predicate] = expr.args
+        if (!listExpr || predicate?.kind !== "lambda") {
+          throw new UnsupportedQueryError("filter() takes a list and a lambda")
+        }
+        return asArray(evaluateExpression(listExpr, row)).filter((item) =>
+          truthy(evaluateExpression(predicate.body, { ...row, [predicate.param]: item })),
+        )
+      }
       const args = expr.args.map((arg) => evaluateExpression(arg, row))
       switch (expr.name) {
         case "contains": {
@@ -758,6 +845,10 @@ export function evaluateQuery(query: DashboardQuery, rows: QueryRow[]): Record<s
         })
         break
       }
+      case "limit": {
+        working = working.slice(0, step.count)
+        break
+      }
       default:
         throw new UnsupportedQueryError("unsupported query step")
     }
@@ -775,6 +866,8 @@ export interface SourceNote {
   relativePath: string
   title: string
   frontmatter: Record<string, unknown>
+  outlinks?: QueryLink[]
+  inlinks?: QueryLink[]
 }
 
 export function toQueryRow(note: SourceNote): QueryRow {
@@ -797,6 +890,8 @@ export function toQueryRow(note: SourceNote): QueryRow {
     ext: fileName.includes(".") ? fileName.slice(fileName.lastIndexOf(".") + 1) : "",
     slug: note.slug,
     tags: asArray(frontmatter.tags).map((tag) => String(tag)),
+    outlinks: note.outlinks ?? [],
+    inlinks: note.inlinks ?? [],
   }
   return row
 }

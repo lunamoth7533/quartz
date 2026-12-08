@@ -44,6 +44,7 @@ Peptide anatomy and receptor pharmacology are well established; the behavioural 
 Peptides are the counterexample to the fast-synapse model described in [[Synaptic signalling model]], and they are covered computationally as signals that shift circuit state in [[Neuromodulation and circuit state]].
 
 - [[Oxytocin and vasopressin]] - two hypothalamic peptides that follow this note's precursor and release logic, and whose social-behaviour story shows how far animal peptide findings do and do not transfer to people.
+- [[Pain neuroscience and central sensitisation]] - part of: endogenous opioid control sits within descending modulation.
 
 **Cross-domain connection (curation).** Pharmacology's opioid article is this note's applied twin: endogenous peptide systems set the receptor target structure that exogenous opioids exploit, and the tolerance mechanisms discovered at the receptor are the same ones that shape the clinical evidence. [[Receptor adaptation tolerance and dependence|Receptor adaptation, tolerance and dependence]] [[Neuromodulation and circuit state]]
 
@@ -55,4 +56,4 @@ Peptides are the counterexample to the fast-synapse model described in [[Synapti
 ## Detailed lesson
 
 - [[Lesson - Neuropeptides and opioids]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 03 - Neurochemistry|Neurochemistry]]
+- Module: [[Module 07 - Neurochemistry|Neurochemistry]]

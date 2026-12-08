@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Takahashi 2017 Transcriptional architecture of the mammalian circadian clock"
+title: "Transcriptional architecture of the mammalian circadian clock."
 authors: "Takahashi JS."
 year: 2017
-journal: ""
+journal: "Nature reviews. Genetics"
 publisher: ""
 condition: []
 domain: [neuroendocrinology-neuroimmunology]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neuroendocrinology-neuroimmunology]
 ---
-# Transcriptional architecture of the mammalian circadian clock
+# Transcriptional architecture of the mammalian circadian clock.
 
 **Authors.** Takahashi JS. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/27990019/)
 
-**Published.** 2017.
+**Published.** 2017 in Nature reviews. Genetics (volume 18, issue 3, pages 164-179). First online 2016-12-19.
 
 **Identifiers.** DOI [10.1038/nrg.2016.150](https://doi.org/10.1038/nrg.2016.150) · PMID [27990019](https://pubmed.ncbi.nlm.nih.gov/27990019/) · PMCID [PMC5501165](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5501165/)
 
@@ -49,3 +49,11 @@ Clock output influences metabolism, physiology and behaviour, which is why disru
 
 A review in Nature Reviews Genetics describing molecular clock architecture, primarily from animal models.
 ^p27990019-limit
+
+## Used by
+
+- [[Circadian and social rhythm hypotheses]]
+- [[Circadian clock biology]]
+- [[Psychoeducation and social rhythms]]
+- [[Sleep disorders]]
+- [[Thalamus and hypothalamus]]

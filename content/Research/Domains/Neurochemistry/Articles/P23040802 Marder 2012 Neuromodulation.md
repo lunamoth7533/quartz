@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Marder 2012 Neuromodulation of neuronal circuits"
+title: "Neuromodulation of neuronal circuits: back to the future."
 authors: "Marder E."
 year: 2012
-journal: ""
+journal: "Neuron"
 publisher: ""
 condition: []
 domain: [neurochemistry, computational-brain-theories]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/neurochemistry, research/domain/computational-brain-theories]
 ---
-# Neuromodulation of neuronal circuits: back to the future
+# Neuromodulation of neuronal circuits: back to the future.
 
 **Authors.** Marder E. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/23040802/)
 
-**Published.** 2012.
+**Published.** 2012 in Neuron (volume 76, issue 1, pages 1-11).
 
 **Identifiers.** DOI [10.1016/j.neuron.2012.09.010](https://doi.org/10.1016/j.neuron.2012.09.010) · PMID [23040802](https://pubmed.ncbi.nlm.nih.gov/23040802/) · PMCID [PMC3482119](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3482119/)
 
@@ -49,3 +49,22 @@ Because modulation depends on the current state of the circuit, a transmitter's 
 
 A review of circuit-level neuromodulation, drawing heavily on crustacean and vertebrate preparations. It makes a conceptual rather than clinical argument.
 ^p23040802-limit
+
+## Used by
+
+- [[Association cortex and networks]]
+- [[Basal ganglia]]
+- [[Dendritic integration]]
+- [[Dynamical systems models]]
+- [[Excitation and inhibition balance]]
+- [[Ion gradients and membrane potential]]
+- [[Levels of analysis]]
+- [[Long-term potentiation and depression]]
+- [[Membrane transport and ion channels]]
+- [[Model comparison and identifiability]]
+- [[Network and connectome models]]
+- [[Neuromodulation and circuit state]]
+- [[Short-term synaptic plasticity]]
+- [[Synaptic signalling model]]
+- [[Thalamus and hypothalamus]]
+- [[White matter and tracts]]

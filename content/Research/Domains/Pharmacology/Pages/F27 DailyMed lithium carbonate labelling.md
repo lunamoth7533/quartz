@@ -57,7 +57,10 @@ Labelling describes population-level pharmacology and monitoring requirements; i
 
 ## Used by
 
-- [[Lesson - Lithium mechanisms and uncertainty]]
+- [[Drug-drug interactions and metabolic pathways]]
+- [[Half-life and steady state]]
+- [[Pharmacokinetics and ADME]]
+- [[Therapeutic index, monitoring and interactions]]
 
 ## Working notes
 

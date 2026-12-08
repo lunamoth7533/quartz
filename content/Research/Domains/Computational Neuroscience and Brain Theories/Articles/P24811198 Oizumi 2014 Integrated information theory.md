@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Oizumi 2014 From the phenomenology to the mechanisms of consciousness"
+title: "From the phenomenology to the mechanisms of consciousness: Integrated Information Theory 3.0."
 authors: "Oizumi M, Albantakis L, Tononi G."
 year: 2014
-journal: ""
+journal: "PLoS computational biology"
 publisher: ""
 condition: []
 domain: [computational-brain-theories]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/computational-brain-theories]
 ---
-# From the phenomenology to the mechanisms of consciousness: Integrated Information Theory 3.0
+# From the phenomenology to the mechanisms of consciousness: Integrated Information Theory 3.0.
 
 **Authors.** Oizumi M, Albantakis L, Tononi G. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/24811198/)
 
-**Published.** 2014.
+**Published.** 2014 in PLoS computational biology (volume 10, issue 5, article e1003588).
 
 **Identifiers.** DOI [10.1371/journal.pcbi.1003588](https://doi.org/10.1371/journal.pcbi.1003588) · PMID [24811198](https://pubmed.ncbi.nlm.nih.gov/24811198/) · PMCID [PMC4014402](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4014402/)
 
@@ -49,3 +49,8 @@ It is a mathematical theory with committed claims, including that feedforward sy
 
 A theory paper in PLOS Computational Biology. It presents a formal framework and its predictions; it does not present a validated measure of consciousness in clinical use.
 ^p24811198-limit
+
+## Used by
+
+- [[Global workspace and integrated information]]
+- [[Theories of consciousness compared]]

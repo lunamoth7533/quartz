@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Anxiety and fear constructs
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 4 of 16
+> **Prerequisites:** [[Lesson - Symptoms syndromes and diagnoses|Symptoms syndromes and diagnoses]]
+> **Navigation:** ← [[Lesson - Mood disorders|Mood disorders]] · **Anxiety and fear constructs** · [[Lesson - OCD and related constructs|OCD and related constructs]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Anxiety and fear constructs]]
 
 ## Why this matters
@@ -102,5 +106,5 @@ this literature does not establish that understanding the mechanism guarantees a
 
 - Continue to [[Lesson - OCD and related constructs]] for a construct that borrows this same extinction logic
   for its treatment.
-- Revisit [[Lesson - Fear learning and extinction]] in Module 10 for the full mechanism account this lesson
+- Revisit [[Lesson - Fear learning and extinction]] in Module 21 for the full mechanism account this lesson
   draws on.

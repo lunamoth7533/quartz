@@ -51,8 +51,17 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Nervous tissue and myelin]]
+- [[Anatomical axes and planes]]
+- [[Autonomic regulation]]
+- [[Brain regions and networks]]
+- [[Cortical layers and columns]]
 - [[Nervous system divisions]]
+- [[Nervous tissue and myelin]]
+- [[Network and connectome models]]
+- [[Neuroanatomical methods]]
+- [[Noradrenaline signalling]]
+- [[Serotonin signalling]]
+- [[White matter and tracts]]
 
 ## Working notes
 

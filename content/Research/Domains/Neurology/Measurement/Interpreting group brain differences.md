@@ -2,11 +2,11 @@
 note_type: topic
 title: "Interpreting group brain differences"
 domain: [neurology]
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 source_count: 6
 up: "[[Neurology Map]]"
 cssclasses: [research-topic]
-tags: [research/topic, research/domain/neurology, research/condition/bipolar-i]
+tags: [research/topic, research/domain/neurology, research/condition/bipolar-i, research/condition/bipolar-ii]
 content_layer: reference
 concept_kind: method
 description: "What group-average imaging findings establish, how medication and course confound them, and why they do not become individual tests."
@@ -40,7 +40,7 @@ reviewed: 2026-09-27
 
 **Reading rule.** Ask what the comparison was, which covariates were modelled, what the effect size is in interpretable units, and whether the claim is descriptive or individual. Most overstatement in this area happens at the last step. [[P23997866 Sullivan 2012 Using effect size#^p23997866-magnitude|Using effect size]] [[P28461699 Hibar 2018 ENIGMA cortical abnormalities in bipolar disorder#^p28461699-limit|ENIGMA cortical abnormalities in bipolar disorder]]
 
-**Cross-domain connection (curation).** The genetics domain handles the same trap with polygenic scores - population statistic, individual ambiguity - so the imaging and genetics articles make one argument in two modalities, and both point at the individual-prediction article for the shared resolution. [[Genetic inference and polygenic scores]] [[Association versus individual prediction]]
+**Cross-domain connection (curation).** The genetics domain handles the same trap with polygenic scores - population statistic, individual ambiguity - so the imaging and genetics articles make one argument in two modalities, and both point at the individual-prediction article for the shared resolution. [[Polygenic scores - methods, prediction and limits]] [[Association versus individual prediction]]
 
 ## Limitation or common misconception
 
@@ -48,8 +48,8 @@ Effect sizes in imaging are small relative to individual variation, so a real gr
 
 ## Recent research
 
-- **2024 · Case-control MRI cohort with machine learning (JAMA Psychiatry).** In 1801 adults, extensive multivariate models across MRI modalities and a polygenic score told depression from control at only 48-62% accuracy, a quantitative instance of the gap above between a robust group difference and individual classification. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-accuracy|Winter 2024]] [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-conclusion|Winter 2024]] Near-chance classification does not mean the brain differences are absent. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-caution-null|Appraisal: Winter 2024]]
-- **2023 · Case-control MRI study with normative modelling (Nature Neuroscience).** Across 1294 people with one of six diagnoses, including ADHD, autism and bipolar disorder, individual grey-matter deviations fell in the same region in fewer than 7% of people with the same diagnosis, though they converged on shared circuits and networks in up to 56%, which sharpens the group-average caution above. [[P37580620 Segal 2023 Heterogeneity of brain abnormalities#^p37580620-regional|Segal 2023]] [[P37580620 Segal 2023 Heterogeneity of brain abnormalities#^p37580620-circuits|Segal 2023]] A group-average map can therefore show a difference that few individuals share. [[P37580620 Segal 2023 Heterogeneity of brain abnormalities#^p37580620-caution-average|Appraisal: Segal 2023]]
+- **2024 · Case-control MRI cohort with machine learning (JAMA Psychiatry).** In 1801 adults, extensive multivariate models across MRI modalities and a polygenic score told depression from control at only 48-62% accuracy, a quantitative instance of the gap above between a robust group difference and individual classification. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-accuracy|Winter 2024]] [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-conclusion|Winter 2024]] *(abstract-checked)* Near-chance classification does not mean the brain differences are absent. [[P38198165 Winter 2024 Machine learning biomarkers for depression#^p38198165-caution-null|Appraisal: Winter 2024]]
+- **2023 · Case-control MRI study with normative modelling (Nature Neuroscience).** Across 1294 people with one of six diagnoses, including ADHD, autism and bipolar disorder, individual grey-matter deviations fell in the same region in fewer than 7% of people with the same diagnosis, though they converged on shared circuits and networks in up to 56%, which sharpens the group-average caution above. [[P37580620 Segal 2023 Heterogeneity of brain abnormalities#^p37580620-regional|Segal 2023]] [[P37580620 Segal 2023 Heterogeneity of brain abnormalities#^p37580620-circuits|Segal 2023]] *(abstract-checked)* A group-average map can therefore show a difference that few individuals share. [[P37580620 Segal 2023 Heterogeneity of brain abnormalities#^p37580620-caution-average|Appraisal: Segal 2023]]
 
 ## Connections
 
@@ -66,4 +66,4 @@ Why does a statistically robust group difference not imply a useful individual t
 ## Detailed lesson
 
 - [[Lesson - Interpreting group brain differences]] - full lesson with a plain-language model, worked example, misconceptions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

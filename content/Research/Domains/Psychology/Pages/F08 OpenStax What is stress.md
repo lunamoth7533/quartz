@@ -51,8 +51,15 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Stress response and the HPA axis]]
+- [[Allostasis and chronic stress]]
+- [[Antidepressant mechanisms]]
+- [[Autonomic regulation]]
 - [[Emotion regulation]]
+- [[Fear learning and extinction]]
+- [[HPA axis]]
+- [[Noradrenaline signalling]]
+- [[Psychophysiology methods]]
+- [[PTSD biology and CPTSD evidence limits]]
 - [[Trauma and stress responses]]
 
 ## Working notes

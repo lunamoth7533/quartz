@@ -60,6 +60,7 @@ With twelve dissociation instruments across seventeen studies, a moderate-to-str
 ## Used by
 
 - [[Dissociative constructs]]
+- [[Structural dissociation and parts-based models]]
 
 ## Working notes
 

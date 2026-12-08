@@ -10,10 +10,10 @@ condition: [adhd]
 domain: [pharmacology]
 study_type: "Systematic review and dose-effect network meta-analysis"
 population: "113 randomized trials (45 in adults, 68 in children and adolescents) of oral monotherapy in people aged 5 and older meeting standardized ADHD criteria."
-doi: "10.1016/s2215-0366(26)00091-x"
+doi: "10.1016/S2215-0366(26)00091-X"
 pmid: "42134365"
 pmcid: ""
-source_url: "https://doi.org/10.1016/s2215-0366(26)00091-x"
+source_url: "https://doi.org/10.1016/S2215-0366(26)00091-X"
 first_online: "2026-06-01"
 access_level: abstract-only
 verification: abstract_checked
@@ -31,7 +31,7 @@ tags: [research/source, research/recent, research/condition/adhd, research/domai
 
 **Published.** 2026 in The lancet. Psychiatry.
 
-**Identifiers.** DOI [10.1016/s2215-0366(26)00091-x](https://doi.org/10.1016/s2215-0366(26)00091-x) · PMID [42134365](https://pubmed.ncbi.nlm.nih.gov/42134365/)
+**Identifiers.** DOI [10.1016/S2215-0366(26)00091-X](https://doi.org/10.1016/S2215-0366(26)00091-X) · PMID [42134365](https://pubmed.ncbi.nlm.nih.gov/42134365/)
 
 **Verification.** Abstract-level check via the Europe PMC core API on 2026-09-24 (metadata matched by PMID). Full text was not read; read status is queued.
 
@@ -59,8 +59,10 @@ Aggregate dose-response curves cannot set a dose for an individual, and no titra
 
 ## Used by
 
-- [[Efficacy versus tolerability]]
 - [[ADHD medication evidence]]
+- [[Efficacy versus tolerability]]
+- [[Stimulant and non-stimulant mechanisms]]
+- [[Trial endpoints, benefit and harms]]
 
 ## Working notes
 

@@ -6,7 +6,7 @@ authors: "Keramatian K, Chithra NK, Yatham LN."
 year: 2023
 journal: "Focus (American Psychiatric Publishing)"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [pharmacology, psychology]
 study_type: "Clinical guideline summary (review article)"
 population: "Bipolar disorder across treatment phases; guideline synthesis rather than a trial population."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/condition/bipolar-i, research/domain/pharmacology, research/domain/psychology]
+tags: [research/source, research/recent, research/condition/bipolar-i, research/condition/bipolar-ii, research/domain/pharmacology, research/domain/psychology]
 ---
 
 # The CANMAT and ISBD Guidelines for the Treatment of Bipolar Disorder: Summary and a 2023 Update of Evidence.
@@ -56,9 +56,16 @@ Phase-specific medication detail lives in the full guideline. This record is a s
 
 ## Used by
 
-- [[Reviews, guidelines and preprints]]
-- [[Phase-specific bipolar treatment evidence]]
+- [[Anticonvulsant mood stabilisers]]
+- [[Bipolar depression and mixed features]]
 - [[Bipolar I episodes and course]]
+- [[Bipolar II treatment evidence]]
+- [[Circadian and social rhythm hypotheses]]
+- [[Mania]]
+- [[Mood disorders]]
+- [[Phase-specific bipolar treatment evidence]]
+- [[Reviews, guidelines and preprints]]
+- [[Second-generation antipsychotics]]
 
 ## Working notes
 

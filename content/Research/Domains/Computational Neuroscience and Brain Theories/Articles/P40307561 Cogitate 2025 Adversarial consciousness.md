@@ -46,3 +46,7 @@ Authors frame this as an alternative approach to advance cognitive neuroscience 
 ## Scope and limitations
 
 Human visual-paradigm scope; not all predictions of either theory are tested, and the authors frame results as challenges to specific predictions rather than definitive refutations of the theories.
+
+## Used by
+
+- [[Theories of consciousness compared]]

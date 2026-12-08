@@ -48,8 +48,15 @@ Educational overview written for a general audience; it simplifies and does not 
 
 ## Used by
 
-- [[Pharmacokinetics and ADME]]
+- [[Antidepressant mechanisms]]
+- [[Drug classes and mechanisms overview]]
+- [[Drug-drug interactions and metabolic pathways]]
+- [[Half-life and steady state]]
+- [[Monoamine reuptake and degradation]]
 - [[Pharmacogenomics]]
+- [[Pharmacokinetics and ADME]]
+- [[Stimulant and non-stimulant mechanisms]]
+- [[Transmitter synthesis, release and clearance]]
 
 ## Working notes
 

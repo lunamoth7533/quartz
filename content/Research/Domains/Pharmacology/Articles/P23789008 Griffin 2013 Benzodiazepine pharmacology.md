@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: Griffin 2013 Benzodiazepine pharmacology and CNS-mediated effects
+title: "Benzodiazepine pharmacology and central nervous system-mediated effects."
 authors: Griffin CE, Kaye AM, Bueno FR, Kaye AD.
 year: 2013
-journal:
+journal: "Ochsner journal"
 publisher: ""
 condition: []
 domain:
@@ -28,11 +28,11 @@ tags:
   - research/source
   - research/domain/pharmacology
 ---
-# Benzodiazepine pharmacology and central nervous system-mediated effects
+# Benzodiazepine pharmacology and central nervous system-mediated effects.
 
 **Authors.** Griffin CE, Kaye AM, Bueno FR, et al. (4 authors) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/23789008/)
 
-**Published.** 2013.
+**Published.** 2013 in Ochsner journal (volume 13, issue 2, pages 214-23).
 
 **Identifiers.** PMID [23789008](https://pubmed.ncbi.nlm.nih.gov/23789008/) · PMCID [PMC3684331](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3684331/)
 
@@ -56,3 +56,14 @@ The abstract adds that the class spans drugs of different potency and duration o
 
 A pharmacology review in The Ochsner Journal aimed at clinicians. It describes mechanisms and risks, not prescriptive advice.
 ^p23789008-limit
+
+## Used by
+
+- [[Benzodiazepines and Z-drugs]]
+- [[Glutamate and GABA]]
+- [[Monoamine reuptake and degradation]]
+- [[Muscarinic antipsychotics]]
+- [[Pharmacodynamics and receptors]]
+- [[Receptor adaptation tolerance and dependence]]
+- [[Receptor families and second messengers]]
+- [[Target binding and dose-response]]

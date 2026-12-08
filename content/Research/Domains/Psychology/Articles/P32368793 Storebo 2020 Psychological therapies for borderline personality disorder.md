@@ -60,8 +60,9 @@ The direction of the DBT estimates is consistent while their size is uncertain, 
 
 ## Used by
 
-- [[Dialectical behaviour therapy]]
 - [[Borderline personality disorder]]
+- [[Dialectical behaviour therapy]]
+- [[Schema therapy and internal family systems]]
 - [[Suicide and self-harm]]
 
 ## Working notes

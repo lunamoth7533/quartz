@@ -6,7 +6,7 @@ authors: "Hautzinger M, et al."
 year: 2024
 journal: "JAMA psychiatry"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, psychology]
 study_type: "Randomized clinical trial (multicentre, observer-blind)"
 population: "305 euthymic outpatients aged 18-50 with bipolar I (68%) or bipolar II disorder at 9 German centres, followed for 18 months."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/psychology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/psychology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Adjuvant Psychotherapies to Prevent Relapse in Bipolar Disorder: A Randomized Clinical Trial.
@@ -57,7 +57,11 @@ With no usual-care-only arm, equal relapse rates show only that the two active f
 
 ## Used by
 
+- [[Bipolar II disorder]]
+- [[Bipolar II treatment evidence]]
 - [[Bipolar psychotherapy evidence]]
+- [[Crisis planning, relapse prevention and safety plans]]
+- [[Interpersonal and social rhythm therapy and family-focused therapy]]
 - [[Mindfulness-based interventions]]
 
 ## Working notes

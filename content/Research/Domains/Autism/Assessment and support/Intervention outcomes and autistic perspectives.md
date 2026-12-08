@@ -39,8 +39,8 @@ Intervention effects vary across approaches and endpoints, and comparing studies
 
 ## Recent research
 
-- **2026 · Systematic review (Autism).** Across 15 studies of goals for supporting autistic children under 12, communication, social inclusion and well-being were shared priorities, but professionals leaned toward normative skill and compliance targets while autistic people and families gave more weight to flexibility, self-advocacy and strengths. [[P42003394 Jordan 2026 Goals and outcomes of support#^p42003394-shared|Jordan 2026]] [[P42003394 Jordan 2026 Goals and outcomes of support#^p42003394-differences|Jordan 2026]] It maps disagreement about goals, not which goals lead to better lives. [[P42003394 Jordan 2026 Goals and outcomes of support#^p42003394-caution-priorities|Appraisal: Jordan 2026]]
-- **2023 · Updated systematic review and meta-analysis (BMJ).** Across 252 studies of early non-drug interventions, most effects seen in randomised trials lost significance once caregiver- or teacher-reported and detection-biased outcomes were set aside, leaving one significant effect on measures of diagnostic characteristics, and adverse events were rarely monitored. [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-rcts|Sandbank 2023]] [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-bias|Sandbank 2023]] [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-harms|Sandbank 2023]] The shrinkage shows how much apparent benefit rests on rater-influenced measures, and the surviving outcome is not the same as one autistic people prioritise. [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-caution-outcomes|Appraisal: Sandbank 2023]]
+- **2026 · Systematic review (Autism).** Across 15 studies of goals for supporting autistic children under 12, communication, social inclusion and well-being were shared priorities, but professionals leaned toward normative skill and compliance targets while autistic people and families gave more weight to flexibility, self-advocacy and strengths. [[P42003394 Jordan 2026 Goals and outcomes of support#^p42003394-shared|Jordan 2026]] [[P42003394 Jordan 2026 Goals and outcomes of support#^p42003394-differences|Jordan 2026]] *(abstract-checked)* It maps disagreement about goals, not which goals lead to better lives. [[P42003394 Jordan 2026 Goals and outcomes of support#^p42003394-caution-priorities|Appraisal: Jordan 2026]]
+- **2023 · Updated systematic review and meta-analysis (BMJ).** Across 252 studies of early non-drug interventions, most effects seen in randomised trials lost significance once caregiver- or teacher-reported and detection-biased outcomes were set aside, leaving one significant effect on measures of diagnostic characteristics, and adverse events were rarely monitored. [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-rcts|Sandbank 2023]] [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-bias|Sandbank 2023]] [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-harms|Sandbank 2023]] *(abstract-checked)* The shrinkage shows how much apparent benefit rests on rater-influenced measures, and the surviving outcome is not the same as one autistic people prioritise. [[P37963634 Sandbank 2023 Project AIM early intervention meta-analysis#^p37963634-caution-outcomes|Appraisal: Sandbank 2023]]
 
 ## Connections
 
@@ -48,6 +48,7 @@ This note is where the autism domain's evidence meets its participation material
 
 - [[Acceptance and commitment therapy]] - an intervention tried with autistic people and their families whose review evidence is mixed and at moderate or serious risk of bias.
 - [[Neurodiversity paradigm]] - the framework behind the push for outcomes autistic people choose, with its strong and moderate readings of the social model and its main critiques.
+- [[Argument - Is the neurodiversity paradigm compatible with medical and pharmacological support|Neurodiversity and medical support]] - argues that the dispute over outcomes concerns the goals of support more than whether clinical tools are used.
 
 ## Uncertainties
 
@@ -56,4 +57,4 @@ This note is where the autism domain's evidence meets its participation material
 ## Detailed lesson
 
 - [[Lesson - Intervention outcomes and autistic perspectives]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 09 - Autism|Autism]]
+- Module: [[Module 20 - Autism|Autism]]

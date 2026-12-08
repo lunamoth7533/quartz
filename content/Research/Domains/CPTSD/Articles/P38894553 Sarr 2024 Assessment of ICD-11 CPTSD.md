@@ -61,6 +61,7 @@ Because most included studies define complex PTSD with the same questionnaire, c
 ## Used by
 
 - [[CPTSD and disturbances in self-organization]]
+- [[CPTSD versus borderline personality disorder differential]]
 
 ## Working notes
 

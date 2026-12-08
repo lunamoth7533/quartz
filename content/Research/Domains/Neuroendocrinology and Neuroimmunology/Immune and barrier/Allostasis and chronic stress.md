@@ -29,7 +29,7 @@ Allostasis describes the maintenance of stability through change: physiological 
 
 **Measurement: a framework, not a threshold.** There is no single chronic-stress variable: exposure, appraisal, physiological mediators and cumulative outcome are four constructs measured four different ways, and a study that measures one and claims the others has overreached. [[P17290796 McEwen 2006 Stress mediators#^p17290796-limit|Stress mediators]] [[F08 OpenStax What is stress#^f08-appraisal|What is stress?]] Load is estimated through composite indices combining hormonal, cardiovascular, metabolic and inflammatory markers, because no single measure represents it, and studies select different components and weightings, so two indices can rank the same people differently. That flexibility lets the framework connect literatures and makes cross-study comparison fragile - any load claim should name its index. [[F65 OpenStax Stress and illness#^f65-immune|Stress and Illness]]
 
-**Reading rule.** Name the mediator, the timescale and the outcome. Acute adaptive responses, sustained dysregulation and cumulative wear are different claims, and the framework's value is that it keeps them connected without conflating them. [[P10696570 Sapolsky 2000 Glucocorticoids and stress#^p10696570-timing|Glucocorticoids and stress]]
+**Reading rule.** Name the mediator, the timescale and the outcome. Acute adaptive responses, sustained dysregulation and cumulative wear are different claims, and the framework's value is that it keeps them connected without conflating them. [[P10696570 Sapolsky 2000 Glucocorticoids and stress#^p10696570-timing|Glucocorticoids and stress]] *(abstract-checked)*
 
 ## Evidence and status
 
@@ -37,14 +37,17 @@ The framework is widely used and supported by animal and human correlational evi
 
 ## Recent research
 
-- **2023 · Narrative review (Psychotherapy and Psychosomatics).** Restates allostatic load as the cumulative burden of life events and chronic stress, with overload when challenges exceed coping capacity. [[P37253338 Sonino 2023 Allostatic load and endocrine disorders#^p37253338-definition|Sonino 2023]] It argues for measuring load with clinimetric indices and rating scales alongside biomarkers. [[P37253338 Sonino 2023 Allostatic load and endocrine disorders#^p37253338-assessment|Sonino 2023]] Wider composites help clinical description but make indices harder to compare. [[P37253338 Sonino 2023 Allostatic load and endocrine disorders#^p37253338-caution-clinimetric|Appraisal: Sonino 2023]]
-- **2023 · Longitudinal cohort (Psychoneuroendocrinology).** Tests one proposed behavioural route: in a 12-year Australian cohort, combinations of lifestyle behaviours did not explain the association between stressful life events and allostatic load. [[P36610209 Siew 2023 Stressful life events and allostatic load#^p36610209-mediation|Siew 2023]] A null behavioural path does not demonstrate the physiological one. [[P36610209 Siew 2023 Stressful life events and allostatic load#^p36610209-caution-pathway|Appraisal: Siew 2023]]
+- **2023 · Narrative review (Psychotherapy and Psychosomatics).** Restates allostatic load as the cumulative burden of life events and chronic stress, with overload when challenges exceed coping capacity. [[P37253338 Sonino 2023 Allostatic load and endocrine disorders#^p37253338-definition|Sonino 2023]] *(abstract-checked)* It argues for measuring load with clinimetric indices and rating scales alongside biomarkers. [[P37253338 Sonino 2023 Allostatic load and endocrine disorders#^p37253338-assessment|Sonino 2023]] *(abstract-checked)* Wider composites help clinical description but make indices harder to compare. [[P37253338 Sonino 2023 Allostatic load and endocrine disorders#^p37253338-caution-clinimetric|Appraisal: Sonino 2023]]
+- **2023 · Longitudinal cohort (Psychoneuroendocrinology).** Tests one proposed behavioural route: in a 12-year Australian cohort, combinations of lifestyle behaviours did not explain the association between stressful life events and allostatic load. [[P36610209 Siew 2023 Stressful life events and allostatic load#^p36610209-mediation|Siew 2023]] *(abstract-checked)* A null behavioural path does not demonstrate the physiological one. [[P36610209 Siew 2023 Stressful life events and allostatic load#^p36610209-caution-pathway|Appraisal: Siew 2023]]
 
 ## Connections
 
+- [[Loneliness, social isolation and social support]] - social strain as an exposure whose links to mortality and depression a stress-physiology account must explain.
+- [[Workplace, educational and built-environment design]] - environmental exposures such as noise as candidate chronic stressors, with limited evidence.
+
 This is the conceptual home for [[HPA axis]], and it connects to [[Cytokines and inflammation in psychiatric conditions]] and to the social-determinants material in the clinical domain.
 
-**Cross-domain connection (curation).** The HPA-axis article is this framework's mechanism layer, and the methods domain's composite-measurement and construct-validity articles are its measurement layer; allostasis sits between them as a framework whose components are solid and whose aggregate indices are choices. [[Stress response and the HPA axis]] [[Measurement validity and reliability]]
+**Cross-domain connection (curation).** The HPA-axis article is this framework's mechanism layer, and the methods domain's composite-measurement and construct-validity articles are its measurement layer; allostasis sits between them as a framework whose components are solid and whose aggregate indices are choices. [[HPA axis]] [[Measurement validity and reliability]]
 
 ## Uncertainties
 
@@ -53,4 +56,4 @@ This is the conceptual home for [[HPA axis]], and it connects to [[Cytokines and
 ## Detailed lesson
 
 - [[Lesson - Allostasis and chronic stress]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 13 - Neuroendocrinology and Neuroimmunology|Neuroendocrinology and Neuroimmunology]]
+- Module: [[Module 09 - Neuroendocrinology and Neuroimmunology|Neuroendocrinology and Neuroimmunology]]

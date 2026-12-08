@@ -60,9 +60,9 @@ Replication across two data sets strengthens the clustering result, but subgroup
 
 ## Used by
 
-- [[Heterogeneity and presentations in ADHD]]
 - [[Cognitive models of ADHD]]
 - [[Default mode, salience and executive networks]]
+- [[Heterogeneity and presentations in ADHD]]
 
 ## Working notes
 

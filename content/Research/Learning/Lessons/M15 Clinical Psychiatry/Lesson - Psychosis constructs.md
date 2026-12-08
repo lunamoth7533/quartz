@@ -17,6 +17,10 @@ tags: [research/lesson, research/module/m15]
 
 # Psychosis constructs
 
+> **Path:** [[Learning Path]] → [[Module 15 - Clinical Psychiatry and Psychopathology|Clinical Psychiatry and Psychopathology]] → lesson 6 of 16
+> **Prerequisites:** [[Lesson - Symptoms syndromes and diagnoses|Symptoms syndromes and diagnoses]]
+> **Navigation:** ← [[Lesson - OCD and related constructs|OCD and related constructs]] · **Psychosis constructs** · [[Lesson - Dissociative constructs|Dissociative constructs]] →
+
 **Module.** M15 Clinical Psychiatry and Psychopathology · **Topic.** [[Psychosis constructs]]
 
 ## Why this matters

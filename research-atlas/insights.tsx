@@ -239,6 +239,7 @@ export function topicDepth(allFiles: Files) {
 }
 
 // --- chart primitives ------------------------------------------------------------
+// Shared with the keyed dashboard views (views.tsx), so both draw with one palette.
 
 const pct = (value: number, max: number) =>
   max > 0 ? Math.max(0, Math.min(100, (value / max) * 100)) : 0
@@ -266,7 +267,7 @@ function Chart({
   )
 }
 
-function DataTable({ head, rows }: { head: string[]; rows: (string | number)[][] }) {
+export function DataTable({ head, rows }: { head: string[]; rows: (string | number)[][] }) {
   return (
     <details class="atlas-chart-data">
       <summary>Show the data</summary>
@@ -290,14 +291,14 @@ function DataTable({ head, rows }: { head: string[]; rows: (string | number)[][]
   )
 }
 
-interface BarRow {
+export interface BarRow {
   label: string
   value: number
   href?: string
   category?: AtlasCategory
 }
 
-function Bars({ rows, unit }: { rows: BarRow[]; unit: string }) {
+export function Bars({ rows, unit }: { rows: BarRow[]; unit: string }) {
   const max = Math.max(1, ...rows.map((row) => row.value))
   return (
     <ol class="atlas-bars">
@@ -327,7 +328,7 @@ function Bars({ rows, unit }: { rows: BarRow[]; unit: string }) {
   )
 }
 
-function Columns({
+export function Columns({
   columns,
   tickEvery,
   unit,
@@ -367,7 +368,7 @@ function Columns({
 }
 
 /** A heatmap that is also its own data table: shading shows size, the number is always printed. */
-function Heatmap({
+export function Heatmap({
   columns,
   rows,
   corner,

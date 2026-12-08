@@ -6,7 +6,7 @@ authors: "Lima Santos JP, Keller L, Hartman AG, Chan S, Phillips ML, Soehner AM.
 year: 2026
 journal: "Journal of affective disorders"
 publisher: ""
-condition: [bipolar-i]
+condition: [bipolar-i, bipolar-ii]
 domain: [bipolar-disorders, neuroendocrinology-neuroimmunology]
 study_type: "Actigraphy cohort with an uncontrolled pre-post sleep-stabilization protocol"
 population: "50 adolescents without bipolar disorder, 22 with a parent with bipolar disorder (high risk) and 28 without; 11 high-risk participants completed a two-week home sleep-stabilization protocol."
@@ -22,7 +22,7 @@ reading_status: queued
 queue_tier: core
 pdf: ""
 cssclasses: [research-source]
-tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i]
+tags: [research/source, research/recent, research/domain/bipolar-disorders, research/domain/neuroendocrinology-neuroimmunology, research/condition/bipolar-i, research/condition/bipolar-ii]
 ---
 
 # Unstable sleep and rest-activity rhythms in adolescents at-risk for bipolar disorder: Links to mood symptoms and the effect of sleep stabilization.

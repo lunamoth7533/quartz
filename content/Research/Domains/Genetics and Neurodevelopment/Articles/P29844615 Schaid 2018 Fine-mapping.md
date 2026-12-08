@@ -1,10 +1,10 @@
 ---
 note_type: source
 source_kind: paper
-title: "Schaid 2018 From GWAS to candidate causal variants by fine-mapping"
+title: "From genome-wide associations to candidate causal variants by statistical fine-mapping."
 authors: "Schaid DJ, Chen W, Larson NB."
 year: 2018
-journal: ""
+journal: "Nature reviews. Genetics"
 publisher: ""
 condition: []
 domain: [genetics-neurodevelopment, research-methods]
@@ -24,11 +24,11 @@ pdf: ""
 cssclasses: [research-source]
 tags: [research/source, research/domain/genetics-neurodevelopment, research/domain/research-methods]
 ---
-# From genome-wide associations to candidate causal variants by statistical fine-mapping
+# From genome-wide associations to candidate causal variants by statistical fine-mapping.
 
 **Authors.** Schaid DJ, Chen W, Larson NB. · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/29844615/)
 
-**Published.** 2018.
+**Published.** 2018 in Nature reviews. Genetics (volume 19, issue 8, pages 491-504).
 
 **Identifiers.** DOI [10.1038/s41576-018-0016-z](https://doi.org/10.1038/s41576-018-0016-z) · PMID [29844615](https://pubmed.ncbi.nlm.nih.gov/29844615/) · PMCID [PMC6050137](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6050137/)
 
@@ -49,3 +49,16 @@ Fine-mapping narrows candidates; it does not by itself establish the mechanism b
 
 A methodological review in Nature Reviews Genetics about statistical fine-mapping.
 ^p29844615-limit
+
+## Used by
+
+- [[Autism genetics and rare variants]]
+- [[Bipolar genetics and polygenic risk]]
+- [[Common and rare variants]]
+- [[DNA RNA and gene expression]]
+- [[Evidence types and causal inference]]
+- [[Genome-wide association studies]]
+- [[Inheritance and variation]]
+- [[Membrane transport and ion channels]]
+- [[Polygenic scores - methods, prediction and limits]]
+- [[Receptor families and second messengers]]

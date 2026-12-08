@@ -43,6 +43,8 @@ The sources here describe presentation, risk and urgency at a general level with
 
 ## Connections
 
+- [[Cognitive ageing, reserve and neurodegeneration]] - shows how hypertension and diabetes measured in midlife contribute to the share of later dementia attributable to vascular risk.
+
 This article applies the vascular anatomy in [[Cerebral cortex and lobes]] and is referenced from the neuroimaging articles where infarcts appear incidentally.
 
 **Cross-domain connection (curation).** The time-critical nature of stroke treatment is the clinical expression of the metabolic dependency described in the neurobiology domain: interrupted perfusion produces deficits in seconds to minutes because signalling and maintenance are continuously energy-paid. [[Neuronal cell biology and energetics]] [[History and localisation]]
@@ -54,4 +56,4 @@ This article applies the vascular anatomy in [[Cerebral cortex and lobes]] and i
 ## Detailed lesson
 
 - [[Lesson - Cerebrovascular disease]] - full lesson with a plain-language model, worked example, common confusions, source boundaries and practice questions.
-- Module: [[Module 06 - Neurology|Neurology]]
+- Module: [[Module 14 - Neurology|Neurology]]

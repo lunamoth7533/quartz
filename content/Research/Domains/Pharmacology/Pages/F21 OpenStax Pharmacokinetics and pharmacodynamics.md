@@ -49,6 +49,7 @@ Educational overview written for a general audience; it simplifies and does not 
 ## Used by
 
 - [[Half-life and steady state]]
+- [[Pharmacokinetics and ADME]]
 
 ## Working notes
 

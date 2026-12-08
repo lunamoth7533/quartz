@@ -47,3 +47,8 @@ The section presents enduring disagreements about consistency across situations,
 
 An introductory textbook section on personality concepts and their history.
 ^f45-limit
+
+## Used by
+
+- [[Personality constructs and traits]]
+- [[Personality models]]
