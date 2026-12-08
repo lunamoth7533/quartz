@@ -17,6 +17,13 @@ The production base URL is `lunamoth7533.github.io/quartz`
 sitemap, RSS, and generated metadata. Changes take effect on the next
 deployment.
 
+Pull requests into `v5` and pushes to `v5` also run
+[`.github/workflows/checks.yml`](.github/workflows/checks.yml): `npm run check`,
+`npm test` and the redirect audit (against the base branch on a pull request,
+against the commit before the push on `v5`). It reports and does not gate: the
+deploy above runs whether or not the checks pass, so a failed run on `v5` means
+the published site needs a look.
+
 ## Manual publishing
 
 Use **Actions → Deploy Quartz site to GitHub Pages → Run workflow** to
