@@ -160,6 +160,18 @@ Site layer (`research-atlas/`):
   with their links re-based. A link check has to resolve addresses under the
   `/quartz/` prefix to see this class of fault; a note that embeds a folder note
   with `![[...]]` would meet the same stock behaviour, and no note does today.
+- **First visit and anchors** (`research-atlas/explorer-reveal.ts`). On the
+  first page opened in a tab, the stock explorer shows the current page in the
+  sidebar with `scrollIntoView`, which scrolls the window as well: the page
+  opened 200 to 600px down, and a link to a finding or heading opened in a new
+  tab stopped short of it. A short script that loads before the explorer keeps
+  that scroll inside the sidebar's list. `test/explorer-reveal.test.ts` runs the
+  script and fails if the installed explorer stops working the way it expects.
+- **Folders that hold only canvases** (`research-atlas/canvas-folders.ts`). The
+  stock folder page type writes a page only for a folder with a listed note, so
+  the sidebar linked `Learning/Maps` to a page that did not exist. Such a folder
+  now gets a folder page listing its canvases. Canvases under `Templates/` are
+  published unlisted, like the template notes.
 - **Lesson pages.** The `**Path:**` blockquote directly under a lesson's H1
   (Path, Prerequisites, Navigation) is removed at render time, since the lesson
   navigation above the article shows the same information. Other notes and other
@@ -202,7 +214,7 @@ Differences from upstream Quartz to keep when running `npx quartz upgrade`:
   `.gitignore` leaves out the vault tooling that `quartz sync` copies in beside
   the notes.
 
-`npm test` passes (267 tests). `research-atlas/test/dql.test.ts`,
+`npm test` passes (277 tests). `research-atlas/test/dql.test.ts`,
 `views.test.ts`, `navigation.test.ts`, `flowchart.test.ts` and
 `redirects.test.ts` read the live vault: a new query shape the site cannot
 render, a keyed view with no renderer, a navigation target that was refiled, a

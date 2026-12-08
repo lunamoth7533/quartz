@@ -21,6 +21,7 @@ import { isInFolder, isTemplatePath } from "./notes"
 import { resolveAuthoredHref } from "./notes"
 import { buildDashboardIndex } from "./dashboards"
 import { withFolderNoteEmbeds } from "./canvas-embeds"
+import { explorerRevealScript } from "./explorer-reveal"
 
 type Frontmatter = Record<string, unknown>
 
@@ -728,6 +729,8 @@ export const AtlasContentBodyComponent: QuartzComponentConstructor = () => {
       h(AtlasHome as never, props),
       h(Content as never, props),
     )
+  // Site-wide: Quartz gathers every component's pre-load script into one file.
+  AtlasContentBody.beforeDOMLoaded = explorerRevealScript
   return AtlasContentBody
 }
 

@@ -15,6 +15,7 @@ import {
 } from "./research-atlas"
 import { AtlasBlockIds } from "./research-atlas/blocks"
 import { AtlasBrandAssets } from "./research-atlas/brand"
+import { AtlasCanvasFolderPages } from "./research-atlas/canvas-folders"
 import { AtlasGraph } from "./research-atlas/graph"
 import { AtlasInsightsComponent } from "./research-atlas/insights"
 import { AtlasSelfHostedFonts } from "./research-atlas/hosting"
@@ -52,6 +53,8 @@ config.plugins.pageTypes = [
   AtlasBasesPages(undefined),
   AtlasCanvasPages(undefined),
   AtlasUtilityFolderPages(undefined),
+  // Folder pages for folders that hold canvases but no note (Learning/Maps).
+  AtlasCanvasFolderPages(undefined),
 ]
 config.plugins.emitters = [
   ...(config.plugins.emitters ?? []),

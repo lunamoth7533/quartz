@@ -20,6 +20,7 @@ import {
   HOME_NOTICE,
   HOME_TAGLINE,
 } from "./components"
+import { unlistUtilityCanvases } from "./canvas-folders"
 import { createDashboardTransform } from "./dashboards"
 
 /** Defaults declared by the installed `@quartz-community/canvas-page` manifest. */
@@ -67,6 +68,8 @@ export const AtlasCanvasPages: QuartzPageTypePlugin = () => {
     name: "AtlasCanvasPages",
     priority: (base.priority ?? 0) + 1,
     body: AtlasCanvasBodyComponent,
+    // Template canvases are published unlisted, like the template notes (canvas-folders.ts).
+    generate: (args) => unlistUtilityCanvases(base.generate?.(args) ?? [], args.ctx.allFiles),
   }
 }
 
