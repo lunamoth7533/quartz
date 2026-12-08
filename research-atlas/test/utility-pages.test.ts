@@ -68,7 +68,9 @@ test("the transformer marks utility pages unlisted and leaves library notes alon
     assert.equal(file.data.unlisted, true, `${relativePath} must be marked unlisted`)
   }
 
-  const library = { data: { relativePath: "Research/Sources/F01 OpenStax.md" } as Record<string, unknown> }
+  const library = {
+    data: { relativePath: "Research/Sources/F01 OpenStax.md" } as Record<string, unknown>,
+  }
   transform(undefined, library)
   assert.equal("unlisted" in library.data, false, "library notes must not be marked unlisted")
 })

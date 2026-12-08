@@ -71,7 +71,10 @@ function formatPrimitive(value: unknown, context: RenderContext): string {
     return escapeHtml(trimmed)
   }
   if (Array.isArray(value)) {
-    return value.map((item) => formatValue(item, context)).filter((html) => html.length > 0).join(", ")
+    return value
+      .map((item) => formatValue(item, context))
+      .filter((html) => html.length > 0)
+      .join(", ")
   }
   if (typeof value === "object") {
     const record = value as Record<string, unknown>
@@ -118,11 +121,7 @@ function querySourceHtml(querySource: string): string {
 
 function captionHtml(status: string, rowCount: number): string {
   const label =
-    status === "unsupported"
-      ? "not rendered"
-      : rowCount === 1
-        ? "1 note"
-        : `${rowCount} notes`
+    status === "unsupported" ? "not rendered" : rowCount === 1 ? "1 note" : `${rowCount} notes`
   return `<div class="atlas-dashboard-caption">${escapeHtml(label)}</div>`
 }
 

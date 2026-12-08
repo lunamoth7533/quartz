@@ -27,15 +27,15 @@ redeploy without a push.
 ```sh
 npm ci
 npx quartz plugin install
-npx tsc --noEmit # type check (passes)
+npm run check # type check and formatting
 npm test
 npx quartz build
 ```
 
-`npm run check` combines the type check with a repo-wide `prettier --check`,
-which currently fails on ~151 pre-existing files (including authored research
-notes and workflow files). That formatting debt predates hosting work; the
-type check, tests, and build above pass.
+`npm run check` is `tsc --noEmit` followed by `prettier --check`; both pass. The
+research notes under `content/` are left out of the formatting check
+(`.prettierignore`): they are written in Obsidian and copied here, and
+reformatting them would be undone by the next sync.
 
 For a local preview that matches the production URL shape, serve under the
 project prefix with `npx quartz build --serve --baseDir quartz`
@@ -61,16 +61,23 @@ its comments, so the reasons for the non-default choices live here.
 
 Off on purpose (installed; one line to turn back on):
 
-| Plugin                                                            | Why it is off                                                                                             |
-| ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| `latex`                                                           | No note uses math. On, every page loads KaTeX's stylesheet and script from cdn.jsdelivr.net.              |
-| `mermaid` (option of `obsidian-flavored-markdown`)                | One note has a mermaid block (the flowchart in *How to use this vault*), which the site shows as code. On, every page preconnects to cdnjs.cloudflare.com. |
-| `citations`                                                       | Needs a bibliography file. Without one every build fails.                                                 |
-| `canvas-page`, `bases-page`                                       | Canvas and Base pages come from `research-atlas/page-types.ts`, which adds the site navigation.           |
-| `@quartz-themes/core`                                             | Replaces the Research Atlas palette the graph and charts are checked against.                             |
-| `obsidian-plugin-leaflet`                                         | No note has a map; on, its template code adds a script and stylesheet to every page.                      |
-| `tui`                                                             | The terminal plugin manager (`npx quartz tui`), not a site plugin.                                        |
-| `explicit-publish`, `ox-hugo`, `roam`, `comments`, `recent-notes` | Would hide unmarked notes, re-parse Obsidian syntax, need a comments service, or list notes by sync date. |
+| Plugin                                                            | Why it is off                                                                                                                 |
+| ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| `latex`                                                           | No note uses math. On, every page loads KaTeX's stylesheet and script from cdn.jsdelivr.net.                                  |
+| `mermaid` (option of `obsidian-flavored-markdown`)                | Simple flowcharts are drawn at build time instead (see Flowcharts below). On, every page preconnects to cdnjs.cloudflare.com. |
+| `citations`                                                       | Needs a bibliography file. Without one every build fails.                                                                     |
+| `canvas-page`, `bases-page`                                       | Canvas and Base pages come from `research-atlas/page-types.ts`, which adds the site navigation.                               |
+| `@quartz-themes/core`                                             | Replaces the Research Atlas palette the graph and charts are checked against.                                                 |
+| `obsidian-plugin-leaflet`                                         | No note has a map; on, its template code adds a script and stylesheet to every page.                                          |
+| `tui`                                                             | The terminal plugin manager (`npx quartz tui`), not a site plugin.                                                            |
+| `explicit-publish`, `ox-hugo`, `roam`, `comments`, `recent-notes` | Would hide unmarked notes, re-parse Obsidian syntax, need a comments service, or list notes by sync date.                     |
+
+`research-atlas/test/config.test.ts` holds the same list and checks it against
+`quartz.config.yaml` and this table, so a rewrite of the configuration that turns
+one of these back on fails `npm test`. One did: `comments` was on with no
+comments service configured, and every page asked giscus.app for a script. To
+turn a plugin on deliberately, remove it from the test's list and from the table
+in the same change.
 
 Site layer (`research-atlas/`):
 
@@ -122,29 +129,60 @@ Site layer (`research-atlas/`):
   `visualizations/index`) resolves to that note; the stock shortest-path
   matcher only compared file names with `index`. A link to a PDF keeps its
   `#page=N` anchor, which the wikilink step had slugged to `#pageN`.
+- **Flowcharts** (`research-atlas/flowchart.ts`). A `mermaid` code block that
+  holds a simple flowchart is drawn at build time as an inline SVG, with every
+  link listed as text underneath; nothing runs in the browser. The supported
+  subset is `flowchart` or `graph` with `LR`, `TD` or `TB`; boxes written
+  `id[Label]` or `id(Label)`; links `-->`, `---` and `<-->` with an optional
+  `|label|`; chains and links from a box to itself. Anything else (subgraphs,
+  styling, other shapes or arrows, other diagram types) is left as a code block,
+  and `test/flowchart.test.ts` fails when a note in `content/` holds a diagram
+  the site cannot draw.
 - **Lesson pages.** The `**Path:**` blockquote directly under a lesson's H1
   (Path, Prerequisites, Navigation) is removed at render time, since the lesson
   navigation above the article shows the same information. Other notes and other
   quotes are untouched.
-- **Redirects.** `research-atlas/redirects.json` maps an old slug to a new slug
-  (`{"research/learning/learning-hub": "research/learning/learning-path"}`).
+- **Redirects.** `research-atlas/redirects.json` maps an old address to the slug
+  that replaced it
+  (`{"Research/Learning/Learning-Hub": "research/learning/learning-path"}`).
   Each entry becomes a redirect stub in the same shape as the alias redirects.
-  An old slug a page still occupies, or a new slug the build does not emit, is
-  skipped with a warning in the build log. Slugs are the lower-case paths pages
-  are published under (spaces become hyphens), not the vault's letter case: an
-  entry written as `Research/Learning/...` matches nothing. A test checks each
-  checked-in entry against `content/`: the old slug must be lower-case and no
-  longer a page, and the new slug must be a page or a folder listing
-  (`<folder>/index`). It cannot tell whether the target is the right page, or
-  that an entry is missing. When notes are renamed or modules renumbered in the
-  vault, add one entry per page that moved, and one per folder that was renamed.
+  Slugs are the lower-case paths pages are published under (spaces become
+  hyphens). The old address of a note is written in the vault's letter case,
+  because the alias plugin also answers at every note's capitalised address:
+  such an entry gets a stub at both spellings. Folder listings
+  (`<folder>/index`), canvases and Bases only ever had the lower-case address.
+  An old address a page still occupies, or a new slug the build does not emit,
+  is skipped with a warning in the build log. A test checks each checked-in
+  entry against `content/`: the old address must be a slug rather than a file
+  path, listed once and no longer a page, and the new slug must be a page or a
+  folder listing. It cannot tell whether the target is the right page.
+- **Redirect audit.** After notes are renamed, moved or deleted in the vault,
+  run `npx tsx research-atlas/redirect-audit.ts <revision>`, where `<revision>`
+  is the commit the site was last published from (the commit before the sync).
+  It lists every address that was published then and is now neither a page nor
+  redirected, and exits 1 if there is one. Add an entry per page that moved and
+  one per folder that was renamed; a page removed on purpose needs none.
 
-One core file differs from upstream Quartz: `quartz/components/Head.tsx` only
-preconnects to cdnjs.cloudflare.com when `theme.cdnCaching` is on (it is off
-here, and nothing on this site loads from cdnjs). Keep that line when running
-`npx quartz upgrade`.
+Differences from upstream Quartz to keep when running `npx quartz upgrade`:
 
-`npm test` passes (246 tests). `research-atlas/test/dql.test.ts`,
-`views.test.ts` and `navigation.test.ts` read the live vault: a new query shape
-the site cannot render, a keyed view with no renderer, or a navigation target
-that was refiled fails there before it reaches the site.
+- `quartz/components/Head.tsx` only preconnects to cdnjs.cloudflare.com when
+  `theme.cdnCaching` is on (it is off here, and nothing on this site loads from
+  cdnjs).
+- `tsconfig.json` sets `moduleResolution` to `bundler`. TypeScript 7 (in
+  `package.json` since a Dependabot update on 2026-12-07) no longer accepts the
+  `node` setting upstream ships, and the type check failed on it.
+  `research-atlas/types/ts7-shims.d.ts` declares the types of two imports
+  (`micromorph` and `remark-parse/lib`) that `bundler` resolution cannot reach
+  through those packages' `exports`. Once upstream supports TypeScript 7, take
+  its `tsconfig.json` and delete the shims if `npx tsc --noEmit` passes without
+  them.
+- `.prettierignore` leaves out `content` (see Local verification), and
+  `.gitignore` leaves out the vault tooling that `quartz sync` copies in beside
+  the notes.
+
+`npm test` passes (261 tests). `research-atlas/test/dql.test.ts`,
+`views.test.ts`, `navigation.test.ts`, `flowchart.test.ts` and
+`redirects.test.ts` read the live vault: a new query shape the site cannot
+render, a keyed view with no renderer, a navigation target that was refiled, a
+diagram the site cannot draw or a redirect whose target is gone fails there
+before it reaches the site.

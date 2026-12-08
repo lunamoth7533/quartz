@@ -17,6 +17,7 @@ import { AtlasBrandAssets } from "./research-atlas/brand"
 import { AtlasGraph } from "./research-atlas/graph"
 import { AtlasInsightsComponent } from "./research-atlas/insights"
 import { AtlasSelfHostedFonts } from "./research-atlas/hosting"
+import { AtlasFlowcharts } from "./research-atlas/flowchart"
 import { AtlasLinkResolution } from "./research-atlas/links"
 import { AtlasRedirects } from "./research-atlas/redirects"
 
@@ -38,6 +39,8 @@ config.plugins.transformers = [
   // Inline `base` fences and `![[file.base]]` transclusions.
   BasesTransformer(undefined),
   AtlasDashboards(undefined),
+  // Simple ```mermaid flowcharts, drawn as inline SVG at build time.
+  AtlasFlowcharts(undefined),
   // Publish the vault's utility pages, keep them out of every listing surface.
   AtlasUtilityPages(undefined),
 ]

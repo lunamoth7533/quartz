@@ -145,8 +145,13 @@ hr {
 
 /* One content measure for the whole center column. `min-width: 0` overrides the
    stock `min-width: 100%`, and border-box keeps the column's padding inside its
-   grid track so panels never overlap the right rail. */
+   grid track. `width: 100%` is what holds the column to that track: the stock
+   auto margins make it shrink-to-fit, so without a width a page with a code
+   block or a wide table (whose scroll box still counts toward the column's
+   minimum width) grew to the full measure and slid under the right rail on
+   screens 1200-1401px wide. */
 .page > #quartz-body .center {
+  width: 100%;
   max-width: calc(var(--atlas-measure) + 3rem);
   min-width: 0;
   box-sizing: border-box;
@@ -1588,6 +1593,54 @@ table.atlas-heat td.heat-6 {
     margin: 0.5rem 0 0;
     font-size: 0.8rem;
   }
+}
+
+/* Flowcharts drawn at build time from ```mermaid fences (research-atlas/flowchart.ts).
+   The drawing shrinks with the column as far as its inline min-width, then scrolls. */
+.atlas-flow {
+  margin: 1.5rem 0;
+}
+
+.atlas-flow-scroll {
+  overflow-x: auto;
+}
+
+.atlas-flow-svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  font-family: var(--interfaceFont);
+  font-size: 13px;
+
+  text {
+    fill: var(--dark);
+  }
+}
+
+.atlas-flow-box {
+  fill: var(--atlas-surface);
+  stroke: var(--gray);
+  stroke-width: 1;
+}
+
+.atlas-flow-edge {
+  fill: none;
+  stroke: var(--gray);
+  stroke-width: 1.4;
+}
+
+.atlas-flow-arrow {
+  fill: var(--gray);
+}
+
+.atlas-flow-tag-back {
+  fill: var(--light);
+}
+
+.atlas-flow-svg text.atlas-flow-tag {
+  fill: var(--darkgray);
+  font-size: 12px;
 }
 
 .atlas-loose-list {

@@ -16,7 +16,9 @@ export const AtlasBrandAssets: QuartzEmitterPlugin = () => ({
   name: "AtlasBrandAssets",
   async emit({ argv }) {
     const source = path.join(process.cwd(), ICON_SVG)
-    const icon = await sharp(await fs.readFile(source)).resize(48, 48).png()
+    const icon = await sharp(await fs.readFile(source))
+      .resize(48, 48)
+      .png()
     const output = path.join(argv.output, "favicon.ico")
     await fs.mkdir(path.dirname(output), { recursive: true })
     await fs.writeFile(output, await icon.toBuffer())

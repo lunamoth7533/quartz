@@ -41,5 +41,12 @@ export {
   resolveAuthoredSlug,
   splitAuthoredAnchor,
 } from "./notes"
-export { parseQuery, parseExpression, evaluateQuery, selectRows, toQueryRow, UnsupportedQueryError } from "./dql"
+export {
+  parseQuery,
+  parseExpression,
+  evaluateQuery,
+  selectRows,
+  toQueryRow,
+  UnsupportedQueryError,
+} from "./dql"
 export { escapeHtml, renderDashboard, renderUnsupported } from "./render"
