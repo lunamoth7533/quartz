@@ -49,6 +49,29 @@ test("every checked-in redirect leaves a vacated slug for a page that exists", (
   }
 })
 
+test("every address the live site has listed is still a page or has a redirect", () => {
+  // published-slugs.json records what the live sitemap has listed (see
+  // research-atlas/published-slugs.mjs). Unlike the audit against one git
+  // revision, it keeps guarding an address after v5 has moved on.
+  const file = path.join(process.cwd(), "research-atlas", "published-slugs.json")
+  const live = contentSlugs(path.join(process.cwd(), "content"))
+  if (!fs.existsSync(file) || live.size === 0) return
+  const published = new Set<string>(JSON.parse(fs.readFileSync(file, "utf-8")))
+  published.delete("index") // the generated home page, not a note
+  const map = readRedirectMap(path.join(process.cwd(), "research-atlas", "redirects.json"))
+  const lost = missingRedirects(published, live, map)
+  assert.deepEqual(lost, [], `${lost.length} published addresses are neither pages nor redirected`)
+})
+
+test("no redirect points at another redirect or at itself", () => {
+  const map = readRedirectMap(path.join(process.cwd(), "research-atlas", "redirects.json"))
+  const old = new Set(Object.keys(map).map((from) => from.toLowerCase()))
+  for (const [from, to] of Object.entries(map)) {
+    assert.notEqual(from.toLowerCase(), to, `"${from}" redirects to itself`)
+    assert.ok(!old.has(to), `"${from}" points at "${to}", which is itself redirected`)
+  }
+})
+
 test("an old address in the vault's letter case gets a stub at both spellings", () => {
   const plan = planRedirects(
     {

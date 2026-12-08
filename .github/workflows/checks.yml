@@ -3,10 +3,11 @@ name: Checks
 # Type check, formatting, tests and a redirect audit for this site. The upstream
 # "Build and Test" workflow (ci.yaml) only runs on jackyzha0/quartz.
 #
-# This reports; it does not gate. deploy.yml publishes every push to v5 whether
-# or not these pass, so a failed run on v5 means the published site needs a
-# look: most often a renamed note without a redirect, or a query or diagram the
-# site cannot render.
+# This reports on pull requests and pushes. The deploy (deploy.yml) runs the
+# type check and the tests itself and stops before publishing if either fails;
+# formatting and the redirect audit run only here, so a failed run on v5 means
+# the published site needs a look: most often a renamed note without a
+# redirect.
 
 on:
   pull_request:

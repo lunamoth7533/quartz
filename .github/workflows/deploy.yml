@@ -50,6 +50,11 @@ jobs:
         run: npm ci
       - name: Install Quartz plugins
         run: npx quartz plugin install
+      # A failing type check or test stops the deploy before anything is published.
+      - name: Type check
+        run: npx tsc --noEmit
+      - name: Test
+        run: npm test
       - name: Build Quartz
         run: npx quartz build
       - name: Upload artifact
